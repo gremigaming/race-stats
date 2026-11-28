@@ -150,3 +150,25 @@ Engine agreement compares my call with the engine step call (none / racing incid
 |---|---|
 | #86 Overfast-_ | 0 |
 | #2 Prijo_1926 | -0.5 |
+
+## Spa (2026-11-28_16-32-09_Spa)
+
+25 incidents: 4 at fault, 6 racing incidents, 15 not an incident. Engine agreement 13/25.
+
+- 0:09.5 L1 **ri** - – sev 0, points 0. Prijo came from 8 m back (overlap -8.3 -> 1.1 m), closing 36 km/h and braking 30% later than his own laps into vanderdeured at the T1 apex; neither line alone avoids it. vanderdeured lost only 0.32 s, Prijo slid 32 deg and lost 1.05 s, so only the closer was hurt.
+- 0:30.5 L1 **ri** - – sev 0, points 0. Car #2 (slot 5) was already sliding 42 deg on the straight (276 vs 324 km/h) before vanderdeured, 1.15 m off his line (would have cleared by only 0.21 m), touched him. Own loss of control: Car #2 spun and lost 9.0 s and 5 places.
+- 0:33.5 L1 **fault** #2 Kegis – sev 4, points -1. Into T6 Senna was alongside on the outside before turn-in (overlap 10.4 -> 3.6 m) with no room left (0.93 m); Kegis moved 1.42 m beyond his line into him and with Kegis on his line there is no touch (+0.67 m). Senna slid 62 deg and lost 4.2 s and a place.
+- 0:50.6 L1 **ri** - – sev 0, points 0. At the T9 apex vanderdeured on the inside (alongside 3.6-4.5 m for 2 s) moved 1.9 m beyond his line toward Senna, who moved away, but neither line alone avoids it. Only vanderdeured lost time (off 1.25 s, 3.2 s, a place); Senna lost 0.11 s.
+- 1:54.9 L2 **ri** - – sev 0, points 0. Kegis tapped CryWoLi from behind (overlap -0.3 m) at 1 km/h closing at the T1 apex, braking earlier than his own laps; neither line alone avoids it. CryWoLi lost 0.58 s and a place: a felt tap with a consequence but no clear wrong move.
+- 2:13.5 L2 **both** Car #2 (hidden name, slot 2) + #69 Ayrton_Senna109 – sev 3, points -0.5. At 261 km/h Senna was just alongside (overlap 0.0 -> 0.7 m, 0.7 m apart); Car #2 (slot 2) moved 2.4 m toward him (1.2 m beyond his line) while Senna ran 1.45 m beyond his line toward Car #2; neither line alone avoids it. Car #2 spun, off 4.75 s, lost 6.6 s and 2 places. Crash on a straight with both drifting in = both (GreMi Q5), Car #2 the bigger mover.
+- 3:46.4 L3 **fault** #3 TTV/GreMi_Gaming – sev 2, points 0. Lars was alongside on the outside into La Source (overlap 9.9 -> 2.0 m); GreMi on the inside moved 4.8 m beyond his line toward him and with GreMi on his line there is no touch (+0.70 m). Lars was pushed wide (6.2 m past the line) and lost 0.36 s and the place to GreMi. Small tap, room taken.
+- 7:46.5 L5 **ri** - – sev 0, points 0. Side by side for 2 s (overlap 3.3-5.0 m). Kegis moved 2.3 m beyond his line toward CryWoLi, who had no room inside (0.24 m), but the sim says Kegis's line still touches (-1.87 m) while CryWoLi's would just clear (+0.59 m). Mixed signals; CryWoLi lost 1.06 s and the place.
+- 7:55.6 L5 **fault** #2 Kegis – sev 4, points -1. On the run to T8 at 260-273 km/h CryWoLi was closing 13 km/h and pulling out (overlap -2.7 -> -0.3 m); Kegis moved 2.0 m beyond his line across him (his line clears by 1.32 m) while CryWoLi moved 3.3 m away and braked. Under braking Kegis moved 0.6 m toward him again (his line clears by 0.63 m) while CryWoLi braked 100%. CryWoLi slid 42 deg and lost 1.9 s and a place.
+- 8:03.0 L5 **ri** - – sev 0, points 0. Alongside on the run to T9 (overlap 2.9-4.4 m); BestNoah moved 1.4 m beyond his line toward CryWoLi, but neither line alone avoids it (-0.65 / -1.73 m). Both lost time (1.51 / 1.03 s), no place changed.
+
+| driver | points |
+|---|---|
+| #2 Kegis | -2 |
+| Car #2 (hidden name, slot 2) | -0.5 |
+| #69 Ayrton_Senna109 | 0 |
+| #3 TTV/GreMi_Gaming | 0 |
