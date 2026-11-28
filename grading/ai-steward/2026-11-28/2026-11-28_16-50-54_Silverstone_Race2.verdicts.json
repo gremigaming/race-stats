@@ -1,0 +1,219 @@
+{
+  "recording": "2026-11-28_16-50-54_Silverstone_Race2",
+  "track": "Silverstone",
+  "judged_at": "2026-11-28T16:55:58Z",
+  "steward": "AI steward trial",
+  "incidents": [
+    {
+      "n": 1,
+      "time": "0:09.7",
+      "lap": 1,
+      "cars": [
+        "#15 Outdoorflame83",
+        "#9 vanderdeured"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Car behind moved across on the straight, only he lost time",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "Lap 1 on the straight vanderdeured moved 4.6 m beyond his line toward Outdoorflame, who was passing (overlap 22.7 -> 3.3 m) and moved away (-2.15 m); with vanderdeured on his line there is no touch (+1.09 m). But only vanderdeured lost out (1.03 s, P7->P8); Outdoorflame lost 0.24 s. Only the mover lost time.",
+      "engine_agrees": false
+    },
+    {
+      "n": 2,
+      "time": "0:15.3",
+      "lap": 1,
+      "cars": [
+        "#20 Ayrton_Senna109",
+        "Car #3 (hidden name, slot 8)"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Tap from behind under braking, only the closer lost time",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "Into T1 Car #3 (slot 8) was behind (overlap -0.44 m), closing 17 km/h at his normal brake point (+4%); neither line alone avoids it. Senna lost nothing; Car #3 slid 46 deg and lost 1.81 s and two places. Only the closer was hurt.",
+      "engine_agrees": false
+    },
+    {
+      "n": 3,
+      "time": "0:20.9",
+      "lap": 1,
+      "cars": [
+        "Car #3 (hidden name, slot 8)",
+        "#6 Stepino81"
+      ],
+      "call": "fault",
+      "at_fault": [
+        {
+          "driver": "#6 Stepino81",
+          "touches": [
+            {
+              "time": "0:21.9",
+              "sev": 3
+            }
+          ],
+          "sev": 3,
+          "points": -0.5
+        }
+      ],
+      "type": "Moved into the car ahead from behind",
+      "sev": 3,
+      "confidence": "medium",
+      "why": "At the T2 apex Stepino was behind (overlap -0.14 m, never alongside), closing 13 km/h, and moved 2.0 m beyond his line toward Car #3 (slot 8), who moved away (-1.78 m). Car #3 went off briefly, lost 0.99 s and the place to Stepino.",
+      "engine_agrees": false
+    },
+    {
+      "n": 4,
+      "time": "0:38.5",
+      "lap": 1,
+      "cars": [
+        "#9 vanderdeured",
+        "Car #3 (hidden name, slot 8)"
+      ],
+      "call": "fault",
+      "at_fault": [
+        {
+          "driver": "Car #3 (hidden name, slot 8)",
+          "touches": [
+            {
+              "time": "0:39.5",
+              "sev": 4
+            }
+          ],
+          "sev": 4,
+          "points": -1
+        }
+      ],
+      "type": "Dive from behind, not alongside",
+      "sev": 4,
+      "confidence": "medium",
+      "why": "Car #3 (slot 8) came from 12.5 m back to the inside under braking for T3 (overlap 0.0 m at 0.2 s, 0.9 m at the touch, never 2.5 m) while vanderdeured moved away (-0.99 m); neither line alone avoids it. Both spun: vanderdeured lost 3.7 s and a place, Car #3 4.8 s. Attacker not far enough alongside must back out.",
+      "engine_agrees": false
+    },
+    {
+      "n": 5,
+      "time": "1:41.8",
+      "lap": 1,
+      "cars": [
+        "#20 Ayrton_Senna109",
+        "Car #3 (hidden name, slot 8)"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Light tap from behind, already sliding",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "At the T11 apex Car #3 (slot 8) tapped Senna from behind (overlap -1.5 m, 19 km/h closing) at his normal brake pressure; Senna was already sliding (19 deg). Senna lost 0.43 s, no place; both drove on.",
+      "engine_agrees": true
+    },
+    {
+      "n": 6,
+      "time": "3:17.1",
+      "lap": 2,
+      "cars": [
+        "#23 niet_Lars123",
+        "#15 Outdoorflame83"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Inside car dropping back touched the outside car",
+      "sev": 0,
+      "confidence": "low",
+      "why": "Lars on the inside was dropping back (overlap 8.2 -> 0.7 m) with no room left on his side (-1.0 m) and moved 2.75 m toward Outdoorflame, who stayed on his line (+0.05 m); neither line alone avoids it. Lars spun and lost 13.4 s and 4 places, Outdoorflame 0.42 s. Mixed signals, only Lars lost out.",
+      "engine_agrees": false
+    },
+    {
+      "n": 7,
+      "time": "3:44.2",
+      "lap": 3,
+      "cars": [
+        "#20 Ayrton_Senna109",
+        "#9 vanderdeured"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Lunge from far back, only the closer lost time",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "Into T1 Senna came from 22 m back (-2.9 m at 0.2 s), closing 23 km/h, and hit vanderdeured (slow apex, -17%) while steering away (-1.47 m); neither line alone avoids it. Senna spun and lost 13.1 s; vanderdeured lost nothing. Only the closer lost time.",
+      "engine_agrees": false
+    },
+    {
+      "n": 8,
+      "time": "5:37.5",
+      "lap": 4,
+      "cars": [
+        "#15 Outdoorflame83",
+        "#6 Stepino81"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Squeeze under braking, no time lost",
+      "sev": 0,
+      "confidence": "high",
+      "why": "Into T3 Stepino (inside) moved 3.1 m beyond his line toward Outdoorflame, who was alongside (overlap 2.3-6.4 m); with Stepino on his line there is no touch (+1.5 m). But nobody lost time (0.0 / 0.34 s), no slide or place change.",
+      "engine_agrees": true
+    },
+    {
+      "n": 9,
+      "time": "6:59.9",
+      "lap": 4,
+      "cars": [
+        "#7 Prijo_1926",
+        "Car #3 (hidden name, slot 8)"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Exit drift as a car arrived alongside",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "On the T11 exit Car #3 (slot 8, inside) drifted 1.8 m beyond his line as Prijo arrived alongside only in the last 0.5 s (overlap -0.4 -> 2.45 m, closing 11 km/h); neither line alone avoids it. Prijo spun and lost 7.6 s, Car #3 0.06 s. Prijo was not alongside before, so no clear fault.",
+      "engine_agrees": false
+    },
+    {
+      "n": 10,
+      "time": "8:12.9",
+      "lap": 5,
+      "cars": [
+        "Car #4 (hidden name, slot 7)",
+        "#5 Kegis"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Tap under braking, then side by side on the exit",
+      "sev": 0,
+      "confidence": "low",
+      "why": "Into T11 Car #4 (slot 7) tapped Kegis from behind (overlap -0.45 m, 27 km/h closing) at his normal brake point (-6%); on the exit Kegis moved 2.2 m toward Car #4, whose line already ran 4.6 m wide (Kegis's line clears by only 0.06 m). Car #4 ran off for 1.75 s but kept P3, Kegis kept P2. Felt contact, no clear wrong move.",
+      "engine_agrees": false
+    },
+    {
+      "n": 11,
+      "time": "8:18.6",
+      "lap": 5,
+      "cars": [
+        "#15 Outdoorflame83",
+        "#6 Stepino81"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Exit slide, no place or time lost",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "Two small touches on the T11 exit (closing 2-6 km/h): Stepino was already sliding (19 deg) and slid 2.4 m beyond his line toward Outdoorflame, who moved away. Both kept P4/P5 and drove on.",
+      "engine_agrees": true
+    }
+  ],
+  "reckless": [],
+  "summary": {
+    "incidents": 11,
+    "faults": 2,
+    "ri": 6,
+    "none": 3,
+    "points": {
+      "#6 Stepino81": -0.5,
+      "Car #3 (hidden name, slot 8)": -1
+    }
+  }
+}

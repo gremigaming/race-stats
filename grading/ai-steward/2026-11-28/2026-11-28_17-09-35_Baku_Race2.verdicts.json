@@ -1,0 +1,298 @@
+{
+  "recording": "2026-11-28_17-09-35_Baku_Race2",
+  "track": "Baku",
+  "judged_at": "2026-11-28T16:55:58Z",
+  "steward": "AI steward trial",
+  "incidents": [
+    {
+      "n": 1,
+      "time": "0:06.4",
+      "lap": 1,
+      "cars": [
+        "#1 Overfast-_",
+        "Car #3 (hidden name, slot 8)",
+        "Car #24 (hidden name, slot 11)"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Lap 1 T1 pack taps",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "Two light T1 taps on lap 1: Car #24 (slot 11) touched Overfast at 4 km/h closing, then Overfast tapped Car #3 (slot 8) from behind (0.3 m overlap, 16 km/h); neither line alone avoids either. Losses 0.53 / 1.11 s, nobody spun or went off; Car #3 still gained 3 places. Innocent lap 1 touches (D6).",
+      "engine_agrees": true
+    },
+    {
+      "n": 2,
+      "time": "0:07.3",
+      "lap": 1,
+      "cars": [
+        "#23 niet_Lars123",
+        "#7 Prijo_1926"
+      ],
+      "call": "fault",
+      "at_fault": [
+        {
+          "driver": "#23 niet_Lars123",
+          "touches": [
+            {
+              "time": "0:08.3",
+              "sev": 3
+            }
+          ],
+          "sev": 3,
+          "points": -0.5
+        }
+      ],
+      "type": "Squeezed a car alongside in T1",
+      "sev": 3,
+      "confidence": "low",
+      "why": "At the T1 apex Prijo was alongside before turn-in (overlap 12.3 -> 3.7 m); Lars on the inside moved 4.8 m toward him while Prijo moved away (-1.63 m beyond his line). Prijo was forced off for 2 s and lost 2.26 s and 7 places; Lars lost nothing. Lars has no expected-line data, so confidence low.",
+      "engine_agrees": false
+    },
+    {
+      "n": 3,
+      "time": "0:11.2",
+      "lap": 1,
+      "cars": [
+        "#9 vanderdeured",
+        "Car #4 (hidden name, slot 7)"
+      ],
+      "call": "fault",
+      "at_fault": [
+        {
+          "driver": "Car #4 (hidden name, slot 7)",
+          "touches": [
+            {
+              "time": "0:12.2",
+              "sev": 2
+            }
+          ],
+          "sev": 2,
+          "points": 0
+        }
+      ],
+      "type": "Rejoined into a car",
+      "sev": 2,
+      "confidence": "medium",
+      "why": "Car #4 (slot 7) had been off track 1.5 s and came back 6.9 m across toward vanderdeured on the T1 exit while vanderdeured steered 7.3 m away; neither line alone avoids it. vanderdeured lost 0.29 s; Car #4 lost 13.9 s mostly from his own off. Light rejoin fault.",
+      "engine_agrees": false
+    },
+    {
+      "n": 4,
+      "time": "0:16.7",
+      "lap": 1,
+      "cars": [
+        "Car #3 (hidden name, slot 8)",
+        "Car #24 (hidden name, slot 11)"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Outside car not alongside, inside car spun",
+      "sev": 0,
+      "confidence": "low",
+      "why": "At the T2 apex Car #24 (slot 11) was barely alongside on the outside (overlap -2.6 -> 0.6 m) and moved 2.0 m away, while Car #3 (slot 8) on the inside moved 5.7 m toward him (no expected line for Car #3); neither line alone avoids it. Car #3 spun and lost 5.3 s; Car #24 lost 0.77 s. No clear wrong move by either.",
+      "engine_agrees": false
+    },
+    {
+      "n": 5,
+      "time": "0:17.9",
+      "lap": 1,
+      "cars": [
+        "#23 niet_Lars123",
+        "#9 vanderdeured",
+        "Car #4 (hidden name, slot 7)"
+      ],
+      "call": "fault",
+      "at_fault": [
+        {
+          "driver": "#9 vanderdeured",
+          "touches": [
+            {
+              "time": "0:18.9",
+              "sev": 4
+            }
+          ],
+          "sev": 4,
+          "points": -1
+        }
+      ],
+      "type": "Late dive up the inside, spin collected a car",
+      "sev": 4,
+      "confidence": "medium",
+      "why": "Into T2 vanderdeured came up the inside late (overlap 0.8 m at 1.0 s, 2.7 m at 0.5 s) with no room on his side (0.23 m) and moved 2.5 m beyond his line toward Lars, who moved away (-2.15 m). vanderdeured spun (48 deg, 2.2 s) and 1.3 s later Car #4 (slot 7) hit the spinning car and lost 14.1 s and 3 places: aftermath of the first touch.",
+      "engine_agrees": false
+    },
+    {
+      "n": 6,
+      "time": "0:30.4",
+      "lap": 1,
+      "cars": [
+        "#15 Outdoorflame83",
+        "#5 Kegis"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Tucked in, not alongside, only he lost out",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "At the T3 apex Outdoorflame sat on the inside of the leader Kegis (overlap 0.4-1.6 m for 2 s, never 2.5 m) and drifted 0.9 m beyond his line; Kegis was off on his far side (-0.43 m) and neither line alone avoids it. Outdoorflame spun and lost 6.5 s and P2->P7; Kegis lost nothing.",
+      "engine_agrees": false
+    },
+    {
+      "n": 7,
+      "time": "0:43.1",
+      "lap": 1,
+      "cars": [
+        "#15 Outdoorflame83",
+        "#7 Prijo_1926"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Light tap from behind",
+      "sev": 0,
+      "confidence": "high",
+      "why": "Prijo tapped Outdoorflame from behind at the T4 apex (overlap -0.5 m, 14 km/h); losses 0.06 / 0.51 s, no slide, no place change.",
+      "engine_agrees": true
+    },
+    {
+      "n": 8,
+      "time": "1:02.3",
+      "lap": 1,
+      "cars": [
+        "#15 Outdoorflame83",
+        "#9 vanderdeured"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Fast closer onto a slow car returning to its line",
+      "sev": 0,
+      "confidence": "low",
+      "why": "At T6 vanderdeured was slow (35 km/h, sliding 8.5 deg, 3.1 m off his line) and came back 1.05 m toward Outdoorflame, who was closing 34 km/h from 9 m back and steered 3.2 m away; either line alone avoids it. Both lost time (1.25 / 2.15 s), no places. Both contributed, no clear single fault.",
+      "engine_agrees": false
+    },
+    {
+      "n": 9,
+      "time": "2:37.4",
+      "lap": 2,
+      "cars": [
+        "#2 TTV/GreMi_Gaming",
+        "#6 Stepino81"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Light tap under braking",
+      "sev": 0,
+      "confidence": "high",
+      "why": "GreMi tapped Stepino from behind into T5 (overlap -0.35 m, 14 km/h) at his normal brake point; losses 0.25 / 0.01 s, no place change.",
+      "engine_agrees": true
+    },
+    {
+      "n": 10,
+      "time": "4:15.5",
+      "lap": 3,
+      "cars": [
+        "#1 Overfast-_",
+        "#6 Stepino81"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Barely a touch under braking",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "Into T3 Stepino passed Overfast on the outside under braking (overlap 8.7 -> 2.5 m); min gap -0.01 m, game size 0. Overfast lost 0.94 s and the place, but that came from the pass, not the touch.",
+      "engine_agrees": true
+    },
+    {
+      "n": 11,
+      "time": "4:16.4",
+      "lap": 2,
+      "cars": [
+        "#23 niet_Lars123",
+        "#7 Prijo_1926"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Hit a car already spinning on its own",
+      "sev": 0,
+      "confidence": "medium",
+      "why": "Lars was already spinning on his own (85 deg) when Prijo arrived from 70 m back; Prijo braked hard (126 km/h speed drop) and ran to the edge (-0.68 m) but still touched at 8 km/h closing. Lars retired (13 s), Prijo lost 2.95 s. Own loss of control, avoiding car not to blame.",
+      "engine_agrees": false
+    },
+    {
+      "n": 12,
+      "time": "4:23.2",
+      "lap": 3,
+      "cars": [
+        "#15 Outdoorflame83",
+        "Car #24 (hidden name, slot 11)"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Side by side, small touch",
+      "sev": 0,
+      "confidence": "high",
+      "why": "Side by side at the T3 apex for 2 s (overlap 1.7-3.8 m); Car #24 (slot 11) drifted 1.4 m toward Outdoorflame with no room on his own side. Losses 0.25 / 0.17 s, no places (Q59).",
+      "engine_agrees": true
+    },
+    {
+      "n": 13,
+      "time": "4:41.2",
+      "lap": 3,
+      "cars": [
+        "#2 TTV/GreMi_Gaming",
+        "#6 Stepino81"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Light tap under braking",
+      "sev": 0,
+      "confidence": "high",
+      "why": "Stepino tapped GreMi from behind into T6 (overlap -0.37 m, 9 km/h), both at their normal brake; losses 0.05 / -0.29 s.",
+      "engine_agrees": true
+    },
+    {
+      "n": 14,
+      "time": "4:55.3",
+      "lap": 3,
+      "cars": [
+        "#1 Overfast-_",
+        "#6 Stepino81"
+      ],
+      "call": "none",
+      "at_fault": [],
+      "type": "Light tap on the exit",
+      "sev": 0,
+      "confidence": "high",
+      "why": "Overfast tapped Stepino from behind on the T9 exit (overlap -0.12 m, 2 km/h); losses 0.25 / -0.01 s.",
+      "engine_agrees": true
+    },
+    {
+      "n": 15,
+      "time": "10:10.8",
+      "lap": 5,
+      "cars": [
+        "#9 vanderdeured",
+        "#7 Prijo_1926"
+      ],
+      "call": "ri",
+      "at_fault": [],
+      "type": "Side touch while passing a slow car",
+      "sev": 0,
+      "confidence": "low",
+      "why": "On the straight Prijo passed vanderdeured with 53 km/h more speed (246 vs 193 km/h); both moved slightly away from each other (-0.85 / -0.74 m) and vanderdeured had no room on his side (0.45 m); neither line alone avoids it. vanderdeured lost 1.14 s and the place, Prijo 0.43 s. No clear wrong move.",
+      "engine_agrees": false
+    }
+  ],
+  "reckless": [],
+  "summary": {
+    "incidents": 15,
+    "faults": 3,
+    "ri": 5,
+    "none": 7,
+    "points": {
+      "#23 niet_Lars123": -0.5,
+      "Car #4 (hidden name, slot 7)": 0,
+      "#9 vanderdeured": -1
+    }
+  }
+}

@@ -172,3 +172,74 @@ Engine agreement compares my call with the engine step call (none / racing incid
 | Car #2 (hidden name, slot 2) | -0.5 |
 | #69 Ayrton_Senna109 | 0 |
 | #3 TTV/GreMi_Gaming | 0 |
+
+## Silverstone Race 2 (2026-11-28_16-50-54_Silverstone_Race2)
+
+11 incidents: 2 at fault, 6 racing incidents, 3 not an incident. Engine agreement 3/11.
+
+- 0:09.7 L1 **ri** - – sev 0, points 0. Lap 1 on the straight vanderdeured moved 4.6 m beyond his line toward Outdoorflame, who was passing (overlap 22.7 -> 3.3 m) and moved away (-2.15 m); with vanderdeured on his line there is no touch (+1.09 m). But only vanderdeured lost out (1.03 s, P7->P8); Outdoorflame lost 0.24 s. Only the mover lost time.
+- 0:15.3 L1 **ri** - – sev 0, points 0. Into T1 Car #3 (slot 8) was behind (overlap -0.44 m), closing 17 km/h at his normal brake point (+4%); neither line alone avoids it. Senna lost nothing; Car #3 slid 46 deg and lost 1.81 s and two places. Only the closer was hurt.
+- 0:20.9 L1 **fault** #6 Stepino81 – sev 3, points -0.5. At the T2 apex Stepino was behind (overlap -0.14 m, never alongside), closing 13 km/h, and moved 2.0 m beyond his line toward Car #3 (slot 8), who moved away (-1.78 m). Car #3 went off briefly, lost 0.99 s and the place to Stepino.
+- 0:38.5 L1 **fault** Car #3 (hidden name, slot 8) – sev 4, points -1. Car #3 (slot 8) came from 12.5 m back to the inside under braking for T3 (overlap 0.0 m at 0.2 s, 0.9 m at the touch, never 2.5 m) while vanderdeured moved away (-0.99 m); neither line alone avoids it. Both spun: vanderdeured lost 3.7 s and a place, Car #3 4.8 s. Attacker not far enough alongside must back out.
+- 3:17.1 L2 **ri** - – sev 0, points 0. Lars on the inside was dropping back (overlap 8.2 -> 0.7 m) with no room left on his side (-1.0 m) and moved 2.75 m toward Outdoorflame, who stayed on his line (+0.05 m); neither line alone avoids it. Lars spun and lost 13.4 s and 4 places, Outdoorflame 0.42 s. Mixed signals, only Lars lost out.
+- 3:44.2 L3 **ri** - – sev 0, points 0. Into T1 Senna came from 22 m back (-2.9 m at 0.2 s), closing 23 km/h, and hit vanderdeured (slow apex, -17%) while steering away (-1.47 m); neither line alone avoids it. Senna spun and lost 13.1 s; vanderdeured lost nothing. Only the closer lost time.
+- 6:59.9 L4 **ri** - – sev 0, points 0. On the T11 exit Car #3 (slot 8, inside) drifted 1.8 m beyond his line as Prijo arrived alongside only in the last 0.5 s (overlap -0.4 -> 2.45 m, closing 11 km/h); neither line alone avoids it. Prijo spun and lost 7.6 s, Car #3 0.06 s. Prijo was not alongside before, so no clear fault.
+- 8:12.9 L5 **ri** - – sev 0, points 0. Into T11 Car #4 (slot 7) tapped Kegis from behind (overlap -0.45 m, 27 km/h closing) at his normal brake point (-6%); on the exit Kegis moved 2.2 m toward Car #4, whose line already ran 4.6 m wide (Kegis's line clears by only 0.06 m). Car #4 ran off for 1.75 s but kept P3, Kegis kept P2. Felt contact, no clear wrong move.
+
+| driver | points |
+|---|---|
+| #6 Stepino81 | -0.5 |
+| Car #3 (hidden name, slot 8) | -1 |
+
+## Baku Race 2 (2026-11-28_17-09-35_Baku_Race2)
+
+15 incidents: 3 at fault, 5 racing incidents, 7 not an incident. Engine agreement 7/15.
+
+- 0:07.3 L1 **fault** #23 niet_Lars123 – sev 3, points -0.5. At the T1 apex Prijo was alongside before turn-in (overlap 12.3 -> 3.7 m); Lars on the inside moved 4.8 m toward him while Prijo moved away (-1.63 m beyond his line). Prijo was forced off for 2 s and lost 2.26 s and 7 places; Lars lost nothing. Lars has no expected-line data, so confidence low.
+- 0:11.2 L1 **fault** Car #4 (hidden name, slot 7) – sev 2, points 0. Car #4 (slot 7) had been off track 1.5 s and came back 6.9 m across toward vanderdeured on the T1 exit while vanderdeured steered 7.3 m away; neither line alone avoids it. vanderdeured lost 0.29 s; Car #4 lost 13.9 s mostly from his own off. Light rejoin fault.
+- 0:16.7 L1 **ri** - – sev 0, points 0. At the T2 apex Car #24 (slot 11) was barely alongside on the outside (overlap -2.6 -> 0.6 m) and moved 2.0 m away, while Car #3 (slot 8) on the inside moved 5.7 m toward him (no expected line for Car #3); neither line alone avoids it. Car #3 spun and lost 5.3 s; Car #24 lost 0.77 s. No clear wrong move by either.
+- 0:17.9 L1 **fault** #9 vanderdeured – sev 4, points -1. Into T2 vanderdeured came up the inside late (overlap 0.8 m at 1.0 s, 2.7 m at 0.5 s) with no room on his side (0.23 m) and moved 2.5 m beyond his line toward Lars, who moved away (-2.15 m). vanderdeured spun (48 deg, 2.2 s) and 1.3 s later Car #4 (slot 7) hit the spinning car and lost 14.1 s and 3 places: aftermath of the first touch.
+- 0:30.4 L1 **ri** - – sev 0, points 0. At the T3 apex Outdoorflame sat on the inside of the leader Kegis (overlap 0.4-1.6 m for 2 s, never 2.5 m) and drifted 0.9 m beyond his line; Kegis was off on his far side (-0.43 m) and neither line alone avoids it. Outdoorflame spun and lost 6.5 s and P2->P7; Kegis lost nothing.
+- 1:02.3 L1 **ri** - – sev 0, points 0. At T6 vanderdeured was slow (35 km/h, sliding 8.5 deg, 3.1 m off his line) and came back 1.05 m toward Outdoorflame, who was closing 34 km/h from 9 m back and steered 3.2 m away; either line alone avoids it. Both lost time (1.25 / 2.15 s), no places. Both contributed, no clear single fault.
+- 4:16.4 L2 **ri** - – sev 0, points 0. Lars was already spinning on his own (85 deg) when Prijo arrived from 70 m back; Prijo braked hard (126 km/h speed drop) and ran to the edge (-0.68 m) but still touched at 8 km/h closing. Lars retired (13 s), Prijo lost 2.95 s. Own loss of control, avoiding car not to blame.
+- 10:10.8 L5 **ri** - – sev 0, points 0. On the straight Prijo passed vanderdeured with 53 km/h more speed (246 vs 193 km/h); both moved slightly away from each other (-0.85 / -0.74 m) and vanderdeured had no room on his side (0.45 m); neither line alone avoids it. vanderdeured lost 1.14 s and the place, Prijo 0.43 s. No clear wrong move.
+
+| driver | points |
+|---|---|
+| #23 niet_Lars123 | -0.5 |
+| Car #4 (hidden name, slot 7) | 0 |
+| #9 vanderdeured | -1 |
+
+## Day total (all races so far)
+
+Named drivers summed by name (race numbers change between races); hidden cars per race.
+
+| driver | points |
+|---|---|
+| vanderdeured | -3.5 |
+| Car #13 (hidden name, slot 11) (Hungaroring) | -3 |
+| Car #20 (hidden name, slot 17) (Miami) | -2.5 |
+| Car #62 (hidden name, slot 3) (Miami) | -2.5 |
+| DevilDriver2396 | -2.5 |
+| Car #2 (hidden name, slot 10) (Abu Dhabi) | -2 |
+| Kegis | -2 |
+| Overfast-_ | -1.5 |
+| Stepino81 | -1.5 |
+| Car #3 (hidden name, slot 8) (Silverstone) | -1 |
+| Car #69 (hidden name, slot 10) (Losail) | -1 |
+| EthanMoonski | -1 |
+| Car #13 (hidden name, slot 16) (Miami) | -0.5 |
+| Car #13 (hidden name, slot 8) (Abu Dhabi) | -0.5 |
+| Car #2 (hidden name, slot 11) (Las Vegas) | -0.5 |
+| Car #2 (hidden name, slot 2) (Spa) | -0.5 |
+| Car #62 (hidden name, slot 4) (Abu Dhabi) | -0.5 |
+| Car #62 (hidden name, slot 4) (Melbourne) | -0.5 |
+| Car #69 (hidden name, slot 14) (Las Vegas) | -0.5 |
+| EliasHIF2010 | -0.5 |
+| Prijo_1926 | -0.5 |
+| niet_Lars123 | -0.5 |
+| Ayrton_Senna109 | 0 |
+| Car #2 (hidden name, slot 8) (Losail) | 0 |
+| Car #4 (hidden name, slot 7) (Baku) | 0 |
+| Outdoorflame83 | 0 |
+| TTV/GreMi_Gaming | 0 |
