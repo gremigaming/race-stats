@@ -47,7 +47,7 @@ def engine_calls():
         return []
     out = []
     for x in inc:
-        m = re.search(r'/race/([^?]+)_Race\?inc=([\d.]+)', x.get('watch') or '')
+        m = re.search(r'/race/([^?]+)\?inc=([\d.]+)', x.get('watch') or '')
         if m:
             out.append(dict(rec=m.group(1), t=float(m.group(2)), pair=set((x.get('inc') or {}).get('pair') or []), names=x.get('names'), sev=x.get('sev'), type=x.get('type'),
                             steps=[dict(call=s.get('call'), why=s.get('why')) for s in x.get('steps', [])]))
@@ -68,13 +68,14 @@ def main():
     names = sorted(x['name'] for x in rel.get('assets', []))
     want = []
     for n in names:
-        m = re.match(r'(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})-\d{2}_(.+)_Race\.gmtel\.gz$', n)
+        m = re.match(r'(\d{4}-\d{2}-\d{2})_(\d{2})-(\d{2})-\d{2}_(.+)_Race(\d*)\.gmtel\.gz$', n)
         if not m or m.group(1) != a.date:
             continue
         hm = f'{m.group(2)}:{m.group(3)}'
         if not (a.frm <= hm <= a.to):
             continue
-        rec = n[:-len('_Race.gmtel.gz')]
+        # Race 2 of a double header: '<...>_Race2' (scene.py reads '<rec>_Race', so the local copy gets that name)
+        rec = n[:-len('_Race.gmtel.gz')] if not m.group(5) else n[:-len('.gmtel.gz')]
         if a.only and a.only not in rec:
             continue
         if os.path.exists(os.path.join(outdir, rec + '.verdicts.json')):
@@ -89,7 +90,7 @@ def main():
     for n, rec in want:
         fp = os.path.join(outdir, rec + '.facts.json')
         if not os.path.exists(fp):
-            p = os.path.join(WORK, 'rec', n)
+            p = os.path.join(WORK, 'rec', rec + '_Race.gmtel.gz')
             if not os.path.exists(p):
                 get(DL + n, p)
             cache.cache(p, WORK)
@@ -98,7 +99,7 @@ def main():
                 t = x['t_start'] + 1.0
                 ids = set(x['car_ids'])
                 x['engine_call'] = [dict(sev=e['sev'], type=e['type'], drivers=e['names'], steps=e['steps']) for e in eng
-                                    if e['rec'] == rec and abs(e['t'] - t) <= 4.0 and e['pair'] and e['pair'] <= ids] or 'none (engine saw no incident here)'
+                                    if e['rec'] in (rec + '_Race', rec) and abs(e['t'] - t) <= 4.0 and e['pair'] and e['pair'] <= ids] or 'none (engine saw no incident here)'
             json.dump(rnd(res), open(fp, 'w'), indent=0, ensure_ascii=False, separators=(',', ':'))
         todo.append(fp)
         print('FACTS', os.path.relpath(fp, ROOT), len(json.load(open(fp))['incidents']), 'incidents')
