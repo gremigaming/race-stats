@@ -168,3 +168,23 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #3 (hidden name, slot 11) | -0.5 |
 | #8 niet_Lars123 | -0.5 |
 | #8 ItzH1ddegam1ng | 0 |
+
+## Losail (2026-11-20_17-07-11_Losail)
+
+42 incidents: 4 one driver at fault, 0 both at fault, 6 racing incidents, 32 not an incident. Lines agreement 7/22 (where run), engine agreement 32/42.
+
+- 0:15.7 L1 **ri** -. Side by side on the run to T3: Lap 1 run to T3: partly alongside (0.8-2.8 m), both within 0.45 m of their lines (lines: racing incident); Chushi lost 2.2 s and a place.
+- 0:55.7 L1 **ri** -. Lap 1 squeeze and tap at T8: Lap 1 T8: NEX was 0.6 m off his line toward Car #2 (slot 5), who was alongside on the inside on heavy brake (0.94 vs 0.46), and GreMi then caught the slowed Car #2 (closing 25 km/h). Car #2 lost 1.37 s and a place, the others under 0.6 s. Lines: Lines blame NEX (0.6 m) and GreMi (not alongside), but on lap 1 with Car #2 the only one losing just over 1 s this is a racing incident.
+- 1:31.4 L2 **ri** -. Side by side on the straight and into T2: Side by side on the straight and into T2 (1.4-7 m), both within their lines both times (lines: racing incident); Car #21 (slot 12) spun under braking and lost 2.5 s.
+- 2:11.0 L2 **ri** -. Own spin after a light tap, then hit: Into T7 toni (not alongside, closing 8 km/h, at the expected speed) tapped NEX, who lost nothing, and spun; 2 s later Car #21 (slot 12) hit the spinning toni at 60 km/h closing. toni lost 0.87 s, Car #21 2.4 s. Lines: Lines blame toni and Car #21, but toni's tap cost NEX nothing and the second touch was the aftermath of toni's own spin; neither victim lost much.
+- 2:28.9 L2 **fault** #8 Stepino81 (sev 4, -1). Rejoined across into a car alongside: On the run to T9 at 295 km/h Stepino, back from an off 1.0 s earlier, moved 4.7 m across into ItzH1ddegam1ng, who was level with him (4.6 m overlap) and steering away (-1.0 m). ItzH slid 54 deg, went off and lost 1.8 s and 2 places. Rejoining is the rejoiner's job (GreMi Q45, LOS-15). Lines: Lines blame ItzH for not being alongside, but he was level (4.6 m) and Stepino was rejoining from an off and moved 4.7 m across: rule 7 (lines do not know rejoins).
+- 2:57.7 L3 **ri** -. Defender back to his line, attacker barely alongside: On the main straight at 330+ km/h Pucky came up 6 km/h faster, only 0.3 m alongside at 0.2 s, and Jakub moved 1.3 m toward him (the lines have Jakub on his expected line, 0.01 m); both spun (Jakub 2.5 s). Like GreMi LAS-24: defender moving to his line while the attacker is not alongside = racing incident. Lines: Lines blame Pucky for not being alongside; GreMi LAS-24 calls a defender moving to his line with the attacker not alongside a racing incident (both could have done better).
+- 4:08.3 L3 **ri** -. Light taps, only the car behind lost: Into T12 toni (closing 16 km/h) tapped Jakub, who lost 0.1 s; then ItzH, back from a 0.2 s off and closing 3 km/h, brushed toni and slid off, losing 4.1 s himself. Lines: Lines blame toni and ItzH for not being alongside, but the cars ahead lost nothing; ItzH's loss was his own.
+- 5:00.9 L4 **fault** Car #2 (hidden name, slot 5) (sev 3, -0.5). Moved into a car he was not alongside: At the T5 apex Car #2 (slot 5), not alongside (-1.4 m at 0.2 s), moved 2.0 m beyond his line toward Jakub, who steered away (-2.5 m); with either car on its line there is no touch (+1.6 m). Jakub was forced off for 1 s and lost 2 places.
+- 5:05.1 L4 **fault** Car #2 (hidden name, slot 5) (sev 3, -0.5). Rear-end under braking: Braking into T6 Car #2 (slot 5), not alongside (-2.0 m at 0.2 s), closing 26 km/h, 13 km/h over the expected speed, ran into vanderdeured, who braked normally; Car #2 steered away 2.5 m but spun. vanderdeured went off 0.75 s and lost a place. Rear-end at 25+ km/h is sev 5 (ABU-15), lowered to 3 for trying to avoid and a small loss for vanderdeured (0.41 s).
+- 5:33.9 L4 **fault** #8 Stepino81 (sev 4, -1). Moved into a car alongside at the apex: At the T13 apex at 205 km/h Stepino, getting alongside on the inside (0.9-1.8 m), moved 1.6 m beyond his line toward GreMi (lines 0.68 m); with Stepino on his line there is no touch (+0.38 m). GreMi spun and lost 6.7 s and a place.
+
+| driver | points |
+|---|---|
+| #8 Stepino81 | -2 |
+| Car #2 (hidden name, slot 5) | -1.0 |
