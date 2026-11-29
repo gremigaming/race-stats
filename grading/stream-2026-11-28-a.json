@@ -1,0 +1,268 @@
+{
+ "title": "Stream 28 Nov · 5 picks",
+ "stream": "1128a",
+ "made": "2026-11-29",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1128a-1",
+   "pick": "low",
+   "track": "Melbourne",
+   "date": "2026-11-28",
+   "type": "Racing incident",
+   "weather": "Clear",
+   "track_temp": 31,
+   "lap": 2,
+   "race_time": "1:46",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-28_14-19-06_Melbourne_Race?inc=106.7&car=3,1",
+   "race_file": "Race_Melbourne_2026_11_28_14_27_46.json",
+   "recording": "2026-11-28_14-19-06_Melbourne_Race.gmtel.gz",
+   "t0": 106.7,
+   "t1": 113.9,
+   "contacts": [
+    {
+     "t": 106.7,
+     "a": 1,
+     "b": 3
+    }
+   ],
+   "drivers": [
+    {
+     "car": 3,
+     "name": "#2 jayferr1269"
+    },
+    {
+     "car": 1,
+     "name": "#15 vanderdeured"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "jayferr1269 at fault",
+    "rule": "V17",
+    "severity": 2,
+    "why": "jayferr1269 ran into the car ahead (closing 14 km/h)",
+    "at_fault": [
+     "#2 jayferr1269"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: jayferr1269 at fault (rule V17: V17), severity 2, blame on #2 jayferr1269. What I saw: jayferr1269 ran into the car ahead (closing 14 km/h). I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1128a-2",
+   "pick": "high",
+   "track": "Hungaroring",
+   "date": "2026-11-28",
+   "type": "Racing incident",
+   "weather": "Light cloud",
+   "track_temp": 38,
+   "lap": 5,
+   "race_time": "5:36",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-28_15-58-29_Hungaroring_Race?inc=336.5&car=14,11",
+   "race_file": "Race_Hungaroring_2026_11_28_16_07_13.json",
+   "recording": "2026-11-28_15-58-29_Hungaroring_Race.gmtel.gz",
+   "t0": 336.5,
+   "t1": 351.5,
+   "contacts": [
+    {
+     "t": 336.5,
+     "a": 11,
+     "b": 14
+    }
+   ],
+   "drivers": [
+    {
+     "car": 14,
+     "name": "#2 Prijo_1926"
+    },
+    {
+     "car": 11,
+     "name": "#13 SRSRawer"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Racing incident",
+    "rule": "P",
+    "severity": 6,
+    "why": "SRSRawer moved 4.9 m towards the other car before the touch and pushed it off the track; but GreMi called a similar one (B3-10, Imola 2026-10-30) a racing incident",
+    "at_fault": [],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: Racing incident (rule P: follows a similar graded incident), severity 6, blame on nobody. What I saw: SRSRawer moved 4.9 m towards the other car before the touch and pushed it off the track; but GreMi called a similar one (B3-10, Imola 2026-10-30) a racing incident. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1128a-3",
+   "pick": "gray",
+   "track": "Las Vegas",
+   "date": "2026-11-28",
+   "type": "Moved across alongside",
+   "weather": "Clear",
+   "track_temp": 17,
+   "lap": 1,
+   "race_time": "0:08",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-28_14-59-56_Las_Vegas_Race?inc=9.0&car=7,9,12",
+   "race_file": "Race_Las_Vegas_2026_11_28_15_09_16.json",
+   "recording": "2026-11-28_14-59-56_Las_Vegas_Race.gmtel.gz",
+   "t0": 9.0,
+   "t1": 19.2,
+   "contacts": [
+    {
+     "t": 8.9,
+     "a": 7,
+     "b": 9
+    },
+    {
+     "t": 9.7,
+     "a": 7,
+     "b": 12
+    }
+   ],
+   "drivers": [
+    {
+     "car": 7,
+     "name": "#21 EthanMoonski"
+    },
+    {
+     "car": 9,
+     "name": "#13 SRSRawer"
+    },
+    {
+     "car": 12,
+     "name": "#69 GodRichardfalamo"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "SRSRawer + EthanMoonski at fault",
+    "rule": "R8",
+    "severity": 5,
+    "why": "SRSRawer moved 5.0 m towards the other car before the touch; GodRichardfalamo moved 8.4 m towards the other car before the touch (joined the chain); but GreMi called a similar one (1104B-5A, Spa 2026-11-04) the car behind at fault",
+    "at_fault": [
+     "#13 SRSRawer",
+     "#21 EthanMoonski"
+    ],
+    "contacts": 2,
+    "gray_score": 0.25
+   },
+   "claude": "Picked because it's a gray area for me. My call: SRSRawer + EthanMoonski at fault (rule R8: shared fault), severity 5, blame on #13 SRSRawer, #21 EthanMoonski. What I saw: SRSRawer moved 5.0 m towards the other car before the touch; GodRichardfalamo moved 8.4 m towards the other car before the touch (joined the chain); but GreMi called a similar one (1104B-5A, Spa 2026-11-04) the car behind at fault. Why I'm not sure: more than one car gets the blame, and splitting it is a judgement call; its 2 contacts don't point the same way (SRSRawer at fault; EthanMoonski at fault); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1128a-4",
+   "pick": "gray",
+   "track": "Las Vegas",
+   "date": "2026-11-28",
+   "type": "Racing incident",
+   "weather": "Clear",
+   "track_temp": 17,
+   "lap": 3,
+   "race_time": "3:38",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-28_14-59-56_Las_Vegas_Race?inc=218.6&car=14,4,7",
+   "race_file": "Race_Las_Vegas_2026_11_28_15_09_16.json",
+   "recording": "2026-11-28_14-59-56_Las_Vegas_Race.gmtel.gz",
+   "t0": 218.6,
+   "t1": 233.6,
+   "contacts": [
+    {
+     "t": 218.6,
+     "a": 4,
+     "b": 14
+    },
+    {
+     "t": 220.3,
+     "a": 4,
+     "b": 7
+    },
+    {
+     "t": 229.8,
+     "a": 7,
+     "b": 14
+    }
+   ],
+   "drivers": [
+    {
+     "car": 14,
+     "name": "#69 CryWoLi"
+    },
+    {
+     "car": 4,
+     "name": "#8 Stepino81"
+    },
+    {
+     "car": 7,
+     "name": "#21 EthanMoonski"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Aston Martin '26 #69 + EthanMoonski at fault",
+    "rule": "V17",
+    "severity": 2,
+    "why": "Aston Martin '26 #69 ran into the car ahead (closing 7 km/h) (second touch); EthanMoonski ran into the car ahead (closing 6 km/h)",
+    "at_fault": [
+     "#21 EthanMoonski",
+     "#69 CryWoLi"
+    ],
+    "contacts": 3,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: Hidden #69 (Aston Martin '26) + EthanMoonski at fault (rule V17: V17), severity 2, blame on #21 EthanMoonski, #69 CryWoLi. What I saw: Hidden #69 (Aston Martin '26) ran into the car ahead (closing 7 km/h) (second touch); EthanMoonski ran into the car ahead (closing 6 km/h). Why I'm not sure: its 3 contacts don't point the same way (Hidden #69 (Aston Martin '26) at fault; Racing incident; EthanMoonski at fault); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1128a-5",
+   "pick": "gray",
+   "track": "Losail",
+   "date": "2026-11-28",
+   "type": "Not an incident",
+   "weather": "Light cloud",
+   "track_temp": 22,
+   "lap": 1,
+   "race_time": "0:24",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-28_15-18-50_Losail_Race?inc=24.5&car=13,9,6",
+   "race_file": "Race_Losail_2026_11_28_15_27_07.json",
+   "recording": "2026-11-28_15-18-50_Losail_Race.gmtel.gz",
+   "t0": 24.5,
+   "t1": 30.8,
+   "contacts": [
+    {
+     "t": 24.5,
+     "a": 9,
+     "b": 13
+    },
+    {
+     "t": 27.5,
+     "a": 6,
+     "b": 9
+    }
+   ],
+   "drivers": [
+    {
+     "car": 13,
+     "name": "#34 Enaif_Qadr"
+    },
+    {
+     "car": 9,
+     "name": "#38 NXS Senpaioza"
+    },
+    {
+     "car": 6,
+     "name": "#21 EthanMoonski"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Not an incident",
+    "rule": "R1",
+    "severity": 1,
+    "why": "nothing: nobody lost 1.0 s or was pushed off",
+    "at_fault": [],
+    "contacts": 2,
+    "gray_score": -0.35
+   },
+   "claude": "Picked because it's a gray area for me. My call: not an incident (rule R1: no incident (light tap or squeeze)), severity 1, blame on nobody. What I saw: nothing: nobody lost 1.0 s or was pushed off. Why I'm not sure: 3 cars are involved, so the first move is hard to pick out."
+  }
+ ]
+}
