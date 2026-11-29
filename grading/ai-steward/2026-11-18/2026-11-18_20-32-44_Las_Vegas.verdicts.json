@@ -1,0 +1,1180 @@
+{
+ "recording": "2026-11-18_20-32-44_Las_Vegas",
+ "track": "Las Vegas",
+ "judged_at": "2026-11-29T13:06:25Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:08.4",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#2 braaf-olifant",
+    "#85 small_octopus35"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "0:09.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Tap from behind under braking into T1",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 into T1 Senna was behind (-2.7 m at 0.2 s), 12 km/h faster (143 vs 137 km/h expected) and braked 14% later than his own laps; he tapped small_octopus, who spun (slip 48 deg) into braaf at the apex and lost 1.3 s and three places. The second touch is the same spin.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109",
+    "#85 small_octopus35"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines also blame small_octopus for the second touch, but he was already spinning from Senna's hit: aftermath of the first touch."
+  },
+  {
+   "n": 2,
+   "time": "0:08.5",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 T1 side by side brush, Jakub lost 0.53 s (under the lap 1 line).",
+   "lines_at_fault": [
+    "#13 Jakubm18_F1"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Jakub for 0.75 m, but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 3,
+   "time": "0:08.7",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T1 apex brush, losses 0.23 / -0.11 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:12.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#19 DDRK",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Three lap 1 brushes around T2, largest loss 0.31 s.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Car #2 (slot 8), but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 5,
+   "time": "0:13.1",
+   "lap": 1,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two lap 1 T2 exit brushes, nobody lost time.",
+   "lines_at_fault": [
+    "#88 sprintstar-1"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame sprintstar for 0.97 m at the second brush, but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 6,
+   "time": "0:13.8",
+   "lap": 1,
+   "cars": [
+    "Car #3 (hidden name, slot 13)",
+    "Car #91 (hidden name, slot 14)",
+    "Car #67 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T2 brushes in a pack, largest loss 0.37 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "0:16.9",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 straight brush, losses 0.16 / 0.08 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "0:27.5",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #3 (hidden name, slot 13)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Tap from behind, only the hitter lost out",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Into T3 Senna came from behind (-1.9 m at 0.2 s, closing 20 km/h) but had braked earlier than his own laps (-19%); Car #3 lost nothing (0.02 s), only Senna lost time (3.3 s).",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Senna (not alongside), but the car ahead was not affected and only Senna lost out."
+  },
+  {
+   "n": 9,
+   "time": "0:29.5",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant",
+    "Car #67 (hidden name, slot 16)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 braaf-olifant",
+     "touches": [
+      {
+       "time": "0:30.5",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved into the car ahead at the apex",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At the T3 apex braaf was never alongside (-1.6 m) and moved 2.0 m beyond his line toward Car #67, who had no room left (-0.25 m); with braaf on his line there is no touch (+0.29 m). Car #67 lost 9.7 s (no slide was logged, so part of that may be later).",
+   "lines_at_fault": [
+    "#2 braaf-olifant"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 10,
+   "time": "0:33.6",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #3 (hidden name, slot 13)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Car #3 came alongside on the straight (overlap -0.4 -> 3.3 m, closing 26 km/h) and drifted 0.95 m beyond his line; Car #2 (slot 8) lost 0.61 s and three places on lap 1. Small move, lap 1.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 11,
+   "time": "0:36.4",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #91 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 T4 side by side brush, losses 0.54 / 0.22 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "0:36.3",
+   "lap": 1,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T4 brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "0:37.2",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 DDRK",
+    "Car #3 (hidden name, slot 13)",
+    "Car #67 (hidden name, slot 16)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 T4 pile-up",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Into T4 Senna and Car #67 touched with no closing speed (-1 km/h); either line on its own avoids it (+1.27 / +1.34 m), so the data cannot show who moved. Senna spun across into DDRK and Car #67 spun after a side by side touch with Car #3 (both on their lines). Senna lost 3.4 s, Car #67 10.2 s.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109",
+    "Car #67 (hidden name, slot 16)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Car #67 (not alongside) and Senna (spinning) for touch 2, but there was no closing speed and both lines avoid it alone: unclear who moved, so racing incident."
+  },
+  {
+   "n": 14,
+   "time": "0:38.9",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 T4 brush, losses 0.12 / 0.56 s, both gained places.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 15,
+   "time": "0:41.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T5 tap, losses 0.22 / 0.10 s.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Stepino (not alongside), but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 16,
+   "time": "0:44.7",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T5 brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 17,
+   "time": "0:45.1",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #3 (hidden name, slot 13)",
+    "Car #91 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T5 brushes, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 18,
+   "time": "0:49.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 19,
+   "time": "0:57.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T6 braking tap, nobody lost time.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Car #2 (slot 10), but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 20,
+   "time": "1:01.3",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1",
+     "touches": [
+      {
+       "time": "1:02.3",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the car ahead at the apex",
+   "sev": 4,
+   "confidence": "high",
+   "why": "Into T6 Jakub was never alongside (-7.7 m at 0.5 s, -2.6 m at 0.2 s), braked 12% later than his own laps and hit Hamish at the apex closing 12 km/h; Hamish spun, lost 7.2 s and three places.",
+   "lines_at_fault": [
+    "#13 Jakubm18_F1"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 21,
+   "time": "1:01.5",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T6 side by side brush, losses 0.41 / 0.39 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "1:14.1",
+   "lap": 1,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush at 326 km/h, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 23,
+   "time": "1:16.5",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush at 330 km/h, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 24,
+   "time": "1:21.7",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two light lap 1 T7 taps, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 25,
+   "time": "1:38.0",
+   "lap": 2,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Game-logged brush, losses 0.05 / 0.32 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 26,
+   "time": "1:42.1",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Light tap from behind under braking",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Into T1 Stepino came from behind (-1.8 m at 0.2 s) closing only 1 km/h; Car #2 (slot 10) lost 0.49 s, Stepino 1.01 s. Barely a closing tap.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Stepino (not alongside, 163 vs 154 km/h), but closing speed was 1 km/h and he lost the most himself."
+  },
+  {
+   "n": 27,
+   "time": "1:48.2",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side through T2",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Side by side at the T2 apex (overlap 3.4-4.6 m for 2 s); the hold-line sim says Stepino's line avoids it (+0.01 m) while the lines put Car #2 0.51 m off his line; the later straight touch came while Car #2 was sliding. Stepino lost 1.84 s, Car #2 0.93 s, both two places.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Car #2 for 0.51 m but the hold-line sim points at Stepino; with the two disagreeing on a long side by side, racing incident."
+  },
+  {
+   "n": 28,
+   "time": "1:57.8",
+   "lap": 2,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush at 320 km/h, losses 0.49 / 0.12 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 29,
+   "time": "2:01.2",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_",
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #25 (hidden name, slot 6)",
+     "touches": [
+      {
+       "time": "2:02.2",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Dive not alongside into the leader",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T3 Car #25 was behind until late (-2.0 m at 1 s, 0.7 m at 0.5 s) and moved 2.4 m beyond his line toward GreMi, leaving himself 0.9 m; with Car #25 on his line there is no touch (+0.89 m). GreMi was pushed into sprintstar and then hit by Overfast while sliding (17.6 deg): he lost 1.6 s and P1->P5.",
+   "lines_at_fault": [
+    "#36 [SSL]RYLAN",
+    "#86 Overfast-_",
+    "Car #25 (hidden name, slot 6)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines also blame Rylan and Overfast for the later taps, but those came after GreMi was already knocked sideways by Car #25: aftermath of the first touch."
+  },
+  {
+   "n": 30,
+   "time": "2:01.7",
+   "lap": 2,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #3 (hidden name, slot 13)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight side by side brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 31,
+   "time": "2:30.1",
+   "lap": 2,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Defender move on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "On the run to T6 sprintstar moved 1.4 m beyond his line toward Car #25, who was closing 15 km/h, not alongside (-1.0 m) and pulling out (-3.5 m); either line on its own avoids the touch. Losses 0.95 / 0.71 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 32,
+   "time": "2:40.3",
+   "lap": 2,
+   "cars": [
+    "#2 braaf-olifant",
+    "Car #3 (hidden name, slot 13)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T6 exit tap, losses -0.59 / 0.47 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 33,
+   "time": "2:56.2",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1",
+    "Car #91 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Three light taps through T7, losses 0.78 (GreMi) / 0.54 s, closing 1-20 km/h, no slide.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 34,
+   "time": "3:05.3",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T7 exit brush, Jakub lost 0.44 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 35,
+   "time": "3:12.0",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #91 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 36,
+   "time": "3:18.9",
+   "lap": 3,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T1 braking tap, Car #2 (slot 8) lost 0.18 s.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Car #2 (slot 10), but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 37,
+   "time": "3:20.1",
+   "lap": 3,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 side by side brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 38,
+   "time": "3:53.2",
+   "lap": 3,
+   "cars": [
+    "#86 Overfast-_",
+    "#19 DDRK",
+    "Car #91 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two T5 brushes, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 39,
+   "time": "4:06.3",
+   "lap": 3,
+   "cars": [
+    "#2 braaf-olifant",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight and T6 brushes, Car #2 (slot 8) lost 0.44 s.",
+   "lines_at_fault": [
+    "#2 braaf-olifant",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame braaf and Car #2 (slot 8), but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 40,
+   "time": "4:23.3",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #3 (hidden name, slot 13)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Defender back to the line, attacker closing fast",
+   "sev": 0,
+   "confidence": "low",
+   "why": "On the straight at 300+ km/h Senna was closing 36 km/h and pulling out (-2.7 m) but not alongside (-0.6 m at 0.2 s); Car #3 moved 1.2 m across (ending 0.5 m from his expected line). Car #3 slid and lost 2.6 s and the place.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Senna (not alongside); GreMi LAS-24: defender moving back to the line while the attacker closes fast and is not alongside = racing incident."
+  },
+  {
+   "n": 41,
+   "time": "4:52.1",
+   "lap": 4,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Side by side at 280 km/h; Car #2 (slot 10) was at the track edge (-0.42 m) and Car #2 (slot 8) drifted 0.43 m beyond his line (under the 0.45 m line). Both lost ~0.8 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 42,
+   "time": "5:12.1",
+   "lap": 4,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T3 apex tap, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 43,
+   "time": "5:16.2",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Game-logged tap into T3, the car ahead lost 0.02 s; Senna lost 0.7 s.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Senna (not alongside), but the car ahead was not affected."
+  },
+  {
+   "n": 44,
+   "time": "5:27.0",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "T4 side by side brush, Senna (who moved) lost 0.62 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 45,
+   "time": "5:28.3",
+   "lap": 4,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "T5 brush, losses 0.19 / 0.68 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 46,
+   "time": "5:38.0",
+   "lap": 4,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 47,
+   "time": "6:06.9",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Three light T7 taps, largest loss 0.59 s (GreMi).",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming",
+    "#36 [SSL]RYLAN",
+    "#88 sprintstar-1"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame sprintstar, Rylan and GreMi for different taps, but nobody lost real time; the lines have no harm gate."
+  },
+  {
+   "n": 48,
+   "time": "6:17.5",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Light tap on the exit",
+   "sev": 0,
+   "confidence": "low",
+   "why": "T7 exit tap at 2 km/h closing with both near their lines; both slid (19 deg) and lost ~0.85 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 49,
+   "time": "6:27.4",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #2 (hidden name, slot 8)",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (hidden name, slot 8)",
+     "touches": [
+      {
+       "time": "6:36.0",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Dive not alongside at the apex",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "At the T1 apex Car #2 (slot 8) was behind until the last moment (-1.5 m at 0.5 s, 0.0 at 0.2 s) and moved 2.1 m beyond his line into Car #2 (slot 10); with slot 8 on his line there is no touch (+3.26 m). Slot 10 slid (30 deg) into Senna on the run to T2 and retired. Earlier touches with Senna cost nothing.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109",
+    "Car #2 (hidden name, slot 10)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Senna for the harmless earlier taps and Car #2 (slot 10) for the last touch while he was already sliding; the costly touch (T1 apex) was Car #2 (slot 8)'s move."
+  },
+  {
+   "n": 50,
+   "time": "6:31.5",
+   "lap": 5,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1",
+    "#36 [SSL]RYLAN"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the run to T2",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Rylan and Car #25 were side by side for 2 s (overlap 1.6-2.4 m); the lines put Car #25 0.55 m off his line but the hold-line sim says Rylan's line avoids it (+1.4 m). Rylan spun and lost 5.0 s; sprintstar then hit the spinning Rylan (aftermath).",
+   "lines_at_fault": [
+    "#36 [SSL]RYLAN",
+    "Car #25 (hidden name, slot 6)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Car #25 (and Rylan while spinning), but the hold-line sim points at Rylan; with the two disagreeing, racing incident."
+  },
+  {
+   "n": 51,
+   "time": "6:56.8",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #25 (hidden name, slot 6)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T4 braking brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 52,
+   "time": "7:58.3",
+   "lap": 5,
+   "cars": [
+    "Car #25 (hidden name, slot 6)",
+    "#88 sprintstar-1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish",
+   "sev": 0,
+   "confidence": "high",
+   "why": "After the finish line (both cars had taken the flag).",
+   "lines_at_fault": [
+    "#88 sprintstar-1"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame sprintstar, but this was after the flag."
+  },
+  {
+   "n": 53,
+   "time": "8:05.3",
+   "lap": 5,
+   "cars": [
+    "#19 DDRK",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish",
+   "sev": 0,
+   "confidence": "high",
+   "why": "After the finish line (both cars had taken the flag).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 53,
+  "faults": 5,
+  "fault": 5,
+  "both": 0,
+  "ri": 10,
+  "none": 38,
+  "points": {
+   "#69 Ayrton_Senna109": -0.5,
+   "#2 braaf-olifant": -0.5,
+   "#13 Jakubm18_F1": -1,
+   "Car #25 (hidden name, slot 6)": -1,
+   "Car #2 (hidden name, slot 8)": -1
+  },
+  "lines_agreement": "2/21",
+  "engine_agreement": "30/53"
+ }
+}

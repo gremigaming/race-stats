@@ -78,3 +78,31 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #3 (hidden name, slot 13) | -1 |
 | #36 [SSL]RYLAN | -1 |
 
+## Las Vegas (2026-11-18_20-32-44_Las_Vegas)
+
+53 incidents: 5 one driver at fault, 0 both at fault, 10 racing incidents, 38 not an incident. Lines agreement 2/21 (where run), engine agreement 30/53.
+
+- 0:08.4 L1 **fault** #69 Ayrton_Senna109 (sev 3, -0.5). Tap from behind under braking into T1: Lap 1 into T1 Senna was behind (-2.7 m at 0.2 s), 12 km/h faster (143 vs 137 km/h expected) and braked 14% later than his own laps; he tapped small_octopus, who spun (slip 48 deg) into braaf at the apex and lost 1.3 s and three places. The second touch is the same spin. Lines also blame small_octopus for the second touch, but he was already spinning from Senna's hit: aftermath of the first touch.
+- 0:27.5 L1 **ri** -. Tap from behind, only the hitter lost out: Into T3 Senna came from behind (-1.9 m at 0.2 s, closing 20 km/h) but had braked earlier than his own laps (-19%); Car #3 lost nothing (0.02 s), only Senna lost time (3.3 s). Lines blame Senna (not alongside), but the car ahead was not affected and only Senna lost out.
+- 0:29.5 L1 **fault** #2 braaf-olifant (sev 3, -0.5). Moved into the car ahead at the apex: At the T3 apex braaf was never alongside (-1.6 m) and moved 2.0 m beyond his line toward Car #67, who had no room left (-0.25 m); with braaf on his line there is no touch (+0.29 m). Car #67 lost 9.7 s (no slide was logged, so part of that may be later).
+- 0:33.6 L1 **ri** -. Side by side on the straight: Car #3 came alongside on the straight (overlap -0.4 -> 3.3 m, closing 26 km/h) and drifted 0.95 m beyond his line; Car #2 (slot 8) lost 0.61 s and three places on lap 1. Small move, lap 1.
+- 0:37.2 L1 **ri** -. Lap 1 T4 pile-up: Into T4 Senna and Car #67 touched with no closing speed (-1 km/h); either line on its own avoids it (+1.27 / +1.34 m), so the data cannot show who moved. Senna spun across into DDRK and Car #67 spun after a side by side touch with Car #3 (both on their lines). Senna lost 3.4 s, Car #67 10.2 s. Lines blame Car #67 (not alongside) and Senna (spinning) for touch 2, but there was no closing speed and both lines avoid it alone: unclear who moved, so racing incident.
+- 1:01.3 L1 **fault** #13 Jakubm18_F1 (sev 4, -1). Ran into the car ahead at the apex: Into T6 Jakub was never alongside (-7.7 m at 0.5 s, -2.6 m at 0.2 s), braked 12% later than his own laps and hit Hamish at the apex closing 12 km/h; Hamish spun, lost 7.2 s and three places.
+- 1:42.1 L2 **ri** -. Light tap from behind under braking: Into T1 Stepino came from behind (-1.8 m at 0.2 s) closing only 1 km/h; Car #2 (slot 10) lost 0.49 s, Stepino 1.01 s. Barely a closing tap. Lines blame Stepino (not alongside, 163 vs 154 km/h), but closing speed was 1 km/h and he lost the most himself.
+- 1:48.2 L2 **ri** -. Side by side through T2: Side by side at the T2 apex (overlap 3.4-4.6 m for 2 s); the hold-line sim says Stepino's line avoids it (+0.01 m) while the lines put Car #2 0.51 m off his line; the later straight touch came while Car #2 was sliding. Stepino lost 1.84 s, Car #2 0.93 s, both two places. Lines blame Car #2 for 0.51 m but the hold-line sim points at Stepino; with the two disagreeing on a long side by side, racing incident.
+- 2:01.2 L2 **fault** Car #25 (hidden name, slot 6) (sev 4, -1). Dive not alongside into the leader: Into T3 Car #25 was behind until late (-2.0 m at 1 s, 0.7 m at 0.5 s) and moved 2.4 m beyond his line toward GreMi, leaving himself 0.9 m; with Car #25 on his line there is no touch (+0.89 m). GreMi was pushed into sprintstar and then hit by Overfast while sliding (17.6 deg): he lost 1.6 s and P1->P5. Lines also blame Rylan and Overfast for the later taps, but those came after GreMi was already knocked sideways by Car #25: aftermath of the first touch.
+- 2:30.1 L2 **ri** -. Defender move on the straight: On the run to T6 sprintstar moved 1.4 m beyond his line toward Car #25, who was closing 15 km/h, not alongside (-1.0 m) and pulling out (-3.5 m); either line on its own avoids the touch. Losses 0.95 / 0.71 s.
+- 4:23.3 L3 **ri** -. Defender back to the line, attacker closing fast: On the straight at 300+ km/h Senna was closing 36 km/h and pulling out (-2.7 m) but not alongside (-0.6 m at 0.2 s); Car #3 moved 1.2 m across (ending 0.5 m from his expected line). Car #3 slid and lost 2.6 s and the place. Lines blame Senna (not alongside); GreMi LAS-24: defender moving back to the line while the attacker closes fast and is not alongside = racing incident.
+- 4:52.1 L4 **ri** -. Side by side on the straight: Side by side at 280 km/h; Car #2 (slot 10) was at the track edge (-0.42 m) and Car #2 (slot 8) drifted 0.43 m beyond his line (under the 0.45 m line). Both lost ~0.8 s.
+- 6:17.5 L4 **ri** -. Light tap on the exit: T7 exit tap at 2 km/h closing with both near their lines; both slid (19 deg) and lost ~0.85 s.
+- 6:27.4 L4 **fault** Car #2 (hidden name, slot 8) (sev 4, -1). Dive not alongside at the apex: At the T1 apex Car #2 (slot 8) was behind until the last moment (-1.5 m at 0.5 s, 0.0 at 0.2 s) and moved 2.1 m beyond his line into Car #2 (slot 10); with slot 8 on his line there is no touch (+3.26 m). Slot 10 slid (30 deg) into Senna on the run to T2 and retired. Earlier touches with Senna cost nothing. Lines blame Senna for the harmless earlier taps and Car #2 (slot 10) for the last touch while he was already sliding; the costly touch (T1 apex) was Car #2 (slot 8)'s move.
+- 6:31.5 L5 **ri** -. Side by side on the run to T2: Rylan and Car #25 were side by side for 2 s (overlap 1.6-2.4 m); the lines put Car #25 0.55 m off his line but the hold-line sim says Rylan's line avoids it (+1.4 m). Rylan spun and lost 5.0 s; sprintstar then hit the spinning Rylan (aftermath). Lines blame Car #25 (and Rylan while spinning), but the hold-line sim points at Rylan; with the two disagreeing, racing incident.
+
+| driver | points |
+|---|---|
+| #69 Ayrton_Senna109 | -0.5 |
+| #2 braaf-olifant | -0.5 |
+| #13 Jakubm18_F1 | -1 |
+| Car #25 (hidden name, slot 6) | -1 |
+| Car #2 (hidden name, slot 8) | -1 |
+
