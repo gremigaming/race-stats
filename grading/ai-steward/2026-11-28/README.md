@@ -34,3 +34,16 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | Car #2 (hidden name, slot 10) | -3 |
 | Car #62 (hidden name, slot 4) | -1 |
 | Car #13 (hidden name, slot 8) | -0.5 |
+
+## Las Vegas (2026-11-28_14-59-56_Las_Vegas)
+
+32 incidents: 1 one driver at fault, 0 both at fault, 3 racing incidents, 28 not an incident. Lines agreement 2/8 (where run), engine agreement 17/32.
+
+- 0:27.9 L1 **fault** #15 vanderdeured (sev 3, -0.5). Dive from far back into T4: Lap 1 T4: the first touch (Senpaioza alongside 1.5-2.9 m, both on their lines) is a racing incident, though it cost GodRichardfalamo 4.7 s. Then vanderdeured came from 9.2 m back 1 s before, closing 30 km/h, and hit Senpaioza at the apex with 0.4 m of room left; Senpaioza lost 1.3 s and P9->P12.
+- 0:30.2 L1 **ri** -. Tap from behind, only the hitter lost out: Lap 1 T4: Car #2 (slot 11) was not alongside (-0.24 m), closing 19 km/h, and tapped Car #62, who was on his line; Car #2 spun himself (11.4 s) while Car #62 lost only 0.75 s and gained places. Only the car that closed lost time. Lines: Lines blame Car #2 (slot 11) for not being alongside, but only he lost out (Car #62 0.75 s on lap 1): racing incident.
+- 4:49.1 L3 **ri** -. Defender back to the racing line, attacker closing fast: GreMi's call: Ethan moved back to the racing line (2.9 m) as Senpaioza closed 17 km/h without being alongside (-0.06 m); Sen should have backed out and Ethan could have left more space. Ethan lost 0.51 s. (GreMi's call)
+- 6:57.2 L5 **ri** -. Side by side over two corners: Senpaioza and Car #69 were side by side from T5 to T6 (2.4-4.0 m overlap); on the run to T6 neither expected line avoids the touch (-0.31 / -1.39 m) and both moved slightly away (-0.75 m). Senpaioza lost 1.09 s and a place. Lines: Lines blame Car #69 for 0.56 m off his line, just over the limit, but neither line avoids the touch and both drivers moved away: racing incident.
+
+| driver | points |
+|---|---|
+| #15 vanderdeured | -0.5 |
