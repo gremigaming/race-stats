@@ -1,0 +1,887 @@
+{
+ "recording": "2026-11-15_16-27-27_Brazil",
+ "track": "Brazil",
+ "judged_at": "2026-11-29T13:05:06+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.4",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "#69 Ayrton_Senna109",
+    "Car #15 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 into T2: Senna moved 3.1 m beyond his line toward Car #15, but nobody lost real time (Car #15 0.57 s, under the lap 1 limit).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 2,
+   "time": "0:07.8",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS",
+    "#50 DevilDriver2396"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 side by side at T2",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi's own grade old-22: racing incident (QDR_SHW1KS spun, 1.6 s lost).",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "lines_note": "GreMi graded this incident himself (old-22).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "0:07.8",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "#69 Ayrton_Senna109",
+    "#8 lars.mudde",
+    "#21 [ET8] Hamish",
+    "Car #91 (hidden name, slot 14)",
+    "Car #3 (hidden name, slot 15)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 [ET8] Hamish",
+     "touches": [
+      {
+       "time": "0:08.8",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Late braking into the car ahead (lap 1 pile-up)",
+   "sev": 4,
+   "confidence": "low",
+   "why": "Into T2 Hamish braked 20% later than on his own laps and hit Car #3 from behind (no overlap, 22 km/h closing); Car #3 spun and lost 7.1 s. The touches after (lars.mudde, Car #91 rejoining into Senna, Car #3 still spinning) are the aftermath; Senna and vanderdeured lost nothing.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:08.4",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#3 TTV/GreMi_Gaming",
+    "Car #2 (hidden name, slot 8)",
+    "#99 jasonri12"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#99 jasonri12",
+     "touches": [
+      {
+       "time": "0:09.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Left no room at T2 (lap 1)",
+   "sev": 3,
+   "confidence": "high",
+   "why": "GreMi's own grade old-23: jasonri12 at fault, sev 3 (left no room / squeezed).",
+   "lines_at_fault": [
+    "#99 jasonri12",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (old-23).",
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "0:12.8",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #3 (hidden name, slot 15)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 aftermath",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Car #3 was still coming back from his spin in the T2 pile-up (off track 1.75 s before) when Senna, behind, touched him; Senna lost nothing and Car #3's 7.8 s is mostly his earlier spin.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Senna for not being alongside, but Car #3 was rejoining after his spin (aftermath of incident 3; lines do not know rejoins).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 6,
+   "time": "0:27.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Contact on the exit, different lines",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi's own grade R10-8: racing incident, they both take a different line and hit on the exit, it didn't really affect either driver.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (R10-8).",
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "0:39.8",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 into T6: Senna moved toward Car #2 from behind, but Car #2 lost only 0.77 s (under the lap 1 limit).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "0:41.1",
+   "lap": 1,
+   "cars": [
+    "#8 lars.mudde",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 side-by-side tap at T4; lars.mudde lost nothing, Hamish 0.78 s (under the lap 1 limit).",
+   "lines_at_fault": [
+    "#21 [ET8] Hamish"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Hamish for 0.7 m, but nobody lost real time on lap 1 (no harm gate in the lines).",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "0:41.5",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS",
+    "Car #13 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 tap at T6; Car #13 lost 0.8 s (under the lap 1 limit).",
+   "lines_at_fault": [
+    "#20 QDR_SHW1KS"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame QDR for not being alongside, but it is a lap 1 tap under 1 s, and Car #13 himself left his line toward QDR.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "1:00.2",
+   "lap": 1,
+   "cars": [
+    "#21 [ET8] Hamish",
+    "Car #15 (hidden name, slot 16)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#21 [ET8] Hamish",
+     "touches": [
+      {
+       "time": "1:01.2",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    },
+    {
+     "driver": "Car #15 (hidden name, slot 16)",
+     "touches": [
+      {
+       "time": "1:01.2",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Both drove into each other",
+   "sev": 5,
+   "confidence": "high",
+   "why": "GreMi's own grade old-16: both Car #15 and Hamish at fault, sev 5: they both did nothing to prevent it (Hamish lost 5.7 s, Car #15 3.5 s).",
+   "lines_at_fault": [
+    "#21 [ET8] Hamish"
+   ],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (old-16).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 11,
+   "time": "1:11.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi's own grade old-24: the straight part is fine (no incident).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "lines_note": "GreMi graded this incident himself (old-24).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "1:21.8",
+   "lap": 2,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #13 (hidden name, slot 9)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Side by side at T2 (overlap 3.1 m); Car #2 had no room left on his far side (-0.14 m) and moved toward Car #13, who lost 0.75 s. No clear wrong move.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "1:22.9",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "1:23.9",
+       "sev": 1
+      }
+     ],
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Turned in too early at the apex",
+   "sev": 1,
+   "confidence": "high",
+   "why": "GreMi's own grade old-24: Stepino81 at fault, sev 1: he turns in a bit too early at the apex of turn 2 (QDR lost 3.5 s).",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (old-24).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "1:25.8",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #13 (hidden name, slot 9)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Contact on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi's own grade R10-9: racing incident (possible brake check by Car #13 not blamed).",
+   "lines_at_fault": [
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (R10-9).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 15,
+   "time": "1:32.4",
+   "lap": 2,
+   "cars": [
+    "Car #2 (hidden name, slot 8)",
+    "Car #13 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slipstream tap on the straight; Car #2 lost 0.07 s.",
+   "lines_at_fault": [
+    "Car #13 (hidden name, slot 9)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #13 for not being alongside, but nobody lost time.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 16,
+   "time": "1:39.5",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side-by-side tap at T3; both lost about 0.1 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 17,
+   "time": "1:42.2",
+   "lap": 2,
+   "cars": [
+    "#21 [ET8] Hamish",
+    "Car #15 (hidden name, slot 16)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#21 [ET8] Hamish",
+     "touches": [
+      {
+       "time": "1:46.8",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    },
+    {
+     "driver": "Car #15 (hidden name, slot 16)",
+     "touches": [
+      {
+       "time": "1:46.8",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside enough + moved under braking",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Into T3 Hamish closed 28 km/h on Car #15 without being alongside (-0.9 m) and steered away too late, while Car #15 stayed 1.7 m off his line toward Hamish under braking. Hamish lost 3.3 s, Car #15 2.4 s. Same pair as incident 10.",
+   "lines_at_fault": [
+    "#21 [ET8] Hamish",
+    "Car #15 (hidden name, slot 16)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 18,
+   "time": "1:45.9",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "QDR came alongside vanderdeured (3.0 m overlap) at 23 km/h closing and was at the edge (-0.2 m room); vanderdeured stayed within 0.4 m of his line. vanderdeured lost 0.6 s and the place.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 19,
+   "time": "1:53.8",
+   "lap": 2,
+   "cars": [
+    "#21 [ET8] Hamish",
+    "Car #15 (hidden name, slot 16)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Contact on the straight after a rejoin",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Hamish, just back from off track, moved 2.0 m beyond his line toward Car #15 right behind him; Hamish was the one who lost time (1.2 s).",
+   "lines_at_fault": [
+    "Car #15 (hidden name, slot 16)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #15 for not being alongside, but Hamish moved 2 m off his line toward him after a rejoin and Car #15 lost only 0.4 s.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 20,
+   "time": "1:57.4",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured",
+    "#20 QDR_SHW1KS",
+    "Car #2 (hidden name, slot 8)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Hard racing through T7",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "QDR_SHW1KS vs Car #2 battling through the corners; GreMi called this Brazil fight \"just hard racing\" (they battle in the corners). Car #2 lost 11.8 s after sliding at the apex.",
+   "lines_at_fault": [
+    "#20 QDR_SHW1KS"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame QDR for 0.6 m on the first touch, but GreMi ruled this Brazil battle hard racing.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 21,
+   "time": "2:13.8",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured",
+    "#8 lars.mudde"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured",
+     "touches": [
+      {
+       "time": "2:14.8",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Brake check / slowing ahead",
+   "sev": 2,
+   "confidence": "high",
+   "why": "GreMi's own grade R7-1: vanderdeured at fault, sev 2 (braked 72% earlier than his own laps with a car close behind).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "lines_note": "GreMi graded this incident himself (R7-1).",
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "2:21.8",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #13 (hidden name, slot 9)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #13 (hidden name, slot 9)",
+     "touches": [
+      {
+       "time": "2:22.8",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Drove into the side of the car ahead",
+   "sev": 5,
+   "confidence": "high",
+   "why": "GreMi's own grade old-25: Car #13 (odeezy) at fault, sev 5: Stepino follows the racing line and Car #13 drives into the side of him; as the car behind it is your job not to hit the car in front.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (old-25).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 23,
+   "time": "2:24.5",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#99 jasonri12"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Contact on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At 310 km/h Senna was just behind jasonri12 (-0.2 m) and they touched; Senna lost 0.5 s, jason 0.3 s and a place. jason was 4 m off his expected line toward Senna, so no clear fault.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Senna for not being alongside, but jason stayed 4 m off his expected line toward Senna and the touch cost both under 0.6 s.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 24,
+   "time": "3:08.5",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#8 lars.mudde"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two light touches T6-T8; lars.mudde lost 0.45 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 25,
+   "time": "3:20.8",
+   "lap": 3,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #91 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured",
+     "touches": [
+      {
+       "time": "3:21.8",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Squeezed a car alongside at the apex",
+   "sev": 4,
+   "confidence": "high",
+   "why": "GreMi's own grade old-26: vanderdeured + Car #91 sev 4 for the whole fight; this first touch is on vanderdeured (moved 1.1 m off his line, both went off).",
+   "lines_at_fault": [
+    "#15 vanderdeured"
+   ],
+   "lines_agree": true,
+   "lines_note": "GreMi graded this incident himself (old-26).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 26,
+   "time": "3:26.9",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#8 niet_Lars123"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "3:27.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Left no room",
+   "sev": 2,
+   "confidence": "high",
+   "why": "GreMi's own grade R7-2: Ayrton_Senna109 at fault, sev 2.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": true,
+   "lines_note": "GreMi graded this incident himself (R7-2).",
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 27,
+   "time": "3:32.2",
+   "lap": 3,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #91 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #91 (hidden name, slot 14)",
+     "touches": [
+      {
+       "time": "3:33.2",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Hit the car ahead at the apex",
+   "sev": 4,
+   "confidence": "high",
+   "why": "GreMi's own grade old-26: Car #91 (Plum) was at fault for the second collision, sev 4 (vanderdeured lost 3.4 s).",
+   "lines_at_fault": [
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (old-26).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 28,
+   "time": "3:48.0",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "#8 lars.mudde"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T2, 4 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 29,
+   "time": "4:01.2",
+   "lap": 4,
+   "cars": [
+    "#8 niet_Lars123",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123",
+     "touches": [
+      {
+       "time": "4:02.2",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Left no room / squeezed",
+   "sev": 5,
+   "confidence": "high",
+   "why": "GreMi's own grade R9-7: niet_Lars123 at fault, sev 5.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "lines_note": "GreMi graded this incident himself (R9-7).",
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 30,
+   "time": "4:04.6",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "#8 lars.mudde"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "4:05.6",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Braked too late into the car ahead",
+   "sev": 2,
+   "confidence": "high",
+   "why": "GreMi's own grade R7-3: Stepino81 at fault, sev 2.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": true,
+   "lines_note": "GreMi graded this incident himself (R7-3).",
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 31,
+   "time": "4:50.8",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, room left",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi's own grade R8-1: not an incident: GreMi left a car's width for Overfast, very slight touch, both left room.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "lines_note": "GreMi graded this incident himself (R8-1).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 32,
+   "time": "5:01.2",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#8 lars.mudde"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Contact on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi's own grade R13-4: racing incident.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "lines_note": "GreMi graded this incident himself (R13-4).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 33,
+   "time": "6:05.9",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#8 lars.mudde",
+    "#99 jasonri12"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "After the finish line (lars.mudde and jasonri12 had finished): ignored.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 33,
+  "faults": 12,
+  "fault_one": 10,
+  "both": 2,
+  "ri": 10,
+  "none": 11,
+  "lines_run": 21,
+  "lines_agree": 6,
+  "points": {
+   "#21 [ET8] Hamish": -3.5,
+   "Car #15 (hidden name, slot 16)": -2.5,
+   "Car #13 (hidden name, slot 9)": -2,
+   "#8 niet_Lars123": -2,
+   "#15 vanderdeured": -1,
+   "Car #91 (hidden name, slot 14)": -1,
+   "#99 jasonri12": -0.5
+  }
+ }
+}

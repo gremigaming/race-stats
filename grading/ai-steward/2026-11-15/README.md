@@ -69,3 +69,35 @@ Points this race: #8 lars.mudde -4.5, #69 trex-Leclerc -2, #8 niet_Lars123 -2, #
 
 Points this race: #99 jasonri12 -0.5, #86 Overfast-_ -0.5
 
+
+## Brazil (2026-11-15_16-27-27_Brazil)
+
+33 incidents: 10 fault, 2 both, 10 RI, 11 none. Expected lines run on 21, agreed 6.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 2 | 0:07.8 | 1 | ri (GreMi) | #20 QDR_SHW1KS, #50 DevilDriver2396 | GreMi's own grade old-22: racing incident (QDR_SHW1KS spun, 1.6 s lost). |
+| 3 | 0:07.8 | 1 | fault | #21 [ET8] Hamish (4, -1) | Into T2 Hamish braked 20% later than on his own laps and hit Car #3 from behind (no overlap, 22 km/h closing); Car #3 spun and lost 7.1 s. The touches after (lars.mudde, Car #91 rejoining into Senna, Car #3 still spinning) are the aftermath; Senna and vanderdeured lost nothing. |
+| 4 | 0:08.4 | 1 | fault (GreMi) | #99 jasonri12 (3, -0.5) | GreMi's own grade old-23: jasonri12 at fault, sev 3 (left no room / squeezed). |
+| 5 | 0:12.8 | 1 | ri | #69 Ayrton_Senna109, Car #3 (hidden name, slot 15) | Car #3 was still coming back from his spin in the T2 pile-up (off track 1.75 s before) when Senna, behind, touched him; Senna lost nothing and Car #3's 7.8 s is mostly his earlier spin. |
+| 6 | 0:27.3 | 1 | ri (GreMi) | #8 Stepino81, Car #2 (hidden name, slot 8) | GreMi's own grade R10-8: racing incident, they both take a different line and hit on the exit, it didn't really affect either driver. |
+| 10 | 1:00.2 | 1 | both (GreMi) | #21 [ET8] Hamish (5, -2), Car #15 (hidden name, slot 16) (5, -2) | GreMi's own grade old-16: both Car #15 and Hamish at fault, sev 5: they both did nothing to prevent it (Hamish lost 5.7 s, Car #15 3.5 s). |
+| 12 | 1:21.8 | 2 | ri | Car #2 (hidden name, slot 8), Car #13 (hidden name, slot 9) | Side by side at T2 (overlap 3.1 m); Car #2 had no room left on his far side (-0.14 m) and moved toward Car #13, who lost 0.75 s. No clear wrong move. |
+| 13 | 1:22.9 | 2 | fault (GreMi) | #8 Stepino81 (1, 0) | GreMi's own grade old-24: Stepino81 at fault, sev 1: he turns in a bit too early at the apex of turn 2 (QDR lost 3.5 s). |
+| 14 | 1:25.8 | 2 | ri (GreMi) | #15 vanderdeured, Car #13 (hidden name, slot 9) | GreMi's own grade R10-9: racing incident (possible brake check by Car #13 not blamed). |
+| 17 | 1:42.2 | 2 | both | #21 [ET8] Hamish (3, -0.5), Car #15 (hidden name, slot 16) (3, -0.5) | Into T3 Hamish closed 28 km/h on Car #15 without being alongside (-0.9 m) and steered away too late, while Car #15 stayed 1.7 m off his line toward Hamish under braking. Hamish lost 3.3 s, Car #15 2.4 s. Same pair as incident 10. |
+| 18 | 1:45.9 | 2 | ri | #15 vanderdeured, #20 QDR_SHW1KS | QDR came alongside vanderdeured (3.0 m overlap) at 23 km/h closing and was at the edge (-0.2 m room); vanderdeured stayed within 0.4 m of his line. vanderdeured lost 0.6 s and the place. |
+| 19 | 1:53.8 | 2 | ri | #21 [ET8] Hamish, Car #15 (hidden name, slot 16) | Hamish, just back from off track, moved 2.0 m beyond his line toward Car #15 right behind him; Hamish was the one who lost time (1.2 s). |
+| 20 | 1:57.4 | 2 | ri | #15 vanderdeured, #20 QDR_SHW1KS, Car #2 (hidden name, slot 8) | QDR_SHW1KS vs Car #2 battling through the corners; GreMi called this Brazil fight "just hard racing" (they battle in the corners). Car #2 lost 11.8 s after sliding at the apex. |
+| 21 | 2:13.8 | 2 | fault (GreMi) | #15 vanderdeured (2, 0) | GreMi's own grade R7-1: vanderdeured at fault, sev 2 (braked 72% earlier than his own laps with a car close behind). |
+| 22 | 2:21.8 | 2 | fault (GreMi) | Car #13 (hidden name, slot 9) (5, -2) | GreMi's own grade old-25: Car #13 (odeezy) at fault, sev 5: Stepino follows the racing line and Car #13 drives into the side of him; as the car behind it is your job not to hit the car in front. |
+| 23 | 2:24.5 | 2 | ri | #69 Ayrton_Senna109, #99 jasonri12 | At 310 km/h Senna was just behind jasonri12 (-0.2 m) and they touched; Senna lost 0.5 s, jason 0.3 s and a place. jason was 4 m off his expected line toward Senna, so no clear fault. |
+| 25 | 3:20.8 | 3 | fault (GreMi) | #15 vanderdeured (4, -1) | GreMi's own grade old-26: vanderdeured + Car #91 sev 4 for the whole fight; this first touch is on vanderdeured (moved 1.1 m off his line, both went off). |
+| 26 | 3:26.9 | 3 | fault (GreMi) | #69 Ayrton_Senna109 (2, 0) | GreMi's own grade R7-2: Ayrton_Senna109 at fault, sev 2. |
+| 27 | 3:32.2 | 3 | fault (GreMi) | Car #91 (hidden name, slot 14) (4, -1) | GreMi's own grade old-26: Car #91 (Plum) was at fault for the second collision, sev 4 (vanderdeured lost 3.4 s). |
+| 29 | 4:01.2 | 4 | fault (GreMi) | #8 niet_Lars123 (5, -2) | GreMi's own grade R9-7: niet_Lars123 at fault, sev 5. |
+| 30 | 4:04.6 | 4 | fault (GreMi) | #8 Stepino81 (2, 0) | GreMi's own grade R7-3: Stepino81 at fault, sev 2. |
+| 32 | 5:01.2 | 5 | ri (GreMi) | #8 Stepino81, #8 lars.mudde | GreMi's own grade R13-4: racing incident. |
+
+Points this race: #21 [ET8] Hamish -3.5, Car #15 (hidden name, slot 16) -2.5, Car #13 (hidden name, slot 9) -2, #8 niet_Lars123 -2, #15 vanderdeured -1, Car #91 (hidden name, slot 14) -1, #99 jasonri12 -0.5
+
