@@ -116,3 +116,44 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #13 (hidden name, slot 13) | -0.5 |
 | #3 TTV/GreMi_Gaming | -0.5 |
 | #8 ItzH1ddegam1ng | -0.5 |
+
+## Stream summary (25 Nov 2026)
+
+135 incidents over 4 races: 34 one driver at fault, 5 both at fault, 11 racing incidents, 85 not an incident. Confidence: 10 low, 97 high, 28 medium. 22 incidents (21 Monza calls and MEX-01) copy GreMi's own 26 Nov grades from the 25 Nov grading page (source: gremi); the other Monza items he agreed were not incidents. Hidden-car labels (Car #N, slot S) are per race, so the same label in two races can be two different people.
+
+| race | incidents | fault | both | ri | none | lines agree | engine agrees |
+|---|---|---|---|---|---|---|---|
+| Catalunya | 3 | 0 | 0 | 1 | 2 | 0/0 | 2/3 |
+| Monza | 51 | 15 | 4 | 2 | 30 | 5/16 | 36/51 |
+| Mexico | 44 | 9 | 1 | 5 | 29 | 7/22 | 24/44 |
+| Jeddah | 37 | 10 | 0 | 3 | 24 | 7/18 | 25/37 |
+
+Expected lines: agreed on 19 of the 56 incidents where they were run (34%). Most disagreements are no-harm taps the lines blame for "not alongside enough", cars already sliding or rejoining, a late block on a straight (Mexico thomas), and Monza calls where GreMi's own grades differ from the lines. Engine agreement: 87/135 (64%).
+
+Reckless notes (no points attached, for staff): Monza: Car #9 (hidden name, slot 6) 5:25-6:11 sev 6; Monza: #8 Stepino81 5:25-6:11 sev 4; Jeddah: #8 ItzH1ddegam1ng 2:38.6 sev 4.
+
+Total penalty points for the stream:
+
+| driver | points |
+|---|---|
+| #21 EthanMoonski | -6.5 |
+| #85 thomas_opjo | -4 |
+| #8 Stepino81 | -3.5 |
+| Car #9 (hidden name, slot 6) | -3.5 |
+| #58 NEX | -3 |
+| #8 ItzH1ddegam1ng | -2.5 |
+| Car #21 (hidden name, slot 14) | -2 |
+| #3 TTV/GreMi_Gaming | -1.5 |
+| Car #13 (hidden name, slot 20) | -1 |
+| Car #2 (hidden name, slot 14) | -1 |
+| #95 Fentzy | -0.5 |
+| Car #13 (hidden name, slot 13) | -0.5 |
+| Car #19 (hidden name, slot 18) | -0.5 |
+| Car #2 (hidden name, slot 11) | -0.5 |
+| Car #2 (hidden name, slot 12) | -0.5 |
+| Car #2 (hidden name, slot 6) | -0.5 |
+| Car #2 (hidden name, slot 9) | -0.5 |
+| Car #21 (hidden name, slot 4) | -0.5 |
+| Car #21 (hidden name, slot 6) | -0.5 |
+| Car #25 (hidden name, slot 5) | -0.5 |
+| #50 DevilDriver2396 | 0 |
