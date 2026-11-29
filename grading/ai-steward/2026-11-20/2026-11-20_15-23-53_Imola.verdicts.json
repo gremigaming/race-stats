@@ -1,0 +1,412 @@
+{
+ "recording": "2026-11-20_15-23-53_Imola",
+ "track": "Imola",
+ "judged_at": "2026-11-29T13:11:09Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:08.3",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "Car #3 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap from behind on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 straight: ItzH1ddegam1ng (overlap 0.35 m, closing 8 km/h) brushed Car #3; only ItzH lost time (0.74 s) and he still gained a place.",
+   "lines_at_fault": [
+    "#8 ItzH1ddegam1ng"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame ItzH for not being alongside, but only he lost anything (0.74 s on lap 1) and he gained a place: no harm, not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:12.1",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "#8 niet_Lars123",
+    "#19 toni2608"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 pack into T1",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 T1: toni (braking 24% early, 1.6 m beyond his line) was brushed by ItzH1ddegam1ng, who then got hit at the apex by niet_Lars (closing 41 km/h) after moving 3.1 m beyond his line; losses 1.09 / 0.73 / 0.62 s, nobody spun or went off. Lap 1 buffer.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:12.2",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 2)",
+    "Car #3 (hidden name, slot 5)",
+    "#58 NEX"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Own move into a car, then hit while sliding",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 T1: Car #2 (slot 2), never alongside (0.39 m), moved 1.1 m beyond his line into NEX (on his line) and slid 38 deg; Car #3 (closing 78 km/h) then clipped the sliding car. Only Car #2 lost out (14.2 s, P4->P10) from his own move.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 2)",
+    "Car #3 (hidden name, slot 5)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #2 for the first touch and Car #3 for the second, but Car #2 was the only car hurt (his own move) and the second touch is the aftermath of his slide.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:17.7",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#21 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.02 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "0:28.5",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "Car #3 (hidden name, slot 5)",
+    "#21 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.29 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 6,
+   "time": "0:46.8",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "#19 toni2608",
+    "#21 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.40 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "1:10.4",
+   "lap": 1,
+   "cars": [
+    "Car #3 (hidden name, slot 5)",
+    "#21 EthanMoonski"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Clipped the car ahead while pulling out",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Run to T9 at 300 km/h: Car #3 (slot 5), overlap 0.2 m and pulling away from Ethan (-1.5 m vs his line), clipped him and went off 1.75 s; Car #3 lost 20.6 s, Ethan 0.3 s and a place. Only the car that closed lost real time.",
+   "lines_at_fault": [
+    "Car #3 (hidden name, slot 5)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #3 for not being alongside; he was, but he was the only one who lost real time (rule: only the closing car lost out = ri).",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "1:59.3",
+   "lap": 2,
+   "cars": [
+    "Car #8 (hidden name, slot 6)",
+    "#58 NEX"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Sliding car rejoining, hit from behind",
+   "sev": 0,
+   "confidence": "low",
+   "why": "NEX was back from a 1.2 s off and sliding 24 deg at the T5 apex when Car #8 (slot 6), closing 26 km/h, touched him; NEX spun and lost 15.8 s (P2->P8). Neither line avoids it (front -0.27, behind -0.07 m), NEX's slide came from his own off.",
+   "lines_at_fault": [
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #8 for not easing off (129 vs 113 km/h), but NEX was sliding back from his own off and Car #8 keeping his line still touches (-0.07 m): lost control, no one to blame.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 9,
+   "time": "3:25.4",
+   "lap": 3,
+   "cars": [
+    "#19 toni2608",
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Light tap from behind under braking",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Into T7 toni (overlap -0.22 m, closing 12 km/h) tapped Car #8, but braked earlier (-24%) and harder (0.72 vs 0.62) than his own laps; Car #8 lost 0.87 s, no place, no off.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 10,
+   "time": "4:14.6",
+   "lap": 4,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.20 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "4:36.5",
+   "lap": 4,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.54 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "4:42.4",
+   "lap": 4,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "#19 toni2608"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 ItzH1ddegam1ng",
+     "touches": [
+      {
+       "time": "4:43.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Late defensive move into a faster car",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At the T6 apex toni came up 26 km/h faster (not yet alongside, -1.1 m at 0.2 s) and ItzH1ddegam1ng moved 2.9 m beyond his expected line toward him in the last second; with ItzH on his line there is no touch (+1.34 m). toni lost 0.6 s and a place.",
+   "lines_at_fault": [
+    "#19 toni2608"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame toni for not being alongside, but ItzH moved 2.9 m off his line into him at the last moment (late defending, GreMi Q37; known lines limit) and holding his line avoids it.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "4:46.0",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608",
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608",
+     "touches": [
+      {
+       "time": "4:47.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Braked far earlier than normal in front",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Into T7 toni braked 52% earlier than on his own laps with Car #8 close behind (-1.4 m at 0.2 s); Car #8 braked normally (100%, +1% vs own) at the expected speed and still tapped him, losing 0.91 s.",
+   "lines_at_fault": [
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #8 for not easing off, but he was at the expected speed (206 vs 204 km/h) on his normal braking while toni braked 52% earlier than his own laps: rule 8.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "4:57.8",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608",
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.00 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "5:06.1",
+   "lap": 4,
+   "cars": [
+    "Car #2 (hidden name, slot 2)",
+    "#58 NEX"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.16 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 16,
+   "time": "5:27.9",
+   "lap": 4,
+   "cars": [
+    "Car #2 (hidden name, slot 2)",
+    "#58 NEX"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.29 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 17,
+   "time": "5:30.7",
+   "lap": 5,
+   "cars": [
+    "#19 toni2608",
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.29 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 18,
+   "time": "5:58.6",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #8 (hidden name, slot 6)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.36 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 18,
+  "faults": 2,
+  "fault": 2,
+  "both": 0,
+  "ri": 5,
+  "none": 11,
+  "points": {
+   "#8 ItzH1ddegam1ng": -0.5,
+   "#19 toni2608": -0.5
+  },
+  "lines_agreement": "0/6",
+  "engine_agreement": "10/18"
+ }
+}
