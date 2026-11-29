@@ -32,3 +32,25 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 |---|---|
 | #8 Stepino81 | -1 |
 | #3 TTV/GreMi_Gaming | -1 |
+
+## Baku (2026-11-29_14-52-16_Baku)
+
+23 incidents: 5 one driver at fault, 0 both at fault, 5 racing incidents, 13 not an incident. Lines agreement 6/15 (where run), engine agreement 14/23.
+
+- 0:13.3 L1 **fault** #86 Overfast-_ (sev 4, -1). Rear-end under braking on lap 1: Into T2 on lap 1 Overfast, never alongside (-1.05 m), closed 22 km/h onto Senna under braking (194 vs 172 km/h) and hit him; 0.5 s later Senna was pushed into Car #70 and spun, losing 3.2 s and nine places (P3->P12). Car behind owns a rear-end (rule 1); Senna was braking as on his own laps (100%). Lines: Lines also blame Senna for the second touch, but it came 0.5 s after he was hit from behind: aftermath of the first touch (GreMi G7).
+- 0:43.1 L1 **fault** #8 Stepino81 (sev 4, -1). Not alongside enough, moved into the car ahead: Into T5 on lap 1 Stepino was only partly alongside (overlap 0.9-2.8 m, 1.15 m at the touch) and moved 3.2 m toward EthanMoonski, 1.3 m past his expected line, while Ethan moved away. Ethan spun, lost 3.0 s and seven places (P7->P14). Lines: Stepino not alongside enough, should back out (GreMi 29 Nov MEL-03).
+- 1:34.5 L1 **ri** -. Clip while pulling out, only the closing car lost: At 280 km/h CryWoLi (not alongside, -0.4 m) clipped Stepino while moving away from him toward the wall (0.78 m past the edge); Stepino did not move and lost nothing (0.01 s). Only CryWoLi, the car that closed, lost time (2.4 s, slide 31 deg). Lines: Lines blame CryWoLi for not being alongside; he did close, but the only person it hurt was himself, so it is a racing incident by the 'only the closing car lost time' rule.
+- 2:14.0 L2 **ri** -. Side by side at the T3 apex: Senna got alongside Stepino at T3 (0.9-1.7 m overlap); the per-car data has Stepino moving away (-0.4 m vs his line) and Senna 0.8 m toward him, the lines say the opposite. Only Senna lost real time (0.78 s), no place lost. Lines: Lines blame Stepino for 0.55 m, but the per-car movement has him moving away and Senna toward him; with conflicting evidence and 0.78 s lost by the car that closed, racing incident.
+- 2:35.8 L2 **fault** #81 FPR_SAMUEL (sev 4, -1). Hit the car ahead at the apex, not alongside: FPR_SAMUEL closed from 33 m back to the T6 apex and, never alongside (-1.6 m at the touch, 8 km/h faster), hit toni's rear corner; toni spun, lost 7.8 s and a place. Lines: FPR not alongside enough, should back out (rule 2).
+- 3:57.9 L3 **fault** #8 Stepino81 (sev 2, 0). Squeezed a car alongside at the apex: Senna was alongside at T3 (overlap 3.8-8.8 m) and Stepino moved 3.4 m past his expected line toward him (lines: 0.8 m off); Senna was pushed off for 0.5 s but lost no time. Small squeeze, sev 2 (no points).
+- 7:39.9 L5 **ri** -. Side by side into T5: Stepino got alongside EthanMoonski under braking into T5 (0.3 m at 1 s, 3.1 m at the touch). The lines blame Ethan (1.0 m off his line), the per-car data and the hold-line sim point at Stepino (4.2 m toward, 1.4 m past his line; with Stepino on his line there is no touch). Losses 0.95 / 0.66 s, no place lost. Lines: Lines blame Ethan, but the per-car movement and the hold-line sim point at Stepino instead; with the evidence split and under 1 s lost each, racing incident.
+- 7:50.9 L5 **ri** -. Side by side at the T6 apex: Same battle 11 s later: side by side at T6 for 2 s (overlap 3.2-5.9 m), Stepino on the inside moved 3 m toward Ethan, the lines put Ethan 0.5 m off his line toward Stepino. Both lost time (2.1 / 1.6 s), no place lost. Lines: Lines blame Ethan for 0.5 m, but Stepino on the inside also moved 3 m over and the touch still happens on his own line (-0.06 m): both drifted together in a corner battle, racing incident.
+- 7:56.8 L5 **fault** #4 EthanMoonski (sev 3, -0.5). Moved into a car alongside at the apex: At T7 Ethan on the inside (3.6 m overlap) moved 3.2 m toward Stepino, 1.8 m past his expected line (lines: 0.5 m), while Stepino was steering away with only 1.1 m left. Stepino slid 17 deg, lost 2.0 s and a place (P8->P9).
+- 8:13.4 L5 **ri** -. Lost control in a battle, only himself hurt: Side by side at 296 km/h on the run to T10 (4 m overlap, small touch), then at the T10 apex toni, already sliding (19 deg) and back from a short off, slid 2.9 m past his line into Stepino, who had moved 3.7 m away and had no room left (-0.87 m). toni spun and lost 6.6 s; Stepino lost only 0.2 s. Lines: Lines blame Stepino for the straight-line touch and toni for the apex; the straight touch cost nothing and the apex slide only hurt toni himself, so racing incident.
+
+| driver | points |
+|---|---|
+| #86 Overfast-_ | -1 |
+| #8 Stepino81 | -1 |
+| #81 FPR_SAMUEL | -1 |
+| #4 EthanMoonski | -0.5 |

@@ -1,0 +1,560 @@
+{
+ "recording": "2026-11-29_14-52-16_Baku",
+ "track": "Baku",
+ "judged_at": "2026-11-29T16:05:03Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.9",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "#83 Outdoorflame83"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the T1 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Overfast and Outdoorflame side by side through T1 on lap 1 (overlap 4.5-4.8 m); losses 0.06 / -0.88 s, no slide or off.",
+   "lines_at_fault": [
+    "#83 Outdoorflame83"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Outdoorflame for 0.6 m, but nobody lost anything (the place swap was the pass itself): no harm gate."
+  },
+  {
+   "n": 2,
+   "time": "0:13.3",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#86 Overfast-_",
+    "Car #70 (hidden name, slot 13)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_",
+     "touches": [
+      {
+       "time": "0:13.3",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Rear-end under braking on lap 1",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T2 on lap 1 Overfast, never alongside (-1.05 m), closed 22 km/h onto Senna under braking (194 vs 172 km/h) and hit him; 0.5 s later Senna was pushed into Car #70 and spun, losing 3.2 s and nine places (P3->P12). Car behind owns a rear-end (rule 1); Senna was braking as on his own laps (100%).",
+   "lines_at_fault": [
+    "#86 Overfast-_",
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines also blame Senna for the second touch, but it came 0.5 s after he was hit from behind: aftermath of the first touch (GreMi G7)."
+  },
+  {
+   "n": 3,
+   "time": "0:15.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#81 FPR_SAMUEL"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T2 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "FPR_SAMUEL and toni side by side at T2 on lap 1 (4.5 m overlap); losses 0.28 / 0.22 s, no off.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 4,
+   "time": "0:28.6",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#81 FPR_SAMUEL"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side through T3",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "toni and FPR_SAMUEL side by side through T3 on lap 1 (overlap 2.7-5 m), both within 0.4 m of their expected lines; toni went wide briefly but lost no time (-0.2 s), FPR 0.28 s (GreMi Q59).",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "0:33.6",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch on the run to T4",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Senna (overlap 1.4 m, 11 km/h closing) touched vanderdeured; vanderdeured lost 0.33 s and the place to the pass, no slide or off.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Senna for not being alongside, but only 0.33 s was lost: no harm gate."
+  },
+  {
+   "n": 6,
+   "time": "0:35.7",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#81 FPR_SAMUEL"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T4 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at T4 (4 m overlap); neither lost time (-0.55 / -0.25 s).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "0:43.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "0:43.1",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Not alongside enough, moved into the car ahead",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T5 on lap 1 Stepino was only partly alongside (overlap 0.9-2.8 m, 1.15 m at the touch) and moved 3.2 m toward EthanMoonski, 1.3 m past his expected line, while Ethan moved away. Ethan spun, lost 3.0 s and seven places (P7->P14). Lines: Stepino not alongside enough, should back out (GreMi 29 Nov MEL-03).",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "0:44.3",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#69 CryWoLi"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap into T5",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi (-0.85 m, 1 km/h closing) touched CryWoLi at 83 km/h; losses 0.34 / 0.16 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 9,
+   "time": "0:55.6",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap into T6",
+   "sev": 0,
+   "confidence": "high",
+   "why": "EthanMoonski (-0.75 m, 2 km/h closing) touched Prijo under braking; losses 0.26 / 0.40 s, no slide.",
+   "lines_at_fault": [
+    "#4 EthanMoonski"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Ethan for not being alongside, but the touch cost under 0.5 s each: no harm gate."
+  },
+  {
+   "n": 10,
+   "time": "1:20.1",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at T10",
+   "sev": 0,
+   "confidence": "high",
+   "why": "EthanMoonski touched Prijo at 0 km/h closing; losses 0.25 / 0.28 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "1:27.5",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at T11",
+   "sev": 0,
+   "confidence": "high",
+   "why": "EthanMoonski touched Prijo; losses 0.17 / 0.28 s, no place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 12,
+   "time": "1:34.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#69 CryWoLi"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Clip while pulling out, only the closing car lost",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "At 280 km/h CryWoLi (not alongside, -0.4 m) clipped Stepino while moving away from him toward the wall (0.78 m past the edge); Stepino did not move and lost nothing (0.01 s). Only CryWoLi, the car that closed, lost time (2.4 s, slide 31 deg).",
+   "lines_at_fault": [
+    "#69 CryWoLi"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame CryWoLi for not being alongside; he did close, but the only person it hurt was himself, so it is a racing incident by the 'only the closing car lost time' rule."
+  },
+  {
+   "n": 13,
+   "time": "1:58.9",
+   "lap": 2,
+   "cars": [
+    "#86 Overfast-_",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Pass at the T2 apex",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "toni passed Overfast on the inside at T2 (overlap 2.4-3 m), both within 0.45 m of their expected lines; losses 0.28 / 0.46 s, Overfast lost only the place to the pass.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "2:14.0",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at the T3 apex",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Senna got alongside Stepino at T3 (0.9-1.7 m overlap); the per-car data has Stepino moving away (-0.4 m vs his line) and Senna 0.8 m toward him, the lines say the opposite. Only Senna lost real time (0.78 s), no place lost.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Stepino for 0.55 m, but the per-car movement has him moving away and Senna toward him; with conflicting evidence and 0.78 s lost by the car that closed, racing incident."
+  },
+  {
+   "n": 15,
+   "time": "2:20.1",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T4 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi and Senna side by side at T4 (0.45 m overlap); losses -0.17 / 0.15 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 16,
+   "time": "2:35.8",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608",
+    "#81 FPR_SAMUEL"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#81 FPR_SAMUEL",
+     "touches": [
+      {
+       "time": "2:35.8",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Hit the car ahead at the apex, not alongside",
+   "sev": 4,
+   "confidence": "high",
+   "why": "FPR_SAMUEL closed from 33 m back to the T6 apex and, never alongside (-1.6 m at the touch, 8 km/h faster), hit toni's rear corner; toni spun, lost 7.8 s and a place. Lines: FPR not alongside enough, should back out (rule 2).",
+   "lines_at_fault": [
+    "#81 FPR_SAMUEL"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 17,
+   "time": "3:57.9",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "3:57.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Squeezed a car alongside at the apex",
+   "sev": 2,
+   "confidence": "low",
+   "why": "Senna was alongside at T3 (overlap 3.8-8.8 m) and Stepino moved 3.4 m past his expected line toward him (lines: 0.8 m off); Senna was pushed off for 0.5 s but lost no time. Small squeeze, sev 2 (no points).",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 18,
+   "time": "5:20.3",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#81 FPR_SAMUEL"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T1 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at T1 (4.75 m overlap); no time lost (0.0 / 0.04 s).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 19,
+   "time": "7:39.9",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side into T5",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Stepino got alongside EthanMoonski under braking into T5 (0.3 m at 1 s, 3.1 m at the touch). The lines blame Ethan (1.0 m off his line), the per-car data and the hold-line sim point at Stepino (4.2 m toward, 1.4 m past his line; with Stepino on his line there is no touch). Losses 0.95 / 0.66 s, no place lost.",
+   "lines_at_fault": [
+    "#4 EthanMoonski"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Ethan, but the per-car movement and the hold-line sim point at Stepino instead; with the evidence split and under 1 s lost each, racing incident."
+  },
+  {
+   "n": 20,
+   "time": "7:50.9",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at the T6 apex",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Same battle 11 s later: side by side at T6 for 2 s (overlap 3.2-5.9 m), Stepino on the inside moved 3 m toward Ethan, the lines put Ethan 0.5 m off his line toward Stepino. Both lost time (2.1 / 1.6 s), no place lost.",
+   "lines_at_fault": [
+    "#4 EthanMoonski"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Ethan for 0.5 m, but Stepino on the inside also moved 3 m over and the touch still happens on his own line (-0.06 m): both drifted together in a corner battle, racing incident."
+  },
+  {
+   "n": 21,
+   "time": "7:56.8",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#4 EthanMoonski",
+     "touches": [
+      {
+       "time": "7:56.8",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved into a car alongside at the apex",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At T7 Ethan on the inside (3.6 m overlap) moved 3.2 m toward Stepino, 1.8 m past his expected line (lines: 0.5 m), while Stepino was steering away with only 1.1 m left. Stepino slid 17 deg, lost 2.0 s and a place (P8->P9).",
+   "lines_at_fault": [
+    "#4 EthanMoonski"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "8:13.4",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#19 toni2608"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lost control in a battle, only himself hurt",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Side by side at 296 km/h on the run to T10 (4 m overlap, small touch), then at the T10 apex toni, already sliding (19 deg) and back from a short off, slid 2.9 m past his line into Stepino, who had moved 3.7 m away and had no room left (-0.87 m). toni spun and lost 6.6 s; Stepino lost only 0.2 s.",
+   "lines_at_fault": [
+    "#8 Stepino81",
+    "#19 toni2608"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Stepino for the straight-line touch and toni for the apex; the straight touch cost nothing and the apex slide only hurt toni himself, so racing incident."
+  },
+  {
+   "n": 23,
+   "time": "8:32.1",
+   "lap": 5,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #70 (hidden name, slot 13)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Both cars had already finished (after the flag): ignored.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 23,
+  "faults": 5,
+  "fault": 5,
+  "both": 0,
+  "ri": 5,
+  "none": 13,
+  "points": {
+   "#86 Overfast-_": -1,
+   "#8 Stepino81": -1,
+   "#81 FPR_SAMUEL": -1,
+   "#4 EthanMoonski": -0.5
+  },
+  "lines_agreement": "6/15",
+  "engine_agreement": "14/23"
+ }
+}
