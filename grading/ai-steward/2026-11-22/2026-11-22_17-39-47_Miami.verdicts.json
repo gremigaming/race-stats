@@ -81,7 +81,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Tap from behind without being alongside",
@@ -93,7 +93,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 5,
@@ -111,15 +112,15 @@
      "touches": [
       {
        "time": "0:25.2",
-       "sev": 5
+       "sev": 6
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Not alongside into the apex, spun a car out",
-   "sev": 5,
+   "sev": 6,
    "confidence": "medium",
    "why": "Into T2 on lap 1 Car #21 was never alongside Jakub (-0.8 m, no room -1.21 m) and hit him at the apex; Jakub spun (179 deg), went off 4.5 s and retired (rule 2).",
    "lines_at_fault": [
@@ -129,7 +130,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame Senna for the two taps on Car #21 right after, but Car #21 had just slowed from his own hit on Jakub: aftermath of the first touch."
+   "lines_note": "Lines also blame Senna for the two taps on Car #21 right after, but Car #21 had just slowed from his own hit on Jakub: aftermath of the first touch.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 6,
@@ -168,21 +170,22 @@
      "touches": [
       {
        "time": "1:26.5",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Bump from behind at a slow corner",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "At the T9 apex on lap 1 Senna, not alongside (-1.7 m), came up 8 km/h faster and hit thomas_opjo, who ran off 0.5 s and lost 1.38 s and two places (rule 1).",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 8,

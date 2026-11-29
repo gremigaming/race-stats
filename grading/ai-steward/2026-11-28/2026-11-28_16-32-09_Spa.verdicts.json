@@ -298,15 +298,15 @@
      "touches": [
       {
        "time": "2:14.5",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Drifted into a car with no room on the straight",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "On the straight Senna (0.7 m alongside; on a straight that counts) came 1.45 m beyond his line toward Car #2 (slot 2), who had no room left on his side (-1.45 m); Car #2 spun, went off 4.75 s and lost 6.6 s. Car #2 also drifted 1.2 m in, but he had nowhere else to go.",
    "lines_at_fault": [
@@ -314,7 +314,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 16,

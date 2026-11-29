@@ -474,15 +474,15 @@
      "touches": [
       {
        "time": "6:59.8",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Inside car ran wide into a car alongside on the exit",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "On the T4 exit the two were fully alongside (4.0 m); Car #2 (slot 10) on the inside was 0.6-0.7 m off his expected line toward Car #62 (Car #2 on his line: no touch, +0.81 m; Car #62 on his line: still a touch). Both lost ~10 s. The inside car must leave room on the exit.",
    "lines_at_fault": [
@@ -490,7 +490,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   }
  ],
  "reckless": [],

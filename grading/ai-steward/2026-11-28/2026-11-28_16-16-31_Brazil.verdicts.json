@@ -38,15 +38,15 @@
      "touches": [
       {
        "time": "0:09.6",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved into the car ahead while not alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Lap 1 into T1 Prijo was barely alongside (-0.9 m at 0.2 s, 0.4 m at the touch) and moved 2.3 m beyond his line into Car #2 (slot 7); with Prijo on his line there is no touch (+1.57 m). Car #2 spun (1.0 s, P9->P12). GreMi then touched Prijo, who was already sliding (21.8 deg): aftermath.",
    "lines_at_fault": [
@@ -56,7 +56,8 @@
    "lines_agree": false,
    "lines_note": "Lines also blame GreMi for the second touch, but Prijo was already sliding from his own first touch: aftermath (the first hitter owns it).",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 3,

@@ -162,7 +162,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Rejoined into another car",
@@ -175,7 +175,8 @@
    "lines_agree": false,
    "lines_note": "Lines blame jasonri12 for not being alongside, but Car #2 was rejoining and moved 2 m off his line into him (rule 7; lines do not know rejoins).",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 9,
@@ -196,7 +197,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Hit a slow car ahead",
@@ -208,7 +209,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 10,
@@ -315,15 +317,15 @@
      "touches": [
       {
        "time": "2:11.6",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Pushed a car alongside off on the exit",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "On the exit of T3 jasonri12 moved 3.2 m beyond his line into niet_Lars123, who was alongside (3.5 m overlap); his own line avoids the touch (+4.3 m). Lars went off and lost 1.7 s. Wet: 4 to 3.",
    "lines_at_fault": [
@@ -333,7 +335,8 @@
    "lines_agree": false,
    "lines_note": "Lines also blame Car #2 (0.55 m) for the second touch, but there jasonri12 moved 2.5 m beyond his line toward Car #2, who lost only 0.4 s.",
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 15,
@@ -350,15 +353,15 @@
      "touches": [
       {
        "time": "2:39.1",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into the car ahead",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "On the run to T1 Overfast-_ closed 34 km/h on ZenoK_22 with no real overlap (0.1 m) and hit him while pulling out; ZenoK lost 0.7 s and the place to Overfast. Wet: one lower.",
    "lines_at_fault": [
@@ -366,7 +369,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 16,

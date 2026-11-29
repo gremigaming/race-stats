@@ -663,15 +663,15 @@
      "touches": [
       {
        "time": "5:36.5",
-       "sev": 5
+       "sev": 6
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Late move across on the straight",
-   "sev": 5,
+   "sev": 6,
    "confidence": "medium",
    "why": "On the run to T1 at 300+ km/h Prijo pulled out (moved 4.8 m away) closing 21 km/h and Car #13 (slot 11) followed him across, 5.2 m beyond his expected line; with Car #13 on his line there is no touch (+2.0 m). Both spun (Car #13 3.1 s, Prijo 5.9 s). Late defending on a straight = defender (rule 6).",
    "lines_at_fault": [
@@ -680,7 +680,8 @@
    "lines_agree": false,
    "lines_note": "Lines blame Prijo for not being alongside, but this is the known limit: the defender moved late across on a straight (5 m on the fact sheet, hold-line sim +2.0 m without his move).",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 34,
@@ -724,7 +725,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Rejoined into cars at the apex",
@@ -738,7 +739,8 @@
    "lines_agree": false,
    "lines_note": "Lines blame Car #2 (slot 4) and vanderdeured, but Car #13 was rejoining from the run-off (rule 7, GreMi Q45).",
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 36,

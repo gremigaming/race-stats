@@ -117,15 +117,15 @@
      "touches": [
       {
        "time": "1:11.3",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into the car ahead, not alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Lap 1 run to T10: Car #21 (slot 5), not alongside (-1.7 m at 0.2 s), closing 11 km/h and 14 km/h over the expected speed, hit Kegis, who was on his line; Kegis spun and lost 8.4 s and 3 places. Sev 4 one lower for lap 1.",
    "lines_at_fault": [
@@ -133,7 +133,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 7,
@@ -360,7 +361,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Dive not alongside at the T3 apex",
@@ -374,7 +375,8 @@
    "lines_agree": false,
    "lines_note": "Lines also blame gigi14cali for the tap on GreMi, but GreMi lost only 0.49 s: no harm there.",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   }
  ],
  "reckless": [],

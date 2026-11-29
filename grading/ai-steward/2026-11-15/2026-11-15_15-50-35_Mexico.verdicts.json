@@ -81,15 +81,15 @@
      "touches": [
       {
        "time": "0:17.7",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into the car ahead under braking (lap 1)",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Into T3 GreMi hit vanderdeured from behind with no overlap (-0.5 m) at 15 km/h closing; vanderdeured lost 1.7 s. Car behind must not hit the car ahead; lap 1 keeps it low.",
    "lines_at_fault": [
@@ -97,7 +97,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 3,
@@ -136,15 +137,15 @@
      "touches": [
       {
        "time": "0:20.7",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside enough on the inside (lap 1)",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "At T4 toni2608 came up the inside with only 1.7 m overlap (front wheels never level) and moved 5.4 m toward Stepino81; his own line just avoids it (+0.01 m), Stepino's does not. Only toni lost time (spun, 7.2 s).",
    "lines_at_fault": [
@@ -153,7 +154,8 @@
    "lines_agree": false,
    "lines_note": "Lines blame Stepino81 by 0.48 m (just over the limit), but toni was never alongside enough and must back out (29 Nov ruling MEL-03).",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 5,
@@ -208,21 +210,22 @@
      "touches": [
       {
        "time": "0:34.9",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved into a car alongside on the straight",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "On the straight toni2608 moved 0.9 m beyond his line toward niet_Lars123, who was alongside with 0.55 m room left; had toni kept his line there is no touch (+0.54 m). Lars lost 1.4 s.",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 8,
@@ -261,22 +264,23 @@
      "touches": [
       {
        "time": "0:42.7",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into the car ahead",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "At T5 lars.mudde hit niet_Lars123 from behind (no overlap, 13 km/h closing); Lars lost 2.4 s. The car behind must not hit the car ahead, even one slowed by earlier damage.",
    "lines_at_fault": [],
    "lines_agree": false,
    "lines_note": "Lines see both cars on their lines, but this is a rear-end with no overlap (rule 1), which the line model does not judge.",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 10,
@@ -353,19 +357,19 @@
      "touches": [
       {
        "time": "1:54.1",
-       "sev": 3
+       "sev": 4
       },
       {
        "time": "1:58.9",
        "sev": 1
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside enough, ran into the car ahead",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "At T6 and T7 QDR_SHW1KS touched Senna from behind with no overlap (-0.7 / -0.9 m); Senna lost 2.8 s and QDR 4.2 s. Senna's move at T7 came with QDR still behind him (car ahead owns his line).",
    "lines_at_fault": [
@@ -373,7 +377,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 14,
@@ -390,15 +395,15 @@
      "touches": [
       {
        "time": "2:06.0",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Not alongside enough in a fast corner",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "At T8 QDR_SHW1KS was right behind Senna (overlap -0.2 m) and hit him; QDR's own line avoids it (+0.13 m). Both went off for 5 s, Senna lost 3.3 s and the lead (P1 to P6).",
    "lines_at_fault": [
@@ -406,7 +411,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 15,
@@ -427,7 +433,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Rejoined into another car",
@@ -440,7 +446,8 @@
    "lines_agree": false,
    "lines_note": "Lines blame Stepino81 for not being alongside, but Overfast-_ was rejoining from off track into him (rule 7; lines do not know rejoins).",
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 16,

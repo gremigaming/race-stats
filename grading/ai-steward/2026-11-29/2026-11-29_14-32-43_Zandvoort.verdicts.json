@@ -19,22 +19,23 @@
      "touches": [
       {
        "time": "0:07.6",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Closed into the car ahead under braking, both spun",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "Lap 1, out of T2 into T3: Stepino had dropped back (overlap 4.9 m 2 s before, -1.1 m at 0.5 s) and then closed 14 km/h onto vanderdeured with only 0.55 m overlap, moving 2.8 m toward him while vanderdeured moved away and braked as on his own laps (100% vs 100%). Both spun: Stepino lost 3.5 s (P5->P9), vanderdeured 2.4 s (P4->P8). Car behind owns it (rule 1); one lower than a full spin hit because he braked much harder than normal (98% vs 52%) trying to avoid it (rule 9).",
    "lines_at_fault": [],
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": true,
-   "lines_note": "Lines keep both on their lines, but the hold-line sim has the touch happen whatever either does (-0.18 m in every case): it is a closing-speed touch by the car behind with barely any overlap, rule 1."
+   "lines_note": "Lines keep both on their lines, but the hold-line sim has the touch happen whatever either does (-0.18 m in every case): it is a closing-speed touch by the car behind with barely any overlap, rule 1.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 2,
@@ -76,19 +77,19 @@
      "touches": [
       {
        "time": "1:35.4",
-       "sev": 3
+       "sev": 4
       },
       {
        "time": "1:38.0",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Rejoined into a car, then moved across into the next",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "GreMi came back from his own off (off 1.25 s before, sliding 10 deg) and moved 7 m across into Prijo at the T4 apex while Prijo steered 5.4 m away (lines: GreMi 0.7 m off his line). On the run to T5, still 4.5 m off the racing line, GreMi moved 1.5 m past his line into Stepino (side gap 0.15 m), who steered 2.3 m away; with GreMi on his line there is no touch (+3.4 m). Stepino went off 0.5 s and lost 1.3 s. Rejoining is the rejoiner's job (rule 7, Q27).",
    "lines_at_fault": [
@@ -96,7 +97,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 4,

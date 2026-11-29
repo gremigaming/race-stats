@@ -39,12 +39,66 @@
       0.2
     ],
     "kick_race": 20.0,
-    "kick_stream": 40.0
+    "kick_stream": 40.0,
+    "contact_by_sev": true,
+    "contact_sev1": 0,
+    "contact_sev2": 0.5,
+    "contact_sev3": 1,
+    "contact_sev4": 3,
+    "contact_sev5": 5,
+    "contact_sev6": 8,
+    "contact_sev7": 12,
+    "contact_sev8": 18,
+    "contact_sev9": 25,
+    "contact_sev10": 35
   },
-  "updated": "2026-11-16T09:21:39Z",
-  "by": "GreMi_Gaming",
-  "reason": "S and S+ were too hard to reach, made it a little easier",
+  "updated": "2026-11-29T17:10:00Z",
+  "by": "GreMi",
+  "reason": "Harsher penalties per severity (option D)",
   "history": [
+    {
+      "at": "2026-11-29T17:10:00Z",
+      "by": "GreMi",
+      "reason": "Harsher penalties per severity (option D)",
+      "changed": {
+        "contact_sev2": [
+          0,
+          0.5
+        ],
+        "contact_sev3": [
+          0.5,
+          1
+        ],
+        "contact_sev4": [
+          1,
+          3
+        ],
+        "contact_sev5": [
+          2,
+          5
+        ],
+        "contact_sev6": [
+          4,
+          8
+        ],
+        "contact_sev7": [
+          6,
+          12
+        ],
+        "contact_sev8": [
+          10,
+          18
+        ],
+        "contact_sev9": [
+          15,
+          25
+        ],
+        "contact_sev10": [
+          25,
+          35
+        ]
+      }
+    },
     {
       "at": "2026-11-16T09:21:39Z",
       "by": "GreMi_Gaming",

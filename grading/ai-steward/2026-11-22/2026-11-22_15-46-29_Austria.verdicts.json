@@ -108,15 +108,15 @@
      "touches": [
       {
        "time": "0:08.6",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into the car ahead under braking, lap 1",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "Into T1 on lap 1 Car #3 closed 40 km/h on toni and was never alongside (-3.5 m at 0.2 s), 13 km/h over the speed his line allows; toni slid 24 deg and lost three places (0.86 s). Toni braked early for lap 1, so sev 3.",
    "lines_at_fault": [
@@ -126,7 +126,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame niet_Lars for the second tap on Car #3, but Car #3 gained time from it (-0.58 s): no harm."
+   "lines_note": "Lines also blame niet_Lars for the second tap on Car #3, but Car #3 gained time from it (-0.58 s): no harm.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 6,
@@ -267,15 +268,15 @@
      "touches": [
       {
        "time": "0:26.1",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Not alongside at the hairpin, spun the car ahead",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "Into the T3 hairpin DevilDriver was never alongside (-2.1 m at 0.5 s, -0.7 m at 0.2 s) and went up the inside of GreMi, who was on his line (lines 0.24 m); GreMi spun (64 deg) and lost 8.9 s and 16 places. Attacker not alongside must back out (rule 2, GreMi MEL-03). Low closing speed on lap 1: sev 4.",
    "lines_at_fault": [
@@ -283,7 +284,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 13,
@@ -304,15 +306,15 @@
      "touches": [
       {
        "time": "0:30.7",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Moved across on the exit into a car alongside",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "On the T3 exit toni, coming past niet_Lars, moved 1.5 m beyond his expected line toward him (niet on his line, -0.04 m); niet_Lars spun (179 deg) and lost 17 s, and the sliding cars behind collected apple and Senna (both spun, 5.6 / 14.7 s). Chain starter owns it (rule 1, Q32); the move data is mixed (sim), so sev 4.",
    "lines_at_fault": [
@@ -323,7 +325,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame tm swung u (0.6 m) and Car #29 for slow taps at the apex earlier in the sequence, but those cost nothing (tm and toni gained time); the spins came from toni's move on the exit."
+   "lines_note": "Lines also blame tm swung u (0.6 m) and Car #29 for slow taps at the apex earlier in the sequence, but those cost nothing (tm and toni gained time); the spins came from toni's move on the exit.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 14,
@@ -730,15 +733,15 @@
      "touches": [
       {
        "time": "2:28.2",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into the car ahead under braking",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "Into T1 Car #29 was never alongside (-1.8 m at 0.2 s) and closed 14 km/h on Lenny, 9 km/h over his line; Lenny, squeezed against toni (both within 0.45 m of their lines), ran off 0.75 s and lost two places (1.15 s).",
    "lines_at_fault": [
@@ -746,7 +749,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 34,
@@ -782,15 +786,15 @@
      "touches": [
       {
        "time": "2:33.6",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside enough through a fast corner",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Through the T2 kink at 238 km/h DevilDriver was never alongside (-1.4 m at 0.2 s, 0.1 m at the touch), 18 km/h over his expected line; Car #3 went off 0.75 s and lost three places (0.86 s).",
    "lines_at_fault": [
@@ -798,7 +802,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 36,
@@ -935,15 +940,15 @@
      "touches": [
       {
        "time": "3:48.5",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Not alongside at the hairpin, spun the car ahead",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "Into the T3 hairpin Sab was barely alongside (0.4 m for 0.5 s, needs ~2.5 m) and went up the inside of Stepino, who was on his line (0.03 m); Stepino spun (70 deg), lost 2.15 s and three places, Sab gained two. Attacker not alongside (rule 2).",
    "lines_at_fault": [
@@ -951,7 +956,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 43,
@@ -1036,7 +1042,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Not alongside enough, pushed the car ahead wide",
@@ -1048,7 +1054,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 47,
@@ -1069,7 +1076,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Tapped the car ahead while pulling out",
@@ -1081,7 +1088,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 48,

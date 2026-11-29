@@ -84,21 +84,24 @@ Judge the WHOLE incident: every touch. A later touch can be the fault even when 
    car behind is close): the front car. Braking early and then releasing into the car ahead: the car behind.
 9. A car that clearly tried to avoid it (braked hard, steered away) and still touched: lower severity or `ri`.
 10. Slipstream games (lifting before a straight, weaving in front of a close car) = reckless, report separately as
-    a `reckless` note with severity ~6 even without a big touch.
+    a `reckless` note with severity ~7 even without a big touch.
 
 ### Severity (0-10) and penalty points
-Per at-fault driver, per touch: 1 = tiny hit when room was left; felt faults are at least 3; 4-5 = pushed off /
-spun, real time lost; 6 = big hit at speed or reckless; 7-8 = wrecks a car, divebomb from far back;
-9-10 = deliberate / dangerous. Wet race: one lower.
+Per at-fault driver, per touch (GreMi 29 Nov: "a normal crash should be a 5, a somewhat bigger crash a 6,
+7 and 8 pretty big crashes"): 1-2 = tiny hit when room was left, nobody lost real time; felt faults are at
+least 4 (a light felt tap from behind or a squeeze); 5 = a normal crash: pushed off / spun, real time lost;
+6 = a bigger crash, big hit at speed or reckless; 7-8 = pretty big crashes: wrecks a car, divebomb from far
+back; 9-10 = deliberate / dangerous. (This is one step above the scale used before 29 Nov; the calls of
+15-29 Nov were moved up one step on 29 Nov.) Wet race: one lower.
 
 Combine several fault touches of the SAME driver in one incident: worst touch + half of each other fault
 touch, the extras add at most +2, round down, max 10 (6+1 = 6, 6+5 = 8, 2+2 = 3, 5+2+2 = 7).
 Incident severity = the highest driver total.
 
-Penalty points per driver total severity (GreMi's new scale, trial):
+Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settings hold the live numbers):
 | sev | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| points | 0 | 0 | -0.5 | -1 | -2 | -4 | -6 | -10 | -15 | -25 |
+| points | 0 | -0.5 | -1 | -3 | -5 | -8 | -12 | -18 | -25 | -35 |
 
 ### GreMi's 29 Nov rulings (newest, these win)
 - Attacker not alongside enough (front wheels not level with the other's rear wheels) must back out: attacker at

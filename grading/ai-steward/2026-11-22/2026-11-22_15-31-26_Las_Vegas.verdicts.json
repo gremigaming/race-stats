@@ -95,21 +95,22 @@
      "touches": [
       {
        "time": "0:24.2",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved across on a straight into a car alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "At 330 km/h fully alongside (overlap 3.9-4.4 m for 2 s), apple moved 1.8 m beyond his expected line toward Overfast; with apple on his line there is no touch (+1.4 m). Overfast lost 1.2 s on lap 1. Straight-line move into a car alongside (GreMi Q5).",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 6,
@@ -201,15 +202,15 @@
      "touches": [
       {
        "time": "0:43.4",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Rejoined into a car",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "Overfast had been off track for 1.25 s (after the T4 chaos) and came back alongside vanderdeured on the T5 exit, moving 1.4 m beyond his line toward him; vanderdeured spun (180 deg, 5.5 s, two places) and Overfast retired. Rejoining is the rejoiner's responsibility (rule 7, GreMi Q45).",
    "lines_at_fault": [
@@ -218,7 +219,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines blame vanderdeured for 0.7 m, but Overfast was rejoining from 1.25 s off track, which the lines do not know (rule 7)."
+   "lines_note": "Lines blame vanderdeured for 0.7 m, but Overfast was rejoining from 1.25 s off track, which the lines do not know (rule 7).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 10,
@@ -317,15 +319,15 @@
      "touches": [
       {
        "time": "1:25.8",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside enough, hit the car ahead",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Senna was never alongside (-5.6 m at 0.5 s, -1.0 m at the touch) and arrived at the T8 apex 12 km/h faster than his expected line allows; Car #3 ran off 0.5 s, lost 0.53 s and two places. Attacker must back out (rule 2).",
    "lines_at_fault": [
@@ -333,7 +335,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 15,
@@ -354,7 +357,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Squeezed a car alongside at the apex",
@@ -366,7 +369,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 16,

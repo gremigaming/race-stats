@@ -76,15 +76,15 @@
      "touches": [
       {
        "time": "0:27.2",
-       "sev": 5
+       "sev": 6
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Rejoined into a car alongside",
-   "sev": 5,
+   "sev": 6,
    "confidence": "medium",
    "why": "Lap 1 T2-T3: ItzH's earlier brushes with Car #19 and Car #9 cost nobody time. On the T3 exit Ethan came back from 1.75 s off track and moved 3.2 m beyond his expected line into ItzH, who was alongside (overlap 4.4 m) with no room needed from him; ItzH lost 11.8 s and P15->P18. Aggressive rejoin into a car with no time to avoid = sev 5 (GreMi LOS-15).",
    "lines_at_fault": [
@@ -94,7 +94,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": true,
-   "lines_note": "Lines also blame ItzH for the braking-zone touches with Car #19 and Car #9, but those cost nobody anything; the loss came from Ethan's rejoin (rule 7)."
+   "lines_note": "Lines also blame ItzH for the braking-zone touches with Car #19 and Car #9, but those cost nobody anything; the loss came from Ethan's rejoin (rule 7).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 3,
@@ -217,15 +218,15 @@
       },
       {
        "time": "0:34.4",
-       "sev": 5
+       "sev": 6
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Lunge into T4 from behind",
-   "sev": 5,
+   "sev": 6,
    "confidence": "medium",
    "why": "Car #21 (slot 14) came from 8 m back at 320 km/h (closing 24 km/h) into T4, brushed Stepino and then, braking hard and 1.4 m beyond his expected line, hit Ethan (never alongside, 0.3 m); Stepino, Ethan and niet_Lars123 all spun (8.5 / 4.6 / 9.4 s lost). Lars sliding into Ethan at the apex is the aftermath.",
    "lines_at_fault": [
@@ -233,7 +234,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 9,
@@ -671,15 +673,15 @@
      "touches": [
       {
        "time": "3:34.4",
-       "sev": 5
+       "sev": 6
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Squeezed a car alongside, pushed it off",
-   "sev": 5,
+   "sev": 6,
    "confidence": "high",
    "why": "At the T4 apex Stepino was alongside (overlap 2.2 m) and thomas moved 1.7 m beyond his expected line toward him (lines: 0.46 m) with 2.9 m to spare; Stepino went off and lost 13.4 s.",
    "lines_at_fault": [
@@ -687,7 +689,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 31,
@@ -726,22 +729,23 @@
      "touches": [
       {
        "time": "4:30.6",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved across on the straight into a car alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "On the straight Car #19 (slot 18) moved 2.0 m (1.8 m beyond his expected line) toward Jakub, who was fully alongside (overlap 4.7 m) with under 1 m left; with Car #19 on his line there is no touch (+1.5 m). Both lost time (1.15 / 1.68 s).",
    "lines_at_fault": [],
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines keep both within 0.45 m, but the fact sheet has Car #19 1.8 m beyond his line toward a car fully alongside on a straight, and the hold-line sim clears the touch only if Car #19 holds his line (GreMi Q5)."
+   "lines_note": "Lines keep both within 0.45 m, but the fact sheet has Car #19 1.8 m beyond his line toward a car fully alongside on a straight, and the hold-line sim clears the touch only if Car #19 holds his line (GreMi Q5).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 33,
@@ -782,15 +786,15 @@
      "touches": [
       {
        "time": "4:37.4",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Late defending move on a straight",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "Stepino was closing 37 km/h (2.4 m behind 0.2 s before) and thomas moved 5.5 m across (3.5 m beyond his expected line) in front of him; with thomas on his line there is no touch (+4.5 m). Both lost 0.7-0.8 s.",
    "lines_at_fault": [
@@ -799,7 +803,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": true,
-   "lines_note": "Lines blame Stepino for not being alongside, but this is a late block across a faster car on a straight (rule 6, a known limit of the lines)."
+   "lines_note": "Lines blame Stepino for not being alongside, but this is a late block across a faster car on a straight (rule 6, a known limit of the lines).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 35,
@@ -816,15 +821,15 @@
      "touches": [
       {
        "time": "4:59.1",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Squeezed a car alongside at the apex",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "At the T3 apex thomas was alongside on the inside (overlap 3.4 m) with no room left (0.05 m) and Stepino was 1.0 m off his expected line toward him (lines); both went off (2.25 / 1.5 s) and lost 1.4 / 2.6 s. thomas's later slide on the exit is the aftermath.",
    "lines_at_fault": [
@@ -832,7 +837,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 36,
@@ -887,15 +893,15 @@
      "touches": [
       {
        "time": "5:15.8",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into the car ahead under braking",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Into T4 thomas closed 29 km/h on Stepino, never alongside (-0.07 m), braking harder than his own laps (0.88 vs 0.44) and already sliding (6.6 deg); he hit Stepino (off 0.25 s) and spun himself. Third time he ran into Stepino from behind this race.",
    "lines_at_fault": [
@@ -903,7 +909,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 39,
@@ -939,15 +946,15 @@
      "touches": [
       {
        "time": "5:48.1",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Tap from behind under braking",
-   "sev": 3,
+   "sev": 4,
    "confidence": "high",
    "why": "Into T4 Car #2 (slot 9) closed 8 km/h on Hamish, never alongside (-0.16 m), and tapped him under braking; Hamish lost 6.2 s, Car #2 only 0.19 s. Low closing speed, so sev 3.",
    "lines_at_fault": [
@@ -955,7 +962,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 41,
@@ -1013,15 +1021,15 @@
      "touches": [
       {
        "time": "6:05.4",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Clipped the car ahead on the straight",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "On the straight Car #13 (slot 20), not alongside (-0.2 m, 0.57 m to the side), clipped NEX's rear at 236 km/h; NEX spun and lost 11 s and P4->P8, Car #13 went off and retired. The car ahead owns its line without overlap (rule 2).",
    "lines_at_fault": [
@@ -1029,7 +1037,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 44,

@@ -55,15 +55,15 @@
      "touches": [
       {
        "time": "0:10.1",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved across under braking into a car alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Into T1 on lap 1 Stepino moved 4.9 m beyond his line under braking toward GreMi, who was fully alongside (4.5 m) with no room left (-0.23 m); Stepino on his line = no touch (+2.27 m). GreMi was pushed off (0.75 s) and lost two places, though little time.",
    "lines_at_fault": [
@@ -71,7 +71,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 4,
@@ -153,15 +154,15 @@
      "touches": [
       {
        "time": "0:13.2",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Squeezed a car alongside on the run to T2",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Lap 1: Stepino moved 4.0 m across (0.67 m beyond his expected line) into Car #2 (slot 11), who was alongside (4.0 m); Car #2 slid 30 deg, went off and lost 2.3 s and P7->P14. The second touch (Car #2 slot 8 behind) came while Car #2 (slot 11) was already sliding.",
    "lines_at_fault": [
@@ -171,7 +172,8 @@
    "lines_agree": false,
    "lines_note": "Lines also blame Car #2 (slot 8) for the second touch, but Car #2 (slot 11) was already sliding from Stepino's squeeze: aftermath of the first touch.",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 7,
@@ -300,15 +302,15 @@
      "touches": [
       {
        "time": "0:37.2",
-       "sev": 5
+       "sev": 6
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Ran into the car ahead under braking",
-   "sev": 5,
+   "sev": 6,
    "confidence": "medium",
    "why": "Into T5 Ethan was never alongside (-2.1 m at 0.2 s), closed 27 km/h braking only 0.29 (field 0.5) and hit Car #69 (slot 10), who lost 1.5 s and two places. Rear-end at 25+ km/h closing = sev 5 (GreMi ABU-15).",
    "lines_at_fault": [
@@ -316,7 +318,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 13,

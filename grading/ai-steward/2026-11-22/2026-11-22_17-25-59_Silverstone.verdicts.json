@@ -77,15 +77,15 @@
      "touches": [
       {
        "time": "0:09.2",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Squeezed a car alongside at the apex",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "At the T1 apex on lap 1 Car #29 was alongside (1.7-2.7 m) with no room left (-1.38 m); toni came 0.66 m beyond his expected line toward him and Car #29 spun (rule 3).",
    "lines_at_fault": [
@@ -93,7 +93,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 5,
@@ -347,21 +348,22 @@
      "touches": [
       {
        "time": "0:59.2",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Late move on a straight",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "On the run to T10 Senna moved 2.42 m toward LoloCraxtxt, who came up 19 km/h faster and was just getting alongside; with Senna on his line no touch (+1.74 m). LoloCraxtxt lost two places (rule 6).",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 18,
@@ -378,15 +380,15 @@
      "touches": [
       {
        "time": "1:02.4",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside, too fast into the corner",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Into T10 Prijo was never alongside (-0.2 m) at 251 km/h where his expected line has 222; Car #21 slid 20 deg and lost a place, Prijo spun (rule 2).",
    "lines_at_fault": [
@@ -394,7 +396,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 19,
@@ -449,22 +452,23 @@
      "touches": [
       {
        "time": "1:10.8",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Unsafe rejoin",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "tm rejoined after 1.75 s off and came about 8 m across into LoloCraxtxt on the straight; both lost about 1.05 s (rule 7: rejoiner responsible).",
    "lines_at_fault": [],
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines call it a racing incident, but they do not know about rejoins; tm came back across the track after going off."
+   "lines_note": "Lines call it a racing incident, but they do not know about rejoins; tm came back across the track after going off.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 22,
@@ -485,7 +489,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Late braking and moved into a car",
@@ -497,7 +501,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 23,
@@ -649,15 +654,15 @@
      "touches": [
       {
        "time": "2:10.6",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Closed on a car without being alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "On the run to T8 Car #29 closed 36 km/h on braaf-olifant from far back (-3.3 m at 0.2 s); braaf lost 1.14 s and two places (rule 2).",
    "lines_at_fault": [
@@ -667,7 +672,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame LoloCraxtxt (0.63 m) on the first T7 touch, but tm, just back from going off, gained a place there."
+   "lines_note": "Lines also blame LoloCraxtxt (0.63 m) on the first T7 touch, but tm, just back from going off, gained a place there.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 31,
@@ -686,19 +692,19 @@
      "touches": [
       {
        "time": "2:18.4",
-       "sev": 4
+       "sev": 5
       },
       {
        "time": "2:18.5",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Hit two cars on the straight",
-   "sev": 5,
+   "sev": 6,
    "confidence": "low",
    "why": "On the straight Car #29, not alongside, hit tm (who spun), then pushed braaf-olifant into Car #67, who spun too.",
    "lines_at_fault": [
@@ -706,7 +712,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 32,
@@ -872,7 +879,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Late move on a straight",
@@ -885,7 +892,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines blame GreMi for not being alongside, a known straight-line limit; the sim shows Car #21's move made the touch."
+   "lines_note": "Lines blame GreMi for not being alongside, a known straight-line limit; the sim shows Car #21's move made the touch.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 40,
@@ -940,15 +948,15 @@
      "touches": [
       {
        "time": "5:28.9",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved into a car alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "On the run to T9 Jakub came 0.72 m beyond his expected line toward Car #21, who was alongside (overlap 1.3-3.1 m); Car #21 slid 45 deg and lost two places.",
    "lines_at_fault": [
@@ -956,7 +964,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 43,
@@ -1132,7 +1141,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Not alongside, too fast into the corner",
@@ -1144,7 +1153,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 52,

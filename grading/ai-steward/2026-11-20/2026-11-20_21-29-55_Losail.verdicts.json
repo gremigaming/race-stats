@@ -148,15 +148,15 @@
      "touches": [
       {
        "time": "2:38.9",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Clipped the leader from behind in a fast corner",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "At the T13 apex at 225 km/h Benjamin, nose only level with the leader's tail (0.08 m, 0.6 m to the side), closed 5 km/h and touched Car #70 (slot 11), who was on his line; Car #70 went off 1.75 s and lost 0.78 s and the lead.",
    "lines_at_fault": [
@@ -164,7 +164,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 8,
@@ -316,21 +317,22 @@
      "touches": [
       {
        "time": "7:18.9",
-       "sev": 6
+       "sev": 7
       }
      ],
-     "sev": 6,
-     "points": -4
+     "sev": 7,
+     "points": -12
     }
    ],
    "type": "Rejoined at full speed into a braking car",
-   "sev": 6,
+   "sev": 7,
    "confidence": "medium",
    "why": "Final lap, T14: Car #24 (slot 12), coming back from a 1.0 s off with no braking at all (100% later than his own laps), closed 96 km/h on Car #21, who was braking for the corner, and hit him; both spun and went off 7 s. An aggressive rejoin that leaves the other car no time is the rejoiner's fault, sev 5+ (GreMi LOS-15); at this closing speed sev 6.",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   }
  ],
  "reckless": [],

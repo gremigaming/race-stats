@@ -20,15 +20,15 @@
      "touches": [
       {
        "time": "0:09.2",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Braked too late into the car ahead",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "Lap 1 T1: vanderdeured braked 21% later than his own laps, 17 km/h over the expected speed, and hit Car #2 (slot 4) from behind (not alongside, -2.1 m at 0.2 s, closing 34 km/h). Car #2 lost 3.5 s and 3 places; his touch on Jakub 0.8 s later came from being hit. Rear-end at 25+ km/h is sev 5 (ABU-15), one lower for lap 1.",
    "lines_at_fault": [
@@ -38,7 +38,8 @@
    "lines_agree": false,
    "lines_note": "Lines also blame Car #2 for the follow-up touch on Jakub, but he had just been hit from behind: on lap 1 a car hit first is not at fault for what follows.",
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 2,
@@ -293,11 +294,11 @@
      "touches": [
       {
        "time": "2:59.8",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     },
     {
      "driver": "#19 toni2608",
@@ -308,11 +309,11 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Rejoin across a car, car behind did not ease off",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "At T3 SRT rbn, back from a 1.2 s off, came back 1.1 m then 4.8 m off his expected line toward toni, while toni closed 29 km/h on the slow rejoining car without being alongside. toni lost 1.1 s, SRT a place. GreMi LOS-15: rejoin without space + a car that could have avoided it = both.",
    "lines_at_fault": [
@@ -321,7 +322,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 15,
@@ -399,7 +401,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Slid into the inside car at the apex",
@@ -411,7 +413,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 19,
@@ -754,15 +757,15 @@
      "touches": [
       {
        "time": "7:15.0",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Moved across on a straight into a car alongside",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "On the straight at 270 km/h side by side (2.4-6 m), Stepino moved 1.6 m beyond his line toward SRT rbn, who was moving away (-3.0 m); with Stepino on his line there is no touch (+2.3 m). SRT spun and retired.",
    "lines_at_fault": [
@@ -785,7 +788,8 @@
    "lines_agree": false,
    "lines_note": "Lines have Stepino 0.41 m off his line (just under their 0.45 m threshold), but the 1 s move (1.6 m toward) and the hold-line check (+2.3 m) both put it on Stepino; on a straight that is a fault (GreMi Q5).",
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 35,

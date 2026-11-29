@@ -350,15 +350,15 @@
      "touches": [
       {
        "time": "3:39.1",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Moved across under braking into a car alongside",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "Into T8 Car #2 (slot 8) was alongside (3.5-9.5 m overlap) and Jakub moved 4.9 m beyond his line across into him under braking; with Jakub on his line there is no touch (+1.02 m). Car #2 went off 1.75 s and lost 2.5 s and two places. The earlier T7 brush cost nothing.",
    "lines_at_fault": [
@@ -368,7 +368,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": true,
-   "lines_note": "Lines blame Car #2 (slot 8) for not being alongside, but he was 3.5-9.5 m alongside before braking and the lines have Jakub 4 m off his expected line: Jakub moved under braking (GreMi: no moving while braking)."
+   "lines_note": "Lines blame Car #2 (slot 8) for not being alongside, but he was 3.5-9.5 m alongside before braking and the lines have Jakub 4 m off his expected line: Jakub moved under braking (GreMi: no moving while braking).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 19,
@@ -619,21 +620,22 @@
      "touches": [
       {
        "time": "6:52.2",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Squeezed a car alongside at the apex",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "At the T8 apex Car #2 (slot 6) was alongside (2-13 m overlap) with no room left (-0.8 m) and Jakub moved 1.65 m beyond his line toward him; with Jakub on his line there is no touch (+1.98 m). Car #2 went off 0.5 s and lost the place (0.33 s).",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 32,

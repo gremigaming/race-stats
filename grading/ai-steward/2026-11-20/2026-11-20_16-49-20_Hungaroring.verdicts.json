@@ -285,15 +285,15 @@
      "touches": [
       {
        "time": "0:44.2",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Braked too late into the car ahead",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Lap 1 into T5: toni braked 30% later than his own laps and softer (0.16 vs 0.39), 16 km/h over the expected speed, and hit ItzH1ddegam1ng (closing 29 km/h, not alongside at 0.2 s). ItzH lost 1.3 s and 3 places, toni went off 2.25 s.",
    "lines_at_fault": [
@@ -301,7 +301,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 13,
@@ -399,15 +400,15 @@
      "touches": [
       {
        "time": "1:09.2",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Ran into a slow car ahead",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "On the run to T6 Car #2 (slot 6), not alongside (-0.9 m at 0.2 s), closed 24 km/h on niet_Lars (slow after his off at T2, 36% under his apex speed) and hit him; Lars lost 2.7 s. Car #2 did brake early, and Lars was slow, so sev 3 instead of 5.",
    "lines_at_fault": [
@@ -415,7 +416,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 18,
@@ -454,26 +456,26 @@
      "touches": [
       {
        "time": "1:17.1",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     },
     {
      "driver": "Car #3 (hidden name, slot 11)",
      "touches": [
       {
        "time": "1:17.1",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside + move under braking",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "Into T10 GreMi came up 33 km/h faster (15 km/h over the expected speed) and was not alongside until the touch (0.3 m at 0.2 s), while Car #3 (slot 11) moved 2.7 m beyond his line toward him under braking; neither line avoids it (F -0.13 / B -1.66). GreMi lost 20.7 s, Car #3 0.77 s and a place. GreMi 29 Nov rulings (MEL-03 / ABU-20): attacker not alongside + late move under braking = both; one lower for lap 1.",
    "lines_at_fault": [
@@ -482,7 +484,8 @@
    "lines_agree": false,
    "lines_note": "Lines blame only GreMi, but Car #3 moved 2.7 m off his line under braking into him (GreMi ABU-20) and keeping his line still touches only lightly: both.",
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 20,
@@ -499,15 +502,15 @@
      "touches": [
       {
        "time": "1:27.0",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Late move across into a faster car",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "On the run to T9 at 240-250 km/h Car #2 (slot 6) came up 12 km/h faster and pulled out, and niet_Lars moved 3.4 m beyond his line toward him (with Lars on his line no touch, +3.0 m); both lost ~2.3 s.",
    "lines_at_fault": [
@@ -516,7 +519,8 @@
    "lines_agree": false,
    "lines_note": "Lines blame Car #2 for not being alongside, but niet_Lars moved 3.4 m across in front of a faster car pulling out (late defending, rule 6; known lines limit on straights).",
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 21,
@@ -571,15 +575,15 @@
      "touches": [
       {
        "time": "1:37.4",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved into the car ahead under braking",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "Braking into T10 Car #2 (slot 6), not alongside (-2.2 m at 0.2 s), closing 17 km/h, moved 1.6 m beyond his line toward niet_Lars (on his line, normal braking) and hit him; Lars lost 7.7 s, Car #2 6.0 s.",
    "lines_at_fault": [
@@ -587,7 +591,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 24,
@@ -871,7 +876,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Squeezed a car alongside under braking",
@@ -883,7 +888,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 37,
@@ -919,15 +925,15 @@
      "touches": [
       {
        "time": "4:20.4",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Late brake and move, not alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "At the T1 apex GreMi braked 22% later than his own laps and moved 2.0 m beyond his line toward NEX while not alongside (-1.4 m at 0.2 s); with GreMi on his line no touch (+2.0 m). NEX went off 0.75 s and lost a place.",
    "lines_at_fault": [
@@ -935,7 +941,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 39,

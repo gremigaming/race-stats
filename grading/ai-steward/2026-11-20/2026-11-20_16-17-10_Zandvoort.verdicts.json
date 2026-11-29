@@ -123,15 +123,15 @@
      "touches": [
       {
        "time": "0:17.5",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved across into a car alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "Lap 1 run to T2: side by side (5.5-7 m) and vanderdeured moved 2.1 m beyond his line toward egeatlas (lines 0.45 m); with vanderdeured on his line there is no touch (+0.55 m). egeatlas lost 1.14 s, vanderdeured slid and lost 2.1 s and 6 places.",
    "lines_at_fault": [
@@ -139,7 +139,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 7,
@@ -541,7 +542,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Stayed on the outside without being alongside",
@@ -553,7 +554,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 25,

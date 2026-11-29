@@ -125,26 +125,26 @@
      "touches": [
       {
        "time": "0:15.3",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     },
     {
      "driver": "#8 tm swung u",
      "touches": [
       {
        "time": "0:15.3",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Dive not alongside + car ahead off its line",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "Into T2 on lap 1 GreMi was not alongside (-4.0 m at 0.5 s, -0.1 m at 0.2 s) and closing 24 km/h, while tm turned 0.7 m beyond his expected line toward him (tm on his line: no touch, +0.24 m). GreMi spun (87 deg, 11 places), tm slid 44 deg (9 places). Attacker not alongside must back out, car ahead off his line also at fault (GreMi MEL-03).",
    "lines_at_fault": [
@@ -153,7 +153,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines blame only tm (0.7 m), but GreMi was never alongside before turn-in and should have backed out (GreMi MEL-03)."
+   "lines_note": "Lines blame only tm (0.7 m), but GreMi was never alongside before turn-in and should have backed out (GreMi MEL-03).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 7,
@@ -409,15 +410,15 @@
      "touches": [
       {
        "time": "0:30.5",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside under braking, pushed the car ahead wide",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Into T3 on lap 1 Sab was never alongside (-1.3 m at 0.2 s) and came in 17 km/h over the speed his line allows; thomas, on his line, was pushed to the edge (-0.6 m room) and lost 1.6 s and the place, which Sab took.",
    "lines_at_fault": [
@@ -425,7 +426,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 19,
@@ -443,15 +445,15 @@
      "touches": [
       {
        "time": "0:31.1",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Hit the car ahead under braking",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "Into T3 on lap 1 tm closed 32 km/h on Senna without being alongside (-2.2 m at 0.2 s), 15 km/h over his line; Senna was knocked into QDR and lost 2.2 s and four places. Rear-end at 30+ km/h is sev 5 (ABU-15), one lower because tm braked full.",
    "lines_at_fault": [
@@ -461,7 +463,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame Senna for 0.5 m on the second touch, but that came 0.9 s after tm hit him and only cost Senna."
+   "lines_note": "Lines also blame Senna for 0.5 m on the second touch, but that came 0.9 s after tm hit him and only cost Senna.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 20,
@@ -499,15 +502,15 @@
      "touches": [
       {
        "time": "0:38.9",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside at the apex, hit the car ahead",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "At T4 on lap 1 Overfast was not alongside (-0.3 m at 0.2 s), closed 22 km/h and arrived 9 km/h over his line; thomas slid 13 deg and lost 1.65 s and the place.",
    "lines_at_fault": [
@@ -517,7 +520,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame thomas for 0.6 m on the first touch with tm, but that cost nothing (tm gained time)."
+   "lines_note": "Lines also blame thomas for 0.6 m on the first touch with tm, but that cost nothing (tm gained time).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 22,
@@ -537,15 +541,15 @@
      "touches": [
       {
        "time": "0:38.4",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Not alongside at the apex, spun the car ahead",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "At T4 on lap 1 Car #29 was not alongside Lenny (-0.5 m at 0.2 s) and cut 6 m across onto him; Lenny spun (173 deg), lost 6.1 s and six places while Car #29 gained four. Slow closing speed (4 km/h): sev 4.",
    "lines_at_fault": [
@@ -555,7 +559,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame toni (not alongside on Senna at 7 km/h, then 0.7 m into vanderdeured), but those were light lap 1 taps: Senna's and vanderdeured's losses (1.6 / 1.25 s) are mostly from the Car #29 chaos and vanderdeured gained two places."
+   "lines_note": "Lines also blame toni (not alongside on Senna at 7 km/h, then 0.7 m into vanderdeured), but those were light lap 1 taps: Senna's and vanderdeured's losses (1.6 / 1.25 s) are mostly from the Car #29 chaos and vanderdeured gained two places.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 23,
@@ -595,7 +600,7 @@
       }
      ],
      "sev": 2,
-     "points": 0
+     "points": -0.5
     }
    ],
    "type": "Squeezed a car alongside at the apex",
@@ -605,7 +610,8 @@
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 25,
@@ -682,15 +688,15 @@
      "touches": [
       {
        "time": "0:59.9",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Squeezed a car alongside to the edge under braking",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "Into T7 Sab, alongside (overlap 1.3 m), was 1.7 m beyond his expected line toward DevilDriver, who had no room left (-0.01 m) and was already slightly sliding; DevilDriver spun (88 deg), lost 2.2 s and two places.",
    "lines_at_fault": [
@@ -698,7 +704,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 29,
@@ -737,15 +744,15 @@
      "touches": [
       {
        "time": "0:57.7",
-       "sev": 5
+       "sev": 6
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Rear-ended the car ahead at high closing speed",
-   "sev": 5,
+   "sev": 6,
    "confidence": "medium",
    "why": "At T6 on lap 1 Senna closed 40 km/h on thomas and was never alongside (-3.6 m at 0.2 s), 7 km/h over his line; thomas, on the edge (0.7 m room), spun (51 deg) and lost 1.5 s and four places. Rear-end at 25+ km/h closing = sev 5 (GreMi ABU-15).",
    "lines_at_fault": [
@@ -753,7 +760,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 31,
@@ -945,7 +953,7 @@
      "touches": [
       {
        "time": "1:24.5",
-       "sev": 3
+       "sev": 4
       },
       {
        "time": "1:25.2",
@@ -953,15 +961,15 @@
       },
       {
        "time": "1:25.6",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 5,
-     "points": -2
+     "sev": 6,
+     "points": -8
     }
    ],
    "type": "Braked far too late, chain into T10",
-   "sev": 5,
+   "sev": 6,
    "confidence": "medium",
    "why": "Into T10 on lap 1 Stepino braked 67% later than on his own laps (50% brake vs the field's 100%), was never alongside vanderdeured (-1.3 m at 0.2 s) and hit him, then Car #69 and the sliding Senna (who retired); Stepino spun himself (7.8 s). Late braking, first car that hit owns the chain (rule 1): 3 + 1 + 3 = sev 5.",
    "lines_at_fault": [
@@ -972,7 +980,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame Car #69 (0.7 m) and tm, but Car #69 was hit in Stepino's chain and tm ran into the spinning Stepino (aftermath)."
+   "lines_note": "Lines also blame Car #69 (0.7 m) and tm, but Car #69 was hit in Stepino's chain and tm ran into the spinning Stepino (aftermath).",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 40,
@@ -1189,21 +1198,22 @@
      "touches": [
       {
        "time": "5:00.8",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved across on a straight into a car alongside",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "On the run to T10 at 281 km/h vanderdeured, fully alongside (overlap 3.8-4.2 m), moved 7.9 m toward Lenny, who swerved 5.4 m away and still touched; vanderdeured slid 33 deg (0.55 s), Lenny lost 0.5 s. Straight-line move into a car alongside (GreMi Q5).",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 51,

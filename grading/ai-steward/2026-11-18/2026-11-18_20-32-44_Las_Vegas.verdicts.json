@@ -20,15 +20,15 @@
      "touches": [
       {
        "time": "0:09.4",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Tap from behind under braking into T1",
-   "sev": 3,
+   "sev": 4,
    "confidence": "medium",
    "why": "Lap 1 into T1 Senna was behind (-2.7 m at 0.2 s), 12 km/h faster (143 vs 137 km/h expected) and braked 14% later than his own laps; he tapped small_octopus, who spun (slip 48 deg) into braaf at the apex and lost 1.3 s and three places. The second touch is the same spin.",
    "lines_at_fault": [
@@ -38,7 +38,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": true,
-   "lines_note": "Lines also blame small_octopus for the second touch, but he was already spinning from Senna's hit: aftermath of the first touch."
+   "lines_note": "Lines also blame small_octopus for the second touch, but he was already spinning from Senna's hit: aftermath of the first touch.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 2,
@@ -202,15 +203,15 @@
      "touches": [
       {
        "time": "0:30.5",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Moved into the car ahead at the apex",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "At the T3 apex braaf was never alongside (-1.6 m) and moved 2.0 m beyond his line toward Car #67, who had no room left (-0.25 m); with braaf on his line there is no touch (+0.29 m). Car #67 lost 9.7 s (no slide was logged, so part of that may be later).",
    "lines_at_fault": [
@@ -218,7 +219,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 10,
@@ -438,15 +440,15 @@
      "touches": [
       {
        "time": "1:02.3",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Ran into the car ahead at the apex",
-   "sev": 4,
+   "sev": 5,
    "confidence": "high",
    "why": "Into T6 Jakub was never alongside (-7.7 m at 0.5 s, -2.6 m at 0.2 s), braked 12% later than his own laps and hit Hamish at the apex closing 12 km/h; Hamish spun, lost 7.2 s and three places.",
    "lines_at_fault": [
@@ -454,7 +456,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 21,
@@ -633,15 +636,15 @@
      "touches": [
       {
        "time": "2:02.2",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Dive not alongside into the leader",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "Into T3 Car #25 was behind until late (-2.0 m at 1 s, 0.7 m at 0.5 s) and moved 2.4 m beyond his line toward GreMi, leaving himself 0.9 m; with Car #25 on his line there is no touch (+0.89 m). GreMi was pushed into sprintstar and then hit by Overfast while sliding (17.6 deg): he lost 1.6 s and P1->P5.",
    "lines_at_fault": [
@@ -652,7 +655,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines also blame Rylan and Overfast for the later taps, but those came after GreMi was already knocked sideways by Car #25: aftermath of the first touch."
+   "lines_note": "Lines also blame Rylan and Overfast for the later taps, but those came after GreMi was already knocked sideways by Car #25: aftermath of the first touch.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 30,
@@ -1054,15 +1058,15 @@
      "touches": [
       {
        "time": "6:36.0",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Dive not alongside at the apex",
-   "sev": 4,
+   "sev": 5,
    "confidence": "medium",
    "why": "At the T1 apex Car #2 (slot 8) was behind until the last moment (-1.5 m at 0.5 s, 0.0 at 0.2 s) and moved 2.1 m beyond his line into Car #2 (slot 10); with slot 8 on his line there is no touch (+3.26 m). Slot 10 slid (30 deg) into Senna on the run to T2 and retired. Earlier touches with Senna cost nothing.",
    "lines_at_fault": [
@@ -1072,7 +1076,8 @@
    "lines_agree": false,
    "source": "ai",
    "engine_agrees": false,
-   "lines_note": "Lines blame Senna for the harmless earlier taps and Car #2 (slot 10) for the last touch while he was already sliding; the costly touch (T1 apex) was Car #2 (slot 8)'s move."
+   "lines_note": "Lines blame Senna for the harmless earlier taps and Car #2 (slot 10) for the last touch while he was already sliding; the costly touch (T1 apex) was Car #2 (slot 8)'s move.",
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 50,

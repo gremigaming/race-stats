@@ -62,21 +62,22 @@
      "touches": [
       {
        "time": "0:08.8",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -1
+     "sev": 5,
+     "points": -5
     }
    ],
    "type": "Late braking into the car ahead (lap 1 pile-up)",
-   "sev": 4,
+   "sev": 5,
    "confidence": "low",
    "why": "Into T2 Hamish braked 20% later than on his own laps and hit Car #3 from behind (no overlap, 22 km/h closing); Car #3 spun and lost 7.1 s. The touches after (lars.mudde, Car #91 rejoining into Senna, Car #3 still spinning) are the aftermath; Senna and vanderdeured lost nothing.",
    "lines_at_fault": "not run",
    "lines_agree": null,
    "source": "ai",
-   "engine_agrees": true
+   "engine_agrees": true,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 4,
@@ -416,26 +417,26 @@
      "touches": [
       {
        "time": "1:46.8",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     },
     {
      "driver": "Car #15 (hidden name, slot 16)",
      "touches": [
       {
        "time": "1:46.8",
-       "sev": 3
+       "sev": 4
       }
      ],
-     "sev": 3,
-     "points": -0.5
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Not alongside enough + moved under braking",
-   "sev": 3,
+   "sev": 4,
    "confidence": "low",
    "why": "Into T3 Hamish closed 28 km/h on Car #15 without being alongside (-0.9 m) and steered away too late, while Car #15 stayed 1.7 m off his line toward Hamish under braking. Hamish lost 3.3 s, Car #15 2.4 s. Same pair as incident 10.",
    "lines_at_fault": [
@@ -444,7 +445,8 @@
    ],
    "lines_agree": true,
    "source": "ai",
-   "engine_agrees": false
+   "engine_agrees": false,
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
   },
   {
    "n": 18,
