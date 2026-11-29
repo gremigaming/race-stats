@@ -47,3 +47,31 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | driver | points |
 |---|---|
 | #15 vanderdeured | -0.5 |
+
+## Losail (2026-11-28_15-18-50_Losail)
+
+26 incidents: 4 one driver at fault, 2 both at fault, 7 racing incidents, 13 not an incident. Lines agreement 5/15 (where run), engine agreement 12/26.
+
+- 0:09.1 L1 **fault** #8 Stepino81 (sev 3, -0.5). Moved across under braking into a car alongside: Into T1 on lap 1 Stepino moved 4.9 m beyond his line under braking toward GreMi, who was fully alongside (4.5 m) with no room left (-0.23 m); Stepino on his line = no touch (+2.27 m). GreMi was pushed off (0.75 s) and lost two places, though little time.
+- 0:10.0 L1 **both** Car #62 (hidden name, slot 3) (sev 4, -1) + #15 vanderdeured (sev 4, -1). Braked too late + turned in too late: GreMi's call: into T1 Car #62 (closing 41 km/h from -3.6 m at 0.5 s) braked too late and vanderdeured turned in too late (2.3 m beyond his line). Car #62 spun (7.1 s), vanderdeured spun. Lines: Lines blame only Car #62; GreMi also blames vanderdeured for turning in late. (GreMi's call)
+- 0:12.2 L1 **fault** #8 Stepino81 (sev 3, -0.5). Squeezed a car alongside on the run to T2: Lap 1: Stepino moved 4.0 m across (0.67 m beyond his expected line) into Car #2 (slot 11), who was alongside (4.0 m); Car #2 slid 30 deg, went off and lost 2.3 s and P7->P14. The second touch (Car #2 slot 8 behind) came while Car #2 (slot 11) was already sliding. Lines: Lines also blame Car #2 (slot 8) for the second touch, but Car #2 (slot 11) was already sliding from Stepino's squeeze: aftermath of the first touch.
+- 0:18.4 L1 **ri** -. Exit squeeze as the car alongside fell back: At the T2 apex Prijo (2.9 m beyond his line) came across as Car #2 (slot 8), just back from an off and no longer alongside (1.7 m -> -0.8 m), dropped back; Car #2 lost 1.1 s and a place on lap 1. Without overlap the car ahead owns the line; neither clearly at fault.
+- 0:22.3 L1 **fault** Car #2 (hidden name, slot 8) (sev 2, 0). Rejoined into a car alongside: GreMi's call: Car #2 (slot 8) came back from 2.25 s off track into Ethan, who was alongside (4.6 m); Car #2 lost 1.0 s and four places. Sev 2. Lines: Lines blame Ethan for 1.4 m off his line, but Car #2 was rejoining from the run-off (rule 7, GreMi agreed). (GreMi's call)
+- 0:29.6 L1 **ri** -. Side by side brush on the exit: On the T3 exit Ethan (-0.17 m, closing 0 km/h, no room on his side: -1.68 m) brushed Prijo; the touch is barely measurable (game-logged only, +0.24 m gap) but Prijo, just back from an off, lost 1.33 s and a place. Lines: Lines blame Ethan for not being alongside, but at 0 km/h closing with no room on his side and both just off track it is a racing incident.
+- 0:36.2 L1 **fault** #21 EthanMoonski (sev 5, -2). Ran into the car ahead under braking: Into T5 Ethan was never alongside (-2.1 m at 0.2 s), closed 27 km/h braking only 0.29 (field 0.5) and hit Car #69 (slot 10), who lost 1.5 s and two places. Rear-end at 25+ km/h closing = sev 5 (GreMi ABU-15).
+- 0:39.4 L1 **both** Car #69 (hidden name, slot 10) (sev 4, -1) + #2 Prijo_1926 (sev 7, -6). Rejoin without space + unsafe rejoin: GreMi's call: touch 1 on the T5 exit, CryWoLi (Car #69, rejoining after 0.75 s off) came back without space and Prijo hit him, both sev 4; touch 2 Prijo rejoined from 1.25 s off so aggressively that Car #2 (slot 8) had no time to avoid it, sev 5. Prijo 5 + 4/2 = 7, Car #69 4. Lines: Lines call touch 1 a racing incident and blame Car #2 (slot 8) for touch 2, but GreMi ruled the rejoins (rule 7, LOS-15). (GreMi's call)
+- 0:45.5 L1 **ri** -. Lap 1 pack into T6: Lap 1 T6: four touches in the pack (closing 6-25 km/h). Car #69 (slot 10) lost the most (3.0 s, three places), mostly on the straight where GodRichardfalamo was fully alongside (4.1 m) with no room left (-0.29 m) and Car #69 moved 0.67 m beyond his line toward him. Others lost under 1 s. Lines: Lines blame vanderdeured, Car #2 (slot 11) and GodRichardfalamo for not being alongside, but the taps from behind cost under 1 s on lap 1, and on the straight GodRichardfalamo was fully alongside with no room while Car #69 came over: racing incident.
+- 0:57.6 L1 **ri** -. Side by side over two corners: Lap 1: side by side from T7 onto the straight (1.3-3.1 m overlap); vanderdeured, with no room on his side (-0.6 m), drifted 0.9 m in. Both lost about 1 s; no clear wrong move.
+- 1:11.5 L1 **ri** -. Side by side on the run to T10, only one car lost out: Lap 1: vanderdeured, just back from an off (0.5 s) and falling back from alongside (2.4 m), touched Prijo, who had no room on his side (-0.01 m); vanderdeured slid 34 deg and lost 4.9 s, Prijo lost nothing. The data disagree on who left his line (fact sheet: Prijo 1.5 m, lines: vanderdeured 0.64 m). Lines: Lines blame vanderdeured for 0.64 m, but he was the only one who lost out and the fact sheet has Prijo moving 1.5 m toward him: racing incident.
+- 1:25.7 L1 **ri** -. Hit a slow car ahead, only the hitter lost out: Lap 1 T11 exit: Car #62 closed 38 km/h on vanderdeured, who was slow after his own off (1.25 s) and steering away (-3.6 m); Car #62 was never alongside and spun himself (10 s), vanderdeured lost 0.49 s. Only the car that closed lost time. Lines: Lines blame Car #62 for not being alongside, but only he lost out and vanderdeured was coming back from an off: racing incident.
+- 1:51.0 L2 **ri** -. Side by side on the straight, the mover lost out: On the run to T2 vanderdeured, alongside (3.1 m), moved 2.7 m toward Prijo with 0.55 m room on his side; both near their lines (lines: racing incident). Only vanderdeured lost time (1.0 s).
+
+| driver | points |
+|---|---|
+| #2 Prijo_1926 | -6 |
+| #21 EthanMoonski | -2 |
+| #8 Stepino81 | -1 |
+| Car #62 (hidden name, slot 3) | -1 |
+| #15 vanderdeured | -1 |
+| Car #69 (hidden name, slot 10) | -1 |
+| Car #2 (hidden name, slot 8) | 0 |
