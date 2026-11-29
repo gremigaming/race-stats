@@ -123,3 +123,35 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 |---|---|
 | #13 Jakubm18_F1 | -1.5 |
 
+## Stream summary (18 Nov 2026)
+
+173 incidents over 6 races: 19 one driver at fault, 1 both at fault, 36 racing incidents, 117 not an incident. Confidence: 27 medium, 39 low, 107 high. Suzuka was a wet (storm) race: severities one lower.
+
+| race | incidents | fault | both | ri | none | lines agree | engine agrees |
+|---|---|---|---|---|---|---|---|
+| Catalunya | 5 | 0 | 0 | 3 | 2 | 1/3 | 2/5 |
+| Suzuka | 20 | 2 | 0 | 4 | 14 | 0/5 | 10/20 |
+| Spa | 19 | 2 | 0 | 5 | 12 | 2/6 | 12/19 |
+| Shanghai | 42 | 8 | 1 | 8 | 25 | 4/16 | 21/42 |
+| Las Vegas | 53 | 5 | 0 | 10 | 38 | 2/21 | 30/53 |
+| Silverstone | 34 | 2 | 0 | 6 | 26 | 3/7 | 20/34 |
+
+Expected lines: agreed on 12 of the 58 incidents where they were run (21%). Most disagreements are tiny taps the lines blame because they have no harm gate ("not alongside enough" with nobody losing time), a few late defending moves on a straight, cars already sliding, and cases where only the car that closed lost out. Engine agreement: 95/173 (55%).
+
+Total penalty points for the stream:
+
+| driver | points |
+|---|---|
+| #19 toni2608 | -5.0 |
+| #13 Jakubm18_F1 | -2.5 |
+| #69 Ayrton_Senna109 | -1.0 |
+| Car #3 (hidden name, slot 13) | -1 |
+| #36 [SSL]RYLAN | -1 |
+| Car #25 (hidden name, slot 6) | -1 |
+| Car #2 (hidden name, slot 8) | -1 |
+| #88 sprintstar-1 | -0.5 |
+| #8 Stepino81 | -0.5 |
+| Car #2 (hidden name, slot 16) | -0.5 |
+| #2 braaf-olifant | -0.5 |
+| Car #2 (hidden name, slot 5) | 0 |
+
