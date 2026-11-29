@@ -1,0 +1,619 @@
+{
+ "recording": "2026-11-15_15-50-35_Mexico",
+ "track": "Mexico",
+ "judged_at": "2026-11-29T13:02:21+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:05.1",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#69 trex-Leclerc",
+    "#8 lars.mudde",
+    "Car #13 (hidden name, slot 11)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#8 lars.mudde",
+     "touches": [
+      {
+       "time": "0:06.1",
+       "sev": 5
+      },
+      {
+       "time": "0:06.7",
+       "sev": 5
+      }
+     ],
+     "sev": 6,
+     "points": -4
+    },
+    {
+     "driver": "#69 trex-Leclerc",
+     "touches": [
+      {
+       "time": "0:06.1",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    },
+    {
+     "driver": "#8 niet_Lars123",
+     "touches": [
+      {
+       "time": "0:06.7",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Three-wide squeeze on the run to T1 (lap 1)",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "GreMi's own grade 1115A-5: niet_Lars123 + trex-Leclerc + lars.mudde share the blame (lars.mudde 6, the others 5). niet_Lars123 and lars.mudde spun (5.9 s and 6.2 s lost); Car #13's hit on the sliding lars.mudde is aftermath.",
+   "lines_at_fault": [
+    "Car #13 (hidden name, slot 11)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame only Car #13 (the aftermath touch); GreMi graded this incident himself.",
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:16.7",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#15 vanderdeured"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming",
+     "touches": [
+      {
+       "time": "0:17.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the car ahead under braking (lap 1)",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T3 GreMi hit vanderdeured from behind with no overlap (-0.5 m) at 15 km/h closing; vanderdeured lost 1.7 s. Car behind must not hit the car ahead; lap 1 keeps it low.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:19.5",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side-by-side tap at T4, Senna 0.5 m beyond his line; neither car lost time.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:19.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#19 toni2608"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608",
+     "touches": [
+      {
+       "time": "0:20.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside enough on the inside (lap 1)",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At T4 toni2608 came up the inside with only 1.7 m overlap (front wheels never level) and moved 5.4 m toward Stepino81; his own line just avoids it (+0.01 m), Stepino's does not. Only toni lost time (spun, 7.2 s).",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Stepino81 by 0.48 m (just over the limit), but toni was never alongside enough and must back out (29 Nov ruling MEL-03).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 5,
+   "time": "0:24.3",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#8 lars.mudde"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 tap at T3 (both still recovering from the start crash); both lost ~0.6-0.7 s, under the lap 1 limit.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 6,
+   "time": "0:32.4",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T5, 4 km/h; nobody lost time.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "0:33.9",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#19 toni2608"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608",
+     "touches": [
+      {
+       "time": "0:34.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved into a car alongside on the straight",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "On the straight toni2608 moved 0.9 m beyond his line toward niet_Lars123, who was alongside with 0.55 m room left; had toni kept his line there is no touch (+0.54 m). Lars lost 1.4 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 8,
+   "time": "0:38.5",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Senna behind QDR into T7 while QDR rejoined; nobody lost time.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Senna for not being alongside, but nobody lost time (no harm gate).",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "0:41.7",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#8 lars.mudde"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 lars.mudde",
+     "touches": [
+      {
+       "time": "0:42.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At T5 lars.mudde hit niet_Lars123 from behind (no overlap, 13 km/h closing); Lars lost 2.4 s. The car behind must not hit the car ahead, even one slowed by earlier damage.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "lines_note": "Lines see both cars on their lines, but this is a rear-end with no overlap (rule 1), which the line model does not judge.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 10,
+   "time": "0:48.6",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#8 lars.mudde"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side into T7 (lap 1)",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Alongside into T7 (overlap 4.0 m); niet_Lars123 had just come back from off track and had no room left (-0.13 m); neither line avoids the touch (-0.3 / -1.6 m). Lars lost 1.6 s and a place.",
+   "lines_at_fault": [
+    "#8 lars.mudde"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame lars.mudde for 0.7 m, but niet_Lars123 was still rejoining (off track 0.5 s before) and neither hold-line run avoids it, so no clear fault.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "1:33.2",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Clean battle at T3-T4 with two light touches; both lost ~0.2 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "1:44.0",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side-by-side tap on the straight; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "1:53.1",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#20 QDR_SHW1KS",
+     "touches": [
+      {
+       "time": "1:54.1",
+       "sev": 3
+      },
+      {
+       "time": "1:58.9",
+       "sev": 1
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside enough, ran into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At T6 and T7 QDR_SHW1KS touched Senna from behind with no overlap (-0.7 / -0.9 m); Senna lost 2.8 s and QDR 4.2 s. Senna's move at T7 came with QDR still behind him (car ahead owns his line).",
+   "lines_at_fault": [
+    "#20 QDR_SHW1KS"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 14,
+   "time": "2:05.0",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#20 QDR_SHW1KS",
+     "touches": [
+      {
+       "time": "2:06.0",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Not alongside enough in a fast corner",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "At T8 QDR_SHW1KS was right behind Senna (overlap -0.2 m) and hit him; QDR's own line avoids it (+0.13 m). Both went off for 5 s, Senna lost 3.3 s and the lead (P1 to P6).",
+   "lines_at_fault": [
+    "#20 QDR_SHW1KS"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "3:10.4",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_",
+     "touches": [
+      {
+       "time": "3:11.4",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Rejoined into another car",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Overfast-_ had been off track 0.5 s before and came back 7.3 m across into Stepino81 at T6; Stepino lost 0.9 s. Rejoining is the rejoiner's responsibility (LOS-09 precedent sev 2).",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Stepino81 for not being alongside, but Overfast-_ was rejoining from off track into him (rule 7; lines do not know rejoins).",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 16,
+   "time": "4:57.7",
+   "lap": 4,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side-by-side tap on the straight while vanderdeured came back from the edge; 0.18 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 17,
+   "time": "5:04.7",
+   "lap": 4,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Alongside at T11 (overlap 4.7 m); vanderdeured on the inside moved 1.3 m beyond his line and was the only one to lose time (1.5 s, one place).",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 18,
+   "time": "5:10.3",
+   "lap": 4,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #13 (hidden name, slot 11)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At T12 Car #13 got alongside on the inside during braking (overlap 1.3 to 5.0 m) and moved 5.4 m toward vanderdeured, while vanderdeured was 0.6-1.1 m off his line toward Car #13; both lost ~1 s. Conflicting data, no clear fault.",
+   "lines_at_fault": [
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame vanderdeured, but Car #13 also moved 5.4 m toward him from the inside and neither car's line avoids the second touch, so racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 19,
+   "time": "5:39.6",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#69 trex-Leclerc"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Exit tap at T4, 3 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 20,
+   "time": "5:54.2",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Exit tap at T7; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 21,
+   "time": "6:09.4",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#69 trex-Leclerc"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T10, 2 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "6:19.7",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#69 trex-Leclerc"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Side-by-side tap on the run to T11; 0.6 s lost by Senna, no place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 23,
+   "time": "6:32.4",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#69 trex-Leclerc"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Light contact at the apex (last lap)",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At T13 Senna, behind (-0.5 m), moved 0.9 m beyond his line toward trex-Leclerc, who was already at the edge; time lost could not be measured and no places changed.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 23,
+  "faults": 8,
+  "fault_one": 7,
+  "both": 1,
+  "ri": 4,
+  "none": 11,
+  "lines_run": 13,
+  "lines_agree": 5,
+  "points": {
+   "#8 lars.mudde": -4.5,
+   "#69 trex-Leclerc": -2,
+   "#8 niet_Lars123": -2,
+   "#20 QDR_SHW1KS": -1.5,
+   "#19 toni2608": -1.0,
+   "#3 TTV/GreMi_Gaming": -0.5
+  }
+ }
+}

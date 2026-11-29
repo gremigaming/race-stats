@@ -30,3 +30,25 @@ Points this race: #69 Ayrton_Senna109 -0.5
 
 Points this race: #86 Overfast-_ -3, #2 gone-wildcat63 -1, Car #2 (hidden name, slot 11) -0.5, #20 QDR_SHW1KS -0.5, #15 vanderdeured -0.5
 
+
+## Mexico (2026-11-15_15-50-35_Mexico)
+
+23 incidents: 7 fault, 1 both, 4 RI, 11 none. Expected lines run on 13, agreed 5.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 1 | 0:05.1 | 1 | both (GreMi) | #8 lars.mudde (6, -4), #69 trex-Leclerc (5, -2), #8 niet_Lars123 (5, -2) | GreMi's own grade 1115A-5: niet_Lars123 + trex-Leclerc + lars.mudde share the blame (lars.mudde 6, the others 5). niet_Lars123 and lars.mudde spun (5.9 s and 6.2 s lost); Car #13's hit on the sliding lars.mudde is aftermath. |
+| 2 | 0:16.7 | 1 | fault | #3 TTV/GreMi_Gaming (3, -0.5) | Into T3 GreMi hit vanderdeured from behind with no overlap (-0.5 m) at 15 km/h closing; vanderdeured lost 1.7 s. Car behind must not hit the car ahead; lap 1 keeps it low. |
+| 4 | 0:19.7 | 1 | fault | #19 toni2608 (3, -0.5) | At T4 toni2608 came up the inside with only 1.7 m overlap (front wheels never level) and moved 5.4 m toward Stepino81; his own line just avoids it (+0.01 m), Stepino's does not. Only toni lost time (spun, 7.2 s). |
+| 7 | 0:33.9 | 1 | fault | #19 toni2608 (3, -0.5) | On the straight toni2608 moved 0.9 m beyond his line toward niet_Lars123, who was alongside with 0.55 m room left; had toni kept his line there is no touch (+0.54 m). Lars lost 1.4 s. |
+| 9 | 0:41.7 | 1 | fault | #8 lars.mudde (3, -0.5) | At T5 lars.mudde hit niet_Lars123 from behind (no overlap, 13 km/h closing); Lars lost 2.4 s. The car behind must not hit the car ahead, even one slowed by earlier damage. |
+| 10 | 0:48.6 | 1 | ri | #8 niet_Lars123, #8 lars.mudde | Alongside into T7 (overlap 4.0 m); niet_Lars123 had just come back from off track and had no room left (-0.13 m); neither line avoids the touch (-0.3 / -1.6 m). Lars lost 1.6 s and a place. |
+| 13 | 1:53.1 | 2 | fault | #20 QDR_SHW1KS (3, -0.5) | At T6 and T7 QDR_SHW1KS touched Senna from behind with no overlap (-0.7 / -0.9 m); Senna lost 2.8 s and QDR 4.2 s. Senna's move at T7 came with QDR still behind him (car ahead owns his line). |
+| 14 | 2:05.0 | 2 | fault | #20 QDR_SHW1KS (4, -1) | At T8 QDR_SHW1KS was right behind Senna (overlap -0.2 m) and hit him; QDR's own line avoids it (+0.13 m). Both went off for 5 s, Senna lost 3.3 s and the lead (P1 to P6). |
+| 15 | 3:10.4 | 3 | fault | #86 Overfast-_ (2, 0) | Overfast-_ had been off track 0.5 s before and came back 7.3 m across into Stepino81 at T6; Stepino lost 0.9 s. Rejoining is the rejoiner's responsibility (LOS-09 precedent sev 2). |
+| 17 | 5:04.7 | 4 | ri | #15 vanderdeured, Car #2 (hidden name, slot 9) | Alongside at T11 (overlap 4.7 m); vanderdeured on the inside moved 1.3 m beyond his line and was the only one to lose time (1.5 s, one place). |
+| 18 | 5:10.3 | 4 | ri | #15 vanderdeured, Car #13 (hidden name, slot 11) | At T12 Car #13 got alongside on the inside during braking (overlap 1.3 to 5.0 m) and moved 5.4 m toward vanderdeured, while vanderdeured was 0.6-1.1 m off his line toward Car #13; both lost ~1 s. Conflicting data, no clear fault. |
+| 23 | 6:32.4 | 5 | ri | #69 Ayrton_Senna109, #69 trex-Leclerc | At T13 Senna, behind (-0.5 m), moved 0.9 m beyond his line toward trex-Leclerc, who was already at the edge; time lost could not be measured and no places changed. |
+
+Points this race: #8 lars.mudde -4.5, #69 trex-Leclerc -2, #8 niet_Lars123 -2, #20 QDR_SHW1KS -1.5, #19 toni2608 -1.0, #3 TTV/GreMi_Gaming -0.5
+
