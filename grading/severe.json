@@ -1,8 +1,73 @@
 {
- "title": "Severity 7+ · every one (65)",
+ "title": "Severity 7+ · every one (66)",
  "stream": "severe",
  "rules": "v1.4",
  "incidents": [
+  {
+   "id": "sev-11281518-404",
+   "pick": "severe",
+   "track": "Losail",
+   "date": "2026-11-28",
+   "type": "Rejoin without space + unsafe rejoin",
+   "track_temp": 22,
+   "lap": 1,
+   "race_time": "0:40",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-28_15-18-50_Losail_Race?inc=40.4&car=8,10,15",
+   "race_file": "Race_Losail_2026_11_28_15_27_07.json",
+   "recording": "2026-11-28_15-18-50_Losail_Race.gmtel.gz",
+   "t0": 40.4,
+   "t1": 43.6,
+   "contacts": [
+    {
+     "t": 40.4,
+     "a": 10,
+     "b": 15
+    },
+    {
+     "t": 40.4,
+     "a": 10,
+     "b": 15
+    },
+    {
+     "t": 40.4,
+     "a": 15,
+     "b": 10
+    },
+    {
+     "t": 43.5,
+     "a": 8,
+     "b": 15
+    }
+   ],
+   "drivers": [
+    {
+     "car": 8,
+     "name": "#2 jayferr1269"
+    },
+    {
+     "car": 10,
+     "name": "#69 CryWoLi"
+    },
+    {
+     "car": 15,
+     "name": "#2 Prijo_1926"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Car #69 (hidden name, slot 10) + #2 Prijo_1926 at fault",
+    "rule": "AG",
+    "severity": 7,
+    "why": "GreMi's call: touch 1 on the T5 exit, CryWoLi (Car #69, rejoining after 0.75 s off) came back without space and Prijo hit him, both sev 4; touch 2 Prijo rejoined from 1.25 s off so aggressively that Car #2 (slot 8) had no time to avoid it, sev 5. Prijo 5 + 4/2 = 7, Car #69 4. Expected lines: Lines call touch 1 a racing incident and blame Car #2 (slot 8) for touch 2, but GreMi ruled the rejoins (rule 7, LOS-15).",
+    "at_fault": [
+     "#69 CryWoLi",
+     "#2 Prijo_1926"
+    ],
+    "contacts": 4,
+    "gray_score": -0.1
+   },
+   "claude": "In the list because it's severity 7+. My call: Car #69 (hidden name, slot 10) + #2 Prijo_1926 at fault (rule AG: AG), severity 7, blame on #69 CryWoLi, #2 Prijo_1926. What I saw: GreMi's call: touch 1 on the T5 exit, CryWoLi (Car #69, rejoining after 0.75 s off) came back without space and Prijo hit him, both sev 4; touch 2 Prijo rejoined from 1.25 s off so aggressively that Car #2 (slot 8) had no time to avoid it, sev 5. Prijo 5 + 4/2 = 7, Car #69 4. Expected lines: Lines call touch 1 a racing incident and blame Car #2 (slot 8) for touch 2, but GreMi ruled the rejoins (rule 7, LOS-15).. I'm fairly confident: its 4 contacts don't point the same way (no blame in this touch; Car #69 (hidden name, slot 10) at fault; #2 Prijo_1926 at fault)."
+  },
   {
    "id": "sev-11221704-4491",
    "pick": "severe",
@@ -3119,5 +3184,5 @@
    "claude": "In the list because it's severity 7+. My call: daris_2190 at fault (rule R10: kept full throttle into a braking car), severity 10, blame on #21 daris_2190. What I saw: daris_2190 kept full throttle for 1.0 s after hitting DDRK, pushing it along. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
   }
  ],
- "made": "2026-11-25"
+ "made": "2026-11-29"
 }
