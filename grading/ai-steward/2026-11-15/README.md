@@ -101,3 +101,14 @@ Points this race: #99 jasonri12 -0.5, #86 Overfast-_ -0.5
 
 Points this race: #21 [ET8] Hamish -3.5, Car #15 (hidden name, slot 16) -2.5, Car #13 (hidden name, slot 9) -2, #8 niet_Lars123 -2, #15 vanderdeured -1, Car #91 (hidden name, slot 14) -1, #99 jasonri12 -0.5
 
+
+## Losail (2026-11-15_16-44-36_Losail)
+
+15 incidents: 1 fault, 0 both, 0 RI, 14 none. Expected lines run on 1, agreed 0.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 4 | 0:28.4 | 1 | fault | #13 Tygo0811 (2, 0) | At T3 Tygo0811 (just back from a moment) moved 2.9 m beyond his line toward niet_Lars123, who was alongside (3.5 m overlap); his own line avoids the touch (+0.76 m). Lars lost 0.7 s and the place to Tygo. Lap 1, small. |
+
+Points this race: none
+

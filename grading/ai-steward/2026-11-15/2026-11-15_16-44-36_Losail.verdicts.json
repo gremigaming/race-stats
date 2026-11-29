@@ -1,0 +1,320 @@
+{
+ "recording": "2026-11-15_16-44-36_Losail",
+ "track": "Losail",
+ "judged_at": "2026-11-29T13:05:37+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:10.3",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "Car #91 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 side by side at T1: Overfast-_ on the inside moved toward Car #91 and lost a place himself; Car #91 lost nothing.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 2,
+   "time": "0:13.7",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #91 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 tap on the run to T2; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:13.9",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 side-by-side taps T1-T2; niet_Lars123 lost 0.51 s (under the lap 1 limit).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:28.4",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#13 Tygo0811"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Tygo0811",
+     "touches": [
+      {
+       "time": "0:29.4",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Squeezed a car alongside at the apex (lap 1)",
+   "sev": 2,
+   "confidence": "low",
+   "why": "At T3 Tygo0811 (just back from a moment) moved 2.9 m beyond his line toward niet_Lars123, who was alongside (3.5 m overlap); his own line avoids the touch (+0.76 m). Lars lost 0.7 s and the place to Tygo. Lap 1, small.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 5,
+   "time": "0:46.5",
+   "lap": 1,
+   "cars": [
+    "Car #13 (hidden name, slot 6)",
+    "#13 Tygo0811"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 exit tap at T6; both lost under 0.4 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 6,
+   "time": "1:02.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 tap on the run to T8; Stepino lost 0.31 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "1:13.5",
+   "lap": 1,
+   "cars": [
+    "#21 [ET8] Hamish",
+    "Car #69 (hidden name, slot 15)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 tap at T11; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "1:22.0",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #13 (hidden name, slot 6)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two light taps at T12; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "1:39.9",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side-by-side tap into T2; GreMi lost 0.38 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "1:50.9",
+   "lap": 2,
+   "cars": [
+    "#21 [ET8] Hamish",
+    "Car #69 (hidden name, slot 15)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side-by-side tap on the straight; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "2:01.2",
+   "lap": 2,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T5; DevilDriver lost 0.31 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "2:10.3",
+   "lap": 2,
+   "cars": [
+    "#21 [ET8] Hamish",
+    "Car #69 (hidden name, slot 15)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Tap at T6; Car #69 lost 0.55 s, no place.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "3:06.7",
+   "lap": 3,
+   "cars": [
+    "#99 jasonri12",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T2, 10 km/h; nobody lost time.",
+   "lines_at_fault": [
+    "#99 jasonri12"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame jasonri12 for not being alongside, but nobody lost time (no harm gate).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "3:36.2",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#8 niet_Lars123"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Side-by-side tap into T6; both lost about 0.5 s, no place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 15,
+   "time": "7:04.2",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#21 [ET8] Hamish"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "After the finish line (both cars had taken the flag): ignored.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 15,
+  "faults": 1,
+  "fault_one": 1,
+  "both": 0,
+  "ri": 0,
+  "none": 14,
+  "lines_run": 1,
+  "lines_agree": 0,
+  "points": {}
+ }
+}
