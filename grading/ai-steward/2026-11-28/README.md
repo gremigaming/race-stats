@@ -196,3 +196,51 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | Car #24 (hidden name, slot 11) | -0.5 |
 | #7 Prijo_1926 | -0.5 |
 | Car #3 (hidden name, slot 8) | 0 |
+
+## Stream summary (28 Nov 2026)
+
+245 incidents over 10 races: 26 one driver at fault, 6 both at fault, 51 racing incidents, 162 not an incident (8 of them carry GreMi's own call). Confidence: 163 high, 33 medium, 49 low. All races were dry.
+
+| race | incidents | fault | both | ri | none | lines agree | engine agrees |
+|---|---|---|---|---|---|---|---|
+| Melbourne | 5 | 2 | 1 | 0 | 2 | 2/4 | 3/5 |
+| Abu Dhabi | 23 | 4 | 0 | 3 | 16 | 2/8 | 13/23 |
+| Las Vegas | 32 | 1 | 0 | 3 | 28 | 2/8 | 17/32 |
+| Losail | 26 | 4 | 2 | 7 | 13 | 5/15 | 12/26 |
+| Miami | 48 | 6 | 0 | 10 | 32 | 7/19 | 28/48 |
+| Hungaroring | 36 | 2 | 0 | 9 | 25 | 2/19 | 19/36 |
+| Brazil | 24 | 1 | 0 | 3 | 20 | 3/12 | 20/24 |
+| Spa | 25 | 1 | 0 | 7 | 17 | 3/12 | 14/25 |
+| Silverstone (race 2) | 11 | 3 | 0 | 5 | 3 | 2/8 | 3/11 |
+| Baku (race 2) | 15 | 2 | 3 | 4 | 6 | 4/9 | 6/15 |
+
+Expected lines: agreed on 32 of the 114 incidents where they were run (28%). Most disagreements are taps the lines blame although nobody lost real time (the lines have no harm gate), moves where only the car that closed or moved lost out, cars rejoining from the run-off, and one late move across on a straight (Hungaroring, Car #13 vs Prijo) where the lines blamed the attacker. Engine agreement: 135/245 (55%).
+
+Total penalty points for the stream (named drivers summed over both recordings; hidden cars per race, since the same car number can be a different driver):
+
+| driver | points |
+|---|---|
+| Prijo_1926 | -7 |
+| vanderdeured | -3.5 |
+| Car #2 (hidden name, slot 10) (Abu Dhabi) | -3 |
+| Car #20 (hidden name, slot 17) (Miami) | -2.5 |
+| Car #13 (hidden name, slot 11) (Hungaroring) | -2 |
+| EthanMoonski | -2 |
+| Stepino81 | -2 |
+| Overfast-_ | -1.5 |
+| Ayrton_Senna109 | -1 |
+| Car #13 (hidden name, slot 16) (Miami) | -1 |
+| Car #2 (hidden name, slot 3) (Melbourne) | -1 |
+| Car #3 (hidden name, slot 8) (Silverstone R2) | -1 |
+| Car #4 (hidden name, slot 7) (Baku R2) | -1 |
+| Car #62 (hidden name, slot 3) (Losail) | -1 |
+| Car #62 (hidden name, slot 4) (Abu Dhabi) | -1 |
+| Car #69 (hidden name, slot 10) (Losail) | -1 |
+| Outdoorflame83 | -1 |
+| Car #13 (hidden name, slot 8) (Abu Dhabi) | -0.5 |
+| Car #24 (hidden name, slot 11) (Baku R2) | -0.5 |
+| Car #62 (hidden name, slot 3) (Miami) | -0.5 |
+| Car #62 (hidden name, slot 4) (Melbourne) | -0.5 |
+| niet_Lars123 | -0.5 |
+| Car #2 (hidden name, slot 8) (Losail) | 0 |
+| Car #3 (hidden name, slot 8) (Baku R2) | 0 |
