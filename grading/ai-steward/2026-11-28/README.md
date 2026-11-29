@@ -104,3 +104,23 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | Car #62 (hidden name, slot 3) | -0.5 |
 | #86 Overfast-_ | -0.5 |
 | #8 Stepino81 | -0.5 |
+
+## Hungaroring (2026-11-28_15-58-29_Hungaroring)
+
+36 incidents: 2 one driver at fault, 0 both at fault, 9 racing incidents, 25 not an incident. Lines agreement 2/19 (where run), engine agreement 19/36.
+
+- 0:13.0 L1 **ri** -. Tap at the apex, only the car behind lost out: Lap 1 T1: Car #34 (slot 6), just back from an off and not far enough alongside, touched Overfast; only Car #34 lost time (1.96 s). Lines: Lines blame Car #34 for not being alongside, but only he lost out: racing incident.
+- 0:20.9 L1 **ri** -. Lap 1 side by side, Senna off: Lap 1 on the run to T2 Senna and Car #69 (slot 5) were alongside (1.2-2.4 m), both on their lines (lines: racing incident) with Senna out of room (0.83 m); Senna went off 4 s and lost 1.2 s. The later tap by Prijo cost nothing. Lines: Lines blame Prijo for the tap into T2, but that touch cost nobody anything (0.15 s).
+- 0:21.2 L1 **ri** -. Moved into a car alongside, only the mover lost out: Lap 1 into T2 Stepino (falling back, 2.1 m alongside) was 0.5 m off his line toward BestNoah2468 and spun himself (0.78 s, P4->P9); BestNoah lost nothing. Lines: Lines blame Stepino for 0.48 m off his line, but he was the only one who lost out: racing incident.
+- 0:21.6 L1 **ri** -. Lap 1 tap from behind and the aftermath: Lap 1 into T2 Car #34 (slot 6), not alongside (-0.25 m), closed 12 km/h on Overfast, who moved 1.05 m beyond his line toward him (fact sheet); Car #34 spun (1.8 s), GreMi then clipped the spinning car (0.74 s, three places). Nobody but Car #34 lost more than 0.75 s. Lines: Lines blame Car #34 and GreMi for not being alongside; Car #34 only hurt himself and GreMi touched a car already spinning (aftermath) on lap 1: racing incident.
+- 0:53.4 L1 **ri** -. Side by side at the apex, the mover lost out: Lap 1 T6: fully alongside (5 m); Car #34 (slot 6), with no room on his side (-1.9 m) after a short off, came 2.0 m toward Prijo and lost 1.1 s himself; Prijo 0.21 s.
+- 1:10.3 L1 **ri** -. Rejoined alongside, only the rejoiner lost out: Lap 1 on the run to T10 Car #13 (slot 11), back from a 1.5 s off, moved 2.5 m beyond his line toward Car #69 (slot 5) alongside; only Car #13 lost time (1.22 s, three places).
+- 1:35.0 L2 **ri** -. Slid into the car alongside on the exit: On the T1 exit Outdoorflame was already sliding (26.5 deg) and came 2.9 m beyond his line toward Car #2 (slot 9), who was alongside (1.4 m); Car #2 lost 0.71 s and a place. A small slide-induced touch.
+- 2:33.6 L2 **ri** -. Side by side, the mover lost out: On the run to T10 Car #2 (slot 4), just back from an off (0.5 s), was 0.6 m off his line toward Prijo alongside (3.8 m) and slid 49 deg himself (1.85 s); Prijo lost nothing. Lines: Lines blame Car #2 (slot 4), but he was the only one who lost out: racing incident.
+- 5:35.5 L5 **fault** Car #13 (hidden name, slot 11) (sev 5, -2). Late move across on the straight: On the run to T1 at 300+ km/h Prijo pulled out (moved 4.8 m away) closing 21 km/h and Car #13 (slot 11) followed him across, 5.2 m beyond his expected line; with Car #13 on his line there is no touch (+2.0 m). Both spun (Car #13 3.1 s, Prijo 5.9 s). Late defending on a straight = defender (rule 6). Lines: Lines blame Prijo for not being alongside, but this is the known limit: the defender moved late across on a straight (5 m on the fact sheet, hold-line sim +2.0 m without his move).
+- 5:35.7 L5 **ri** -. Moved into a car alongside, only the mover lost out: Into T1 Kegis got alongside late (-2.1 m at 0.5 s, 4.6 m at the touch) and was 0.6 m off his line toward Car #2 (slot 9); only Kegis lost time (1.66 s). Lines: Lines blame Kegis for 0.62 m, but he was the only one who lost out: racing incident.
+- 6:26.7 L5 **fault** Car #13 (hidden name, slot 11) (sev 2, 0). Rejoined into cars at the apex: At T7 Car #13 (slot 11) came back from a 1.75 s off with no room (-3.3 m) and moved 1.4-4.8 m toward the traffic: Car #2 (slot 4) braked hard behind him and touched (1.12 s lost), then vanderdeured, closing 46 km/h, touched him alongside (0.75 s). Rejoin into a car = rejoiner, sev 2 like GreMi LOS-09. Lines: Lines blame Car #2 (slot 4) and vanderdeured, but Car #13 was rejoining from the run-off (rule 7, GreMi Q45).
+
+| driver | points |
+|---|---|
+| Car #13 (hidden name, slot 11) | -2 |
