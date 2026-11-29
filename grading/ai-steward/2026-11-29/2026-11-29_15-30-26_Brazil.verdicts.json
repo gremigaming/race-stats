@@ -128,28 +128,47 @@
    "call": "fault",
    "at_fault": [
     {
-     "driver": "#2 Prijo_1926",
+     "driver": "#19 toni2608",
      "touches": [
       {
        "time": "0:12.4",
-       "sev": 4
+       "sev": 5
       }
      ],
-     "sev": 4,
-     "points": -3
+     "sev": 5,
+     "points": -5
     }
    ],
-   "type": "Late dive into a car at the apex",
-   "sev": 4,
-   "confidence": "low",
-   "why": "Prijo, just back from an off (0.5 s before), dived from 6 m back (-6.1 m at 1 s, 0.4 m at 0.5 s) to the T1 apex and moved 1.0 m past his expected line into toni (lines: Prijo 0.6 m off), who was still sliding from incident 2. toni lost 2.7 s and five places (P9->P14).",
+   "type": "Unsafe rejoin",
+   "sev": 5,
+   "confidence": "high",
+   "why": "GreMi's call (29 Nov grading page): Toni rejoined the racing line very fast with prijo not being able to do anything ",
    "lines_at_fault": [
     "#2 Prijo_1926"
    ],
    "lines_agree": true,
-   "source": "ai",
+   "source": "gremi",
    "engine_agrees": false,
-   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)",
+   "ai_call_before": {
+    "call": "fault",
+    "at_fault": [
+     {
+      "driver": "#2 Prijo_1926",
+      "touches": [
+       {
+        "time": "0:12.4",
+        "sev": 4
+       }
+      ],
+      "sev": 4,
+      "points": -3
+     }
+    ],
+    "sev": 4,
+    "type": "Late dive into a car at the apex",
+    "why": "Prijo, just back from an off (0.5 s before), dived from 6 m back (-6.1 m at 1 s, 0.4 m at 0.5 s) to the T1 apex and moved 1.0 m past his expected line into toni (lines: Prijo 0.6 m off), who was still sliding from incident 2. toni lost 2.7 s and five places (P9->P14)."
+   }
   },
   {
    "n": 7,
@@ -178,7 +197,7 @@
     "#2 Prijo_1926",
     "#19 toni2608"
    ],
-   "call": "fault",
+   "call": "both",
    "at_fault": [
     {
      "driver": "#2 Prijo_1926",
@@ -190,18 +209,48 @@
      ],
      "sev": 6,
      "points": -8
+    },
+    {
+     "driver": "#19 toni2608",
+     "touches": [
+      {
+       "time": "0:22.1",
+       "sev": 6
+      }
+     ],
+     "sev": 6,
+     "points": -8
     }
    ],
-   "type": "Moved across on the straight into a car alongside",
+   "type": "Squeeze / no room left",
    "sev": 6,
-   "confidence": "low",
-   "why": "At 304 km/h toni was alongside Prijo for 2 s (overlap 2.6-4.3 m). Prijo moved 1.9 m toward him, 1.2 m past his expected line; with Prijo on his line there is no touch (+0.23 m), with toni on his it still happens (-0.56 m). toni spun and retired, Prijo lost 3.0 s. Moving across into a car alongside on a straight (GreMi Q5).",
+   "confidence": "high",
+   "why": "GreMi's call (29 Nov grading page): I think both were drifting towards each other, both should have left more space ",
    "lines_at_fault": [],
    "lines_agree": false,
-   "source": "ai",
+   "source": "gremi",
    "engine_agrees": false,
    "lines_note": "The v12 lines keep both within 0.4 m of their lines (racing incident), but the per-car data has Prijo 1.2 m past his line and the hold-line sim clears the touch only if Prijo holds his line, not toni: Prijo moved.",
-   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)",
+   "ai_call_before": {
+    "call": "fault",
+    "at_fault": [
+     {
+      "driver": "#2 Prijo_1926",
+      "touches": [
+       {
+        "time": "0:22.1",
+        "sev": 6
+       }
+      ],
+      "sev": 6,
+      "points": -8
+     }
+    ],
+    "sev": 6,
+    "type": "Moved across on the straight into a car alongside",
+    "why": "At 304 km/h toni was alongside Prijo for 2 s (overlap 2.6-4.3 m). Prijo moved 1.9 m toward him, 1.2 m past his expected line; with Prijo on his line there is no touch (+0.23 m), with toni on his it still happens (-0.56 m). toni spun and retired, Prijo lost 3.0 s. Moving across into a car alongside on a straight (GreMi Q5)."
+   }
   },
   {
    "n": 9,
@@ -291,8 +340,19 @@
     "#69 Ayrton_Senna109",
     "#15 vanderdeured"
    ],
-   "call": "fault",
+   "call": "both",
    "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "0:39.5",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    },
     {
      "driver": "#69 Ayrton_Senna109",
      "touches": [
@@ -305,19 +365,38 @@
      "points": -3
     }
    ],
-   "type": "Hit the car ahead on the T3 exit",
+   "type": "Rear-end",
    "sev": 4,
-   "confidence": "low",
-   "why": "On the T3 exit Stepino brushed vanderdeured's rear corner (-0.5 m, the cars separating at 6 km/h, nobody moving over), then Senna, never alongside (-1.9 m), closed 17 km/h into Stepino. Stepino lost 1.6 s; Senna's own 6 s loss is his. Car behind owns it (rule 1).",
+   "confidence": "high",
+   "why": "GreMi's call (29 Nov grading page): Stepino hit vanderdeured and senna hit stepino",
    "lines_at_fault": [
     "#8 Stepino81",
     "#69 Ayrton_Senna109"
    ],
    "lines_agree": false,
-   "source": "ai",
+   "source": "gremi",
    "engine_agrees": false,
    "lines_note": "Lines also blame Stepino for the first touch, but he was not closing (-6 km/h) and neither car moved toward the other: that touch was nothing.",
-   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)",
+   "ai_call_before": {
+    "call": "fault",
+    "at_fault": [
+     {
+      "driver": "#69 Ayrton_Senna109",
+      "touches": [
+       {
+        "time": "0:39.5",
+        "sev": 4
+       }
+      ],
+      "sev": 4,
+      "points": -3
+     }
+    ],
+    "sev": 4,
+    "type": "Hit the car ahead on the T3 exit",
+    "why": "On the T3 exit Stepino brushed vanderdeured's rear corner (-0.5 m, the cars separating at 6 km/h, nobody moving over), then Senna, never alongside (-1.9 m), closed 17 km/h into Stepino. Stepino lost 1.6 s; Senna's own 6 s loss is his. Car behind owns it (rule 1)."
+   }
   },
   {
    "n": 13,
@@ -351,7 +430,8 @@
    "lines_agree": true,
    "source": "ai",
    "engine_agrees": false,
-   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)",
+   "gremi_agreed": "29 Nov grading page: GreMi agreed"
   },
   {
    "n": 14,

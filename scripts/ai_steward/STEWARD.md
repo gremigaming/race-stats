@@ -112,10 +112,25 @@ Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settin
   without space that is then hit by a car that could have avoided it: both.
 - Defender moving back to the racing line while the attacker closes fast and is not alongside: `ri` (LAS-24).
 - Rear-end with high closing speed (~25+ km/h): sev 5 (ABU-15). A late move across under braking: sev 4 (ABU-20).
+- (29 Nov evening, graded on the NEW scale) Use `both` more: when each driver did something wrong, blame both, even
+  if one did more. The AI called 0 `both` on 29 Nov and GreMi made 6 of his 8 corrections into `both`:
+  - Car behind brakes too late AND the car ahead turns in too early / closes the door: both, sev 4 each (ZAN-01).
+  - Attacker not far enough alongside AND defender turns in too early on him: both, sev 4 each (BAK-07, BAK-21:
+    "both were too eager for the position, both should have backed out").
+  - Two cars drifting toward each other side by side on a straight: both, same severity (BRA-08, sev 6 each).
+  - Side by side, one turns in too early, the other loses it but could have saved it: both (turn-in sev 4, the
+    one who lost it sev 3) - not `ri` (BAK-22).
+- Chain rear-ends: every driver who hits the car ahead is at fault for his own hit (BRA-12: Stepino hit
+  vanderdeured, Senna hit Stepino, sev 4 each). Do not blame only the last car.
+- A fast rejoin onto the racing line in front of a car that cannot do anything = rejoiner at fault, sev 5, even
+  if the other car then makes the contact (BRA-06: toni, not Prijo).
+- Rear-end at the apex that costs the other car a lot (~8 s, spin): sev 6 (BAK-16).
+- GreMi agreed with 11 of 20 AI calls; on 4 of the 6 'lines see no fault' cases he sided with the AI over the
+  expected lines (a car moving across on a straight, inside car leaving no room, cut across before clear).
 
 ## Reference material (read before judging)
 - `brief/gremi-general-rules.json`: GreMi's 71 written answers to rule questions (verbatim). These win.
-- `brief/gremi-gradings.json`: 206 incidents GreMi graded with his notes: use them as precedents for similar
+- `brief/gremi-gradings.json`: 233 incidents GreMi graded with his notes: use them as precedents for similar
   situations (same kind of move, same phase).
 - Where GreMi's notes and the rules above disagree, follow the most recent GreMi note.
 

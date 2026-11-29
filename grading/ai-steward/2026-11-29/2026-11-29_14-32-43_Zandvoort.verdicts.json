@@ -12,30 +12,60 @@
     "#8 Stepino81",
     "#15 vanderdeured"
    ],
-   "call": "fault",
+   "call": "both",
    "at_fault": [
     {
      "driver": "#8 Stepino81",
      "touches": [
       {
        "time": "0:07.6",
-       "sev": 5
+       "sev": 4
       }
      ],
-     "sev": 5,
-     "points": -5
+     "sev": 4,
+     "points": -3
+    },
+    {
+     "driver": "#15 vanderdeured",
+     "touches": [
+      {
+       "time": "0:07.6",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
     }
    ],
    "type": "Closed into the car ahead under braking, both spun",
-   "sev": 5,
-   "confidence": "low",
-   "why": "Lap 1, out of T2 into T3: Stepino had dropped back (overlap 4.9 m 2 s before, -1.1 m at 0.5 s) and then closed 14 km/h onto vanderdeured with only 0.55 m overlap, moving 2.8 m toward him while vanderdeured moved away and braked as on his own laps (100% vs 100%). Both spun: Stepino lost 3.5 s (P5->P9), vanderdeured 2.4 s (P4->P8). Car behind owns it (rule 1); one lower than a full spin hit because he braked much harder than normal (98% vs 52%) trying to avoid it (rule 9).",
+   "sev": 4,
+   "confidence": "high",
+   "why": "GreMi's call (29 Nov grading page): Both at fault, stepino brakes too late but vanderdeured turns in too early, closing the door on stepino",
    "lines_at_fault": [],
    "lines_agree": false,
-   "source": "ai",
+   "source": "gremi",
    "engine_agrees": true,
    "lines_note": "Lines keep both on their lines, but the hold-line sim has the touch happen whatever either does (-0.18 m in every case): it is a closing-speed touch by the car behind with barely any overlap, rule 1.",
-   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)",
+   "ai_call_before": {
+    "call": "fault",
+    "at_fault": [
+     {
+      "driver": "#8 Stepino81",
+      "touches": [
+       {
+        "time": "0:07.6",
+        "sev": 5
+       }
+      ],
+      "sev": 5,
+      "points": -5
+     }
+    ],
+    "sev": 5,
+    "type": "Closed into the car ahead under braking, both spun",
+    "why": "Lap 1, out of T2 into T3: Stepino had dropped back (overlap 4.9 m 2 s before, -1.1 m at 0.5 s) and then closed 14 km/h onto vanderdeured with only 0.55 m overlap, moving 2.8 m toward him while vanderdeured moved away and braked as on his own laps (100% vs 100%). Both spun: Stepino lost 3.5 s (P5->P9), vanderdeured 2.4 s (P4->P8). Car behind owns it (rule 1); one lower than a full spin hit because he braked much harder than normal (98% vs 52%) trying to avoid it (rule 9)."
+   }
   },
   {
    "n": 2,
@@ -98,7 +128,8 @@
    "lines_agree": true,
    "source": "ai",
    "engine_agrees": true,
-   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)"
+   "rescaled": "29 Nov: severity moved up one step (GreMi: a normal crash is a 5)",
+   "gremi_agreed": "29 Nov grading page: GreMi agreed"
   },
   {
    "n": 4,
