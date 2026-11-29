@@ -137,3 +137,20 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | driver | points |
 |---|---|
 | #2 Prijo_1926 | -0.5 |
+
+## Spa (2026-11-28_16-32-09_Spa)
+
+25 incidents: 1 one driver at fault, 0 both at fault, 7 racing incidents, 17 not an incident. Lines agreement 3/12 (where run), engine agreement 14/25.
+
+- 0:09.5 L1 **ri** -. Late lunge into La Source, only the attacker lost out: Lap 1 T1: Prijo braked 30% later than his own laps and closed 36 km/h from 8.3 m back to 1.1 m alongside on vanderdeured; vanderdeured lost only 0.32 s, Prijo slid and lost 1.05 s. Only the car that closed lost time. Lines: Lines blame Prijo for not being alongside; the move was late, but only he lost out (vanderdeured 0.32 s): racing incident.
+- 0:30.5 L1 **ri** -. Hit a car that was already sliding: Lap 1 on the Kemmel straight Car #2 (slot 5) was already sliding (42 deg) and moving 9 m across when vanderdeured, closing 49 km/h from 11 m back, touched him; Car #2 spun (9.0 s, P8->P13). Lost control before the touch, no clear wrong move by vanderdeured. Lines: Lines blame vanderdeured for not being alongside, but Car #2 was already sliding 42 deg across the track before the touch: racing incident.
+- 0:33.5 L1 **ri** -. Side by side under braking: Into T6 Senna (passing, 2.1-3.6 m alongside, 0.93 m room) and Kegis touched; the lines put both within their expected lines (Senna 0.44, Kegis 0.04 m). Senna slid and lost 4.2 s and a place.
+- 0:50.6 L1 **ri** -. Side by side, the mover lost out: Lap 1: a brush at T8, then at T9 vanderdeured (alongside 3.8 m, braking hard where the field does not) came 1.9 m toward Senna and lost 3.2 s himself; Senna 0.11 s. Lines: Lines blame Senna (T8 brush, no harm) and vanderdeured, but vanderdeured was the only one who lost out: racing incident.
+- 2:13.5 L2 **fault** #69 Ayrton_Senna109 (sev 4, -1). Drifted into a car with no room on the straight: On the straight Senna (0.7 m alongside; on a straight that counts) came 1.45 m beyond his line toward Car #2 (slot 2), who had no room left on his side (-1.45 m); Car #2 spun, went off 4.75 s and lost 6.6 s. Car #2 also drifted 1.2 m in, but he had nowhere else to go.
+- 7:46.5 L5 **ri** -. Side by side at the apex, the mover lost out: Last lap T6: fully alongside (4.4 m); CryWoLi on the inside was 0.47 m off his line toward Kegis, who had no room left, and only CryWoLi lost out (1.06 s, a place). Lines: Lines blame CryWoLi for 0.47 m, just over the limit, but he was the one who lost out: racing incident.
+- 7:55.6 L5 **ri** -. Defender moved across, attacker not alongside: Last lap on the run to T8 Kegis moved 2.0 m toward CryWoLi as he pulled out (-1.3 m at 0.2 s, closing 13 km/h); into T8 CryWoLi was still not far enough alongside (0.9 m). CryWoLi lost 1.9 s and a place, Kegis 0.11 s. Like GreMi LAS-24: defender back to the line, attacker not alongside. Lines: Lines blame CryWoLi for not being alongside, but Kegis moved 2 m across first (hold-line sim: Kegis on his line = no touch): racing incident like LAS-24.
+- 8:03.0 L5 **ri** -. Side by side on the straight: On the run to T9 CryWoLi and BestNoah were alongside (2.9-4.4 m); the lines have CryWoLi 0.51 m off his line, the fact sheet has BestNoah 1.4 m toward CryWoLi. Both lost about 1-1.5 s. Lines: Lines blame CryWoLi for 0.51 m, but the fact sheet has BestNoah moving 1.4 m toward him and both lost the same: racing incident.
+
+| driver | points |
+|---|---|
+| #69 Ayrton_Senna109 | -1 |
