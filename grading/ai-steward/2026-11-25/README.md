@@ -86,3 +86,33 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #19 (hidden name, slot 18) | -0.5 |
 | #8 Stepino81 | -0.5 |
 | Car #2 (hidden name, slot 9) | -0.5 |
+
+## Jeddah (2026-11-25_20-33-07_Jeddah)
+
+37 incidents: 10 one driver at fault, 0 both at fault, 3 racing incidents, 24 not an incident. Lines agreement 7/18 (where run), engine agreement 25/37.
+
+- 0:08.7 L1 **fault** #58 NEX (sev 3, -0.5). Squeezed a car alongside at the apex: At the T1 apex on lap 1 Car #28 (slot 16) was alongside (overlap 1.8-3.6 m) with no room left (-1.5 m) and NEX was 2.2 m off his expected line toward him (lines); Car #28 went off 1.75 s and lost 1.25 s and P13->P16. The earlier NEX/Jakub braking brush was racing (lines: both on their lines).
+- 0:19.0 L1 **fault** Car #21 (hidden name, slot 4) (sev 3, -0.5). Ran into the car ahead at the apex: Lap 1 into T2: Car #21 (slot 4) came from 9 m back closing 26 km/h, never alongside (-0.5 m), already sliding (8 deg), and hit Car #2 (slot 9) at the apex (0.55 s, a place); Car #2 (slot 6) then tapped Car #21. The run-to-T2 brushes (Jakub, Grimes) cost nobody anything. Lines: Lines also blame Jakub (0.9 m off line on the run to T2) and Car #2 (slot 6), but those touches cost nobody anything; only Car #21's hit had a consequence.
+- 0:20.9 L1 **fault** #85 thomas_opjo (sev 3, -0.5). Cut across a car alongside at the apex: Into T2 on lap 1 thomas was passing Car #28 (slot 16), which was still alongside (overlap 3.5 m), and moved 2.2 m beyond his expected line toward it (lines: 0.7 m); Car #28 went off 2 s and lost 0.9 s and a place, thomas lost 7.7 s himself.
+- 0:21.4 L1 **fault** #21 EthanMoonski (sev 3, -0.5). Rejoined into a car alongside: On the T2 exit Ethan came back from 1.5 s off track and moved 1.9 m beyond his expected line into Stepino, who was fully alongside (overlap 5 m); Stepino lost 1.9 s, Ethan 3.0 s (rule 7, GreMi LOS-09). Lines: Lines keep both within 0.45 m (Ethan 0.41 m), but Ethan was rejoining from the run-off and the rejoiner must avoid the car on track (rule 7).
+- 0:39.2 L1 **ri** -. Side by side on the straight: Car #2 (slot 9) passing Jakub on the straight (overlap 2 m); Jakub moved 0.8 m beyond his line toward him (lines: both on their lines). Car #2 lost 1.3 s; Jakub's big loss comes from the T4 crash with NEX 5 s later (incident 14).
+- 0:43.4 L1 **fault** Car #2 (hidden name, slot 6) (sev 3, -0.5). Turned in on a car alongside: At the T4 apex Car #2 (slot 9) was alongside (overlap 2.7 m) and Car #2 (slot 6) moved 3.0 m beyond his expected line toward him; with Car #2 (slot 6) on his line there is no touch (+2.5 m). Car #2 (slot 9) lost 1.3 s and P10->P13 on lap 1.
+- 0:44.2 L1 **fault** #58 NEX (sev 4, -1). Not alongside enough at turn-in: Into T4 NEX came up the inside late (overlap -1.4 m at 1 s, 0.6 m at 0.5 s, 2.3 m only at the touch) with 0.65 m left; Jakub was on his line (lines: 0.08 m) and they crashed: Jakub lost 22.6 s, NEX 8 s. Attacker not far enough alongside must back out (GreMi MEL-03).
+- 0:51.4 L1 **ri** -. Car ahead sliding at the apex, caught by car behind: Car #13 (slot 13) was already sliding (14.8 deg) and 24% under his normal apex speed at T5 when Kegis (not alongside, -0.6 m, closing 21 km/h) caught him; Car #13 spun and lost 6.5 s. Own mistake ahead, car behind could hardly avoid it (GreMi R13-5 / R7-9). Lines: Lines blame Kegis for not being alongside, but the car ahead was sliding from his own mistake: racing incident.
+- 1:29.4 L1 **ri** -. Unclear apex touch, car ahead moved in: At the T7 apex Car #13 (slot 13), alongside until 1 s before (2.6 -> -0.2 m), touched Car #2 (slot 9), who moved 2.2 m beyond his expected line toward him (hold-line: no touch if Car #2 keeps his line, +2.5 m); Car #2 lost 7.7 s on lap 1. The data point both ways. Lines: Lines blame Car #13 for not being alongside, but Car #2 also moved 2.2 m beyond his line into a car that had been alongside; unsure, so racing incident.
+- 3:00.7 L2 **fault** Car #13 (hidden name, slot 13) (sev 3, -0.5). Lost control in a battle, slid into a car: Car #13 (slot 13), not alongside enough (1.2 m at the touch), was sliding (17.7 deg) into T7 and hit Car #2 (slot 6), then spun (49 deg) and was clipped by GreMi and Car #28; losses 2.4 s (Car #13), 0.5-1.0 s for the others. A mistake in a battle that hits a car leaving room = the mistake maker (Q29), low severity (GreMi R1-8). Lines: Lines also blame GreMi and Car #28 for the later touches, but those were cars hitting a car still spinning from the first touch (aftermath).
+- 4:50.5 L4 **fault** #3 TTV/GreMi_Gaming (sev 3, -0.5). Moved toward a car alongside under braking: Into T1 Car #2 (slot 6) was alongside on the inside (overlap 2.5 m, ahead 2 s before) and GreMi moved 4.5 m (3.4 m beyond his expected line) toward him while braking; with GreMi on his line there is no touch (+0.5 m), with Car #2 on his it still happens (-2.0 m). GreMi went off and lost 6.6 s; Car #2's loss was not measured. Lines: v12 lines keep GreMi just inside the 0.45 m limit (0.35 m), but the hold-line sim clears the touch only if GreMi keeps his line (rule 4) and moving under braking into a car alongside is a fault (D1).
+- 4:59.8 L4 **fault** #58 NEX (sev 3, -0.5). Ran into the car ahead on the exit: On the T1 exit NEX, never alongside (-0.06 m), closed 7 km/h into GreMi's rear; GreMi went off 0.5 s and lost 0.9 s, NEX 2.0 s.
+- 6:26.4 L5 **fault** #8 ItzH1ddegam1ng (sev 3, -0.5). Ran into the car ahead at the apex: At the T1 apex ItzH, never alongside (-1.2 to -2.3 m), closed 16 km/h into Car #13 (slot 13), who was a little loose (7.8 deg) but on his line; Car #13 spun and lost 2.2 s and two places.
+- Reckless note: #8 ItzH1ddegam1ng at 2:38.6: Two defensive moves on the straight at 305-313 km/h toward Car #2 (slot 6), leaving him 0.05 m (defending twice is not okay, GreMi Q5); no time lost (sev 4)
+
+| driver | points |
+|---|---|
+| #58 NEX | -2 |
+| Car #21 (hidden name, slot 4) | -0.5 |
+| #85 thomas_opjo | -0.5 |
+| #21 EthanMoonski | -0.5 |
+| Car #2 (hidden name, slot 6) | -0.5 |
+| Car #13 (hidden name, slot 13) | -0.5 |
+| #3 TTV/GreMi_Gaming | -0.5 |
+| #8 ItzH1ddegam1ng | -0.5 |
