@@ -171,7 +171,7 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 
 ## Losail (2026-11-20_17-07-11_Losail)
 
-42 incidents: 4 one driver at fault, 0 both at fault, 6 racing incidents, 32 not an incident. Lines agreement 7/22 (where run), engine agreement 32/42.
+42 incidents: 4 one driver at fault, 0 both at fault, 6 racing incidents, 32 not an incident. Lines agreement 3/18 (where run), engine agreement 32/42.
 
 - 0:15.7 L1 **ri** -. Side by side on the run to T3: Lap 1 run to T3: partly alongside (0.8-2.8 m), both within 0.45 m of their lines (lines: racing incident); Chushi lost 2.2 s and a place.
 - 0:55.7 L1 **ri** -. Lap 1 squeeze and tap at T8: Lap 1 T8: NEX was 0.6 m off his line toward Car #2 (slot 5), who was alongside on the inside on heavy brake (0.94 vs 0.46), and GreMi then caught the slowed Car #2 (closing 25 km/h). Car #2 lost 1.37 s and a place, the others under 0.6 s. Lines: Lines blame NEX (0.6 m) and GreMi (not alongside), but on lap 1 with Car #2 the only one losing just over 1 s this is a racing incident.
@@ -228,3 +228,18 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 |---|---|
 | Car #21 (hidden name, slot 5) | -0.5 |
 | #21 [ET8] Hamish | 0 |
+
+## Losail (2026-11-20_21-29-55_Losail)
+
+15 incidents: 2 one driver at fault, 0 both at fault, 3 racing incidents, 10 not an incident. Lines agreement 1/4 (where run), engine agreement 10/15.
+
+- 0:26.8 L1 **ri** -. Lap 1 T6-T7 pile-up: Lap 1 T6: the first contact (game-logged only) was between Car #24 (slot 12), 1.6 m off his line, and eacyy, just back from an off and moving away; either line avoids it, and both slid. Within 0.6-4 s Car #21, Car #47, xOry9, GreMi and Kegis arrived at the spinning cars (closing 32-75 km/h), most steering or braking to avoid. eacyy retired, Car #21 lost 11.4 s, Car #24 6.9 s, Car #47 3.0 s. No single clear cause. Lines: Lines blame eacyy, Car #21, Car #47, xOry9 and GreMi for not being alongside, but all but the first touch were cars arriving at a lap 1 spin with little time, and the first touch is unclear (either line avoids it).
+- 0:35.5 L1 **ri** -. Car behind touched an already retired car: eacyy had already retired after the T6 pile-up and was slow off his line when Car #32 (slot 7), closing 31 km/h, touched him; Car #32 lost 1.6 s.
+- 1:36.0 L2 **ri** -. Defender back to his line on the straight: At 320-347 km/h Kegis pulled out of the tow (closing 27 km/h, not alongside, -1.7 m at 0.2 s) and Car #2 (slot 9) moved 1.8 m back to his line (ending 0.2 m from it); Kegis went off 1 s but lost nothing. GreMi LAS-24: defender moving back to the racing line while the attacker closes fast and is not alongside = racing incident. Lines: Lines blame Kegis for not being alongside; GreMi LAS-24 makes this a racing incident (both could have done better).
+- 2:37.9 L2 **fault** #56 [ET8] Benjamin Prior (sev 3, -0.5). Clipped the leader from behind in a fast corner: At the T13 apex at 225 km/h Benjamin, nose only level with the leader's tail (0.08 m, 0.6 m to the side), closed 5 km/h and touched Car #70 (slot 11), who was on his line; Car #70 went off 1.75 s and lost 0.78 s and the lead.
+- 7:17.9 L5 **fault** Car #24 (hidden name, slot 12) (sev 6, -4). Rejoined at full speed into a braking car: Final lap, T14: Car #24 (slot 12), coming back from a 1.0 s off with no braking at all (100% later than his own laps), closed 96 km/h on Car #21, who was braking for the corner, and hit him; both spun and went off 7 s. An aggressive rejoin that leaves the other car no time is the rejoiner's fault, sev 5+ (GreMi LOS-15); at this closing speed sev 6.
+
+| driver | points |
+|---|---|
+| Car #24 (hidden name, slot 12) | -4 |
+| #56 [ET8] Benjamin Prior | -0.5 |

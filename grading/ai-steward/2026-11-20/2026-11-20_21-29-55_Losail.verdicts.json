@@ -1,0 +1,351 @@
+{
+ "recording": "2026-11-20_21-29-55_Losail",
+ "track": "Losail",
+ "judged_at": "2026-11-29T13:23:25Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:11.3",
+   "lap": 1,
+   "cars": [
+    "#28 eacyy",
+    "Car #24 (hidden name, slot 12)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.07 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:26.8",
+   "lap": 1,
+   "cars": [
+    "#21 [ET8] Hamish",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.00 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:26.8",
+   "lap": 1,
+   "cars": [
+    "#28 eacyy",
+    "#2 Kegis",
+    "Car #21 (hidden name, slot 5)",
+    "Car #47 (hidden name, slot 6)",
+    "#3 TTV/GreMi_Gaming",
+    "#36 xOry9",
+    "Car #24 (hidden name, slot 12)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 T6-T7 pile-up",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 T6: the first contact (game-logged only) was between Car #24 (slot 12), 1.6 m off his line, and eacyy, just back from an off and moving away; either line avoids it, and both slid. Within 0.6-4 s Car #21, Car #47, xOry9, GreMi and Kegis arrived at the spinning cars (closing 32-75 km/h), most steering or braking to avoid. eacyy retired, Car #21 lost 11.4 s, Car #24 6.9 s, Car #47 3.0 s. No single clear cause.",
+   "lines_at_fault": [
+    "#28 eacyy",
+    "Car #21 (hidden name, slot 5)",
+    "Car #47 (hidden name, slot 6)",
+    "#36 xOry9",
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame eacyy, Car #21, Car #47, xOry9 and GreMi for not being alongside, but all but the first touch were cars arriving at a lap 1 spin with little time, and the first touch is unclear (either line avoids it).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 4,
+   "time": "0:35.5",
+   "lap": 1,
+   "cars": [
+    "#28 eacyy",
+    "Car #32 (hidden name, slot 7)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Car behind touched an already retired car",
+   "sev": 0,
+   "confidence": "low",
+   "why": "eacyy had already retired after the T6 pile-up and was slow off his line when Car #32 (slot 7), closing 31 km/h, touched him; Car #32 lost 1.6 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 5,
+   "time": "1:36.0",
+   "lap": 2,
+   "cars": [
+    "#2 Kegis",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Defender back to his line on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At 320-347 km/h Kegis pulled out of the tow (closing 27 km/h, not alongside, -1.7 m at 0.2 s) and Car #2 (slot 9) moved 1.8 m back to his line (ending 0.2 m from it); Kegis went off 1 s but lost nothing. GreMi LAS-24: defender moving back to the racing line while the attacker closes fast and is not alongside = racing incident.",
+   "lines_at_fault": [
+    "#2 Kegis"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Kegis for not being alongside; GreMi LAS-24 makes this a racing incident (both could have done better).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 6,
+   "time": "2:27.5",
+   "lap": 2,
+   "cars": [
+    "#56 [ET8] Benjamin Prior",
+    "Car #70 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.10 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "2:37.9",
+   "lap": 2,
+   "cars": [
+    "#56 [ET8] Benjamin Prior",
+    "Car #70 (hidden name, slot 11)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#56 [ET8] Benjamin Prior",
+     "touches": [
+      {
+       "time": "2:38.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Clipped the leader from behind in a fast corner",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At the T13 apex at 225 km/h Benjamin, nose only level with the leader's tail (0.08 m, 0.6 m to the side), closed 5 km/h and touched Car #70 (slot 11), who was on his line; Car #70 went off 1.75 s and lost 0.78 s and the lead.",
+   "lines_at_fault": [
+    "#56 [ET8] Benjamin Prior"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 8,
+   "time": "3:57.2",
+   "lap": 3,
+   "cars": [
+    "Car #47 (hidden name, slot 6)",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.51 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "4:32.5",
+   "lap": 4,
+   "cars": [
+    "Car #47 (hidden name, slot 6)",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.45 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "4:56.6",
+   "lap": 4,
+   "cars": [
+    "#56 [ET8] Benjamin Prior",
+    "Car #70 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.05 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "5:07.6",
+   "lap": 4,
+   "cars": [
+    "Car #47 (hidden name, slot 6)",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.39 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 12,
+   "time": "6:23.9",
+   "lap": 5,
+   "cars": [
+    "Car #21 (hidden name, slot 5)",
+    "Car #24 (hidden name, slot 12)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.53 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "6:59.7",
+   "lap": 5,
+   "cars": [
+    "Car #21 (hidden name, slot 5)",
+    "Car #24 (hidden name, slot 12)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.67 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 14,
+   "time": "7:16.3",
+   "lap": 5,
+   "cars": [
+    "Car #47 (hidden name, slot 6)",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact; most lost by anyone 0.00 s, no spin, no real off, no place lost through it.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "7:17.9",
+   "lap": 5,
+   "cars": [
+    "Car #21 (hidden name, slot 5)",
+    "Car #24 (hidden name, slot 12)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #24 (hidden name, slot 12)",
+     "touches": [
+      {
+       "time": "7:18.9",
+       "sev": 6
+      }
+     ],
+     "sev": 6,
+     "points": -4
+    }
+   ],
+   "type": "Rejoined at full speed into a braking car",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "Final lap, T14: Car #24 (slot 12), coming back from a 1.0 s off with no braking at all (100% later than his own laps), closed 96 km/h on Car #21, who was braking for the corner, and hit him; both spun and went off 7 s. An aggressive rejoin that leaves the other car no time is the rejoiner's fault, sev 5+ (GreMi LOS-15); at this closing speed sev 6.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 15,
+  "faults": 2,
+  "fault": 2,
+  "both": 0,
+  "ri": 3,
+  "none": 10,
+  "points": {
+   "#56 [ET8] Benjamin Prior": -0.5,
+   "Car #24 (hidden name, slot 12)": -4
+  },
+  "lines_agreement": "1/4",
+  "engine_agreement": "10/15"
+ }
+}
