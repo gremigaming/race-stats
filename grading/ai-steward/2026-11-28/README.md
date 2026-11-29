@@ -154,3 +154,22 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | driver | points |
 |---|---|
 | #69 Ayrton_Senna109 | -1 |
+
+## Silverstone (2026-11-28_16-50-54_Silverstone_Race2)
+
+11 incidents: 3 one driver at fault, 0 both at fault, 5 racing incidents, 3 not an incident. Lines agreement 2/8 (where run), engine agreement 3/11.
+
+- 0:09.7 L1 **ri** -. Side by side on the straight, the mover lost out: Lap 1: vanderdeured, falling back from alongside (3.3 m), came across toward Outdoorflame (0.45 m beyond his line per the lines) and lost 1.0 s and the place himself; Outdoorflame 0.24 s. Lines: Lines blame vanderdeured for 0.45 m, right at the limit, but he was the only one who lost out: racing incident.
+- 0:15.3 L1 **ri** -. Tap from behind, only the hitter lost out: Lap 1 into T1 Car #3 (slot 8), never alongside (-1.6 m at 0.2 s), closed 17 km/h and tapped Senna; Car #3 slid and lost 1.8 s and two places, Senna nothing. Lines: Lines blame Car #3 for not being alongside, but only he lost out: racing incident.
+- 0:20.9 L1 **fault** #6 Stepino81 (sev 3, -0.5). Moved into the car ahead while not alongside: Lap 1 T2: Stepino, not alongside (-0.7 m at 0.2 s, -0.14 m at the touch), closed 13 km/h and was 2.0 m beyond his line toward Car #3 (slot 8), who steered away (-1.8 m); Car #3 went off, lost 1.0 s and the place to Stepino.
+- 0:38.5 L1 **fault** Car #3 (hidden name, slot 8) (sev 4, -1). Dive not far enough alongside: Lap 1 into T3 Car #3 (slot 8) was 1.7 m behind 0.5 s before the touch and only 0.9 m alongside at it (needs ~2.5 m), closing 5 km/h; vanderdeured, on his line and steering away, spun with him (3.7 s, off 4.25 s), Car #3 spun too.
+- 3:17.1 L2 **fault** #15 Outdoorflame83 (sev 4, -1). Turned in on a car that was alongside: At T11 niet_Lars123 had been alongside before turn-in (2.7-4.2 m 0.5-1 s before) and had no room left (-1.0 m); Outdoorflame came 0.9 m off his expected line toward him. niet_Lars123 spun, lost 13.4 s and P5->P9.
+- 3:44.2 L3 **ri** -. Tap from behind, only the hitter lost out: At T1 Senna, never alongside (-2.9 m at 0.2 s) and already a little loose (6.8 deg), closed 23 km/h and touched vanderdeured; Senna spun (13.1 s), vanderdeured lost nothing. Lines: Lines blame Senna for not being alongside, but only he lost out: racing incident.
+- 6:59.9 L4 **ri** -. Side by side on the exit, only one car lost out: On the T11 exit Prijo was alongside (2.45 m); the lines have Prijo 0.57 m off his line toward Car #3 (slot 8), the fact sheet has Car #3 1.8 m toward Prijo, and neither line avoids the touch. Prijo spun (7.6 s), Car #3 lost nothing. Lines: Lines blame Prijo for 0.57 m, but the fact sheet has Car #3 moving 1.8 m toward him on the exit and neither line avoids it: racing incident.
+- 8:12.9 L5 **ri** -. Last-lap battle at T11: Last lap: Car #4 (slot 7) tapped Kegis from behind into T11 (closing 27 km/h, not alongside), then on the exit Kegis, alongside (2.9 m), came 2.2 m toward Car #4, who went off 1.75 s. Positions stayed the same and the time lost could not be measured (both finished right after). Lines: Lines blame Car #4 (tap into T11) and Kegis (exit), but neither touch changed the order and the harm is not measurable: racing incident.
+
+| driver | points |
+|---|---|
+| Car #3 (hidden name, slot 8) | -1 |
+| #15 Outdoorflame83 | -1 |
+| #6 Stepino81 | -0.5 |
