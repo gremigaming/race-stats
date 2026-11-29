@@ -261,3 +261,34 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 |---|---|
 | Car #69 (hidden name, slot 12) | -1 |
 | Car #70 (hidden name, slot 11) | -0.5 |
+
+## Stream summary (11 races)
+
+Incidents judged: 399. Calls: 36 fault, 2 both, 100 racing incident, 261 none.
+
+Agreed with the expected lines on 22 of 162 incidents where the lines ran (they often blame the car that is not alongside even when harm is small, defending is late, or a rejoin is involved). Agreed with the engine on 208 of 399.
+
+| Driver | Points |
+|---|---|
+| Car #24 (hidden name, slot 12) | -4 |
+| #8 Stepino81 | -3 |
+| #15 vanderdeured | -2.5 |
+| #8 ItzH1ddegam1ng | -1.5 |
+| #19 toni2608 | -1.5 |
+| #8 niet_Lars123 | -1 |
+| Car #2 (hidden name, slot 6) | -1 |
+| #3 TTV/GreMi_Gaming | -1 |
+| Car #2 (hidden name, slot 5) | -1 |
+| Car #69 (hidden name, slot 12) | -1 |
+| #86 Overfast-_ | -0.5 |
+| Car #23 (hidden name, slot 16) | -0.5 |
+| #99 jasonri12 | -0.5 |
+| Car #3 (hidden name, slot 11) | -0.5 |
+| #21 SRT rbn | -0.5 |
+| Car #21 (hidden name, slot 5) | -0.5 |
+| #56 [ET8] Benjamin Prior | -0.5 |
+| Car #70 (hidden name, slot 11) | -0.5 |
+| Car #8 (hidden name, slot 3) | 0 |
+| #20 QDR_SHW1KS | 0 |
+| #69 Ayrton_Senna109 | 0 |
+| #21 [ET8] Hamish | 0 |
