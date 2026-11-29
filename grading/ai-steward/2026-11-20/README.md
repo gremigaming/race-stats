@@ -138,3 +138,33 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | #99 jasonri12 | -0.5 |
 | #8 niet_Lars123 | -0.5 |
 | #8 ItzH1ddegam1ng | 0 |
+
+## Hungaroring (2026-11-20_16-49-20_Hungaroring)
+
+42 incidents: 6 one driver at fault, 1 both at fault, 9 racing incidents, 26 not an incident. Lines agreement 5/24 (where run), engine agreement 22/42.
+
+- 0:12.0 L1 **ri** -. Lap 1 T1 side by side, spin: Lap 1 T1: jason got alongside GreMi under braking (0.8 m), both within 0.45 m of their lines (lines: racing incident), and GreMi started to spin; Samy then clipped the rotating GreMi and jason, back from his off, touched him again. GreMi lost 5 s (P11->P17), jason 7.7 s. Lines: Lines blame GreMi for 0.51 m on the Samy touch, but GreMi was already rotating after the first (racing) touch: aftermath.
+- 0:23.1 L1 **ri** -. Side by side at the T2 apex: Lap 1 T2: side by side, both within 0.45 m of their lines (lines: racing incident); both went off 7 s and lost ~17-18 s.
+- 0:36.5 L1 **ri** -. Lap 1 brake zone, both made a mistake: Lap 1 into T3: Car #3 (slot 11), back from a 0.2 s off, braked 50% earlier than his own laps and moved 1.2 m toward vanderdeured, who was coming past (closing 29 km/h) 0.67 m off his line; neither line avoids it. vanderdeured spun (1.6 s), Car #3 lost 1.2 s. Lines: Lines blame vanderdeured for 0.67 m, but Car #3 braked 50% early and moved toward him too, and neither line avoids the touch: both small mistakes.
+- 0:43.2 L1 **fault** #19 toni2608 (sev 3, -0.5). Braked too late into the car ahead: Lap 1 into T5: toni braked 30% later than his own laps and softer (0.16 vs 0.39), 16 km/h over the expected speed, and hit ItzH1ddegam1ng (closing 29 km/h, not alongside at 0.2 s). ItzH lost 1.3 s and 3 places, toni went off 2.25 s.
+- 0:49.0 L1 **ri** -. Lap 1 queue on the run to T6: Lap 1 run to T6: ItzH was 35% slow in the queue when Ethan (24 km/h over the expected speed, alongside only at the touch) came up beside him, and Jakub brushed ItzH at the same speed at the apex. Losses 1.5 / 1.4 / 0.8 s. Lines: Lines blame Ethan and Jakub for not being alongside, but this is the lap 1 queue with ItzH 35% slow and losses around 1 s: lap 1 buffer.
+- 1:08.2 L1 **fault** Car #2 (hidden name, slot 6) (sev 3, -0.5). Ran into a slow car ahead: On the run to T6 Car #2 (slot 6), not alongside (-0.9 m at 0.2 s), closed 24 km/h on niet_Lars (slow after his off at T2, 36% under his apex speed) and hit him; Lars lost 2.7 s. Car #2 did brake early, and Lars was slow, so sev 3 instead of 5.
+- 1:13.5 L1 **ri** -. Tap from behind, only the car behind lost: Braking into T10 Ethan (closing 22 km/h, alongside only at the touch) touched Jakub and spun; Jakub lost nothing. Lines: Lines blame Ethan; he was the only one hurt: racing incident.
+- 1:16.1 L1 **both** #3 TTV/GreMi_Gaming (sev 3, -0.5) + Car #3 (hidden name, slot 11) (sev 3, -0.5). Not alongside + move under braking: Into T10 GreMi came up 33 km/h faster (15 km/h over the expected speed) and was not alongside until the touch (0.3 m at 0.2 s), while Car #3 (slot 11) moved 2.7 m beyond his line toward him under braking; neither line avoids it (F -0.13 / B -1.66). GreMi lost 20.7 s, Car #3 0.77 s and a place. GreMi 29 Nov rulings (MEL-03 / ABU-20): attacker not alongside + late move under braking = both; one lower for lap 1. Lines: Lines blame only GreMi, but Car #3 moved 2.7 m off his line under braking into him (GreMi ABU-20) and keeping his line still touches only lightly: both.
+- 1:26.0 L1 **fault** #8 niet_Lars123 (sev 3, -0.5). Late move across into a faster car: On the run to T9 at 240-250 km/h Car #2 (slot 6) came up 12 km/h faster and pulled out, and niet_Lars moved 3.4 m beyond his line toward him (with Lars on his line no touch, +3.0 m); both lost ~2.3 s. Lines: Lines blame Car #2 for not being alongside, but niet_Lars moved 3.4 m across in front of a faster car pulling out (late defending, rule 6; known lines limit on straights).
+- 1:36.4 L1 **fault** Car #2 (hidden name, slot 6) (sev 3, -0.5). Moved into the car ahead under braking: Braking into T10 Car #2 (slot 6), not alongside (-2.2 m at 0.2 s), closing 17 km/h, moved 1.6 m beyond his line toward niet_Lars (on his line, normal braking) and hit him; Lars lost 7.7 s, Car #2 6.0 s.
+- 1:38.4 L2 **ri** -. Side by side at the T1 apex: At the T1 apex Ethan (alongside 4.3-5 m, off the brake early, 0.48 m off his line) and Car #3 (slot 11), who moved 1.7 m toward him on full brake, touched; neither line alone avoids it. Car #3 spun and lost 3.2 s. Lines: Lines blame Ethan for 0.48 m, but Car #3 moved 1.7 m toward him too and holding his own line still touches (-0.13 m): both small mistakes.
+- 2:03.9 L2 **ri** -. Car ahead sliding: At the T5 apex NEX was sliding 27 deg (own mistake) when Samy, at the same speed (closing 0 km/h), brushed him; only NEX lost time (3.2 s). Lines: Lines blame Samy for not being alongside, but NEX had lost control and Samy was at the same speed: racing incident.
+- 2:12.1 L2 **ri** -. Car ahead ran out of road on the exit: On the T7 exit NEX had run out of road (-1.0 m room) when Samy, partly alongside (0.3-0.9 m) at the same speed (closing 2 km/h) and moving away, touched him; NEX went off 3.25 s and lost 3.5 s and 6 places. Lines: Lines blame Samy for not being alongside, but he was on his line at the same speed moving away while NEX ran out of road: racing incident.
+- 4:13.2 L4 **fault** #8 ItzH1ddegam1ng (sev 2, 0). Squeezed a car alongside under braking: Braking into T1 toni was alongside (1.0-2.6 m) and ItzH1ddegam1ng moved 3.8 m beyond his line toward him (lines 0.56 m); with ItzH on his line no touch (+1.25 m). toni was forced off for 1 s but lost only 0.32 s: sev 2.
+- 4:14.4 L4 **ri** -. Side by side at the T2 apex: Side by side at the T2 apex (1.9-4 m); Pucky moved 1.1 m toward Elias but holding his line still touches (-0.11 m); Elias lost 0.7 s and a place.
+- 4:19.4 L4 **fault** #3 TTV/GreMi_Gaming (sev 3, -0.5). Late brake and move, not alongside: At the T1 apex GreMi braked 22% later than his own laps and moved 2.0 m beyond his line toward NEX while not alongside (-1.4 m at 0.2 s); with GreMi on his line no touch (+2.0 m). NEX went off 0.75 s and lost a place.
+
+| driver | points |
+|---|---|
+| Car #2 (hidden name, slot 6) | -1.0 |
+| #3 TTV/GreMi_Gaming | -1.0 |
+| #19 toni2608 | -0.5 |
+| Car #3 (hidden name, slot 11) | -0.5 |
+| #8 niet_Lars123 | -0.5 |
+| #8 ItzH1ddegam1ng | 0 |
