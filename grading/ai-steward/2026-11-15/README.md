@@ -112,3 +112,24 @@ Points this race: #21 [ET8] Hamish -3.5, Car #15 (hidden name, slot 16) -2.5, Ca
 
 Points this race: none
 
+
+## Bahrain (2026-11-15_17-06-30_Bahrain)
+
+37 incidents: 8 fault, 0 both, 3 RI, 26 none. Expected lines run on 19, agreed 7.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 3 | 0:12.0 | 1 | fault | #19 toni2608 (3, -0.5) | Lap 1 at T2 toni2608 moved 4.4 m beyond his line into Hamish and then 3.7 m into niet_Lars123 (his own line avoids both). The others lost little (Hamish 0.65 s and a place), toni himself 2.4 s; small. |
+| 7 | 0:26.1 | 1 | fault | #8 niet_Lars123 (3, -0.5) | At T3 niet_Lars123 hit Overfast-_ from behind with no overlap (-2.3 m) at 44 km/h closing; Overfast had slowed in the pack after his tap with Tygo. Only Lars lost time (4.8 s, six places); lap 1 keeps it at 3. |
+| 8 | 0:33.9 | 1 | fault | #21 [ET8] Hamish (2, 0) | At T4 Hamish, not alongside (-0.15 m), moved 2.2 m beyond his line into Car #3; his own line avoids it (+0.62 m). Only Hamish lost time (3.0 s), so small. |
+| 11 | 0:40.6 | 1 | ri | #21 [ET8] Hamish, Car #3 (hidden name, slot 14) | At T6 Hamish touched Car #3 from behind at 9 km/h while both stayed on their lines; only Hamish lost time (2.9 s). |
+| 12 | 0:42.6 | 1 | fault | #50 DevilDriver2396 (3, -0.5) | On the exit of T6 DevilDriver2396, 2.0 m alongside, moved 1.8 m beyond his line toward Car #91; his own line avoids the touch (+0.3 m). Car #91 slid (21 deg) and lost 3.3 s and three places. |
+| 17 | 2:40.5 | 2 | ri | #13 Tygo0811, Car #3 (hidden name, slot 14) | Alongside on the straight, then into T9 Car #3 was only 0.9 m alongside on the inside while Tygo0811 was 1.2 m off his line toward him; Tygo spun (0.5 s), Car #3 lost 1.1 s. Both share it, no clear fault. |
+| 23 | 3:46.6 | 3 | fault | #19 toni2608 (3, -0.5) | At T6 toni2608 braked 22% later than on his own laps and moved 2.7 m beyond his line into Car #3 (his own line avoids it, +0.7 m), taking the place; toni lost 4.6 s. |
+| 24 | 3:48.3 | 3 | fault | #13 Tygo0811 (3, -0.5) | At T6 Tygo0811 closed 21 km/h and moved 3.9 m beyond his line toward Car #2, who was moving away; Tygo's own line avoids the touch (+1.2 m). Car #2 lost 1.2 s. |
+| 26 | 3:56.7 | 3 | fault | #19 toni2608 (3, -0.5) | At T7 toni2608 hit Hamish from behind with no overlap (-1.2 m) at 13 km/h closing; toni spun (4.5 s), Hamish slid 20 deg. Car behind must not hit the car ahead. |
+| 35 | 7:01.2 | 5 | ri | #69 Ayrton_Senna109, Car #91 (hidden name, slot 9) | Alongside at 300 km/h on the run to T8 (overlap 4.5 m); the lines put Car #91 0.54 m toward Senna, but the hold-line run says Senna's own line would have avoided it. Both lost real time (3.6 s / 5.5 s). Conflicting data. |
+| 37 | 7:05.5 | 5 | fault | #50 DevilDriver2396 (5, -2) | DevilDriver2396 had been off track 0.75 s before and on the exit of T8 moved 3.0 m toward Senna, who was alongside on the inside; they stayed hooked and slid 7 m across the straight. Senna spun and lost 4.4 s, DevilDriver retired. |
+
+Points this race: #50 DevilDriver2396 -2.5, #19 toni2608 -1.5, #8 niet_Lars123 -0.5, #13 Tygo0811 -0.5
+
