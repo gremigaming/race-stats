@@ -152,3 +152,15 @@ Points this race: #50 DevilDriver2396 -2.5, #19 toni2608 -1.5, #8 niet_Lars123 -
 
 Points this race: #69 Ayrton_Senna109 -2, #13 Tygo0811 -1.0, #19 toni2608 -0.5, Car #91 (hidden name, slot 5) -0.5, Car #2 (hidden name, slot 9) -0.5, #8 Stepino81 -0.5
 
+
+## Abu Dhabi (2026-11-15_17-41-38_Abu_Dhabi)
+
+14 incidents: 0 fault, 0 both, 2 RI, 12 none. Expected lines run on 7, agreed 1.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 8 | 1:25.5 | 1 | ri | #13 Tygo0811, Car #2 (hidden name, slot 6) | At T9 Car #2, fully alongside (4.9 m), moved 3.0 m beyond his line toward Tygo0811 and was the one who lost time (1.8 s); Tygo lost 0.24 s. No clear fault. |
+| 14 | 5:51.4 | 5 | ri | #69 Ayrton_Senna109, #21 ZenoK_22 | At T1 Senna moved 1.4 m beyond his line toward ZenoK_22, who had just been off track; only Senna lost real time (0.9 s, slid 20 deg). |
+
+Points this race: none
+
