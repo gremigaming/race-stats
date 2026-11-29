@@ -16,3 +16,21 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | #15 vanderdeured | -1 |
 | #86 Overfast-_ | -1 |
 | Car #62 (hidden name, slot 4) | -0.5 |
+
+## Abu Dhabi (2026-11-28_14-36-53_Abu_Dhabi)
+
+23 incidents: 4 one driver at fault, 0 both at fault, 3 racing incidents, 16 not an incident. Lines agreement 2/8 (where run), engine agreement 13/23.
+
+- 0:23.7 L1 **ri** -. Lap 1 inside move not alongside, mover lost out: Lap 1 T2: GreMi came up the inside (0.2 m at 0.2 s, 1.0-1.6 m at the touches) and was 1.6-2.5 m beyond his line toward Ethan, but only GreMi lost out (0.51 s, off 1 s, a place); Ethan lost 0.11 s. Lines: Lines blame GreMi for not being alongside, but he was the only one who lost out (0.5 s) on lap 1, so racing incident (only the car that closed lost time).
+- 0:45.8 L1 **fault** Car #13 (hidden name, slot 8) (sev 3, -0.5). Pushed a car off on the exit: GreMi's call: on the T3 exit Car #13 (inside, alongside 4.0 m) was 2.0 m beyond his line toward vanderdeured, who went off 1 s and lost 0.84 s and a place; Car #13 should have taken the wider line. (GreMi's call)
+- 4:58.4 L4 **ri** -. Exit squeeze as the car alongside fell back: On the T3 exit Outdoorflame (on his normal line, -0.48 m vs expected) came across as QDR_SHW1KS dropped from alongside (3.9 m) to 0.5 m; QDR lost 0.81 s, no place, both briefly off. Neither clearly left his line.
+- 5:07.9 L4 **fault** Car #2 (hidden name, slot 10) (sev 5, -2). Ran into the car ahead: GreMi's call: Car #2 (slot 10) closed 28 km/h from behind (-1.9 m) into the T3 apex and hit Car #2 (slot 3), who spun, lost 3.4 s and P8->P11. Sev 5 for the closing speed. Lines: Lines say both were on their lines, but it is a rear-end at 28 km/h closing: GreMi blames the car behind. (GreMi's call)
+- 6:36.7 L5 **fault** Car #62 (hidden name, slot 4) (sev 4, -1). Moved across under braking: GreMi's call: into T3 Car #62 moved 2.9 m beyond his line under full braking toward Car #2 (slot 10), who was alongside (0.7-1.0 m); Car #2 lost 0.95 s and two places. Late move, sev 4. (GreMi's call)
+- 6:41.8 L5 **ri** -. Exit touch, inside car not alongside enough: On the T3 exit Car #62 was 0.8-1.2 m alongside on the inside and steered away (-2.3 m), vanderdeured was on his line (0.03 m); both lost ~0.6 s, Car #62 went off 1 s and lost the place. Lines: Lines blame Car #62 for not being alongside, but he steered away and the touch cost both only ~0.6 s: racing incident.
+- 6:58.8 L5 **fault** Car #2 (hidden name, slot 10) (sev 4, -1). Inside car ran wide into a car alongside on the exit: On the T4 exit the two were fully alongside (4.0 m); Car #2 (slot 10) on the inside was 0.6-0.7 m off his expected line toward Car #62 (Car #2 on his line: no touch, +0.81 m; Car #62 on his line: still a touch). Both lost ~10 s. The inside car must leave room on the exit.
+
+| driver | points |
+|---|---|
+| Car #2 (hidden name, slot 10) | -3 |
+| Car #62 (hidden name, slot 4) | -1 |
+| Car #13 (hidden name, slot 8) | -0.5 |
