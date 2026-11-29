@@ -53,3 +53,36 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #25 (hidden name, slot 5) | -0.5 |
 | Car #2 (hidden name, slot 11) | -0.5 |
 | #50 DevilDriver2396 | 0 |
+
+## Mexico (2026-11-25_20-17-45_Mexico)
+
+44 incidents: 9 one driver at fault, 1 both at fault, 5 racing incidents, 29 not an incident. Lines agreement 7/22 (where run), engine agreement 24/44.
+
+- 0:14.4 L1 **both** Car #2 (hidden name, slot 12) (sev 3, -0.5) + #58 NEX (sev 3, -0.5) + Car #21 (hidden name, slot 6) (sev 3, -0.5). Lap 1 three wide, no room left: Lap 1 run to T2: NEX was alongside both the Ferrari (Car #2, slot 12) and Car #21 (slot 6, Chushi) (overlap 1.2-2.2 m); the Ferrari spun, went off 5.5 s and lost 14 s and P3->P21. GreMi graded this on 26 Nov (MEX-01): the Ferrari should have moved out, NEX could have backed out and Chushi could have stayed to the side; all three sev 3. His call is copied. Lines: Lines put everyone within 0.45 m of their lines (racing incident); GreMi ruled all three could have left more room (MEX-01).
+- 0:17.6 L1 **fault** #21 EthanMoonski (sev 5, -2). Rejoined into a car alongside: Lap 1 T2-T3: ItzH's earlier brushes with Car #19 and Car #9 cost nobody time. On the T3 exit Ethan came back from 1.75 s off track and moved 3.2 m beyond his expected line into ItzH, who was alongside (overlap 4.4 m) with no room needed from him; ItzH lost 11.8 s and P15->P18. Aggressive rejoin into a car with no time to avoid = sev 5 (GreMi LOS-15). Lines: Lines also blame ItzH for the braking-zone touches with Car #19 and Car #9, but those cost nobody anything; the loss came from Ethan's rejoin (rule 7).
+- 0:33.1 L1 **fault** Car #21 (hidden name, slot 14) (sev 5, -2). Lunge into T4 from behind: Car #21 (slot 14) came from 8 m back at 320 km/h (closing 24 km/h) into T4, brushed Stepino and then, braking hard and 1.4 m beyond his expected line, hit Ethan (never alongside, 0.3 m); Stepino, Ethan and niet_Lars123 all spun (8.5 / 4.6 / 9.4 s lost). Lars sliding into Ethan at the apex is the aftermath.
+- 0:35.5 L1 **ri** -. Tap from behind, only the car behind spun: Jakub, not alongside (-0.6 m), closed only 3 km/h into Car #19 at the T4 apex while braking harder than his own laps (1.0 vs 0.5) and spun himself (1.9 s); Car #19 lost nothing. Only the car that closed lost time. Lines: Lines blame Jakub for not being alongside; agreed he caused it, but he was the only one who lost anything (rule: only the closing car lost = racing incident).
+- 0:36.2 L1 **ri** -. Moved toward a car alongside, only the mover lost: Into T4 thomas braked far earlier than his own laps (-73%) and moved 1.8 m beyond his line toward Car #2 (slot 9), who had come alongside (2.6 m); only thomas lost time (1.26 s, P18->P14 net of the lap 1 shuffle), Car #2 gained.
+- 2:00.9 L2 **ri** -. Tap from behind at the apex, own spin: Fentzy, not alongside (-0.66 m, closing 11 km/h), tapped Hamish at the T6 apex, started sliding (10 deg) and was then clipped by Outdoorflame83 (closing 14 km/h); Fentzy spun and lost 7.3 s, Hamish gained 0.5 s, Outdoorflame lost 0.23 s. Only the car that closed lost out. Lines: Lines blame Fentzy for not being alongside; he caused his own spin but nobody else lost anything (racing incident).
+- 2:43.9 L2 **ri** -. Spinning car slid into the car ahead: At the T9 apex thomas got alongside Stepino (2.6 m) braking much harder than his own laps (1.0 vs 0.31), lost the car (34 deg slide) and slid 4.6 m beyond his line into Stepino; thomas spun and lost 1.35 s, Stepino only 0.23 s. Lines: Lines blame thomas for the second touch, but he was already spinning from his own mistake and he alone lost time: racing incident.
+- 3:33.4 L3 **fault** #85 thomas_opjo (sev 5, -2). Squeezed a car alongside, pushed it off: At the T4 apex Stepino was alongside (overlap 2.2 m) and thomas moved 1.7 m beyond his expected line toward him (lines: 0.46 m) with 2.9 m to spare; Stepino went off and lost 13.4 s.
+- 4:29.6 L4 **fault** Car #19 (hidden name, slot 18) (sev 3, -0.5). Moved across on the straight into a car alongside: On the straight Car #19 (slot 18) moved 2.0 m (1.8 m beyond his expected line) toward Jakub, who was fully alongside (overlap 4.7 m) with under 1 m left; with Car #19 on his line there is no touch (+1.5 m). Both lost time (1.15 / 1.68 s). Lines: Lines keep both within 0.45 m, but the fact sheet has Car #19 1.8 m beyond his line toward a car fully alongside on a straight, and the hold-line sim clears the touch only if Car #19 holds his line (GreMi Q5).
+- 4:36.2 L4 **ri** -. Three cars tangled at the T4 apex: At the T4 apex Ethan (just ahead, overlap -0.2 m) moved over Jakub's nose and Car #19 then tapped Jakub (0.2 m); losses 0.56 / 0.6 / 0.97 s, Car #19 off 0.5 s. No clear single wrong move. Lines: Lines blame Jakub (0.9 m off line) and Car #19 (not alongside), but all three lost under 1 s and Ethan also moved across; unclear, racing incident.
+- 4:36.4 L3 **fault** #85 thomas_opjo (sev 4, -1). Late defending move on a straight: Stepino was closing 37 km/h (2.4 m behind 0.2 s before) and thomas moved 5.5 m across (3.5 m beyond his expected line) in front of him; with thomas on his line there is no touch (+4.5 m). Both lost 0.7-0.8 s. Lines: Lines blame Stepino for not being alongside, but this is a late block across a faster car on a straight (rule 6, a known limit of the lines).
+- 4:58.1 L4 **fault** #8 Stepino81 (sev 3, -0.5). Squeezed a car alongside at the apex: At the T3 apex thomas was alongside on the inside (overlap 3.4 m) with no room left (0.05 m) and Stepino was 1.0 m off his expected line toward him (lines); both went off (2.25 / 1.5 s) and lost 1.4 / 2.6 s. thomas's later slide on the exit is the aftermath.
+- 5:14.8 L4 **fault** #85 thomas_opjo (sev 3, -0.5). Ran into the car ahead under braking: Into T4 thomas closed 29 km/h on Stepino, never alongside (-0.07 m), braking harder than his own laps (0.88 vs 0.44) and already sliding (6.6 deg); he hit Stepino (off 0.25 s) and spun himself. Third time he ran into Stepino from behind this race.
+- 5:47.1 L5 **fault** Car #2 (hidden name, slot 9) (sev 3, -0.5). Tap from behind under braking: Into T4 Car #2 (slot 9) closed 8 km/h on Hamish, never alongside (-0.16 m), and tapped him under braking; Hamish lost 6.2 s, Car #2 only 0.19 s. Low closing speed, so sev 3.
+- 6:04.4 L5 **fault** Car #13 (hidden name, slot 20) (sev 4, -1). Clipped the car ahead on the straight: On the straight Car #13 (slot 20), not alongside (-0.2 m, 0.57 m to the side), clipped NEX's rear at 236 km/h; NEX spun and lost 11 s and P4->P8, Car #13 went off and retired. The car ahead owns its line without overlap (rule 2).
+
+| driver | points |
+|---|---|
+| #85 thomas_opjo | -3.5 |
+| #21 EthanMoonski | -2 |
+| Car #21 (hidden name, slot 14) | -2 |
+| Car #13 (hidden name, slot 20) | -1 |
+| Car #2 (hidden name, slot 12) | -0.5 |
+| #58 NEX | -0.5 |
+| Car #21 (hidden name, slot 6) | -0.5 |
+| Car #19 (hidden name, slot 18) | -0.5 |
+| #8 Stepino81 | -0.5 |
+| Car #2 (hidden name, slot 9) | -0.5 |
