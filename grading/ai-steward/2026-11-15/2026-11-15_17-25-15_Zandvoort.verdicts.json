@@ -1,0 +1,604 @@
+{
+ "recording": "2026-11-15_17-25-15_Zandvoort",
+ "track": "Zandvoort",
+ "judged_at": "2026-11-29T13:08:12+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_",
+    "Car #91 (hidden name, slot 5)",
+    "Car #3 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 touches through T1-T2; nobody lost real time (Car #3 0.65 s, under the lap 1 limit).",
+   "lines_at_fault": [
+    "Car #3 (hidden name, slot 11)",
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #3 and Car #91 (Car #91 1.9 m off his line at the T1 apex), but nobody lost real time on lap 1.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:07.3",
+   "lap": 1,
+   "cars": [
+    "#13 Tygo0811",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 into T1: Car #2 braked 27% later than his own laps and touched Tygo0811, but only Car #2 lost time (0.74 s, under the lap 1 limit); Tygo lost 0.2 s.",
+   "lines_at_fault": [
+    "#13 Tygo0811"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Tygo0811 for 0.5 m, but he lost nothing and Car #2 (the late braker) only hurt himself, under the lap 1 limit.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "0:07.9",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #15 (hidden name, slot 6)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "0:08.9",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Late lunge into T1 (lap 1)",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Senna braked 22% later than his own laps and arrived 54 km/h faster than Car #15, getting alongside only in the last 0.2 s; Car #15 lost 4.4 s. A late dive that only gets alongside by braking late is the attacker's fault; late brakers count fully on lap 1.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "lines_note": "Lines keep both within 0.45 m, but Senna braked 22% later than his own laps and closed at 54 km/h (rule 1 late braking).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 4,
+   "time": "1:03.6",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 9)",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the run to T9; both lost under 0.4 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "1:19.8",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T1, 10 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 6,
+   "time": "1:28.2",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T2; nobody lost time.",
+   "lines_at_fault": [
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #91 for not being alongside, but nobody lost real time (no harm gate).",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "1:39.5",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the run to T3; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "1:45.0",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #2 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side-by-side tap on the straight; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "1:45.6",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two light taps T5-T6; nobody lost time.",
+   "lines_at_fault": [
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #91 for not being alongside, but nobody lost real time (no harm gate).",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "1:53.3",
+   "lap": 2,
+   "cars": [
+    "#13 Tygo0811",
+    "#19 toni2608"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608",
+     "touches": [
+      {
+       "time": "1:54.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Braked too softly into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T6, both coming back from the run-off, toni2608 braked softly (max ~50%) and hit Tygo0811 from behind without overlap; toni's own line avoids it (+3.2 m). Only toni lost time (8.1 s).",
+   "lines_at_fault": [
+    "#19 toni2608"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "2:07.0",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #91 (hidden name, slot 5)",
+     "touches": [
+      {
+       "time": "2:08.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside enough, hit the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T8 Car #91 went for the inside without overlap (-0.25 m) and touched Stepino81, who spun (64 deg) and lost 1.4 s and the place to Car #91.",
+   "lines_at_fault": [
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "2:10.6",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#13 Tygo0811"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T8, 13 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "2:31.6",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T1, 6 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "2:32.7",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#13 Tygo0811"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "2:33.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    },
+    {
+     "driver": "#13 Tygo0811",
+     "touches": [
+      {
+       "time": "2:33.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Contact at speed on the main straight",
+   "sev": 4,
+   "confidence": "low",
+   "why": "At 320 km/h Senna closed 25 km/h on Tygo0811 with only 0.6 m overlap and braked 30% later than his own laps, while Tygo braked 19% earlier than his own laps and stayed 1.6 m off his line toward Senna (Tygo's line avoids the touch, +0.17 m). Senna spun and retired.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame only Senna (not alongside), but Tygo braked early and left his line toward a car closing fast; the hold-line run says his own line avoids it (late braking + late move = both, LOS-04).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 15,
+   "time": "3:09.2",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T7; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 16,
+   "time": "3:54.4",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "#13 Tygo0811"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Tygo0811",
+     "touches": [
+      {
+       "time": "3:55.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "On the run to T2 Tygo0811 closed 32 km/h on Stepino81 with no overlap and hit him; Stepino was not braking early (brake point 10% later than his own). Stepino lost 0.3 s, Tygo 2.5 s.",
+   "lines_at_fault": [
+    "#13 Tygo0811"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 17,
+   "time": "4:03.5",
+   "lap": 4,
+   "cars": [
+    "Car #2 (hidden name, slot 9)",
+    "Car #3 (hidden name, slot 11)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Light tap under braking",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Into T2 Car #3 touched Car #2 from behind at 7 km/h while Car #2 was 0.9 m off his line toward him; Car #2 lost 0.9 s, Car #3 4.5 s. GreMi called a similar low-speed tap a racing incident (B1-05).",
+   "lines_at_fault": [
+    "Car #3 (hidden name, slot 11)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #3 for not being alongside, but it was a 7 km/h tap with Car #2 also off his line toward him, like GreMi's racing-incident precedent B1-05.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 18,
+   "time": "4:21.3",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Tap at T7 while Overfast slid; GreMi lost 0.49 s and the place himself, Overfast 0.29 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 19,
+   "time": "4:29.0",
+   "lap": 4,
+   "cars": [
+    "#86 Overfast-_",
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the run to T8; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 20,
+   "time": "4:59.3",
+   "lap": 5,
+   "cars": [
+    "#86 Overfast-_",
+    "Car #91 (hidden name, slot 5)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_",
+     "touches": [
+      {
+       "time": "5:00.3",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Ran wide into the car outside on the exit",
+   "sev": 2,
+   "confidence": "low",
+   "why": "Side by side on the exit of T1 (overlap 4.7 m); Overfast-_ on the inside left his line by 0.7 m toward Car #91 and spun (6.6 s lost); Car #91 lost nothing. Inside car must leave room on the exit; only he paid for it.",
+   "lines_at_fault": [
+    "#86 Overfast-_"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 21,
+   "time": "5:15.2",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Exit tap at T2; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "5:25.3",
+   "lap": 5,
+   "cars": [
+    "Car #2 (hidden name, slot 9)",
+    "#19 toni2608"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (hidden name, slot 9)",
+     "touches": [
+      {
+       "time": "5:26.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside enough on the exit",
+   "sev": 3,
+   "confidence": "low",
+   "why": "On the exit of T2 Car #2, only 0.8 m alongside, moved 1.7 m beyond his line toward toni2608; his own line avoids the touch (+1.3 m). toni lost 2.3 s.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "lines_note": "Lines keep both within 0.45 m, but the last-second line comparison (1.7 m toward toni) and the hold-line run point at Car #2.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 23,
+   "time": "5:31.4",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "5:32.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside enough, contact at the apex",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At T5 Stepino81 was never alongside enough (0.8-1.4 m) and leaned 1.1 m off his line into Overfast-_; Overfast lost 1.3 s and the place to Stepino.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 23,
+  "faults": 8,
+  "fault_one": 7,
+  "both": 1,
+  "ri": 1,
+  "none": 14,
+  "lines_run": 13,
+  "lines_agree": 5,
+  "points": {
+   "#69 Ayrton_Senna109": -2,
+   "#13 Tygo0811": -1.0,
+   "#19 toni2608": -0.5,
+   "Car #91 (hidden name, slot 5)": -0.5,
+   "Car #2 (hidden name, slot 9)": -0.5,
+   "#8 Stepino81": -0.5
+  }
+ }
+}

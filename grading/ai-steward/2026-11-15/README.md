@@ -133,3 +133,22 @@ Points this race: none
 
 Points this race: #50 DevilDriver2396 -2.5, #19 toni2608 -1.5, #8 niet_Lars123 -0.5, #13 Tygo0811 -0.5
 
+
+## Zandvoort (2026-11-15_17-25-15_Zandvoort)
+
+23 incidents: 7 fault, 1 both, 1 RI, 14 none. Expected lines run on 13, agreed 5.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 3 | 0:07.9 | 1 | fault | #69 Ayrton_Senna109 (4, -1) | Senna braked 22% later than his own laps and arrived 54 km/h faster than Car #15, getting alongside only in the last 0.2 s; Car #15 lost 4.4 s. A late dive that only gets alongside by braking late is the attacker's fault; late brakers count fully on lap 1. |
+| 10 | 1:53.3 | 2 | fault | #19 toni2608 (3, -0.5) | Into T6, both coming back from the run-off, toni2608 braked softly (max ~50%) and hit Tygo0811 from behind without overlap; toni's own line avoids it (+3.2 m). Only toni lost time (8.1 s). |
+| 11 | 2:07.0 | 2 | fault | Car #91 (hidden name, slot 5) (3, -0.5) | Into T8 Car #91 went for the inside without overlap (-0.25 m) and touched Stepino81, who spun (64 deg) and lost 1.4 s and the place to Car #91. |
+| 14 | 2:32.7 | 3 | both | #69 Ayrton_Senna109 (4, -1), #13 Tygo0811 (3, -0.5) | At 320 km/h Senna closed 25 km/h on Tygo0811 with only 0.6 m overlap and braked 30% later than his own laps, while Tygo braked 19% earlier than his own laps and stayed 1.6 m off his line toward Senna (Tygo's line avoids the touch, +0.17 m). Senna spun and retired. |
+| 16 | 3:54.4 | 4 | fault | #13 Tygo0811 (3, -0.5) | On the run to T2 Tygo0811 closed 32 km/h on Stepino81 with no overlap and hit him; Stepino was not braking early (brake point 10% later than his own). Stepino lost 0.3 s, Tygo 2.5 s. |
+| 17 | 4:03.5 | 4 | ri | Car #2 (hidden name, slot 9), Car #3 (hidden name, slot 11) | Into T2 Car #3 touched Car #2 from behind at 7 km/h while Car #2 was 0.9 m off his line toward him; Car #2 lost 0.9 s, Car #3 4.5 s. GreMi called a similar low-speed tap a racing incident (B1-05). |
+| 20 | 4:59.3 | 5 | fault | #86 Overfast-_ (2, 0) | Side by side on the exit of T1 (overlap 4.7 m); Overfast-_ on the inside left his line by 0.7 m toward Car #91 and spun (6.6 s lost); Car #91 lost nothing. Inside car must leave room on the exit; only he paid for it. |
+| 22 | 5:25.3 | 5 | fault | Car #2 (hidden name, slot 9) (3, -0.5) | On the exit of T2 Car #2, only 0.8 m alongside, moved 1.7 m beyond his line toward toni2608; his own line avoids the touch (+1.3 m). toni lost 2.3 s. |
+| 23 | 5:31.4 | 5 | fault | #8 Stepino81 (3, -0.5) | At T5 Stepino81 was never alongside enough (0.8-1.4 m) and leaned 1.1 m off his line into Overfast-_; Overfast lost 1.3 s and the place to Stepino. |
+
+Points this race: #69 Ayrton_Senna109 -2, #13 Tygo0811 -1.0, #19 toni2608 -0.5, Car #91 (hidden name, slot 5) -0.5, Car #2 (hidden name, slot 9) -0.5, #8 Stepino81 -0.5
+
