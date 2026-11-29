@@ -1,0 +1,425 @@
+{
+ "recording": "2026-11-18_19-51-49_Spa",
+ "track": "Spa",
+ "judged_at": "2026-11-29T13:02:01Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.6",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#19 DDRK"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T1 side by side brush, nobody lost time (toni gained two places).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:07.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#2 Alexowitsh77"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T1 tap, losses 0.18 / 0.15 s, Alexowitsh off for 0.25 s only.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:17.6",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Side by side at 300+ km/h on lap 1 (overlap 1.3-4 m), both within 0.1 m of their expected lines; Overfast lost 1.07 s, no slide, no place lost. Nobody moved.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 4,
+   "time": "0:19.7",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 brush on the run to T2, losses 0.04 / 0.09 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "0:22.7",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "0:23.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Drifted into a car alongside on the straight",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Overfast was alongside (overlap 1.0 -> 2.6 m) with no room left on his side (0.09 m) and on his expected line (0.0 m); Senna, just back from a 0.25 s off and with 5.4 m to spare, was 0.49 m off his line toward him (lines). Overfast spun and lost 2.4 s and a place.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 6,
+   "time": "0:35.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 side by side into T4",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Stepino got alongside under braking (0.9 m at 0.5 s, 3.8 m at the touch); neither expected line avoids the touch (-0.94 / -1.93 m). Both went off ~1 s and lost 0.75 / 1.0 s on lap 1.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "1:05.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at the T10 apex, losses 0.20 / 0.22 s, no slide.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Senna for 0.48 m, but nobody lost real time (no harm gate in the lines)."
+  },
+  {
+   "n": 8,
+   "time": "1:41.9",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#19 DDRK",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 pack into T15",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 into T15: toni (overlap 1.5-1.9 m, 0.3 m off his line) brushed ItzH1ddegam1ng, who then nudged the sliding DDRK. Losses 0.96 (toni, lost a place) / 0.40 s, all under the lap 1 line.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 9,
+   "time": "2:15.4",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608",
+    "#2 Alexowitsh77"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush at 300 km/h, toni lost 0.31 s, no slide.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "2:22.6",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush on the run to T4, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 11,
+   "time": "2:49.4",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush into T9, nobody lost time (0.0 s each).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "4:14.4",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 DDRK"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T4 apex brush, losses -0.13 / 0.19 s.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Senna for 0.51 m, but DDRK lost only 0.19 s: no harm."
+  },
+  {
+   "n": 13,
+   "time": "4:46.8",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#2 Alexowitsh77"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Alexowitsh moved 1.4 m toward Senna under braking for T12, but Senna (not alongside, -0.1 m) steered away and lost only 0.48 s; no slide.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "5:20.4",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side into T15",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Fully alongside into T15 (overlap 5-35 m); Senna had run out of road (-2.4 m, off 0.25 s before) and both lost a little (0.55 / 0.9 s, both off 0.25 s). No clear wrong move.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "5:34.9",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608",
+     "touches": [
+      {
+       "time": "5:35.9",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Dive not alongside into T1",
+   "sev": 5,
+   "confidence": "high",
+   "why": "toni was never alongside into La Source (-3.3 m at 0.5 s, -0.8 m at the touch), braked 0.81 vs 0.5 on his own laps and moved 4.7 m across with no room left; ItzH1ddegam1ng spun, lost 6.0 s and P4->P10. The second touch is the same spin.",
+   "lines_at_fault": [
+    "#19 toni2608"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 16,
+   "time": "5:35.6",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 DDRK"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T1 tap during the same lap 4 scramble, losses 0.33 / 0.34 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 17,
+   "time": "5:45.7",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 DDRK"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush at 310 km/h, nobody lost time.",
+   "lines_at_fault": [
+    "#19 DDRK"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame DDRK (not alongside), but nobody lost anything."
+  },
+  {
+   "n": 18,
+   "time": "6:39.0",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 DDRK"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Car ahead sliding into the inside car",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Senna was already sliding (17.8 deg) at the T12 apex and moved 0.6 m beyond his line toward DDRK, who was on the inside with no room left (-0.08 m), only 7 km/h faster and steering away (-0.6 m). Senna spun and lost 5.75 s.",
+   "lines_at_fault": [
+    "#19 DDRK"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame DDRK for not being alongside, but he was at his normal speed (156 vs 153 km/h) and Senna slid into him from his own mistake: racing incident like GreMi R7-9 / R8-2."
+  },
+  {
+   "n": 19,
+   "time": "8:55.2",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish",
+   "sev": 0,
+   "confidence": "high",
+   "why": "After the finish line (both cars had taken the flag).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 19,
+  "faults": 2,
+  "fault": 2,
+  "both": 0,
+  "ri": 5,
+  "none": 12,
+  "points": {
+   "#69 Ayrton_Senna109": -0.5,
+   "#19 toni2608": -2
+  },
+  "lines_agreement": "2/6",
+  "engine_agreement": "12/19"
+ }
+}

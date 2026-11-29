@@ -30,3 +30,20 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #2 (hidden name, slot 5) | 0 |
 | #13 Jakubm18_F1 | 0 |
 
+## Spa (2026-11-18_19-51-49_Spa)
+
+19 incidents: 2 one driver at fault, 0 both at fault, 5 racing incidents, 12 not an incident. Lines agreement 2/6 (where run), engine agreement 12/19.
+
+- 0:17.6 L1 **ri** -. Side by side on the straight: Side by side at 300+ km/h on lap 1 (overlap 1.3-4 m), both within 0.1 m of their expected lines; Overfast lost 1.07 s, no slide, no place lost. Nobody moved.
+- 0:22.7 L1 **fault** #69 Ayrton_Senna109 (sev 3, -0.5). Drifted into a car alongside on the straight: Overfast was alongside (overlap 1.0 -> 2.6 m) with no room left on his side (0.09 m) and on his expected line (0.0 m); Senna, just back from a 0.25 s off and with 5.4 m to spare, was 0.49 m off his line toward him (lines). Overfast spun and lost 2.4 s and a place.
+- 0:35.3 L1 **ri** -. Lap 1 side by side into T4: Stepino got alongside under braking (0.9 m at 0.5 s, 3.8 m at the touch); neither expected line avoids the touch (-0.94 / -1.93 m). Both went off ~1 s and lost 0.75 / 1.0 s on lap 1.
+- 1:41.9 L1 **ri** -. Lap 1 pack into T15: Lap 1 into T15: toni (overlap 1.5-1.9 m, 0.3 m off his line) brushed ItzH1ddegam1ng, who then nudged the sliding DDRK. Losses 0.96 (toni, lost a place) / 0.40 s, all under the lap 1 line.
+- 5:20.4 L3 **ri** -. Side by side into T15: Fully alongside into T15 (overlap 5-35 m); Senna had run out of road (-2.4 m, off 0.25 s before) and both lost a little (0.55 / 0.9 s, both off 0.25 s). No clear wrong move.
+- 5:34.9 L4 **fault** #19 toni2608 (sev 5, -2). Dive not alongside into T1: toni was never alongside into La Source (-3.3 m at 0.5 s, -0.8 m at the touch), braked 0.81 vs 0.5 on his own laps and moved 4.7 m across with no room left; ItzH1ddegam1ng spun, lost 6.0 s and P4->P10. The second touch is the same spin.
+- 6:39.0 L4 **ri** -. Car ahead sliding into the inside car: Senna was already sliding (17.8 deg) at the T12 apex and moved 0.6 m beyond his line toward DDRK, who was on the inside with no room left (-0.08 m), only 7 km/h faster and steering away (-0.6 m). Senna spun and lost 5.75 s. Lines blame DDRK for not being alongside, but he was at his normal speed (156 vs 153 km/h) and Senna slid into him from his own mistake: racing incident like GreMi R7-9 / R8-2.
+
+| driver | points |
+|---|---|
+| #69 Ayrton_Senna109 | -0.5 |
+| #19 toni2608 | -2 |
+
