@@ -124,3 +124,16 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | driver | points |
 |---|---|
 | Car #13 (hidden name, slot 11) | -2 |
+
+## Brazil (2026-11-28_16-16-31_Brazil)
+
+24 incidents: 1 one driver at fault, 0 both at fault, 3 racing incidents, 20 not an incident. Lines agreement 3/12 (where run), engine agreement 20/24.
+
+- 0:08.6 L1 **fault** #2 Prijo_1926 (sev 3, -0.5). Moved into the car ahead while not alongside: Lap 1 into T1 Prijo was barely alongside (-0.9 m at 0.2 s, 0.4 m at the touch) and moved 2.3 m beyond his line into Car #2 (slot 7); with Prijo on his line there is no touch (+1.57 m). Car #2 spun (1.0 s, P9->P12). GreMi then touched Prijo, who was already sliding (21.8 deg): aftermath. Lines: Lines also blame GreMi for the second touch, but Prijo was already sliding from his own first touch: aftermath (the first hitter owns it).
+- 1:32.9 L2 **ri** -. Side by side under braking, the mover lost out: Into T2 Senna was passing (4.4 m alongside) and Elias was 0.6-0.7 m off his line toward him; only Elias lost time (1.44 s, P1->P3) after a slide. Lines: Lines blame Elias for 0.67 m, but he was the only one who lost out: racing incident.
+- 2:05.6 L2 **ri** -. Side by side on the exit, both spun off: On the T7 exit BestNoah (1.9 m alongside, falling back) and Stepino touched with both on their lines (lines: racing incident; neither line avoids it, -0.48 / -1.88 m). Both went off 2.5 s; Stepino spun (P5->P9), BestNoah lost 3.4 s.
+- 2:46.0 L3 **ri** -. Side by side on the exit: Alongside on the T2 exit (2.4-2.7 m), both on their lines; Senna went off 1 s and lost two places (0.21 s), Kegis off 2.25 s.
+
+| driver | points |
+|---|---|
+| #2 Prijo_1926 | -0.5 |

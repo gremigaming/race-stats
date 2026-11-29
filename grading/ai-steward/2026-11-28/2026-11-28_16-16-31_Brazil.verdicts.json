@@ -1,0 +1,508 @@
+{
+ "recording": "2026-11-28_16-16-31_Brazil",
+ "track": "Brazil",
+ "judged_at": "2026-11-29T13:33:58+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:08.2",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 side by side at T1",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T1; losses 0.27 / -0.24 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:08.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #2 (hidden name, slot 7)",
+    "#2 Prijo_1926"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Prijo_1926",
+     "touches": [
+      {
+       "time": "0:09.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved into the car ahead while not alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 into T1 Prijo was barely alongside (-0.9 m at 0.2 s, 0.4 m at the touch) and moved 2.3 m beyond his line into Car #2 (slot 7); with Prijo on his line there is no touch (+1.57 m). Car #2 spun (1.0 s, P9->P12). GreMi then touched Prijo, who was already sliding (21.8 deg): aftermath.",
+   "lines_at_fault": [
+    "#2 Prijo_1926",
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines also blame GreMi for the second touch, but Prijo was already sliding from his own first touch: aftermath (the first hitter owns it).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "0:11.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside on the T1 exit, both on their lines; nobody lost time.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:12.5",
+   "lap": 1,
+   "cars": [
+    "Car #34 (hidden name, slot 5)",
+    "#8 niet_Lars123"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside on the T1 exit; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "0:20.5",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 7)",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush at 300 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 6,
+   "time": "0:23.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T2 (closing 16 km/h); nobody lost time.",
+   "lines_at_fault": [
+    "#86 Overfast-_"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Overfast for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "0:42.3",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 7)",
+    "#2 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T5 (closing 4 km/h); Car #2 (slot 7) lost 0.82 s on lap 1.",
+   "lines_at_fault": [
+    "#2 Prijo_1926"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Prijo for not being alongside, but the car ahead lost under 1 s on lap 1: under the lap 1 line.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "1:16.8",
+   "lap": 2,
+   "cars": [
+    "#25 EliasHIF2010",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside into T1; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "1:32.9",
+   "lap": 2,
+   "cars": [
+    "#25 EliasHIF2010",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side under braking, the mover lost out",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Into T2 Senna was passing (4.4 m alongside) and Elias was 0.6-0.7 m off his line toward him; only Elias lost time (1.44 s, P1->P3) after a slide.",
+   "lines_at_fault": [
+    "#25 EliasHIF2010"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Elias for 0.67 m, but he was the only one who lost out: racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 10,
+   "time": "1:47.6",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #34 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside on the run to T4; Stepino lost 0.6 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "1:59.8",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #34 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush on the run to T7; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 12,
+   "time": "2:03.9",
+   "lap": 2,
+   "cars": [
+    "#86 Overfast-_",
+    "Car #69 (hidden name, slot 4)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T7; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "2:05.6",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#15 BestNoah2468"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the exit, both spun off",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "On the T7 exit BestNoah (1.9 m alongside, falling back) and Stepino touched with both on their lines (lines: racing incident; neither line avoids it, -0.48 / -1.88 m). Both went off 2.5 s; Stepino spun (P5->P9), BestNoah lost 3.4 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "2:29.6",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#2 Kegis"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T1; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "2:46.0",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#2 Kegis"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the exit",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Alongside on the T2 exit (2.4-2.7 m), both on their lines; Senna went off 1 s and lost two places (0.21 s), Kegis off 2.25 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 16,
+   "time": "2:48.3",
+   "lap": 3,
+   "cars": [
+    "Car #34 (hidden name, slot 5)",
+    "#8 niet_Lars123"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T2; nobody lost time.",
+   "lines_at_fault": [
+    "#8 niet_Lars123"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame niet_Lars123 for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 17,
+   "time": "2:49.7",
+   "lap": 3,
+   "cars": [
+    "Car #2 (hidden name, slot 3)",
+    "#2 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush at 300 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 18,
+   "time": "2:57.5",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#2 Kegis"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T4; Kegis lost 0.57 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 19,
+   "time": "3:21.8",
+   "lap": 3,
+   "cars": [
+    "Car #2 (hidden name, slot 3)",
+    "#15 BestNoah2468"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light taps",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two taps at T7 / on the run to T8; nobody lost time.",
+   "lines_at_fault": [
+    "#15 BestNoah2468",
+    "Car #2 (hidden name, slot 3)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame BestNoah and Car #2 (slot 3) for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 20,
+   "time": "3:43.5",
+   "lap": 4,
+   "cars": [
+    "Car #34 (hidden name, slot 5)",
+    "#8 niet_Lars123"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T1 (closing 25 km/h); nobody lost time (-0.04 / 0.35 s), no slide.",
+   "lines_at_fault": [
+    "#8 niet_Lars123"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame niet_Lars123 for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 21,
+   "time": "4:20.9",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#2 Kegis"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T7; nobody lost time.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Senna for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "4:54.5",
+   "lap": 5,
+   "cars": [
+    "Car #34 (hidden name, slot 5)",
+    "#8 niet_Lars123"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T1; losses 0.08 / 0.6 s.",
+   "lines_at_fault": [
+    "#8 niet_Lars123"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame niet_Lars123 for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 23,
+   "time": "5:46.9",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside on the T7 exit; losses 0.74 / 0.63 s, no slide.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 24,
+   "time": "6:00.1",
+   "lap": 5,
+   "cars": [
+    "#86 Overfast-_",
+    "Car #69 (hidden name, slot 4)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Both cars had already finished.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 24,
+  "faults": 1,
+  "fault": 1,
+  "both": 0,
+  "ri": 3,
+  "none": 20,
+  "lines_agree": "3/12",
+  "engine_agree": "20/24",
+  "points": {
+   "#2 Prijo_1926": -0.5
+  }
+ }
+}
