@@ -106,3 +106,20 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #25 (hidden name, slot 6) | -1 |
 | Car #2 (hidden name, slot 8) | -1 |
 
+## Silverstone (2026-11-18_20-51-04_Silverstone)
+
+34 incidents: 2 one driver at fault, 0 both at fault, 6 racing incidents, 26 not an incident. Lines agreement 3/7 (where run), engine agreement 20/34.
+
+- 0:05.4 L1 **ri** -. Lap 1 side by side on the start straight: Side by side on the run to T1 (overlap 2.7-5.9 m); braaf moved 2.4 m toward small_octopus but the hold-line sim says small_octopus's line avoids it (+0.36 m) and the lines put both within 0.45 m. braaf spun and collected Car #67 (aftermath); braaf lost 12 s, Car #67 6.7 s.
+- 0:06.9 L1 **ri** -. Lap 1 pack, sliding car into another: Several light lap 1 touches T1-T5; the only cost came at T5 where Rylan, already sliding (10.8 deg), moved 3.6 m into DDRK, who went off 1.25 s but lost only 0.37 s. A lap 1 slide, no clear wrong move.
+- 1:25.7 L1 **ri** -. Lap 1 tap from behind under braking: Into T14 on lap 1 Car #2 (slot 6) came from behind closing 24 km/h on a slow Hamish (-28% apex) but braked fully and earlier than his own laps (-15%), so he tried to avoid it; Hamish slid and lost 0.84 s and a place. Jakub's touch after it cost nothing. Lines blame Car #2 (slot 6) and Jakub for not being alongside, but Car #2 braked hard and early to avoid a slow car on lap 1 (rule 9) and Hamish lost under 1 s.
+- 3:33.5 L3 **fault** #13 Jakubm18_F1 (sev 4, -1). Moved across under braking into a car alongside: Into T8 Car #2 (slot 8) was alongside (3.5-9.5 m overlap) and Jakub moved 4.9 m beyond his line across into him under braking; with Jakub on his line there is no touch (+1.02 m). Car #2 went off 1.75 s and lost 2.5 s and two places. The earlier T7 brush cost nothing. Lines blame Car #2 (slot 8) for not being alongside, but he was 3.5-9.5 m alongside before braking and the lines have Jakub 4 m off his expected line: Jakub moved under braking (GreMi: no moving while braking).
+- 4:36.0 L3 **ri** -. Moved into a car alongside on the straight, only he lost out: On the straight Stepino, already sliding (8.9 deg), moved 2.1 m beyond his line into Hamish, who was alongside; Stepino spun and lost 8.7 s, Hamish lost nothing. Lines blame Stepino for 0.73 m, and he did move, but he was the only one hurt: racing incident (only the car that closed lost time).
+- 6:19.9 L5 **ri** -. Side by side on the run to T1: Side by side for 2 s (overlap 0.2-1.6 m); Jakub moved 1.2 m toward Car #2 (slot 6) but the lines put both within 0.45 m of their lines. Both slid (35-37 deg) and lost 2.8 / 3.4 s.
+- 6:48.1 L5 **ri** -. Side by side under braking, only the mover lost out: Into T8 side by side (overlap 6-14 m); Stepino moved 2.2 m toward Car #2 (slot 6) (Stepino on his line: no touch, +1.53 m), but only Stepino lost out (spun, 0.88 s); lines put both within 0.45 m.
+- 6:51.2 L5 **fault** #13 Jakubm18_F1 (sev 3, -0.5). Squeezed a car alongside at the apex: At the T8 apex Car #2 (slot 6) was alongside (2-13 m overlap) with no room left (-0.8 m) and Jakub moved 1.65 m beyond his line toward him; with Jakub on his line there is no touch (+1.98 m). Car #2 went off 0.5 s and lost the place (0.33 s).
+
+| driver | points |
+|---|---|
+| #13 Jakubm18_F1 | -1.5 |
+
