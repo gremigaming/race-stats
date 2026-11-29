@@ -164,3 +164,48 @@ Points this race: #69 Ayrton_Senna109 -2, #13 Tygo0811 -1.0, #19 toni2608 -0.5, 
 
 Points this race: none
 
+
+## Stream summary (15 Nov 2026)
+
+182 incidents over 9 races: 43 fault, 5 both, 25 racing incident, 109 none. 19 incidents copied from GreMi's own grades (Hungaroring 2, Mexico 1, Brazil 16).
+
+Expected lines were run on 91 incidents; my call matched their blame on 29 (32%). Most differences: lines blame a "not alongside" car for harmless taps (no harm gate), rejoins, and a few where the hold-line run pointed the other way. The live engine matched my at-fault drivers on 117/182 (64%).
+
+| race | incidents | fault | both | RI | none | lines run | lines agree |
+|---|---|---|---|---|---|---|---|
+| Hungaroring | 10 | 2 | 0 | 1 | 7 | 3 | 1 |
+| Melbourne | 9 | 4 | 1 | 1 | 3 | 5 | 2 |
+| Mexico | 23 | 7 | 1 | 4 | 11 | 13 | 5 |
+| Austria | 18 | 4 | 0 | 3 | 11 | 9 | 2 |
+| Brazil | 33 | 10 | 2 | 10 | 11 | 21 | 6 |
+| Losail | 15 | 1 | 0 | 0 | 14 | 1 | 0 |
+| Bahrain | 37 | 8 | 0 | 3 | 26 | 19 | 7 |
+| Zandvoort | 23 | 7 | 1 | 1 | 14 | 13 | 5 |
+| Abu Dhabi | 14 | 0 | 0 | 2 | 12 | 7 | 1 |
+
+Total points for the stream (trial scale; drivers with a fault at sev 1-2 get 0):
+
+| driver | fault calls | points |
+|---|---|---|
+| #8 lars.mudde | 2 | -4.5 |
+| #8 niet_Lars123 | 3 | -4.5 |
+| #21 [ET8] Hamish | 4 | -3.5 |
+| #86 Overfast-_ | 5 | -3.5 |
+| #19 toni2608 | 7 | -3.0 |
+| #50 DevilDriver2396 | 2 | -2.5 |
+| #69 Ayrton_Senna109 | 5 | -2.5 |
+| Car #15 (hidden name, slot 16) | 2 | -2.5 |
+| #20 QDR_SHW1KS | 3 | -2.0 |
+| #69 trex-Leclerc | 1 | -2 |
+| Car #13 (hidden name, slot 9) | 1 | -2 |
+| #13 Tygo0811 | 4 | -1.5 |
+| #15 vanderdeured | 3 | -1.5 |
+| #2 gone-wildcat63 | 1 | -1 |
+| #99 jasonri12 | 2 | -1.0 |
+| Car #91 (hidden name, slot 14) | 1 | -1 |
+| #3 TTV/GreMi_Gaming | 1 | -0.5 |
+| #8 Stepino81 | 3 | -0.5 |
+| Car #2 (hidden name, slot 11) | 1 | -0.5 |
+| Car #2 (hidden name, slot 9) | 1 | -0.5 |
+| Car #91 (hidden name, slot 5) | 1 | -0.5 |
+| Car #2 (hidden name, slot 8) | 1 | 0 |
