@@ -213,3 +213,18 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | #8 Stepino81 | -1 |
 | #21 SRT rbn | -0.5 |
 | #19 toni2608 | 0 |
+
+## Mexico (2026-11-20_21-16-54_Mexico)
+
+16 incidents: 2 one driver at fault, 0 both at fault, 3 racing incidents, 11 not an incident. Lines agreement 1/6 (where run), engine agreement 11/16.
+
+- 1:10.3 L1 **fault** Car #21 (hidden name, slot 5) (sev 3, -0.5). Ran into the car ahead, not alongside: Lap 1 run to T10: Car #21 (slot 5), not alongside (-1.7 m at 0.2 s), closing 11 km/h and 14 km/h over the expected speed, hit Kegis, who was on his line; Kegis spun and lost 8.4 s and 3 places. Sev 4 one lower for lap 1.
+- 1:51.3 L2 **ri** -. Side by side into T5: Fully alongside into T5 (4.7-5.8 m) at the same speed; neither moved clearly toward the other (Car #46 0.5 m); Car #46 lost 0.83 s and a place.
+- 2:03.0 L2 **ri** -. Side by side through T6-T7: Through T6 and T7 Hamish and Car #2 (slot 11) touched twice, both within their lines both times (lines: racing incident); Hamish went off 1.25 s, losing 0.53 s.
+- 2:05.5 L2 **ri** -. Side by side at the T7 apex: At the T7 apex Car #47 (slot 7) was partly alongside (0.7-1.3 m) and both were within their lines (lines: racing incident); Car #47 went off and lost 1.0 s and a place.
+- 2:54.0 L3 **fault** #21 [ET8] Hamish (sev 2, 0). Dive not alongside at the T3 apex: Into T3 gigi14cali (closing 43 km/h in the tow) tapped GreMi, who lost only 0.49 s; at the apex Hamish, not alongside (-1.9 m at 0.5 s), closing 37 km/h, 9 km/h over the expected speed, hit gigi and took the place (gigi lost 0.98 s). Small: sev 2. Lines: Lines also blame gigi14cali for the tap on GreMi, but GreMi lost only 0.49 s: no harm there.
+
+| driver | points |
+|---|---|
+| Car #21 (hidden name, slot 5) | -0.5 |
+| #21 [ET8] Hamish | 0 |
