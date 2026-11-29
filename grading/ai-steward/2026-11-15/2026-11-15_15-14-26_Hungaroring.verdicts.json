@@ -1,0 +1,243 @@
+{
+ "recording": "2026-11-15_15-14-26_Hungaroring",
+ "track": "Hungaroring",
+ "judged_at": "2026-11-29T13:00:08+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:10.6",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 tap into T2, no overlap, 13 km/h; nobody lost time (0.08 s), no slide.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:21.4",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#86 Overfast-_",
+    "#19 toni2608"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "0:22.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the car ahead at the apex (lap 1)",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "GreMi's own grade 1115A-4: Ayrton_Senna109 at fault, sev 3. Senna lost 0.46 s and went off; the follow-on touch Overfast/toni is aftermath.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:21.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#69 GodRichardfalamo"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 apex tap; GodRichardfalamo moved 3.9 m vs his line, but neither car lost time (0.09 s) and nobody slid.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:43.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 tap into T7, 10 km/h, no overlap; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "1:04.4",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 tap at T11, 8 km/h; GreMi lost 0.18 s, nothing else.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 6,
+   "time": "1:11.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 apex tap, 8 km/h; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "1:31.7",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Side-by-side touch at T2; Senna came back from the run-off alongside, but GreMi lost only 0.16 s and Senna 0.09 s, no place lost. Lines: nobody.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 8,
+   "time": "1:56.1",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T6 from behind, no overlap; both lost 0.01 s.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame GreMi for not being alongside enough, but it was a harmless tap (0.01 s lost), so no incident (lines have no harm gate).",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "3:10.5",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 toni2608"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Alongside on the run to T5 (overlap 4.6 m); Senna moved 0.8 m off his line toward toni but had 0.0 m room on his far side; toni lost 0.44 s and a place. Not a clear wrong move.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 10,
+   "time": "3:22.9",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#19 toni2608"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608",
+     "touches": [
+      {
+       "time": "3:23.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Contact at the apex while side by side",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "GreMi's own grade 1115A-1: toni2608 at fault, sev 2. toni lost 3.2 s and slid 40 deg.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Senna (1.1 m off his line), but GreMi graded this incident himself: toni at fault.",
+   "source": "gremi",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 10,
+  "faults": 2,
+  "fault_one": 2,
+  "both": 0,
+  "ri": 1,
+  "none": 7,
+  "lines_run": 3,
+  "lines_agree": 1,
+  "points": {
+   "#69 Ayrton_Senna109": -0.5
+  }
+ }
+}
