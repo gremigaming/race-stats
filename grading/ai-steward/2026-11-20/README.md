@@ -188,3 +188,28 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 |---|---|
 | #8 Stepino81 | -2 |
 | Car #2 (hidden name, slot 5) | -1.0 |
+
+## Brazil (2026-11-20_17-25-11_Brazil)
+
+45 incidents: 3 one driver at fault, 1 both at fault, 9 racing incidents, 32 not an incident. Lines agreement 2/19 (where run), engine agreement 23/45.
+
+- 0:08.2 L1 **fault** #15 vanderdeured (sev 4, -1). Braked too late into the car ahead: Lap 1 T1: vanderdeured braked 21% later than his own laps, 17 km/h over the expected speed, and hit Car #2 (slot 4) from behind (not alongside, -2.1 m at 0.2 s, closing 34 km/h). Car #2 lost 3.5 s and 3 places; his touch on Jakub 0.8 s later came from being hit. Rear-end at 25+ km/h is sev 5 (ABU-15), one lower for lap 1. Lines: Lines also blame Car #2 for the follow-up touch on Jakub, but he had just been hit from behind: on lap 1 a car hit first is not at fault for what follows.
+- 1:25.3 L2 **ri** -. Tap from behind, only the car behind lost: At the T1 apex niet_Lars (not alongside, closing 26 km/h) touched Car #2 (slot 4); only Lars lost time (5.8 s). Lines: Lines blame niet_Lars; he was the only one hurt: racing incident.
+- 2:50.8 L3 **ri** -. Straight-line brush: On the straight SRT rbn was only just alongside (0.2 m) and moving away (-2.5 m) when Stepino, 0.6 m toward him by the old measure but on his expected line per the lines (0.03 m), brushed him; SRT went off 1 s and lost 0.84 s. Lines: Lines blame SRT for not being alongside; on a straight any overlap counts (GreMi Q5) and Stepino holding his line would have avoided it (+0.43 m): no clear fault either way.
+- 2:58.2 L3 **both** #21 SRT rbn (sev 3, -0.5) + #19 toni2608 (sev 2, 0). Rejoin across a car, car behind did not ease off: At T3 SRT rbn, back from a 1.2 s off, came back 1.1 m then 4.8 m off his expected line toward toni, while toni closed 29 km/h on the slow rejoining car without being alongside. toni lost 1.1 s, SRT a place. GreMi LOS-15: rejoin without space + a car that could have avoided it = both.
+- 4:00.1 L4 **fault** #21 SRT rbn (sev 2, 0). Slid into the inside car at the apex: At the T2 apex Stepino was alongside on the inside (1.5-1.9 m) with no room left (0.3 m) and SRT rbn, sliding 10 deg, moved 0.45 m off his line toward him; with SRT on his line no touch (+0.02 m). Stepino lost 1.0 s. Small slide he tried to catch (GreMi Q29): sev 2.
+- 4:05.5 L4 **ri** -. Side by side on the straight: Side by side on the straight (4-7 m); SRT had no road left (-0.6 m) and Stepino was 0.64 m off his line, but Stepino on his line still touches (-1.69 m). Both lost ~2 s. Lines: Lines blame Stepino for 0.64 m, but SRT had run out of road and Stepino keeping his line does not avoid the touch: racing incident.
+- 5:27.9 L5 **ri** -. Partly alongside at the T4 apex: At the T4 apex at 217 km/h SRT rbn was partly alongside on the inside (1.4-1.9 m, under the ~2.5 m that earns room) with no room left, and Stepino was 0.53 m off his line toward him; both went off 2-3 s, SRT spun. Lines: Lines blame Stepino for 0.53 m, but SRT was not far enough alongside to claim the corner (rule 2) and Stepino's move was small: racing incident.
+- 7:14.0 L6 **fault** #8 Stepino81 (sev 4, -1). Moved across on a straight into a car alongside: On the straight at 270 km/h side by side (2.4-6 m), Stepino moved 1.6 m beyond his line toward SRT rbn, who was moving away (-3.0 m); with Stepino on his line there is no touch (+2.3 m). SRT spun and retired. Lines: Lines have Stepino 0.41 m off his line (just under their 0.45 m threshold), but the 1 s move (1.6 m toward) and the hold-line check (+2.3 m) both put it on Stepino; on a straight that is a fault (GreMi Q5).
+- 13:13.7 L11 **ri** -. Light tap at the T7 apex: At the T7 apex toni (not alongside, closing 12 km/h, at the expected speed) and Car #2 (slot 4) touched; both lost ~1 s, no place, no off. Lines: Lines blame toni, but he was at the expected speed and both lost the same small time: racing incident.
+- 13:25.5 L11 **ri** -. Run on the exit, defender moved: On the T8 exit toni came up 7 km/h faster, only just alongside (-0.5 m at 0.2 s, 0.8 m at the second touch), and Car #2 (slot 4) moved 0.7 m toward him (Car #2 on his line: no touch, +1.0 m). Both went off ~1 s and lost ~1.5 s. Like GreMi LAS-24: both could have done better. Lines: Lines blame toni for not being alongside; GreMi LAS-24: defender moving while the attacker is not alongside = racing incident.
+- 15:03.4 L13 **ri** -. Straight-line brush, only the car behind lost: On the run to T3 Elias, partly alongside (1.1-1.9 m) and braking where nobody brakes, brushed stijntjegeffie and spun; only Elias lost out. Lines: Lines blame Elias; he was the only one hurt: racing incident.
+- 19:20.9 L15 **ri** -. Tap from behind on a slow car: Into T8 niet_Lars (not alongside, at the expected speed, normal braking) closed 21 km/h on NEX, who was unusually slow (64 km/h, not braking where he normally does); both then lost ~15 s. Lines: Lines blame niet_Lars, but he was at the expected speed on his normal braking while NEX was unusually slow: no clear fault.
+- 19:57.7 L16 **ri** -. Partly alongside at the T1 apex: At the T1 apex GreMi was partly alongside on the inside (1.2-1.8 m) with no room left and NEX was 0.65 m off his line; neither line avoids the touch (-0.77 / -1.03 m). GreMi spun and lost 4.4 s and 3 places. Lines: Lines blame NEX for 0.65 m, but GreMi was not far enough alongside to claim room and NEX keeping his line still touches: racing incident.
+
+| driver | points |
+|---|---|
+| #15 vanderdeured | -1 |
+| #8 Stepino81 | -1 |
+| #21 SRT rbn | -0.5 |
+| #19 toni2608 | 0 |
