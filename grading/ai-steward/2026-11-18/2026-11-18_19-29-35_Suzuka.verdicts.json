@@ -1,0 +1,444 @@
+{
+ "recording": "2026-11-18_19-29-35_Suzuka",
+ "track": "Suzuka",
+ "judged_at": "2026-11-29T13:00:58Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:05.5",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 straight brush, toni lost 0.39 s, QDR gained, nobody slid.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 2,
+   "time": "0:09.2",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 run to T1, 0.11 s lost, no slide, no place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:09.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 5)",
+    "#19 toni2608"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 pack into T1",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 chain into T1: toni closed on Car #2 (overlap 1.0 m) and was then tapped by Stepino (-1.0 m, closing 16 km/h) while sliding. Losses 1.01 / 0.47 / 0.34 s, nobody spun or went off, in the wet. Wet race (storm).",
+   "lines_at_fault": [
+    "#19 toni2608",
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame toni then Stepino for not being alongside, but this is a lap 1 wet pack with about 1 s lost at most: lap 1 buffer (GreMi Q12, INT1-J)."
+  },
+  {
+   "n": 4,
+   "time": "1:10.9",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Game-logged brush (6 km/h), nobody lost time.",
+   "lines_at_fault": [
+    "#20 QDR_SHW1KS"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame QDR (not alongside), but nobody lost anything; lines have no harm gate."
+  },
+  {
+   "n": 5,
+   "time": "1:31.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 5)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (hidden name, slot 5)",
+     "touches": [
+      {
+       "time": "1:32.2",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Moved across on a straight into a car alongside",
+   "sev": 2,
+   "confidence": "low",
+   "why": "On the run to T11 at 280+ km/h Car #2 moved 2.0 m beyond his expected line toward Stepino, who was partly alongside (overlap 1.0 -> 2.9 m) and steered away 3.5 m; with Car #2 on his line there is no touch (+0.39 m). Stepino off 0.25 s, lost 0.86 s. Sev 3 for a late move, one lower in the wet. Wet race (storm).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 6,
+   "time": "1:33.4",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "QDR completes a pass at the T12 apex with a brush; nobody lost time (Overfast -0.48 s), no slide.",
+   "lines_at_fault": [
+    "#20 QDR_SHW1KS"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame QDR (not alongside), but no harm: the place change is a normal pass."
+  },
+  {
+   "n": 7,
+   "time": "1:39.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Light tap from behind under braking",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Jakub (-0.45 m, closing 17 km/h) touched Stepino into T14 lap 1 in the wet, but braked full (100%) and earlier than his own laps (-13%); Stepino lost 0.64 s, Jakub 1.06 s. Wet race (storm).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 8,
+   "time": "2:03.3",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #2 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T1 apex brush, losses 0.10 / 0.29 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 9,
+   "time": "2:47.0",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two light T8 taps (4-10 km/h), losses 0.33 / 0.07 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 10,
+   "time": "3:31.1",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1",
+     "touches": [
+      {
+       "time": "3:32.1",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Not alongside enough at turn-in",
+   "sev": 2,
+   "confidence": "low",
+   "why": "Jakub was 1.4 m behind 0.5 s before the T14 apex and only 1.7 m alongside at the touch (needs ~2.5 m), came up the inside and hit toni, who went off 0.5 s, lost 0.97 s and the place. Sev 3 one lower in the wet. Wet race (storm).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 11,
+   "time": "4:12.8",
+   "lap": 3,
+   "cars": [
+    "Car #2 (hidden name, slot 5)",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T5 apex brush at 3 km/h, 0.26 s lost.",
+   "lines_at_fault": [
+    "#19 toni2608"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame toni (not alongside), but nobody lost real time."
+  },
+  {
+   "n": 12,
+   "time": "4:23.2",
+   "lap": 3,
+   "cars": [
+    "Car #2 (hidden name, slot 5)",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush on the run to T6, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "5:21.4",
+   "lap": 3,
+   "cars": [
+    "Car #2 (hidden name, slot 5)",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light T14 tap, toni (the car behind) lost 0.5 s, Car #2 gained.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 14,
+   "time": "6:18.6",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "#88 sprintstar-1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T8 brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 15,
+   "time": "6:30.3",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T8 apex brush at 6 km/h, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 16,
+   "time": "6:45.4",
+   "lap": 4,
+   "cars": [
+    "Car #2 (hidden name, slot 5)",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side into T9",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Alongside all the way into T9 (overlap 2.4-3.4 m); Car #2 on the outside had no room left (-0.17 m) and drifted 0.7 m in while Jakub braked harder than normal; Car #2 went off 1 s and lost 0.79 s and the place. Neither clearly at fault in the wet. Wet race (storm).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 17,
+   "time": "7:02.3",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#8 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T14 brush, losses 0.25 / 0.17 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 18,
+   "time": "7:12.5",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T14 apex brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 19,
+   "time": "7:18.5",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#8 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush at 290 km/h, Stepino (who moved) lost 0.52 s, no slide.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 20,
+   "time": "7:27.4",
+   "lap": 5,
+   "cars": [
+    "#19 toni2608",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "toni was partly alongside (overlap 0.8-1.4 m for over 1 s) and Jakub moved 2.0 m beyond his line toward him (front car on its line: no touch, +3.3 m); only Jakub lost time (1.06 s), so it is the mover's own loss.",
+   "lines_at_fault": [
+    "#19 toni2608"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame toni for not being alongside, but on a straight any overlap counts as alongside (GreMi Q5) and it was Jakub who moved over; only he lost time."
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 20,
+  "faults": 2,
+  "fault": 2,
+  "both": 0,
+  "ri": 4,
+  "none": 14,
+  "points": {
+   "Car #2 (hidden name, slot 5)": 0,
+   "#13 Jakubm18_F1": 0
+  },
+  "lines_agreement": "0/5",
+  "engine_agreement": "10/20"
+ }
+}
