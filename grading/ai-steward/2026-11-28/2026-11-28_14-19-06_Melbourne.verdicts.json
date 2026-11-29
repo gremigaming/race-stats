@@ -1,0 +1,178 @@
+{
+ "recording": "2026-11-28_14-19-06_Melbourne",
+ "track": "Melbourne",
+ "judged_at": "2026-11-29T13:26:40+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.2",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski",
+    "Car #2 (hidden name, slot 3)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side brush into T1 on lap 1 (overlap -0.65 m, closing -1 km/h); nobody lost time (-0.01 / -0.11 s), no slide.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "1:02.7",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #2 (hidden name, slot 3)",
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 brushes into T12",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two light taps from behind into T12 on lap 1 (closing 6 and 16 km/h, nobody alongside); the most anyone lost was 0.35 s, no slide or place lost: under the lap 1 line.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming",
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame GreMi and vanderdeured for not being alongside, but nobody lost more than 0.35 s on lap 1, so it is not an incident (no harm).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "1:45.7",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #2 (hidden name, slot 3)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "Car #2 (hidden name, slot 3)",
+     "touches": [
+      {
+       "time": "1:46.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    },
+    {
+     "driver": "#15 vanderdeured",
+     "touches": [
+      {
+       "time": "1:46.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Not alongside enough + braked for no reason",
+   "sev": 4,
+   "confidence": "high",
+   "why": "GreMi's call: Car #2 (overlap 0.14 m, -1.0 m at 0.2 s, closing 21 km/h) was not far enough alongside and should have backed out; vanderdeured braked (0.65) where nobody brakes. Car #2 spun, lost 3.0 s.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 3)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame only Car #2; GreMi also blames vanderdeured for braking on the straight (0.65 vs 0 normal).",
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 4,
+   "time": "4:52.7",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_",
+     "touches": [
+      {
+       "time": "4:53.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the rear of the car ahead",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Overfast was never alongside (-0.4 m, -1.9 m at 0.2 s), closed 10 km/h with no room on his side (-0.33 m) and hit the leader Stepino, who was on his line and moved away (-0.88 m); both spun, Stepino lost 7.4 s and P1->P4.",
+   "lines_at_fault": [
+    "#86 Overfast-_"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "5:38.3",
+   "lap": 5,
+   "cars": [
+    "Car #62 (hidden name, slot 4)",
+    "#86 Overfast-_"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #62 (hidden name, slot 4)",
+     "touches": [
+      {
+       "time": "5:39.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Tap from behind under braking",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T1 Car #62 was not alongside (-0.25 m, -1.6 m at 0.2 s), closed 17 km/h and moved 0.88 m beyond his expected line toward Overfast; Overfast went off 1.5 s and lost 2.9 s.",
+   "lines_at_fault": [
+    "Car #62 (hidden name, slot 4)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 5,
+  "faults": 3,
+  "fault": 2,
+  "both": 1,
+  "ri": 0,
+  "none": 2,
+  "lines_agree": "2/4",
+  "engine_agree": "3/5",
+  "points": {
+   "Car #2 (hidden name, slot 3)": -1,
+   "#15 vanderdeured": -1,
+   "#86 Overfast-_": -1,
+   "Car #62 (hidden name, slot 4)": -0.5
+  }
+ }
+}
