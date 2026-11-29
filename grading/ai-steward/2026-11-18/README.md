@@ -47,3 +47,34 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | #69 Ayrton_Senna109 | -0.5 |
 | #19 toni2608 | -2 |
 
+## Shanghai (2026-11-18_20-13-58_Shanghai)
+
+42 incidents: 8 one driver at fault, 1 both at fault, 8 racing incidents, 25 not an incident. Lines agreement 4/16 (where run), engine agreement 21/42.
+
+- 0:08.8 L1 **ri** -. Lap 1 T1 contact, both spun: Into T1 DDRK (just behind, -0.2 m, 0.2 m to the side, closing 15 km/h) was pulling away (-2.3 m vs his line) while Stepino moved 1.3 m beyond his line toward him; no single line avoids it (all -0.03 m). Both spun (Stepino 0.56 s / P8->13, DDRK 1.78 s / P10->17). Lines blame DDRK for not being alongside, but Stepino also moved 1.3 m beyond his line into him as he pulled out on lap 1 and neither line avoids it: racing incident.
+- 0:13.1 L1 **fault** #19 toni2608 (sev 4, -1). Ran into the car ahead at the T2 apex: Lap 1 T2: toni was never alongside (-1.7 m at 0.2 s, -1.6 m at the touch), closing 13 km/h with no room left (0.2 m) and hit Rylan, who spun and lost 5.7 s and P8->P19. The earlier T1 brushes (Rylan/Car #2, ItzH/Car #2) cost nobody anything. Lines also blame Rylan for the first T1 brush with Car #2, but that cost nobody anything.
+- 0:21.9 L1 **fault** #88 sprintstar-1 (sev 3, -0.5). Tap from behind on the exit: On the T2 exit sprintstar was not alongside (-0.8 m at 0.2 s), closing 18 km/h (149 vs 141 km/h expected) into Car #19, who had no room left (0.57 m); Car #19 lost 1.9 s and two places on lap 1.
+- 0:29.6 L1 **fault** #19 toni2608 (sev 3, -0.5). Drifted into the outside car under braking: Into T3 toni got alongside under braking (-1.3 m at 1 s, 3.5 m at 0.2 s) and was 0.58 m off his expected line toward Car #19, who was on his line (0.04 m) with no room left (0.32 m); Car #19 went off 4 s and lost 1.7 s and 7 places.
+- 0:30.6 L1 **both** #8 Stepino81 (sev 3, -0.5) + #19 toni2608 (sev 2, 0). Lap 1 T3 squeeze and rejoin: Into T3 Stepino moved 1.8 m beyond his line toward sprintstar, who was alongside (2.2-4.4 m) with no room (0.56 m) and steered away; sprintstar was forced off for 3.5 s (0.7 s lost). On the exit toni, back from a 1.25 s off, moved 1.8 m beyond his line into Stepino (light, 0.45 s). Other touches were straight-line brushes.
+- 0:52.7 L1 **ri** -. Exit move with a car not alongside: On the T5 exit sprintstar moved 1.5 m beyond his line toward Car #3, who was not alongside (-0.1 to -0.9 m) and steered away; Car #3 lost 1.28 s on lap 1. The car ahead owns its line without overlap.
+- 0:58.3 L1 **ri** -. Side by side on the straight: braaf was alongside (1.8 m) and moved 1.1 m beyond his line toward Car #19 (braaf on his line: no touch, +0.68 m); only braaf lost time (1.12 s), lap 1.
+- 1:00.7 L1 **fault** Car #2 (hidden name, slot 16) (sev 3, -0.5). Tap from behind under braking: Into the T6 hairpin Car #2 (slot 16) was behind (-1.1 m at 0.2 s), 11 km/h faster (257 vs 243 km/h expected) and tapped DDRK, who lost 0.67 s and the place to him.
+- 1:01.5 L1 **fault** #19 toni2608 (sev 4, -1). Turned in on a car alongside: Stepino was alongside on the inside well before T6 (3-7 m overlap) with no room left (-2.3 m); toni went 0.67 m beyond his expected line toward him (lines). Stepino spun, went off for 6.8 s and retired.
+- 1:02.8 L1 **ri** -. Lap 1 three wide at T6: Three wide at the T6 apex on lap 1: Hamish in the middle touched Car #19 on the inside and Car #3, who came back from a 0.5 s off and moved 5.6 m toward him. Losses 1.05 / 0.37 / 0.07 s. Lines blame Hamish (1.36 / 0.77 m), but this is a lap 1 three-wide with about 1 s lost and Car #3 coming back from off track into him: racing incident.
+- 1:06.8 L1 **ri** -. Car behind not alongside, only he lost out: At the T7 apex Car #2 (slot 16) came from behind (-0.5 m at 0.5 s, 102 expected vs 111 km/h) while braaf moved 1.2 m beyond his line; only Car #2 lost time (2.36 s, off 1 s). Lines blame Car #2 for not being alongside, but braaf also moved 1.2 m off his line and only Car #2 himself lost out: racing incident.
+- 1:52.1 L2 **ri** -. Side by side through T1-T2: Side by side through the T1-T2 spiral (4-10 m overlap). sprintstar moved 1.1 / 1.6 m beyond his line toward ItzH1ddegam1ng at both touches, but the lines put both within 0.45 m at the costly T2 exit touch; ItzH slid (50 deg) and lost 7.8 s. Lines blame ItzH for 0.47 m at the first (harmless) touch and nobody at the second; with both near their lines in a two-corner battle this is a racing incident.
+- 2:37.8 L2 **ri** -. Car behind not alongside, only he lost out: Jakub came from behind into T7 (-0.8 m at 0.2 s, 116 vs 102 km/h expected) on a slow sprintstar (-15% apex); only Jakub suffered (spun), sprintstar lost nothing. Lines blame Jakub (not alongside), but he was the only one hurt and sprintstar was also unusually slow: racing incident.
+- 3:22.4 L3 **fault** #19 toni2608 (sev 3, -0.5). Tap from behind into T1: Into T1 toni was not alongside (-1.7 m at 0.2 s), closing 17 km/h, and tapped Hamish, who steered away and lost 0.72 s and the place to toni.
+- 3:55.1 L3 **ri** -. Car behind not alongside, only he lost out: Overfast came from behind into the T5 apex (-0.9 m at 0.2 s, 127 vs 121 km/h expected) while Senna moved 1.0 m beyond his line; Overfast crashed out, Senna lost 0.14 s. Lines blame Overfast (not alongside), but the only harm was to himself and Senna also drifted 1 m off his line: racing incident.
+- 7:31.4 L5 **fault** Car #3 (hidden name, slot 13) (sev 4, -1). Late move across on the straight: On the run to T6 at 280+ km/h Car #2 (slot 16) was closing 18 km/h and pulling out (-2.8 m); Car #3 moved 1.95 m beyond his line across into him in the last second (overlap -2.7 m at 0.5 s, -1.1 m at 0.2 s). With Car #3 on his line there is no touch (+0.72 m). Car #2 lost 11.5 s. Lines blame Car #2 for not being alongside, the known lines weakness with a defender moving late on a straight (rule 6, GreMi ABU-20).
+- 7:51.0 L5 **fault** #36 [SSL]RYLAN (sev 4, -1). Dive not alongside into T8: Rylan was behind until the last moment (-0.3 m at 0.5 s, 1.2 m at 0.2 s) and moved 2.9 m beyond his line toward Car #2 (slot 12) at the T8 apex; with Rylan on his line there is no touch (+1.99 m). Car #2 spun and lost the place. Lines also blame Car #2 for 0.92 m, but he was the car ahead with no overlap at turn-in and owns his line; Rylan's line alone avoids it.
+
+| driver | points |
+|---|---|
+| #19 toni2608 | -3.0 |
+| #88 sprintstar-1 | -0.5 |
+| #8 Stepino81 | -0.5 |
+| Car #2 (hidden name, slot 16) | -0.5 |
+| Car #3 (hidden name, slot 13) | -1 |
+| #36 [SSL]RYLAN | -1 |
+
