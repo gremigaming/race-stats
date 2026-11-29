@@ -1,0 +1,719 @@
+{
+ "recording": "2026-11-29_15-12-31_Austria",
+ "track": "Austria",
+ "judged_at": "2026-11-29T16:07:08Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:10.4",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926",
+    "#69 CryWoLi",
+    "#81 FPR_SAMUEL"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 CryWoLi",
+     "touches": [
+      {
+       "time": "0:10.4",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Rear-end under braking into T1 on lap 1",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T1 on lap 1 CryWoLi, never alongside (-0.8 m), arrived 32 km/h faster than FPR_SAMUEL (184 km/h where the lines expect 161) and hit him, then bounced into Prijo 0.2 s later (aftermath). Losses 1.1-1.4 s each, Prijo also went off and lost a place. Rear-end at 30+ km/h is a 5 (ABU-15), one lower in the wet. Wet race (storm).",
+   "lines_at_fault": [
+    "#69 CryWoLi"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 2,
+   "time": "0:10.4",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "#25 Yeetmendab"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 touch into T1",
+   "sev": 0,
+   "confidence": "high",
+   "why": "vanderdeured and Yeetmendab side by side into T1 on lap 1 (overlap 1.5-2.6 m); vanderdeured lost 0.45 s, no slide or off. Wet race (storm).",
+   "lines_at_fault": [
+    "#25 Yeetmendab"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Yeetmendab for 0.5 m, but on lap 1 the touch cost under 0.5 s: no harm gate."
+  },
+  {
+   "n": 3,
+   "time": "0:10.8",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS",
+    "#77 BOTTAS"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Mover lost out into T1",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "QDR_SHW1KS passed BOTTAS into T1 on lap 1 (overlap 11.6 -> 3.6 m) and BOTTAS moved 0.65 m off his line toward him (lines); only BOTTAS lost time (1.4 s, P11->P14), QDR lost 0.1 s. Wet race (storm).",
+   "lines_at_fault": [
+    "#77 BOTTAS"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame BOTTAS, and he did move, but he was the only one it hurt (QDR lost 0.1 s): the mover's own loss, racing incident."
+  },
+  {
+   "n": 4,
+   "time": "0:11.5",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#8 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T1 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi and Stepino at T1 on lap 1 (0.5 m overlap); neither lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "0:12.7",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T1 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "EthanMoonski and toni at T1 on lap 1; neither lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 6,
+   "time": "0:19.2",
+   "lap": 1,
+   "cars": [
+    "#81 FPR_SAMUEL",
+    "#77 BOTTAS"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 side by side on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "BOTTAS (overlap 0.9-2.5 m, 0 km/h closing) and FPR_SAMUEL touched at 240 km/h on lap 1; BOTTAS was on his line (0.06 m) with no room left (0.18 m) and FPR moved away. FPR went off 0.75 s and lost 0.7 s, BOTTAS 1.3 s, no place lost. Wet race (storm).",
+   "lines_at_fault": [
+    "#77 BOTTAS"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame BOTTAS for not being alongside, but on a straight any overlap counts as alongside (GreMi Q5) and he stayed on his line with no room: racing incident."
+  },
+  {
+   "n": 7,
+   "time": "0:25.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#19 toni2608",
+    "#4 EthanMoonski",
+    "#25 Yeetmendab"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 pack into T2",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 chain into T2 in the wet: EthanMoonski (-0.6 m, 20 km/h closing, but braking 100% and 30% earlier than his own laps) touched Stepino, then toni (0.3 m) and Yeetmendab (-0.9 m, 20 km/h) followed into the slowing pack at 35-55 km/h. Losses 0.0 / 0.22 / 0.29 s; only Yeetmendab, the last car that closed, lost 1.2 s and two places. Wet race (storm).",
+   "lines_at_fault": [
+    "#4 EthanMoonski",
+    "#19 toni2608",
+    "#25 Yeetmendab"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Ethan, toni and Yeetmendab for not being alongside, but this is a slow lap 1 pack where only the last closing car lost real time: lap 1 buffer (GreMi Q12)."
+  },
+  {
+   "n": 8,
+   "time": "0:30.3",
+   "lap": 1,
+   "cars": [
+    "#69 CryWoLi",
+    "#77 BOTTAS"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Mover lost out at T2",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At T2 on lap 1 CryWoLi moved 3.4 m toward BOTTAS (1.2 m past his line) while BOTTAS was alongside (1.4-5.5 m) and steering away; CryWoLi slid 21 deg, went off and lost 11 s, BOTTAS 2.5 s. The lines model found no real contact here (ghosted or too close to call), so the big loss is mostly CryWoLi's own. Wet race (storm).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 9,
+   "time": "0:34.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino and EthanMoonski fully alongside at 218 km/h (5 m overlap); no time lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "0:42.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "0:42.5",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Squeezed a car alongside under braking",
+   "sev": 2,
+   "confidence": "low",
+   "why": "Into T3 on lap 1 Stepino moved 2.5 m toward EthanMoonski (1.5 m past his line, lines 0.7 m) while Ethan was fully alongside (4.8-6 m) with 0.37 m left to the line; Ethan slid and lost the place but only 0.27 s. Felt squeeze sev 3, one lower in the wet: no points. Wet race (storm).",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 11,
+   "time": "0:46.7",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "#25 Yeetmendab"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the T3 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Yeetmendab (-0.5 m) tapped vanderdeured; losses 0.23 / -0.02 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 12,
+   "time": "0:49.5",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Pass on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "QDR_SHW1KS passed EthanMoonski on the straight (both on their lines); losses -0.49 / 0.10 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "0:57.1",
+   "lap": 1,
+   "cars": [
+    "#81 FPR_SAMUEL",
+    "#15 vanderdeured",
+    "#25 Yeetmendab"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#25 Yeetmendab",
+     "touches": [
+      {
+       "time": "0:57.1",
+       "sev": 2
+      },
+      {
+       "time": "1:10.6",
+       "sev": 3
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Not alongside at T4, then moved across in front of a closing car",
+   "sev": 4,
+   "confidence": "low",
+   "why": "Lap 1 in the wet: Yeetmendab dived vanderdeured at the T4 apex from behind (-0.4 m at 0.2 s, 19 km/h closing, 1.1 m past his line; vdd lost 1.25 s), slid 22 deg into FPR_SAMUEL at T5, and on the straight after, slow from the slide (180 vs 227 km/h), moved 1.7 m past his line across FPR closing at 47 km/h, putting FPR off for 2.3 s. Sev 3 and 4, one lower in the wet. Wet race (storm).",
+   "lines_at_fault": [
+    "#25 Yeetmendab",
+    "#15 vanderdeured",
+    "#81 FPR_SAMUEL"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Yeetmendab on every touch, plus vanderdeured (1.0 m) on the run to T5 and FPR (not alongside) at T5 and on the straight; vanderdeured had just been dived and FPR was a faster car hit by a sliding one and then cut across: Yeetmendab started and kept it going."
+  },
+  {
+   "n": 14,
+   "time": "1:08.2",
+   "lap": 1,
+   "cars": [
+    "#81 FPR_SAMUEL",
+    "#15 vanderdeured"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the T5 exit",
+   "sev": 0,
+   "confidence": "low",
+   "why": "FPR_SAMUEL (alongside, 4.4 m) moved 3 m toward vanderdeured on the T5 exit (lines: 0.7 m off his line). Neither car slid, went off or slowed after the touch (speed drop -2 / -6 km/h); the big losses in the sheet (9.8 / 13.1 s) do not come from this touch. Wet race (storm).",
+   "lines_at_fault": [
+    "#81 FPR_SAMUEL"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame FPR for 0.7 m, but nothing happened to either car at the touch (no slide, no off, no speed drop): racing incident at most."
+  },
+  {
+   "n": 15,
+   "time": "1:47.1",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the T2 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino (-0.4 m, 5 km/h) touched EthanMoonski at 50 km/h; losses 0.29 / 0.17 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 16,
+   "time": "1:56.6",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#20 QDR_SHW1KS"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Senna and QDR_SHW1KS alongside at 293 km/h; no time lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 17,
+   "time": "2:02.9",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the T3 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino (-0.7 m, 7 km/h) touched EthanMoonski; both gained time (-2.61 / -0.48 s).",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Stepino for not being alongside, but nobody lost anything: no harm gate."
+  },
+  {
+   "n": 18,
+   "time": "2:50.7",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at T1",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino and EthanMoonski side by side at T1; no time lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 19,
+   "time": "2:59.5",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at 280 km/h, both within 0.25 m of their lines; no time lost, the place swap was the pass.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 20,
+   "time": "3:05.7",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side into T2",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side into T2 (overlap 3.2-5.6 m); no time lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 21,
+   "time": "3:19.5",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#4 EthanMoonski",
+     "touches": [
+      {
+       "time": "3:28.2",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Lost control in a battle and took the other car off",
+   "sev": 2,
+   "confidence": "low",
+   "why": "After two harmless touches (side by side at 290 km/h, both on their lines), EthanMoonski, already sliding (5.5 deg) on the wet straight after T3 with Stepino right behind (-0.04 m), lost the car, spun and took Stepino off for 4.5 s (Stepino lost 0.9 s and two places, Ethan 2.8 s). A mistake in a battle that hits the other car is the mistake-maker's (Q29), kept low in the wet (R1-8). Wet race (storm).",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines were only run on the first two touches (both on their lines: racing incident); the fault is the third touch, a wet slide by Ethan into the car right behind him, which the lines did not judge."
+  },
+  {
+   "n": 22,
+   "time": "4:16.2",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Senna (-0.2 m, 23 km/h) tapped GreMi on the straight; losses 0.0 / 0.3 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 23,
+   "time": "4:29.5",
+   "lap": 4,
+   "cars": [
+    "#4 EthanMoonski",
+    "Car #2 (hidden name, slot 16)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Pass at the T2 apex",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Car #2 got alongside EthanMoonski into T2 (-0.5 m at 1 s, 1.1 m at the touch) and passed; Ethan slid 21 deg but lost only 0.25 s, the place went to the pass. Wet race (storm).",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 16)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Car #2 for not being alongside, but it cost Ethan only 0.25 s and the place was the pass itself: racing incident."
+  },
+  {
+   "n": 24,
+   "time": "4:48.0",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#69 Ayrton_Senna109"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the T4 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Senna (-0.4 m, 11 km/h) tapped GreMi; losses -0.01 / 0.15 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 25,
+   "time": "5:35.3",
+   "lap": 5,
+   "cars": [
+    "#20 QDR_SHW1KS",
+    "Car #70 (hidden name, slot 11)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at the T2 apex",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "QDR_SHW1KS passed Car #70 at T2 (overlap 1.5 m at the touch), both within 0.4 m of their expected lines; Car #70 lost 0.82 s and the place. Wet race (storm).",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 26,
+   "time": "5:58.9",
+   "lap": 5,
+   "cars": [
+    "#86 Overfast-_",
+    "#83 Outdoorflame83"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_",
+     "touches": [
+      {
+       "time": "5:58.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside enough at the apex",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Fighting for the lead at T4, Overfast was behind until the last moment (-2.2 m at 0.5 s, 0.6 m at the touch), closed 13 km/h and moved 3 m toward Outdoorflame, who slid 34 deg and lost 2.1 s (Overfast 2.5 s). Lines: Overfast not alongside enough, should back out. Sev 4, one lower in the wet. Wet race (storm).",
+   "lines_at_fault": [
+    "#86 Overfast-_"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 27,
+   "time": "6:13.8",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#2 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch on the straight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Prijo moved 1.1 m past his line toward Stepino (0.1 m overlap) on the straight; only Prijo lost time (0.54 s), no slide, off or place.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Stepino for not being alongside, but it was Prijo who moved over and only he lost (0.54 s): nothing."
+  },
+  {
+   "n": 28,
+   "time": "6:26.8",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#2 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the T5 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Prijo (-0.3 m, 0 km/h) touched Stepino; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 29,
+   "time": "6:29.3",
+   "lap": 5,
+   "cars": [
+    "#25 Yeetmendab",
+    "Car #2 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap on the T5 exit",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Yeetmendab (-0.1 m, 11 km/h) and Car #2 touched on the exit; losses 0.59 / 0.09 s, no slide, off or place.",
+   "lines_at_fault": [
+    "#25 Yeetmendab"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Yeetmendab for not being alongside, but the touch cost under 0.6 s: no harm gate."
+  },
+  {
+   "n": 30,
+   "time": "6:44.7",
+   "lap": 5,
+   "cars": [
+    "#25 Yeetmendab",
+    "Car #2 (hidden name, slot 16)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#25 Yeetmendab",
+     "touches": [
+      {
+       "time": "6:44.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Dive from behind at the apex",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T7 Yeetmendab was 2.2 m behind 0.5 s before the touch and arrived 20 km/h faster (130 km/h where the lines expect 114), hitting Car #2, who slid 37 deg and went off for 1-2 s. Not alongside enough (rule 2); sev 4, one lower in the wet. Wet race (storm).",
+   "lines_at_fault": [
+    "#25 Yeetmendab"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 30,
+  "faults": 6,
+  "fault": 6,
+  "both": 0,
+  "ri": 7,
+  "none": 17,
+  "points": {
+   "#69 CryWoLi": -1,
+   "#8 Stepino81": 0,
+   "#25 Yeetmendab": -1.5,
+   "#4 EthanMoonski": 0,
+   "#86 Overfast-_": -0.5
+  },
+  "lines_agreement": "7/18",
+  "engine_agreement": "17/30"
+ }
+}
