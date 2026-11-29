@@ -243,3 +243,21 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 |---|---|
 | Car #24 (hidden name, slot 12) | -4 |
 | #56 [ET8] Benjamin Prior | -0.5 |
+
+## Abu Dhabi (2026-11-20_21-45-08_Abu_Dhabi)
+
+27 incidents: 2 one driver at fault, 0 both at fault, 6 racing incidents, 19 not an incident. Lines agreement 0/0 (where run), engine agreement 19/27.
+
+- 0:11.3 L1 **fault** Car #69 (hidden name, slot 12) (sev 4, -1). Rejoined into a car on the run to T2: Lap 1, run to T2 at 215 km/h: Car #69 (slot 12) was coming back from a 2.0 s off, already past the track edge (-1.7 m room) and only partly alongside (1.0 m), when he touched Yahu, who had drifted 1.0 m his way. Neither line avoids the touch, but rejoining safely is the rejoiner's job (Q45); Yahu spun, went off 6.5 s and retired (P3 to P16).
+- 0:42.8 L1 **ri** -. Lap 1 T4: car behind spun after a nudge: Lap 1 T4 apex: xOry9 closed 27 km/h on Car #69 (slot 12), who had moved away from him, and touched him while not alongside; xOry9 spun (1.71 s, P7 to P11) and Benjamin then touched the spinning car. Only the closing car lost anything (Car #69 gained 0.38 s), so a racing incident under the only-the-closing-car-lost rule.
+- 0:43.7 L1 **ri** -. Car ahead already sliding at T4: Lap 1 T4: Car #50 (slot 15) was already sliding at 25 degrees when Car #47 (slot 6) came alongside; Car #50 spun and Car #47 lost 1.1 s. Either car holding its line almost avoids it; no clear fault.
+- 0:45.4 L1 **fault** Car #70 (hidden name, slot 11) (sev 3, -0.5). Nudged the car ahead at the T4 apex: Lap 1 T4 apex at 55-65 km/h: Car #70 (slot 11), not alongside and closing 12 km/h, moved 0.7 m toward Car #32 (slot 7), who was moving away; keeping his line avoids it (hold +0.66). Car #32 lost 1.47 s.
+- 2:08.1 L2 **ri** -. Lap 2 side by side through T4: Lap 2 T4: Car #21 (slot 5) and Car #50 (slot 14) side by side into and out of T4 (touches level or near level), then GreMi brushed Car #50. Car #21 went off but gained time, GreMi lost 0.44 s; ordinary side-by-side racing.
+- 3:34.3 L3 **ri** -. Lap 3 T4 queue: Lap 3 T4: a nose-to-tail queue of four cars at 75-160 km/h with tiny gaps; no line avoids any touch. Car #69 (slot 12) spun but lost only 1.05 s, nobody else more than 0.6 s.
+- 4:50.6 L4 **ri** -. Squeeze on the straight to T3: At 272 km/h on the straight Car #2 (slot 9) was alongside (0.7 m overlap counts on a straight, Q5) and moved 1.2 m toward Car #47 (slot 6), who was at the edge; Car #2 alone lost 1.14 s and a place. Only the closing car lost time, so a racing incident.
+- 5:31.3 L4 **ri** -. Side by side at T6: Lap 4 T6: Car #21 (slot 5) and Car #69 (slot 12) fully level (4.95 m overlap), Car #69 moving away; Car #21 lost 0.86 s. Side-by-side contact.
+
+| driver | points |
+|---|---|
+| Car #69 (hidden name, slot 12) | -1 |
+| Car #70 (hidden name, slot 11) | -0.5 |
