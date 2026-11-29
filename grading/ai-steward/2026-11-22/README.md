@@ -249,3 +249,58 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | #2 ToadMarc | 0 |
 | Car #21 (hidden name, slot 14) | 0 |
 | #3 LoloCraxtxt | 0 |
+
+## Miami (2026-11-22_17-39-47_Miami)
+
+9 incidents: 3 one driver at fault, 0 both at fault, 0 racing incidents, 6 not an incident. Lines agreement 1/3 (where run), engine agreement 3/9.
+
+- 0:23.1 L1 **fault** #3 TTV/GreMi_Gaming (sev 2, 0). Tap from behind without being alongside: On the run to T2 GreMi, not alongside (-1.6 m), closed 7 km/h on thomas_opjo and touched him at 222 km/h where his expected line has 216; thomas slid 23 deg (0.11 s), GreMi spun himself and lost 0.68 s (rule 2).
+- 0:24.2 L1 **fault** Car #21 (hidden name, slot 5) (sev 5, -2). Not alongside into the apex, spun a car out: Into T2 on lap 1 Car #21 was never alongside Jakub (-0.8 m, no room -1.21 m) and hit him at the apex; Jakub spun (179 deg), went off 4.5 s and retired (rule 2). Lines: Lines also blame Senna for the two taps on Car #21 right after, but Car #21 had just slowed from his own hit on Jakub: aftermath of the first touch.
+- 1:25.5 L1 **fault** #69 Ayrton_Senna109 (sev 3, -0.5). Bump from behind at a slow corner: At the T9 apex on lap 1 Senna, not alongside (-1.7 m), came up 8 km/h faster and hit thomas_opjo, who ran off 0.5 s and lost 1.38 s and two places (rule 1).
+
+| driver | points |
+|---|---|
+| Car #21 (hidden name, slot 5) | -2 |
+| #69 Ayrton_Senna109 | -0.5 |
+| #3 TTV/GreMi_Gaming | 0 |
+
+## Stream summary (22 Nov 2026)
+
+9 races, 341 incidents judged: 58 one driver at fault, 2 both at fault, 79 racing incidents, 202 not an incident.
+
+- Agreement with the expected lines (where they were run): 58/156 (37%).
+- Agreement with the live engine: 191/341 (56%).
+
+Total points per driver for the stream (drivers with an at-fault call):
+
+| driver | points |
+|---|---|
+| #69 Ayrton_Senna109 | -5.5 |
+| #21 RobinGames21 | -4 |
+| #13 PMR-Sab872 | -3.5 |
+| #19 toni2608 | -2.5 |
+| #8 tm swung u | -2.5 |
+| #86 Overfast-_ | -2.5 |
+| #91 K7HYRAX | -2.5 |
+| Car #29 (hidden name, slot 8) | -2.5 |
+| #8 Stepino81 | -2 |
+| Car #21 (hidden name, slot 5) | -2 |
+| #13 Jakubm18_F1 | -1.5 |
+| #50 DevilDriver2396 | -1.5 |
+| #67 apple829crazy | -1.5 |
+| #1 QDR_SHW1KS | -1 |
+| #2 Prijo_1926 | -1 |
+| Car #21 (hidden name, slot 14) | -1 |
+| Car #29 (hidden name, slot 18) | -1 |
+| #15 vanderdeured | -0.5 |
+| #3 TTV/GreMi_Gaming | -0.5 |
+| #51 Bananensaus17 | -0.5 |
+| #6 Stepino81 | -0.5 |
+| #85 thomas_opjo | -0.5 |
+| Car #21 (hidden name, slot 17) | -0.5 |
+| Car #29 (hidden name, slot 13) | -0.5 |
+| Car #3 (hidden name, slot 8) | -0.5 |
+| #2 ToadMarc | 0 |
+| #20 QDR_SHW1KS | 0 |
+| #3 LoloCraxtxt | 0 |
+| #8 Lenny_SVW | 0 |

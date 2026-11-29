@@ -1,0 +1,242 @@
+{
+ "recording": "2026-11-22_17-39-47_Miami",
+ "track": "Miami",
+ "judged_at": "2026-11-29T13:35:46Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.2",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#13 Jakubm18_F1",
+    "Car #21 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 tap into T1; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 2,
+   "time": "0:08.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at the T1 apex on lap 1; 0.48 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "0:12.2",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#85 thomas_opjo"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the T1 exit; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:23.1",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#85 thomas_opjo"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming",
+     "touches": [
+      {
+       "time": "0:24.1",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Tap from behind without being alongside",
+   "sev": 2,
+   "confidence": "low",
+   "why": "On the run to T2 GreMi, not alongside (-1.6 m), closed 7 km/h on thomas_opjo and touched him at 222 km/h where his expected line has 216; thomas slid 23 deg (0.11 s), GreMi spun himself and lost 0.68 s (rule 2).",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 5,
+   "time": "0:24.2",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#13 Jakubm18_F1",
+    "Car #21 (hidden name, slot 5)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #21 (hidden name, slot 5)",
+     "touches": [
+      {
+       "time": "0:25.2",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Not alongside into the apex, spun a car out",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Into T2 on lap 1 Car #21 was never alongside Jakub (-0.8 m, no room -1.21 m) and hit him at the apex; Jakub spun (179 deg), went off 4.5 s and retired (rule 2).",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109",
+    "Car #21 (hidden name, slot 5)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines also blame Senna for the two taps on Car #21 right after, but Car #21 had just slowed from his own hit on Jakub: aftermath of the first touch."
+  },
+  {
+   "n": 6,
+   "time": "0:43.1",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant",
+    "#6 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; nobody lost time.",
+   "lines_at_fault": [
+    "#2 braaf-olifant"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame #2 braaf-olifant, but nobody lost real time, slid, went off or lost a place: no harm (the lines have no harm gate)."
+  },
+  {
+   "n": 7,
+   "time": "1:25.5",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#85 thomas_opjo"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "1:26.5",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Bump from behind at a slow corner",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At the T9 apex on lap 1 Senna, not alongside (-1.7 m), came up 8 km/h faster and hit thomas_opjo, who ran off 0.5 s and lost 1.38 s and two places (rule 1).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 8,
+   "time": "2:22.0",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #21 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Tap at the T5 apex; Car #21 lost 0.67 s, no slide or place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 9,
+   "time": "2:31.8",
+   "lap": 2,
+   "cars": [
+    "Car #21 (hidden name, slot 5)",
+    "#2 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Tap at the T7 apex; Car #21 lost 0.62 s, no place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 9,
+  "faults": 3,
+  "fault": 3,
+  "both": 0,
+  "ri": 0,
+  "none": 6,
+  "points": {
+   "#3 TTV/GreMi_Gaming": 0,
+   "Car #21 (hidden name, slot 5)": -2,
+   "#69 Ayrton_Senna109": -0.5
+  },
+  "lines_agreement": "1/3",
+  "engine_agreement": "3/9"
+ }
+}
