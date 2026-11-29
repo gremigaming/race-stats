@@ -1,0 +1,77 @@
+{
+ "recording": "2026-11-25_19-18-09_Catalunya",
+ "track": "Catalunya",
+ "judged_at": "2026-11-29T13:26:32+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:14.3",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "Car #9 (hidden name, slot 8)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Exit move toward a car alongside",
+   "sev": 0,
+   "confidence": "low",
+   "why": "On the T1 exit on lap 1 Car #9 (front) moved 1.25 m beyond his expected line toward ItzH1ddegam1ng, who had been alongside (overlap 7.6 -> 2.5 m) but had 6.6 m of room and was not forced off; ItzH lost only 0.25 s but dropped P4->P5. Felt, small, nobody pushed off.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 2,
+   "time": "0:28.0",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "#2 Kegis"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "ItzH1ddegam1ng was not alongside (-0.45 m) and closed only 1 km/h at the T2 apex; he lost 0.35 s on lap 1, Kegis nothing.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:44.0",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "#8 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 brush at the apex",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Closing 2 km/h at the T4 apex on lap 1; ItzH1ddegam1ng lost 0.87 s with a 0.25 s off, Stepino 0.4 s, no place lost: under the lap 1 line (1 s).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 3,
+  "faults": 0,
+  "fault": 0,
+  "both": 0,
+  "ri": 1,
+  "none": 2,
+  "points": {},
+  "lines_agreement": "0/0",
+  "engine_agreement": "2/3"
+ }
+}
