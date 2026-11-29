@@ -14,3 +14,19 @@ Judged per scripts/ai_steward/STEWARD.md (live from 29 Nov 2026). Points use the
 
 Points this race: #69 Ayrton_Senna109 -0.5
 
+
+## Melbourne (2026-11-15_15-30-36_Melbourne)
+
+9 incidents: 4 fault, 1 both, 1 RI, 3 none. Expected lines run on 5, agreed 2.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 1 | 0:08.4 | 1 | fault | Car #2 (hidden name, slot 11) (3, -0.5) | Into T1 the hidden Car #2 moved 3.2 m toward niet_Lars123 (1.4 m beyond his expected line) while braking 12% later than his own laps, then was already sliding (25 deg) when gone-wildcat63 hit him; he spun and lost 3.9 s. The later touches cost nobody time. |
+| 4 | 0:41.8 | 1 | both | #2 gone-wildcat63 (4, -1), #20 QDR_SHW1KS (3, -0.5) | Side by side at 300 km/h on the straight; gone-wildcat63 drifted 1.3 m beyond his line toward QDR (lines: 0.45 m), QDR lost 12.9 s and wildcat 1.9 s. GreMi ruled this Melbourne crash both at fault: very easy for both to avoid. |
+| 5 | 0:50.7 | 1 | fault | #86 Overfast-_ (4, -1) | Overfast-_ closed 20 km/h on GreMi into T6 and was only 0.9 m alongside (front wheels not level); his own line would have avoided it (hold-line gap +0.29 m). Both lost ~4.5 s, GreMi lost the lead. |
+| 6 | 1:57.1 | 2 | fault | #15 vanderdeured (3, -0.5) | Into T4 vanderdeured moved 2.0 m toward Car #69 (0.8 m beyond his line) with only 1.6 m overlap and 0.3 m room on his far side; only he lost time (3.4 s, one place). Attacker not alongside enough must back out. |
+| 7 | 2:28.0 | 2 | ri | #3 TTV/GreMi_Gaming, #69 GodRichardfalamo | GreMi behind GodRichardfalamo at T8, no overlap, 13 km/h; only GreMi (the closing car) lost time (0.88 s) and he braked earlier than normal, no clear wrong move. |
+| 9 | 6:14.0 | 5 | fault | #86 Overfast-_ (5, -2) | At 300 km/h on the run to T6 Overfast-_ moved 3.5 m toward GreMi (2.4 m beyond his expected line) while GreMi was 1.3 m alongside; had Overfast kept his line the gap stays 2.4 m. GreMi was pushed off and lost 17.5 s. |
+
+Points this race: #86 Overfast-_ -3, #2 gone-wildcat63 -1, Car #2 (hidden name, slot 11) -0.5, #20 QDR_SHW1KS -0.5, #15 vanderdeured -0.5
+
