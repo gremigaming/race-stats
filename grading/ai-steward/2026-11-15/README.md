@@ -52,3 +52,20 @@ Points this race: #86 Overfast-_ -3, #2 gone-wildcat63 -1, Car #2 (hidden name, 
 
 Points this race: #8 lars.mudde -4.5, #69 trex-Leclerc -2, #8 niet_Lars123 -2, #20 QDR_SHW1KS -1.5, #19 toni2608 -1.0, #3 TTV/GreMi_Gaming -0.5
 
+
+## Austria (2026-11-15_16-08-36_Austria)
+
+18 incidents: 4 fault, 0 both, 3 RI, 11 none. Expected lines run on 9, agreed 2.
+
+| # | time | lap | call | drivers (sev, points) | why |
+|---|---|---|---|---|---|
+| 6 | 0:27.9 | 1 | ri | #15 vanderdeured, #99 jasonri12 | Lap 1 T2 pack: vanderdeured barely alongside (0.2 m) moved toward jasonri12, while jasonri12 was 0.6 m beyond his own line toward him (his line avoids it, +0.75 m). jason spun, both lost ~1.5 s. No clear single fault in a wet lap 1 pack. |
+| 8 | 0:49.1 | 1 | fault | Car #2 (hidden name, slot 8) (2, 0) | Car #2 had been off track 0.5 s before and came back 2.0 m beyond his line into jasonri12 on the exit of T3; his own line avoids the touch (+1.27 m). Both lost ~1.6 s. Wet: one lower. |
+| 9 | 0:56.7 | 1 | fault | #69 Ayrton_Senna109 (2, 0) | Car #13 was sliding (17 deg) and slow on the run to T5; Senna moved 1.3 m beyond his line toward him with no overlap and hit him. Car #13 lost 3.1 s. Wet: one lower. |
+| 11 | 1:15.8 | 1 | ri | #15 vanderdeured, Car #2 (hidden name, slot 8), #99 jasonri12 | Into T6 vanderdeured moved 2.1 m beyond his line toward Car #2 (who was alongside), then jasonri12 dived up the inside into a vanderdeured already sliding (19 deg). Each lost about 1 s on a wet lap 1. |
+| 14 | 2:10.6 | 2 | fault | #99 jasonri12 (3, -0.5) | On the exit of T3 jasonri12 moved 3.2 m beyond his line into niet_Lars123, who was alongside (3.5 m overlap); his own line avoids the touch (+4.3 m). Lars went off and lost 1.7 s. Wet: 4 to 3. |
+| 15 | 2:38.1 | 3 | fault | #86 Overfast-_ (3, -0.5) | On the run to T1 Overfast-_ closed 34 km/h on ZenoK_22 with no real overlap (0.1 m) and hit him while pulling out; ZenoK lost 0.7 s and the place to Overfast. Wet: one lower. |
+| 16 | 3:53.8 | 3 | ri | #15 vanderdeured, Car #2 (hidden name, slot 8) | vanderdeured came back from a moment (off track, braking full where he normally does not) and Car #2 behind (21 km/h closing) touched him; only Car #2 lost real time (0.8 s). |
+
+Points this race: #99 jasonri12 -0.5, #86 Overfast-_ -0.5
+
