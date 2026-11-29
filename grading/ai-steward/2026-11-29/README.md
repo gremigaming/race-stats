@@ -103,3 +103,32 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 |---|---|
 | #2 Prijo_1926 | -2.5 |
 | #69 Ayrton_Senna109 | -2.5 |
+
+## Stream summary
+
+90 incidents over 5 races: 21 one driver at fault, 0 both at fault, 25 racing incidents, 44 not an incident. Confidence: 40 high, 23 medium, 27 low. Austria was a wet (storm) race: severities one lower.
+
+| race | incidents | fault | both | ri | none | lines agree | engine agrees |
+|---|---|---|---|---|---|---|---|
+| Imola | 12 | 3 | 0 | 3 | 6 | 2/10 | 6/12 |
+| Zandvoort | 6 | 2 | 0 | 2 | 2 | 2/4 | 5/6 |
+| Baku | 23 | 5 | 0 | 5 | 13 | 6/15 | 14/23 |
+| Austria | 30 | 6 | 0 | 7 | 17 | 7/18 | 17/30 |
+| Brazil | 19 | 5 | 0 | 8 | 6 | 7/16 | 4/19 |
+
+Expected lines: agreed on 24 of the 63 incidents where they were run (38%). Most disagreements are light taps the lines blame because they have no harm gate ("not alongside enough" with nobody losing time), cars that only hurt themselves, and a few straight-line moves where the per-car data and the hold-line sim show a car moving across while the lines keep it within 0.45 m (Imola Stepino 1:26, Brazil Prijo 0:22). Engine agreement: 46/90 (51%).
+
+Total penalty points for the stream:
+
+| driver | points |
+|---|---|
+| #2 Prijo_1926 | -3.0 |
+| #8 Stepino81 | -3 |
+| #69 Ayrton_Senna109 | -2.5 |
+| #25 Yeetmendab | -1.5 |
+| #86 Overfast-_ | -1.5 |
+| #3 TTV/GreMi_Gaming | -1 |
+| #69 CryWoLi | -1 |
+| #81 FPR_SAMUEL | -1 |
+| #4 EthanMoonski | -0.5 |
+| Car #69 (hidden name, slot 7) | -0.5 |
