@@ -46,3 +46,29 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | Car #8 (hidden name, slot 3) | 0 |
 | #20 QDR_SHW1KS | 0 |
 | #69 Ayrton_Senna109 | 0 |
+
+## Jeddah (2026-11-20_15-59-31_Jeddah)
+
+44 incidents: 4 one driver at fault, 0 both at fault, 11 racing incidents, 29 not an incident. Lines agreement 4/19 (where run), engine agreement 24/44.
+
+- 0:06.7 L1 **ri** -. Lap 1 tap from behind into T1: Lap 1 T1: Car #2 (slot 7), never alongside (0.12 m) and 10 km/h over the expected speed, tapped Car #21 (closing 22 km/h) while both braked later than their own laps (+15% / +19%); Car #2 spun (7.7 s, P8->P18), Car #21 lost 0.91 s and a place. The car that closed paid; the victim lost under the lap 1 line. Lines: Lines blame Car #2 (slot 7) for not easing off, but he was the one who spun and Car #21 lost under 1 s on lap 1: racing incident.
+- 0:07.3 L1 **ri** -. Side brush under braking, only the car behind lost: Lap 1 T1: Overfast and QDR brushed side to side (0.33 m gap, closing 0-3 km/h, both on their lines); only Overfast lost time (3.6 s). Lines: Lines blame Overfast for not being alongside, but he was at the expected speed and the only one who lost time: racing incident.
+- 0:07.2 L1 **ri** -. Lap 1 T1 jam: Lap 1 T1 jam: Car #8 (slot 3) tapped egeatlas at 3 km/h; then egeatlas, slowed to 44 km/h in the queue, moved 2.0 m beyond his line toward niet_Lars (closing 68 km/h but steering 3.7 m away, then off 1.5 s) and ItzH touched him at 20 km/h. egeatlas retired. No single clear wrong move; egeatlas on his line avoids the Lars touch (+2.1 m). Lines: Lines blame Car #8, niet_Lars and ItzH for not being alongside, but in a lap 1 T1 jam with egeatlas crossing 2 m off his line into Lars, who steered away, no one clearly caused it.
+- 0:07.8 L1 **ri** -. Lap 1 T1 brush: Lap 1 T1: vanderdeured and Car #3 (slot 18) touched while both braked far less than normal in the queue; both near their lines (0.1 / 0.2 m), either holding its line avoids it. Car #3 lost 1.3 s and 7 places.
+- 0:09.0 L1 **ri** -. Lap 1 T1 side by side: Lap 1 T1: toni alongside (1.5-1.8 m) on the inside of Car #2 (slot 10); Car #2 was 0.57 m off his line toward him. Both went off briefly, losses 0.68 / 1.65 s. Lines: Lines blame Car #2 (slot 10) for 0.57 m, a small amount in a lap 1 T1 pack where both went off and lost little: lap 1 buffer.
+- 0:10.6 L1 **ri** -. Lap 1 T1 side by side, inside car spun: Lap 1 T1 apex: Overfast was alongside on the inside (2.9-5 m) with no room left, after moving 9 m in the last second; Ethan on the outside was 0.48 m off his line but with Ethan on his line they still touch (-2.3 m). Overfast spun and lost 3.7 s. Lines: Lines blame Ethan for 0.48 m, but Overfast moved 9 m in the last second and Ethan keeping his line does not avoid the touch.
+- 0:18.3 L1 **ri** -. Lap 1 side by side at T2: Lap 1 T2: side by side (2.5-4 m), both within 0.45 m of their expected lines; Car #21 (slot 9) lost 1.7 s and 4 places, Car #2 (slot 11) went off 0.5 s.
+- 0:56.6 L1 **ri** -. Tap from behind, only the car behind lost: At the T4 apex Overfast (not alongside, closing 8 km/h, at the expected speed, already sliding 6 deg) touched Car #3 (slot 18) and slid off; Overfast retired, Car #3 lost 0.73 s. Lines: Lines blame Overfast for not easing off, but he was the only one hurt: only the car that closed lost out.
+- 1:09.9 L1 **fault** #8 ItzH1ddegam1ng (sev 2, 0). Moved into a car alongside at the apex: Lap 1 T5: side by side (3.6-4.9 m) and ItzH1ddegam1ng moved 3.8 m beyond his line toward Ethan (lines 1.1 m), pushing him off for 0.75 s; Ethan lost 0.12 s, ItzH lost 0.74 s and a place. Small: sev 2.
+- 1:26.7 L1 **fault** #8 ItzH1ddegam1ng (sev 3, -0.5). Slid across into a car alongside: Lap 1 T6: GreMi was getting alongside (2.2 m at 1 s, 3.7 m at the touch) when ItzH1ddegam1ng, sliding 12 deg and braking hard (0.69 where the field is off the brake), moved 7.1 m beyond his line into him; with ItzH on his line there is no touch (+2.4 m). GreMi went off 2 s, lost 2.3 s and 2 places. Possibly reacting to the touch ahead (C8/Ethan), so sev 3.
+- 2:53.9 L2 **fault** Car #23 (hidden name, slot 16) (sev 3, -0.5). Moved toward the car ahead without being alongside: Braking into T6 Car #23 (slot 16), not alongside (-1.1 m at 0.2 s), closing 12 km/h, moved 1.1 m beyond his line toward sprintstar; with Car #23 on his line there is no touch (+0.31 m). sprintstar lost 0.73 s and the lead.
+- 4:16.3 L3 **ri** -. Straight-line touch and spin chain: At 280-300 km/h Pucky and sprintstar were side by side (1.6-2.8 m); Pucky (1.3 m room left) moved 1.1-1.5 m toward sprintstar, but the lines have both within 0.45 m (racing incident) and Pucky spun (14.9 s, P2->P8). sprintstar then swerved 2.8 m toward QDR, who spun, and Car #23 (closing 41 km/h) hit the spinning QDR. All after Pucky's spin. Lines: Lines blame QDR and Car #23 for not being alongside, but QDR was hit by a car dodging Pucky's spin and Car #23 hit an already spinning car: aftermath of a racing incident.
+- 4:51.8 L4 **fault** #19 toni2608 (sev 3, -0.5). Squeezed a car alongside under braking: Braking into T1 Ethan was alongside on the inside (3.0-8 m for 2 s) and toni moved 3.0 m beyond his line toward him (lines 0.74 m); with toni on his line there is no touch (+1.5 m). Both lost ~2 s, Ethan went off 0.5 s.
+- 5:26.8 L4 **ri** -. Side by side at the T3 apex: Side by side at T3 (2.2-4.7 m); Ethan moved 1.1 m beyond his line toward toni, but holding it only just avoids the touch (+0.01 m); toni lost 0.84 s, no place, no off.
+- 6:18.3 L5 **ri** -. Side by side into T1: Side by side into T1 (4-4.9 m for 2 s), both on their lines (0.0 / -1.5 m); Car #21 (slot 9) lost 0.86 s, no place.
+
+| driver | points |
+|---|---|
+| #8 ItzH1ddegam1ng | -0.5 |
+| Car #23 (hidden name, slot 16) | -0.5 |
+| #19 toni2608 | -0.5 |
