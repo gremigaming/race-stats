@@ -215,3 +215,37 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | #8 tm swung u | -0.5 |
 | #2 Prijo_1926 | -0.5 |
 | #85 thomas_opjo | -0.5 |
+
+## Silverstone (2026-11-22_17-25-59_Silverstone)
+
+52 incidents: 10 one driver at fault, 0 both at fault, 7 racing incidents, 35 not an incident. Lines agreement 8/18 (where run), engine agreement 30/52.
+
+- 0:07.1 L1 **ri** -. Only the mover lost out: Only ToadMarc, the car that moved, lost time; he spun on his own after the touch.
+- 0:08.2 L1 **fault** #19 toni2608 (sev 4, -1). Squeezed a car alongside at the apex: At the T1 apex on lap 1 Car #29 was alongside (1.7-2.7 m) with no room left (-1.38 m); toni came 0.66 m beyond his expected line toward him and Car #29 spun (rule 3).
+- 0:17.1 L1 **ri** -. Touch with both on their lines: Contact with both cars near their expected lines (lines: racing incident); thomas lost 1.66 s.
+- 0:17.6 L1 **ri** -. Rejoin, only the rejoiner lost out: GreMi rejoined after 0.75 s off and came across to Jakub at the T6 apex; only GreMi lost out (spun), Jakub lost 0.07 s. Lines: Lines put GreMi 0.79 m toward Jakub, but the touch cost Jakub nothing; GreMi's spin is his own loss.
+- 0:52.0 L1 **ri** -. Tap, only the car that moved lost out: Car #67 tapped tm on the run to T9 and spun himself; tm lost nothing real. Lines: Lines put Car #67 0.52 m toward tm, but only Car #67 lost out (his own spin).
+- 0:58.2 L1 **fault** #69 Ayrton_Senna109 (sev 3, -0.5). Late move on a straight: On the run to T10 Senna moved 2.42 m toward LoloCraxtxt, who came up 19 km/h faster and was just getting alongside; with Senna on his line no touch (+1.74 m). LoloCraxtxt lost two places (rule 6).
+- 1:01.4 L1 **fault** #2 Prijo_1926 (sev 3, -0.5). Not alongside, too fast into the corner: Into T10 Prijo was never alongside (-0.2 m) at 251 km/h where his expected line has 222; Car #21 slid 20 deg and lost a place, Prijo spun (rule 2).
+- 1:09.8 L1 **fault** #8 tm swung u (sev 3, -0.5). Unsafe rejoin: tm rejoined after 1.75 s off and came about 8 m across into LoloCraxtxt on the straight; both lost about 1.05 s (rule 7: rejoiner responsible). Lines: Lines call it a racing incident, but they do not know about rejoins; tm came back across the track after going off.
+- 1:20.4 L1 **fault** #2 ToadMarc (sev 2, 0). Late braking and moved into a car: Into T12 ToadMarc braked 26% later than on his own laps and moved 4.7 m (expected 0.56 m) into Car #67; ToadMarc spun, Car #67 lost 0.7 s on lap 1.
+- 2:07.7 L2 **fault** Car #29 (hidden name, slot 8) (sev 3, -0.5). Closed on a car without being alongside: On the run to T8 Car #29 closed 36 km/h on braaf-olifant from far back (-3.3 m at 0.2 s); braaf lost 1.14 s and two places (rule 2). Lines: Lines also blame LoloCraxtxt (0.63 m) on the first T7 touch, but tm, just back from going off, gained a place there.
+- 2:17.4 L2 **fault** Car #29 (hidden name, slot 8) (sev 5, -2). Hit two cars on the straight: On the straight Car #29, not alongside, hit tm (who spun), then pushed braaf-olifant into Car #67, who spun too.
+- 4:05.5 L3 **ri** -. Only the attacker lost out: Only Jakub, the attacker, lost time; he spun after the touch. Lines: Lines blame Senna, but Senna lost nothing and Jakub's spin came from his own attack.
+- 4:33.1 L3 **ri** -. Car already out of control: Jakub was already sliding 31 deg on the T14 exit when Car #21 touched him. Lines: Lines blame Car #21, but Jakub had lost control before the touch.
+- 4:37.6 L3 **fault** Car #21 (hidden name, slot 14) (sev 2, 0). Late move on a straight: On the straight Car #21 moved toward GreMi, who was 17 km/h faster and almost alongside; with Car #21 on his line no touch (+1.24 m). GreMi was forced off for 1.75 s but lost only 0.44 s (rule 6). Lines: Lines blame GreMi for not being alongside, a known straight-line limit; the sim shows Car #21's move made the touch.
+- 5:27.9 L4 **fault** #13 Jakubm18_F1 (sev 3, -0.5). Moved into a car alongside: On the run to T9 Jakub came 0.72 m beyond his expected line toward Car #21, who was alongside (overlap 1.3-3.1 m); Car #21 slid 45 deg and lost two places.
+- 5:46.3 L4 **ri** -. Side by side on a straight: Both cars went off on the straight after a side by side touch; no clear wrong move. Lines: Lines blame not being alongside on a straight, a known limit; overlap was 0.7-1.8 m and both lost out.
+- 7:13.4 L5 **fault** #3 LoloCraxtxt (sev 2, 0). Not alongside, too fast into the corner: On the run to T11 LoloCraxtxt was barely alongside (0.4 m) at 210 km/h where his expected line has 184; he spun himself (2.31 s) and Stepino lost 0.9 s (rule 2).
+
+| driver | points |
+|---|---|
+| Car #29 (hidden name, slot 8) | -2.5 |
+| #19 toni2608 | -1 |
+| #69 Ayrton_Senna109 | -0.5 |
+| #2 Prijo_1926 | -0.5 |
+| #8 tm swung u | -0.5 |
+| #13 Jakubm18_F1 | -0.5 |
+| #2 ToadMarc | 0 |
+| Car #21 (hidden name, slot 14) | 0 |
+| #3 LoloCraxtxt | 0 |
