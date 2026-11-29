@@ -125,6 +125,16 @@
 "off_track_s":0.75,
 "speed_drop_kmh":102
 }
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#8 Stepino81":0.38,
+"Car #69 (hidden name, slot 14)":0.08
+}
 }
 },
 {
@@ -202,6 +212,18 @@
 "off_track_s":0,
 "speed_drop_kmh":32
 }
+},
+"expected_lines":{
+"at_fault":[
+"#8 Stepino81"
+],
+"why":[
+"#8 Stepino81: 1.0 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#8 Stepino81":1.01,
+"Car #69 (hidden name, slot 14)":-0.44
+}
 }
 }
 ],
@@ -229,7 +251,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":2,
@@ -331,6 +354,18 @@
 "off_track_s":0,
 "speed_drop_kmh":74
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #13 (hidden name, slot 9)"
+],
+"why":[
+"Car #13 (hidden name, slot 9): 0.6 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#21 EthanMoonski":0.04,
+"Car #13 (hidden name, slot 9)":0.58
+}
 }
 },
 {
@@ -408,6 +443,18 @@
 "off_track_s":0,
 "speed_drop_kmh":35
 }
+},
+"expected_lines":{
+"at_fault":[
+"#21 EthanMoonski"
+],
+"why":[
+"#21 EthanMoonski: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#21 EthanMoonski":-0.1,
+"#69 GodRichardfalamo":0.0
+}
 }
 },
 {
@@ -483,6 +530,18 @@
 "off_track_s":0,
 "speed_drop_kmh":65
 }
+},
+"expected_lines":{
+"at_fault":[
+"#21 EthanMoonski"
+],
+"why":[
+"#21 EthanMoonski: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#21 EthanMoonski":0.0,
+"#69 GodRichardfalamo":-0.16
+}
 }
 }
 ],
@@ -540,6 +599,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#21 EthanMoonski was not alongside enough and no line gets him by, so he eases off: expected 122 km/h at the touch, he did 139 km/h"
 ]
 },
 {
@@ -664,7 +727,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":4,
@@ -788,7 +852,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":5,
@@ -888,6 +953,16 @@
 "off_track_s":0,
 "speed_drop_kmh":151
 }
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#69 GodRichardfalamo":0.3,
+"#38 NXS Senpaioza":0.06
+}
 }
 },
 {
@@ -963,6 +1038,18 @@
 "off_track_s":0,
 "speed_drop_kmh":110
 }
+},
+"expected_lines":{
+"at_fault":[
+"#15 vanderdeured"
+],
+"why":[
+"#15 vanderdeured: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":0.11,
+"#38 NXS Senpaioza":-1.0
+}
 }
 }
 ],
@@ -1020,6 +1107,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#15 vanderdeured was not alongside enough and no line gets him by, so he eases off: expected 120 km/h at the touch, he did 137 km/h (still not enough on its own)"
 ]
 },
 {
@@ -1161,7 +1252,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":7,
@@ -1259,6 +1351,18 @@
 "off_track_s":0,
 "speed_drop_kmh":95
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #2 (hidden name, slot 11)"
+],
+"why":[
+"Car #2 (hidden name, slot 11): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #62 (hidden name, slot 3)":-0.02,
+"Car #2 (hidden name, slot 11)":-0.02
+}
 }
 }
 ],
@@ -1301,6 +1405,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #2 (hidden name, slot 11) was not alongside enough and no line gets him by, so he eases off: expected 85 km/h at the touch, he did 98 km/h"
 ]
 },
 {
@@ -1427,7 +1535,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":9,
@@ -1553,7 +1662,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":10,
@@ -1679,7 +1789,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":11,
@@ -1894,7 +2005,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":12,
@@ -1993,6 +2105,18 @@
 "off_track_s":0,
 "speed_drop_kmh":57
 }
+},
+"expected_lines":{
+"at_fault":[
+"#38 NXS Senpaioza"
+],
+"why":[
+"#38 NXS Senpaioza: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #62 (hidden name, slot 3)":0.0,
+"#38 NXS Senpaioza":-0.01
+}
 }
 }
 ],
@@ -2020,7 +2144,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#38 NXS Senpaioza was not alongside enough and no line gets him by, so he eases off: expected 119 km/h at the touch, he did 121 km/h"
+]
 },
 {
 "n":13,
@@ -2146,7 +2274,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":14,
@@ -2272,7 +2401,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":15,
@@ -2393,7 +2523,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":16,
@@ -2534,7 +2665,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":17,
@@ -2735,7 +2867,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":18,
@@ -2837,6 +2970,18 @@
 "off_track_s":0,
 "speed_drop_kmh":37
 }
+},
+"expected_lines":{
+"at_fault":[
+"#8 Stepino81"
+],
+"why":[
+"#8 Stepino81: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#8 Stepino81":0.17,
+"Car #69 (hidden name, slot 14)":0.21
+}
 }
 },
 {
@@ -2914,6 +3059,18 @@
 "off_track_s":0,
 "speed_drop_kmh":-1
 }
+},
+"expected_lines":{
+"at_fault":[
+"#21 EthanMoonski"
+],
+"why":[
+"#21 EthanMoonski: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#8 Stepino81":-0.04,
+"#21 EthanMoonski":-0.02
+}
 }
 },
 {
@@ -2986,6 +3143,18 @@
 "off_track_s":0,
 "speed_drop_kmh":76
 }
+},
+"expected_lines":{
+"at_fault":[
+"#8 Stepino81"
+],
+"why":[
+"#8 Stepino81: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#8 Stepino81":0.04,
+"Car #69 (hidden name, slot 14)":-0.01
+}
 }
 }
 ],
@@ -3047,6 +3216,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#8 Stepino81 was not alongside enough and no line gets him by, so he eases off: expected 131 km/h at the touch, he did 133 km/h"
 ]
 },
 {
@@ -3341,7 +3514,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":20,
@@ -3481,7 +3655,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":21,
@@ -3622,7 +3797,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":22,
@@ -3763,7 +3939,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":23,
@@ -3857,6 +4034,16 @@
 "off_track_s":0,
 "speed_drop_kmh":2
 }
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#8 Stepino81":0.36,
+"#21 EthanMoonski":0.08
+}
 }
 }
 ],
@@ -3899,7 +4086,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":24,
@@ -4028,7 +4216,8 @@
 "call":"ri",
 "at_fault":[],
 "note":"ethan moves to the racing line and sen gains fast; sen should have backed out and ethan could have left more space"
-}
+},
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":25,
@@ -4169,7 +4358,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":26,
@@ -4295,7 +4485,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":27,
@@ -4421,7 +4612,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":28,
@@ -4614,7 +4806,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":29,
@@ -4832,7 +5025,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":30,
@@ -4958,7 +5152,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":31,
@@ -5133,6 +5328,18 @@
 "off_track_s":0,
 "speed_drop_kmh":35
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #69 (hidden name, slot 14)"
+],
+"why":[
+"Car #69 (hidden name, slot 14): 0.6 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#38 NXS Senpaioza":-0.03,
+"Car #69 (hidden name, slot 14)":0.56
+}
 }
 }
 ],
@@ -5175,7 +5382,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":32,
@@ -5316,7 +5524,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 }
 ]
 }

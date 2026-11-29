@@ -143,7 +143,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":2,
@@ -264,7 +265,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":3,
@@ -362,6 +364,18 @@
 "off_track_s":1.0,
 "speed_drop_kmh":75
 }
+},
+"expected_lines":{
+"at_fault":[
+"#3 TTV/GreMi_Gaming"
+],
+"why":[
+"#3 TTV/GreMi_Gaming: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#21 EthanMoonski":0.01,
+"#3 TTV/GreMi_Gaming":0.19
+}
 }
 },
 {
@@ -438,6 +452,18 @@
 "off_track_s":1.25,
 "speed_drop_kmh":37
 }
+},
+"expected_lines":{
+"at_fault":[
+"#3 TTV/GreMi_Gaming"
+],
+"why":[
+"#3 TTV/GreMi_Gaming: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#21 EthanMoonski":0.04,
+"#3 TTV/GreMi_Gaming":0.23
+}
 }
 }
 ],
@@ -480,6 +506,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#3 TTV/GreMi_Gaming was not alongside enough and no line gets him by, so he eases off: expected 107 km/h at the touch, he did 118 km/h"
 ]
 },
 {
@@ -577,6 +607,16 @@
 "off_track_s":0,
 "speed_drop_kmh":156
 }
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":-0.0,
+"Car #13 (hidden name, slot 8)":-0.01
+}
 }
 }
 ],
@@ -604,7 +644,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":5,
@@ -744,7 +785,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":6,
@@ -881,7 +923,8 @@
 }
 ],
 "note":"on Rawer, he should have taken the wider line; expected lines a bit off here"
-}
+},
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":7,
@@ -1007,7 +1050,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":8,
@@ -1147,7 +1191,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":9,
@@ -1273,7 +1318,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":10,
@@ -1372,6 +1418,18 @@
 "off_track_s":0,
 "speed_drop_kmh":6
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #62 (hidden name, slot 4)"
+],
+"why":[
+"Car #62 (hidden name, slot 4): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #2 (hidden name, slot 3)":0.01,
+"Car #62 (hidden name, slot 4)":-0.0
+}
 }
 }
 ],
@@ -1399,7 +1457,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #62 (hidden name, slot 4) was not alongside enough and no line gets him by, so he eases off: expected 75 km/h at the touch, he did 76 km/h"
+]
 },
 {
 "n":11,
@@ -1540,7 +1602,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":12,
@@ -1634,6 +1697,18 @@
 "off_track_s":0,
 "speed_drop_kmh":15
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #62 (hidden name, slot 4)"
+],
+"why":[
+"Car #62 (hidden name, slot 4): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":0.04,
+"Car #62 (hidden name, slot 4)":-0.01
+}
 }
 }
 ],
@@ -1661,7 +1736,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #62 (hidden name, slot 4) was not alongside enough and no line gets him by, so he eases off: expected 245 km/h at the touch, he did 251 km/h"
+]
 },
 {
 "n":13,
@@ -1802,7 +1881,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":14,
@@ -1943,7 +2023,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":15,
@@ -2040,6 +2121,16 @@
 "off_track_s":0,
 "speed_drop_kmh":84
 }
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"Car #2 (hidden name, slot 3)":0.0,
+"Car #2 (hidden name, slot 10)":0.02
+}
 }
 }
 ],
@@ -2093,7 +2184,8 @@
 }
 ],
 "note":"rear-ender at fault, sev 5 because of the closing speed"
-}
+},
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":16,
@@ -2192,6 +2284,18 @@
 "off_track_s":0,
 "speed_drop_kmh":3
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #2 (hidden name, slot 10)"
+],
+"why":[
+"Car #2 (hidden name, slot 10): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #62 (hidden name, slot 4)":-0.01,
+"Car #2 (hidden name, slot 10)":-0.02
+}
 }
 }
 ],
@@ -2219,7 +2323,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #2 (hidden name, slot 10) was not alongside enough and no line gets him by, so he eases off: expected 180 km/h at the touch, he did 183 km/h"
+]
 },
 {
 "n":17,
@@ -2358,7 +2466,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":18,
@@ -2482,7 +2591,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":19,
@@ -2623,7 +2733,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":20,
@@ -2775,7 +2886,8 @@
 }
 ],
 "note":"dragoon at fault for moving so late, sev 4"
-}
+},
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":21,
@@ -2874,6 +2986,18 @@
 "off_track_s":1.25,
 "speed_drop_kmh":1
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #62 (hidden name, slot 4)"
+],
+"why":[
+"Car #62 (hidden name, slot 4): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":0.02,
+"Car #62 (hidden name, slot 4)":0.02
+}
 }
 }
 ],
@@ -2916,6 +3040,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #62 (hidden name, slot 4) was not alongside enough and no line gets him by, so he eases off: expected 74 km/h at the touch, he did 84 km/h"
 ]
 },
 {
@@ -3037,7 +3165,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":23,
@@ -3136,6 +3265,18 @@
 "off_track_s":0.75,
 "speed_drop_kmh":-2
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #2 (hidden name, slot 10)"
+],
+"why":[
+"Car #2 (hidden name, slot 10): 0.6 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"Car #62 (hidden name, slot 4)":0.05,
+"Car #2 (hidden name, slot 10)":0.61
+}
 }
 }
 ],
@@ -3178,7 +3319,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"v12 run, see per touch"
 }
 ]
 }

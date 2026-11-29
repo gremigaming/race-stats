@@ -250,7 +250,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":2,
@@ -343,6 +344,18 @@
 "off_track_s":0,
 "speed_drop_kmh":78
 }
+},
+"expected_lines":{
+"at_fault":[
+"#2 Prijo_1926"
+],
+"why":[
+"#2 Prijo_1926: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":0.12,
+"#2 Prijo_1926":-0.03
+}
 }
 }
 ],
@@ -370,7 +383,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#2 Prijo_1926 was not alongside enough and no line gets him by, so he eases off: expected 81 km/h at the touch, he did 95 km/h (still not enough on its own)"
+]
 },
 {
 "n":3,
@@ -464,6 +481,18 @@
 "off_track_s":0.25,
 "speed_drop_kmh":21
 }
+},
+"expected_lines":{
+"at_fault":[
+"#86 Overfast-_"
+],
+"why":[
+"#86 Overfast-_: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#3 TTV/GreMi_Gaming":0.07,
+"#86 Overfast-_":0.04
+}
 }
 }
 ],
@@ -491,7 +520,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#86 Overfast-_ was not alongside enough and no line gets him by, so he eases off: expected 319 km/h at the touch, he did 321 km/h"
+]
 },
 {
 "n":4,
@@ -583,6 +616,18 @@
 "off_track_s":0,
 "speed_drop_kmh":24
 }
+},
+"expected_lines":{
+"at_fault":[
+"#15 vanderdeured"
+],
+"why":[
+"#15 vanderdeured: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #2 (hidden name, slot 5)":-0.13,
+"#15 vanderdeured":0.03
+}
 }
 }
 ],
@@ -625,6 +670,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#15 vanderdeured was not alongside enough and no line gets him by, so he eases off: expected 303 km/h at the touch, he did 325 km/h"
 ]
 },
 {
@@ -724,6 +773,16 @@
 "off_track_s":0,
 "speed_drop_kmh":81
 }
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#69 Ayrton_Senna109":0.44,
+"#2 Kegis":0.04
+}
 }
 }
 ],
@@ -766,7 +825,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":6,
@@ -892,7 +952,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":7,
@@ -988,6 +1049,18 @@
 "off_track_s":0,
 "speed_drop_kmh":25
 }
+},
+"expected_lines":{
+"at_fault":[
+"#69 Ayrton_Senna109"
+],
+"why":[
+"#69 Ayrton_Senna109: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":-0.01,
+"#69 Ayrton_Senna109":0.0
+}
 }
 },
 {
@@ -1061,6 +1134,18 @@
 "off_track_s":1.25,
 "speed_drop_kmh":77
 }
+},
+"expected_lines":{
+"at_fault":[
+"#15 vanderdeured"
+],
+"why":[
+"#15 vanderdeured: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":0.08,
+"#69 Ayrton_Senna109":-1.58
+}
 }
 }
 ],
@@ -1088,7 +1173,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#69 Ayrton_Senna109 was not alongside enough and no line gets him by, so he eases off: expected 107 km/h at the touch, he did 109 km/h"
+]
 },
 {
 "n":8,
@@ -1214,7 +1303,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":9,
@@ -1313,6 +1403,18 @@
 "off_track_s":0,
 "speed_drop_kmh":55
 }
+},
+"expected_lines":{
+"at_fault":[
+"#2 Kegis"
+],
+"why":[
+"#2 Kegis: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#69 CryWoLi":0.0,
+"#2 Kegis":0.0
+}
 }
 }
 ],
@@ -1340,7 +1442,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#2 Kegis was not alongside enough and no line gets him by, so he eases off: expected 213 km/h at the touch, he did 214 km/h"
+]
 },
 {
 "n":10,
@@ -1479,7 +1585,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":11,
@@ -1575,6 +1682,18 @@
 "off_track_s":0,
 "speed_drop_kmh":24
 }
+},
+"expected_lines":{
+"at_fault":[
+"#69 Ayrton_Senna109"
+],
+"why":[
+"#69 Ayrton_Senna109: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #2 (hidden name, slot 2)":-0.01,
+"#69 Ayrton_Senna109":0.0
+}
 }
 }
 ],
@@ -1602,7 +1721,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#69 Ayrton_Senna109 was not alongside enough and no line gets him by, so he eases off: expected 80 km/h at the touch, he did 83 km/h"
+]
 },
 {
 "n":12,
@@ -1728,7 +1851,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":13,
@@ -1851,7 +1975,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":14,
@@ -2137,7 +2262,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":15,
@@ -2232,6 +2358,18 @@
 "off_track_s":0,
 "speed_drop_kmh":8
 }
+},
+"expected_lines":{
+"at_fault":[
+"#69 Ayrton_Senna109"
+],
+"why":[
+"#69 Ayrton_Senna109: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #2 (hidden name, slot 2)":-0.03,
+"#69 Ayrton_Senna109":0.05
+}
 }
 }
 ],
@@ -2259,7 +2397,11 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#69 Ayrton_Senna109 was not alongside enough and no line gets him by, so he eases off: expected 247 km/h at the touch, he did 263 km/h"
+]
 },
 {
 "n":16,
@@ -2383,7 +2525,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":17,
@@ -2509,7 +2652,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":18,
@@ -2650,7 +2794,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":19,
@@ -2771,7 +2916,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":20,
@@ -2869,6 +3015,16 @@
 "off_track_s":0.5,
 "speed_drop_kmh":16
 }
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#69 CryWoLi":0.01,
+"#2 Kegis":0.0
+}
 }
 }
 ],
@@ -2896,7 +3052,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":21,
@@ -3022,7 +3179,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":22,
@@ -3158,7 +3316,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":23,
@@ -3257,6 +3416,18 @@
 "off_track_s":0,
 "speed_drop_kmh":20
 }
+},
+"expected_lines":{
+"at_fault":[
+"#69 CryWoLi"
+],
+"why":[
+"#69 CryWoLi: 0.5 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#69 CryWoLi":0.47,
+"#2 Kegis":0.16
+}
 }
 }
 ],
@@ -3284,7 +3455,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch"
 },
 {
 "n":24,
@@ -3458,6 +3630,18 @@
 "off_track_s":0,
 "speed_drop_kmh":145
 }
+},
+"expected_lines":{
+"at_fault":[
+"#69 CryWoLi"
+],
+"why":[
+"#69 CryWoLi: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#69 CryWoLi":0.38,
+"#2 Kegis":0.09
+}
 }
 }
 ],
@@ -3500,6 +3684,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#69 CryWoLi was not alongside enough and no line gets him by, so he eases off: expected 161 km/h at the touch, he did 182 km/h"
 ]
 },
 {
@@ -3599,6 +3787,18 @@
 "off_track_s":0,
 "speed_drop_kmh":11
 }
+},
+"expected_lines":{
+"at_fault":[
+"#69 CryWoLi"
+],
+"why":[
+"#69 CryWoLi: 0.5 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#69 CryWoLi":0.51,
+"#15 BestNoah2468":0.02
+}
 }
 }
 ],
@@ -3641,7 +3841,8 @@
 }
 ]
 }
-]
+],
+"expected_lines":"v12 run, see per touch"
 }
 ]
 }

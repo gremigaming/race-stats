@@ -144,7 +144,8 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
 },
 {
 "n":2,
@@ -246,6 +247,18 @@
 "off_track_s":0,
 "speed_drop_kmh":142
 }
+},
+"expected_lines":{
+"at_fault":[
+"#3 TTV/GreMi_Gaming"
+],
+"why":[
+"#3 TTV/GreMi_Gaming: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #2 (hidden name, slot 3)":0.01,
+"#3 TTV/GreMi_Gaming":-0.0
+}
 }
 },
 {
@@ -323,6 +336,18 @@
 "off_track_s":0,
 "speed_drop_kmh":65
 }
+},
+"expected_lines":{
+"at_fault":[
+"#15 vanderdeured"
+],
+"why":[
+"#15 vanderdeured: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":0.28,
+"#3 TTV/GreMi_Gaming":-0.01
+}
 }
 }
 ],
@@ -380,6 +405,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#3 TTV/GreMi_Gaming was not alongside enough and no line gets him by, so he eases off: expected 214 km/h at the touch, he did 215 km/h"
 ]
 },
 {
@@ -476,6 +505,18 @@
 "off_track_s":0,
 "speed_drop_kmh":144
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #2 (hidden name, slot 3)"
+],
+"why":[
+"Car #2 (hidden name, slot 3): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#15 vanderdeured":0.11,
+"Car #2 (hidden name, slot 3)":0.01
+}
 }
 }
 ],
@@ -534,7 +575,11 @@
 }
 ],
 "note":"jay was not far enough ahead and should have backed out; vanderdeured braked for no reason"
-}
+},
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #2 (hidden name, slot 3) was not alongside enough and no line gets him by, so he eases off: expected 162 km/h at the touch, he did 164 km/h"
+]
 },
 {
 "n":4,
@@ -629,6 +674,18 @@
 "off_track_s":0,
 "speed_drop_kmh":226
 }
+},
+"expected_lines":{
+"at_fault":[
+"#86 Overfast-_"
+],
+"why":[
+"#86 Overfast-_: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#8 Stepino81":0.0,
+"#86 Overfast-_":0.01
+}
 }
 }
 ],
@@ -671,6 +728,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#86 Overfast-_ was not alongside enough and no line gets him by, so he eases off: expected 238 km/h at the touch, he did 240 km/h"
 ]
 },
 {
@@ -770,6 +831,18 @@
 "off_track_s":1.0,
 "speed_drop_kmh":110
 }
+},
+"expected_lines":{
+"at_fault":[
+"Car #62 (hidden name, slot 4)"
+],
+"why":[
+"Car #62 (hidden name, slot 4): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"Car #62 (hidden name, slot 4)":0.22,
+"#86 Overfast-_":0.01
+}
 }
 }
 ],
@@ -812,6 +885,10 @@
 }
 ]
 }
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #62 (hidden name, slot 4) was not alongside enough and no line gets him by, so he eases off: expected 230 km/h at the touch, he did 233 km/h"
 ]
 }
 ]
