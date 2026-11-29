@@ -37,7 +37,7 @@ FREEZE_AFTER_H = 12   # time for the final upload and same-night staff checks be
 FREEZE_V = 1          # bump when restore() changes: every verdict file is redone
 
 INC_KEYS = ("t0", "t1", "lap", "kind", "cars", "roles", "rule", "severity", "verdict", "why", "weather",
-            "at_fault", "calls", "precedent", "rulebook", "drivers")
+            "at_fault", "calls", "precedent", "rulebook", "drivers", "ai")   # ai: the AI steward's call (scripts/ai_steward/to_live.py)
 CONTACT_KEYS = ("a", "b", "t", "rule", "severity", "verdict", "why", "at_fault", "precedent", "rulebook")
 
 

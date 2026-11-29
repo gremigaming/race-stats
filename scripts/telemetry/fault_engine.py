@@ -41,13 +41,13 @@ def rec_time(n):
 def track_of_save(file):
     """Race_Las_Vegas_Just_in_case_2026_11_13_16_18_12.json -> las_vegas"""
     t = re.sub(r"_\d{4}(_\d\d){5}\.json$", "", file)
-    t = re.sub(r"^Race_|_(Just_in_case|Manual)$", "", t)
+    t = re.sub(r"^Race_(2_)?|_(Just_in_case|Manual)$", "", t)   # Race_2_Texas: race 2 of a double header
     return t.lower()
 
 
 def track_of_rec(n):
-    """2026-11-13_16-00-22_Las_Vegas_Race.gmtel.gz -> las_vegas"""
-    return re.sub(r"_Race\.gmtel\.gz$", "", n[20:]).lower()
+    """2026-11-13_16-00-22_Las_Vegas_Race.gmtel.gz (or _Race2: race 2 of a double header) -> las_vegas"""
+    return re.sub(r"_Race\d*\.gmtel\.gz$", "", n[20:]).lower()
 
 
 def feats(p):
@@ -154,9 +154,10 @@ def judge(args):
 def main():
     cache = sys.argv[1] if len(sys.argv) > 1 else "/tmp/telemetry-cache"
     os.makedirs(os.path.join(cache, "verdicts"), exist_ok=True)
-    assets = {os.path.basename(p) for p in glob.glob(os.path.join(cache, "*_Race.gmtel.gz"))}
+    race_rec = re.compile(r"_Race\d*\.gmtel\.gz$")   # _Race2 = race 2 of a double header (were never judged before 29 Nov 2026)
+    assets = {os.path.basename(p) for p in glob.glob(os.path.join(cache, "*.gmtel.gz")) if race_rec.search(p)}
     try:
-        assets.update(a["name"] for a in ir.http_json(ir.RELEASE)["assets"] if a["name"].endswith("_Race.gmtel.gz"))
+        assets.update(a["name"] for a in ir.http_json(ir.RELEASE)["assets"] if race_rec.search(a["name"]))
     except Exception as ex:
         print("telemetry release not reachable, using the kept recordings:", ex)
     assets = sorted(assets)

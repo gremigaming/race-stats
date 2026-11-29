@@ -32,6 +32,7 @@ import { isoDay } from "../league/filter";
 import { formatShortDate } from "../utils/format";
 import {
   SR_START,
+  sevPoints,
   signedHalf,
   srNum,
   srPct,
@@ -153,7 +154,9 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
   return {
     "How you lose points": li([
       "Every contact is judged from our own telemetry: who moved across, who ran into the back, who rejoined unsafely. The game's own collision penalties are not used.",
-      `Contact you caused, by severity (1-10): 1-3 costs ${n(s.contact_small)}, 4-5 costs ${n(s.contact_medium)}, 6-7 costs ${n(s.contact_big)}, 8-10 costs ${n(s.contact_huge)}. Hitting the same car again on purpose costs ${n(s.contact_r9)}. Shared blame costs half. Not to blame costs nothing.`,
+      s.contact_by_sev
+        ? `Contact you caused costs the points of its severity (1-10): ${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((k) => `${k} = ${n(sevPoints(k, s))}`).join(", ")}. Several touches of yours in one incident: your worst touch plus half of each other touch (at most +2). Hitting the same car again on purpose costs ${n(s.contact_r9)}. Not to blame costs nothing.`
+        : `Contact you caused, by severity (1-10): 1-3 costs ${n(s.contact_small)}, 4-5 costs ${n(s.contact_medium)}, 6-7 costs ${n(s.contact_big)}, 8-10 costs ${n(s.contact_huge)}. Hitting the same car again on purpose costs ${n(s.contact_r9)}. Shared blame costs half. Not to blame costs nothing.`,
       `Track-limit time penalties and crossing the pit exit line: ${n(s.penalty_track)}.`,
       `Quitting a race: ${n(s.penalty_dnf)}. Retiring because someone else wrecked you, or after you already finished, doesn't count.`,
       tiers.length

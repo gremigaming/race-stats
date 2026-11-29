@@ -22,6 +22,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "ai-steward-severity-points",
+    date: "2026-11-29",
+    type: "feat",
+    title: "AI steward calls and points per severity",
+    message:
+      "Incidents of the last six streams (15 to 28 Nov) are now judged by the AI steward, using the expected racing lines, and staff grades still stand. A contact you cause now costs the points of its own severity, from nothing for a 1 or 2 up to 25 for a 10, and several touches in one incident add up as your worst touch plus half of each other one. Double-header second races are judged too now.",
+    destination: "safety",
+  },
+  {
     id: "incident-rules-v17",
     date: "2026-11-25",
     type: "feat",

@@ -92,7 +92,7 @@ def pace_ratio(x, y, skip):
     return statistics.median(r) if len(r) >= 2 else None
 
 VIEWER = "https://gremigaming.github.io/race-stats/all/race/"   # same as grading_batch.SITE
-RULE_LABEL = {"G": "graded", "P": "like a graded one"}   # precedents.py: GreMi's own call / a similar graded call
+RULE_LABEL = {"G": "graded", "P": "like a graded one", "AI": "AI steward", "AG": "graded by GreMi"}   # AI/AG: scripts/ai_steward/to_live.py   # precedents.py: GreMi's own call / a similar graded call
 
 def v1_rows(path, names, cols, game_incs):
     """Contact rows from the fault engine's verdicts (same shape as the game-based rows)."""
@@ -584,6 +584,7 @@ def staff_lines(name, entry, car):
 def apply_staff(name, items, car, is_race, would):
     """Gives every item its id and applies the staff corrections for this file."""
     here = {(name, car.get(n), round(it["inc"]["t"], 1)) for n, its in items.items() for it in its if it.get("inc")}
+    used_fx = set()
     for n, its in items.items():
         k = collections.Counter()
         for it in its:
@@ -595,6 +596,7 @@ def apply_staff(name, items, car, is_race, would):
                 if fx and fx.get("inc") and (fx["file"], fx.get("car"), round(fx["inc"]["t"], 1)) in here:
                     fx = None
             if fx:
+                used_fx.add(id(fx))
                 it["orig"] = it["pts"]; it["pts"] = half(float(fx["pts"])); it["staff"] = fx.get("reason") or "changed by staff"
                 part = staff_call_part(fx, it["pts"])
                 if part and it.get("cat") == "contact":
@@ -604,9 +606,20 @@ def apply_staff(name, items, car, is_race, would):
     # the telemetry left out of the contact: that change has no item yet, so it becomes one
     have = {(car.get(n), round(it["inc"]["t"], 1)) for n, its in items.items() for it in its if it.get("inc") and it.get("cat") == "contact"}
     for (f_, cr, t_), c in FIX_INC.items():
-        if f_ != name or not c.get("blame") or (cr, t_) in have or float(c["pts"]) >= 0: continue
+        if f_ != name or id(c) in used_fx or (cr, t_) in have or float(c["pts"]) >= 0: continue
         n = by_car.get(cr)
         if n is None or AI.search(n): continue
+        if not c.get("blame"):
+            # GreMi, 29 Nov 2026: a staff penalty stays when the calls are judged again (AI steward) and the
+            # contact moved a little: it takes over this driver's contact within 15 s, or comes back as its own
+            near = [it for it in items[n] if it.get("cat") == "contact" and it.get("inc") and not it.get("staff")
+                    and abs(it["inc"]["t"] - c["inc"]["t"]) <= 15]
+            if near:
+                it = min(near, key=lambda i: abs(i["inc"]["t"] - c["inc"]["t"]))
+                it["orig"] = it["pts"]; it["pts"] = half(float(c["pts"])); it["staff"] = c.get("reason") or "changed by staff"
+                part = staff_call_part(c, it["pts"])
+                if part: it["text"] = restate(it["text"], part)
+                continue
         items[n].append({"pts": half(float(c["pts"])), "orig": 0, "text": c.get("text") or "Contact (staff call)", "lap": c.get("lap"),
                          "cat": "contact", "id": c["id"], "staff": c.get("reason") or "changed by staff", "inc": c["inc"],
                          **{k: c[k] for k in ("watch", "weather") if c.get(k)}, **({"type": c["call"]["kind"]} if (c.get("call") or {}).get("kind") else {})})
@@ -881,7 +894,7 @@ for si, stream in enumerate(streams):
             if e.get("inc"): staff_lines(name, e, car)
         apply_staff(name, items, car, is_race, would)
         for n in set(present) | set(items):
-            loss = -sum((sr_v24.v25_pts(i["pts"], i["cat"], P25) if V25 else i["pts"]) for i in items[n] if i["pts"] < 0)
+            loss = -sum((sr_v24.v25_pts(i["pts"], i["cat"], P25, i) if V25 else i["pts"]) for i in items[n] if i["pts"] < 0)
             stream_loss[n] += loss
             if is_race and loss >= KICK_RACE: flags[n].append(f"{short(f)}: lost {loss:g} in one race (kick line {KICK_RACE})")
             entries[n].append({"file": name, "race": is_race, "items": items[n], "stream": si})
@@ -961,7 +974,7 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
         for s_ in d["sessions"]:
             for key in ("sting", "net", "bonus", "bonusCounted", "incident", "other", "withQuali"): s_.pop(key, None)
             b = sum(sr_v24.v25_pts(i["pts"], i["cat"], P25) for i in s_["items"] if i["pts"] > 0)
-            p = -sum(sr_v24.v25_pts(i["pts"], i["cat"], P25) for i in s_["items"] if i["pts"] < 0)
+            p = -sum(sr_v24.v25_pts(i["pts"], i["cat"], P25, i) for i in s_["items"] if i["pts"] < 0)
             t = tr.get(s_["file"]) if s_["race"] else None
             if not s_["race"]:
                 s_.update(carry=True, bonus=round(b, 1), penalty=round(p, 1), net=round(b - p, 1)); pend.append(s_); continue

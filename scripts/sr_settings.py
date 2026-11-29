@@ -19,6 +19,19 @@ FIELDS = [
     ("contact_big", 4.5, 0, 100, "num"),        # severity 6-7
     ("contact_huge", 7.5, 0, 100, "num"),       # severity 8-10
     ("contact_r9", 15.0, 0, 200, "num"),        # hitting the same car again on purpose
+    # GreMi's points per severity (29 Nov 2026): when contact_by_sev is on, a contact you are to blame for
+    # costs the points of its own severity (the driver's total for the incident) instead of the 4 classes above
+    ("contact_by_sev", True, None, None, "bool"),
+    ("contact_sev1", 0.0, 0, 200, "num"),
+    ("contact_sev2", 0.0, 0, 200, "num"),
+    ("contact_sev3", 0.5, 0, 200, "num"),
+    ("contact_sev4", 1.0, 0, 200, "num"),
+    ("contact_sev5", 2.0, 0, 200, "num"),
+    ("contact_sev6", 4.0, 0, 200, "num"),
+    ("contact_sev7", 6.0, 0, 200, "num"),
+    ("contact_sev8", 10.0, 0, 200, "num"),
+    ("contact_sev9", 15.0, 0, 200, "num"),
+    ("contact_sev10", 25.0, 0, 200, "num"),
     ("contact_other", 0.5, 0, 20, "num"),       # staff contact penalties with another value: x their v2.2 points
     ("penalty_track", 1.5, 0, 20, "num"),       # track limits, pit exit, disqualified: x their v2.2 points (1, DSQ 10)
     ("penalty_dnf", 1.5, 0, 20, "num"),         # retiring from a race: x its v2.2 point (1)
@@ -113,6 +126,7 @@ def params(vals):
     return dict(
         TABLE={0.5: vals["contact_small"], 1.5: vals["contact_medium"], 3.0: vals["contact_big"],
                5.0: vals["contact_huge"], 10.0: vals["contact_r9"]},
+        SEV_PTS={n: vals[f"contact_sev{n}"] for n in range(1, 11)} if vals["contact_by_sev"] else None,
         INC_SCALE=vals["contact_other"] * 2,   # sr_v24 works on half v2.2 points
         OTHER_SCALE=1.0, OTHER_CAT={"retirement": vals["penalty_dnf"], "*": vals["penalty_track"]},
         BONUS_SCALE=vals["bonus_scale"],

@@ -161,6 +161,8 @@ export interface SafetyScale {
   bonusCat?: Record<string, number>;
   /** SR settings: other penalty types with their own factor (retirement); the rest use `other` */
   otherCat?: Record<string, number>;
+  /** SR settings contact_sev1..10 (GreMi, 29 Nov 2026): a contact you are to blame for costs the points of its own severity */
+  sevPts?: Record<string, number>;
 }
 
 /** The SR v2.5 numbers a build used (races/sr-settings.json, edited on the staff page). */
@@ -170,6 +172,18 @@ export interface SrSettings {
   contact_big: number;
   contact_huge: number;
   contact_r9: number;
+  /** points per severity 1-10 instead of the 4 classes (contact_sev1 .. contact_sev10) */
+  contact_by_sev?: boolean;
+  contact_sev1?: number;
+  contact_sev2?: number;
+  contact_sev3?: number;
+  contact_sev4?: number;
+  contact_sev5?: number;
+  contact_sev6?: number;
+  contact_sev7?: number;
+  contact_sev8?: number;
+  contact_sev9?: number;
+  contact_sev10?: number;
   contact_other: number;
   penalty_track: number;
   penalty_dnf: number;
@@ -232,10 +246,24 @@ export interface SafetyData {
   settings?: Partial<SrSettings>;
 }
 
-/** One item's points on the v2.5 scale (same as scripts/sr_v24.py v25_pts). */
-export function scaledPts(pts: number, cat: string, sc: SafetyScale): number {
+/** Points of a contact you are to blame for by its own severity (scripts/sr_v24.py sev_points), or null. */
+export function sevFaultPts(text: string | undefined, sc: SafetyScale): number | null {
+  if (!sc.sevPts || !text) return null;
+  const m = /severity (\d+)\/10, to blame \(([^)]*)\)/.exec(text);
+  if (!m || m[2] === "staff call" || m[2] === "R9") return null;
+  const v = sc.sevPts[m[1]];
+  if (v == null) return null;
+  return v * (m[2].includes("shared") ? 0.5 : 1);
+}
+
+/** One item's points on the v2.5 scale (same as scripts/sr_v24.py v25_pts). `text` = the item's text (its severity). */
+export function scaledPts(pts: number, cat: string, sc: SafetyScale, text?: string): number {
   if (pts > 0) return pts * sc.bonus * (sc.bonusCat?.[cat] ?? 1);
   if (pts === 0) return 0;
+  if (cat === "contact") {
+    const sp = sevFaultPts(text, sc);
+    if (sp != null) return -sp;
+  }
   if (cat === "contact" || cat === "staff") {
     const one = sc.contact[String(-pts)];
     if (one != null) return -one;
@@ -257,7 +285,10 @@ export const SEV_CLASS_META: Record<SevClass, { label: string; range: string; cl
   huge: { label: "Huge", range: "8-10", cls: "bg-red-500/15 text-red-300" },
 };
 /** What a contact of this severity costs the driver to blame, from the live SR settings (shared blame: half). */
-export const sevPoints = (sev: number, s: SrSettings) => s[`contact_${sevClass(sev)}` as const];
+export const sevPoints = (sev: number, s: SrSettings) => {
+  const own = s.contact_by_sev ? s[`contact_sev${Math.max(1, Math.min(10, Math.round(sev)))}` as keyof SrSettings] : undefined;
+  return typeof own === "number" ? own : s[`contact_${sevClass(sev)}` as const];
+};
 /** "severity 4/10" in an item text, or null. */
 export const sevOfText = (text: string): number | null => {
   const m = /severity (\d+)\/10/.exec(text);
@@ -271,10 +302,11 @@ export const sevOfText = (text: string): number | null => {
  */
 export function scaleContactText(text: string, sc?: SafetyScale | null): string {
   if (!sc) return text;
+  const sp = sevFaultPts(text, sc);
   return text.replace(/\b(to blame(?: \([^)]*\))?|shared blame) (\d+(?:\.\d+)?)(?=$|[;,.)\s])/g, (all, what: string, n: string) => {
     const v = Number(n);
     if (!Number.isFinite(v) || v === 0) return all;
-    return `${what} ${srNum(-scaledPts(-v, "contact", sc))}`;
+    return `${what} ${srNum(sp ?? -scaledPts(-v, "contact", sc))}`;
   });
 }
 
@@ -286,9 +318,10 @@ export function applySafetyScale(data: SafetyData): SafetyData {
     for (const s of d.sessions) {
       for (const c of s.calc ?? []) if (c.cat === "contact" || c.cat === "staff") c.text = scaleContactText(c.text, sc);
       for (const it of s.items) {
+        const raw = it.text;
         if (it.cat === "contact" || it.cat === "staff") it.text = scaleContactText(it.text, sc);
         if (it.orig != null) it.orig = scaledPts(it.orig, it.cat, sc);
-        it.pts = scaledPts(it.pts, it.cat, sc);
+        it.pts = scaledPts(it.pts, it.cat, sc, it.staff ? undefined : raw);
         if (it.pts > 0)   // the bonus texts name their v2.2 values
           it.text = it.text
             .replace("(+0.3 each)", `(+${+(0.3 * sc.bonus * (sc.bonusCat?.clean ?? 1)).toFixed(2)} each)`)

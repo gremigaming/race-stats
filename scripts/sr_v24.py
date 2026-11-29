@@ -33,11 +33,28 @@ DEFAULT = dict(
     STREAK_SCALES_OTHER=True,    # rule 2 also scales track limits / DNF
     POS_SCALES_OTHER=True,
     INC_SCALE=1.0,
+    SEV_PTS=None,                # {severity 1-10: points} (GreMi 29 Nov 2026): a contact's own severity sets its points
     TABLE=None,                  # {v2.4 points: new points} for contact calls, e.g. {0.5: 0.75, 1.5: 2, 3: 4, 5: 6, 10: 12}               # x the incident points (2.0 = the v2.2 table)
 )
 
 half = lambda x: math.floor(x * 2 + 0.5) / 2
 SEV_RE = re.compile(r"severity (\d+)/10")
+SEV_FAULT_RE = re.compile(r"severity (\d+)/10, to blame \(([^)]*)\)")
+
+
+class Final(float):
+    """Contact points already on the per-severity scale (no TABLE lookup)."""
+
+
+def sev_points(item, sev_pts):
+    """Points of a contact you are to blame for by its own severity (SR settings contact_sev1..10), or None
+    when the old classes apply: staff penalties keep the points staff typed, R9 keeps its own value."""
+    if not sev_pts or item.get("staff") or item.get("cat") != "contact": return None
+    m = SEV_FAULT_RE.search(item.get("text", ""))
+    if not m or m.group(2) in ("staff call", "R9"): return None
+    p = sev_pts.get(int(m.group(1)))
+    if p is None: return None
+    return p * (0.5 if "shared" in m.group(2) else 1.0)
 
 
 def cls_of(item, p):
@@ -49,7 +66,7 @@ def cls_of(item, p):
     return "small" if p <= 0.5 else "medium" if p <= 1.5 else "big"
 
 
-def race_rows(driver, skip_bonus=(), bonus_cat=None, other_cat=None, keep=False):
+def race_rows(driver, skip_bonus=(), bonus_cat=None, other_cat=None, keep=False, sev_pts=None):
     """Per race of a driver: (file, bonus, [(order, kind, cls, pts)]) with qualifying joined to the next race.
     bonus_cat / other_cat (SR settings): x per bonus type / per other penalty type ("*": any other type).
     keep=True adds the item itself as a 5th element (for the live SR's per-incident build-up)."""
@@ -65,7 +82,12 @@ def race_rows(driver, skip_bonus=(), bonus_cat=None, other_cat=None, keep=False)
             q = 0 if not s["race"] else 1
             lap = it.get("lap"); t = (it.get("inc") or {}).get("t") or 0
             order = (q, lap if isinstance(lap, int) else 999, t)
-            if it["cat"] in ("contact", "staff"):
+            sp = sev_points(it, sev_pts) if it["cat"] == "contact" else None
+            if sp is not None:                  # per-severity points; 0 points (severity 1-2) = not a penalty, not counted
+                if sp > 0:
+                    s_ = int(SEV_RE.search(it["text"]).group(1))
+                    its.append((order, "inc", "small" if s_ <= 3 else "medium" if s_ <= 5 else "big", Final(sp)) + ((it,) if keep else ()))
+            elif it["cat"] in ("contact", "staff"):
                 p = -v / 2                      # v2.2 table is double v2.4's
                 its.append((order, "inc", cls_of(it, p), p) + ((it,) if keep else ()))
             else:
@@ -266,7 +288,7 @@ def simulate_window(data, **kw):
     P = dict(WINDOW4, **kw)
     league = [f for st in data["streams"] for f in st["files"] if f.startswith("Race_")]
     pos_of = {f: k for k, f in enumerate(league)}
-    rows = {d["name"]: {pos_of[f]: (b, its) for f, b, its in race_rows(d, P["BONUS_SKIP_CATS"], P["BONUS_CAT"], P["OTHER_CAT"], P["TRACE"]) if f in pos_of} for d in data["drivers"]}
+    rows = {d["name"]: {pos_of[f]: (b, its) for f, b, its in race_rows(d, P["BONUS_SKIP_CATS"], P["BONUS_CAT"], P["OTHER_CAT"], P["TRACE"], P.get("SEV_PTS")) if f in pos_of} for d in data["drivers"]}
     st = {n: dict(nets=[], sr=50.0, level=0, skips=0, dirty=0, best=0, grav=0.0, bonus=0.0, raw=0.0, adj=0.0, worst=0.0,
                   hidden=0.0) for n in rows}
     W = P["STEPS"]
@@ -298,7 +320,8 @@ def simulate_window(data, **kw):
                 sm_max = max(sm_max, sm)
                 t_ = P["TABLE"] or {}
                 if kind == "inc":
-                    p = t_[p] if p in t_ else t_[p * 2] / 2 if p * 2 in t_ else p * P["INC_SCALE"]
+                    if not isinstance(p, Final):
+                        p = t_[p] if p in t_ else t_[p * 2] / 2 if p * 2 in t_ else p * P["INC_SCALE"]
                     ninc += 1
                 else:
                     p *= P["OTHER_SCALE"]
@@ -387,10 +410,12 @@ WINDOW7_VARIANTS = [("Pick: gravity 4% joined / 2% skipped", WINDOW7_PICK), ("4%
 V25 = dict(WINDOW4, **WINDOW7_PICK)
 
 
-def v25_pts(pts, cat, P=V25):
+def v25_pts(pts, cat, P=V25, item=None):
     """One item's points on the v2.5 scale (before the SR multipliers and the bonus cut)."""
     if pts > 0: return pts * P["BONUS_SCALE"] * (P.get("BONUS_CAT") or {}).get(cat, 1.0)
     if pts == 0: return 0.0
+    sp = sev_points(item, P.get("SEV_PTS")) if item is not None else None
+    if sp is not None: return -sp
     if cat in ("contact", "staff"):
         t_ = P["TABLE"] or {}; p = -pts / 2
         return -(t_[p] if p in t_ else t_[p * 2] / 2 if p * 2 in t_ else p * P["INC_SCALE"])
@@ -403,5 +428,6 @@ def v25_scale(P=V25):
     oc = P.get("OTHER_CAT") or {}
     return {"bonus": P["BONUS_SCALE"], "other": P["OTHER_SCALE"] * oc.get("*", 1.0),
             "contact": {f"{k * 2:g}": v for k, v in (P["TABLE"] or {}).items()}, "contactElse": P["INC_SCALE"] / 2,
+            **({"sevPts": {str(k): v for k, v in P["SEV_PTS"].items()}} if P.get("SEV_PTS") else {}),
             "bonusCat": dict(P.get("BONUS_CAT") or {}),
             "otherCat": {c: P["OTHER_SCALE"] * x for c, x in oc.items() if c != "*"}}

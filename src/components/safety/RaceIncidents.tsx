@@ -79,7 +79,7 @@ function useAllIncidents(): AllIncidents | null {
         if (sc)
           for (const inc of all.incidents)
             for (const line of Object.values(inc.lines)) {
-              line[0] = scaledPts(line[0], "contact", sc);
+              line[0] = scaledPts(line[0], "contact", sc, line[1]);
               line[1] = scaleContactText(line[1], sc);
             }
         return all;

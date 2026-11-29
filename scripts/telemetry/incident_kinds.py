@@ -26,6 +26,8 @@ def kind_of(inc):
     """Best guess of the incident type for the staff page's picker (GreMi, 5 Nov 2026: autofilled,
     staff can change it). Works on a verdict file's incident (fault_engine.py); a call that came
     from a grade or a precedent is typed from the rulebook's own call."""
+    if (inc.get("ai") or {}).get("type") and inc.get("rule") in ("AI", "AG"):   # the AI steward's own type (29 Nov 2026)
+        return inc["ai"]["type"] if inc.get("at_fault") or inc["ai"].get("call") != "ri" else "Racing incident"
     rb = inc.get("rulebook") or {}
     rule = rb.get("rule") if inc.get("rule") in ("G", "P") and rb.get("rule") else inc.get("rule")
     why = (rb.get("why") if rule == rb.get("rule") and rb else None) or inc.get("why") or ""
