@@ -123,3 +123,32 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | #3 TTV/GreMi_Gaming | -0.5 |
 | #86 Overfast-_ | -0.5 |
 | #15 vanderdeured | -0.5 |
+
+## Suzuka (2026-11-22_16-24-23_Suzuka)
+
+35 incidents: 6 one driver at fault, 0 both at fault, 9 racing incidents, 20 not an incident. Lines agreement 6/17 (where run), engine agreement 24/35.
+
+- 0:10.4 L1 **ri** -. Late lunge, only the attacker lost out: Into T2 on lap 1 trex braked 18% later than his own laps and was not alongside (-2.1 m at 0.5 s), 18 km/h over his line; he spun himself (70 deg, four places) while Senna slid 21 deg but gained time. Only the attacker lost out. Lines: Lines blame trex for not being alongside, but only trex lost time (he spun); Senna gained 0.42 s.
+- 0:10.6 L1 **ri** -. Lap 1 pack into T2: Lap 1 into T2: apple, not alongside, tapped the sliding Stepino, then GreMi (braked 39% later than his own laps, not alongside) met apple, who drifted 3.4 m toward him; GreMi steered 4.5 m away, ran wide 1.5 s and lost 1.4 s and two places. Only the car behind lost out each time. Lines: Lines blame apple and GreMi for not being alongside, but each tap only cost the car behind (Stepino 0.13 s, apple 0.06 s): lap 1 buffer.
+- 0:22.3 L1 **fault** #67 apple829crazy (sev 4, -1). Not alongside, hit the car ahead through the esses: On the run to T6 apple was not alongside (-1.0 m at 0.2 s) and closed 15 km/h on Stepino, 17 km/h over his line; Stepino ran off 0.5 s and lost 4.8 s and four places. Lines: Lines call the first touch (Stepino/niet_Lars) a racing incident; the fault is apple's tap 1.3 s later.
+- 0:24.1 L1 **fault** #13 PMR-Sab872 (sev 4, -1). Not alongside on the exit, hit the car ahead: On the T6 exit Sab closed 15 km/h on jason without being alongside (-1.1 m at 0.2 s); with Sab on his line no touch (+0.07 m). Jason slid 8 deg and lost 5.7 s.
+- 0:49.8 L1 **fault** #19 toni2608 (sev 3, -0.5). Turned in on a car still alongside: Coming past thomas into T9 on lap 1 toni braked 24% later than his own laps and cut 5.7 m beyond his line toward him while thomas was still alongside (2.8 m at 0.2 s); thomas was forced 5 m off the track and lost 1.35 s and three places. Later touches with Bananensaus were both on their lines.
+- 0:51.3 L1 **fault** #13 Jakubm18_F1 (sev 4, -1). Not alongside at the apex, spun the car ahead: At T9 on lap 1 Jakub was never alongside (-1.4 m at 0.2 s) and came in 8 km/h over his line on full brake; Prijo spun (71 deg) and lost 3.2 s and four places, Jakub gained one.
+- 1:09.0 L1 **ri** -. Side by side under braking, only one lost out: Side by side into T10 (overlap 1.6-2.7 m), both within 0.45 m of their expected lines; Prijo spun himself (61 deg, 2.5 s), Car #21 gained.
+- 1:18.1 L1 **ri** -. Crash on the straight, unclear who moved: At 300 km/h Car #29 was coming past Lenny (overlap 2.4 m, Lenny with 21 m of room on his side); Car #29 moved 1.5 m toward him while the lines put Lenny 0.5 m off his line toward Car #29, and neither expected line avoids the touch (-1.1 / -0.6 m). Both spun, Car #29 retired, Lenny lost 21 s. The data does not show one driver moving. Lines: Lines blame Lenny for 0.5 m (just over the 0.45 m mark), but by the raw moves Car #29 came 1.5 m across and Lenny moved away, and the sim says neither line avoids it: unclear, racing incident.
+- 1:25.6 L1 **fault** Car #21 (hidden name, slot 17) (sev 3, -0.5). Hit the car ahead on the straight: On the straight on lap 1 Car #21 closed 25 km/h on Stepino without being alongside (-1.0 m at 0.2 s); with Car #21 on his line no touch (+0.39 m), Stepino had moved away. Stepino lost 1.16 s.
+- 3:26.6 L3 **fault** #51 Bananensaus17 (sev 3, -0.5). Not alongside at the apex, pushed the car ahead wide: At T5 Bananensaus closed 23 km/h on Car #2 and was not alongside before the apex (0.0 m at 0.2 s); Car #2, on his line (0.03 m), was pushed to the edge (-0.9 m room) and lost 2.3 s and the place.
+- 3:34.0 L3 **ri** -. Car ahead off line and sliding, tapped from behind: Car #2 was already off line and sliding (8 deg, 25% slow at the apex) after incident 25 when trex, not alongside, tapped him at 20 km/h; Car #2 spun (78 deg, 2.5 s, six places). A car ahead that has lost it, tapped by the car behind: racing incident (GreMi R7-9, R20-18). Lines: Lines blame trex for not easing off (204 vs 199 km/h), but Car #2 was already sliding and slow after the previous incident: racing incident as in GreMi R7-9.
+- 4:31.1 L3 **ri** -. Side by side under braking: Side by side into T13 (overlap 2.9-3.8 m); GreMi drifted 0.3 m beyond his line toward toni, who was near the edge (0.55 m); toni lost 0.88 s and the place.
+- 5:21.4 L4 **ri** -. Hit a retired car crawling on the track: Car #21 had retired and was crawling (53 km/h) on the run to T3, moving 0.6 m toward the racing line; thomas came up 107 km/h faster and hit him (9.8 s lost). A retired car on the line and a closing car: no clear foul. Lines: Lines blame thomas and Car #21; Car #21 was a retired car and thomas had little time at 107 km/h closing (GreMi G4/Q54): racing incident.
+- 5:24.6 L4 **ri** -. Hit a retired car on the track: The retired Car #21 (133 km/h) moved 2.1 m toward Stepino as he came by 47 km/h faster; Stepino lost 3.2 s. Same retired car as incident 29. Lines: Lines blame Stepino for not being alongside, but Car #21 had retired and moved toward him (GreMi Q54): racing incident.
+- 6:37.4 L5 **ri** -. Car already spinning, caught by the car behind: Overfast was already spinning (62 deg, 1.25 s off track) at T7 when Sab arrived and touched him; Overfast lost 7.7 s and nine places from his own spin. Lines: Lines blame Sab for not being alongside, but Overfast was already spinning from his own mistake (lost control).
+
+| driver | points |
+|---|---|
+| #67 apple829crazy | -1 |
+| #13 PMR-Sab872 | -1 |
+| #13 Jakubm18_F1 | -1 |
+| #19 toni2608 | -0.5 |
+| Car #21 (hidden name, slot 17) | -0.5 |
+| #51 Bananensaus17 | -0.5 |
