@@ -1,0 +1,1351 @@
+{
+ "recording": "2026-11-25_20-01-53_Monza",
+ "track": "Monza",
+ "judged_at": "2026-11-29T13:29:22+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:10.4",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #25 (hidden name, slot 5)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 side by side into T2",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Car #25 braked 20% later than his own laps alongside Outdoorflame83 into T2 (overlap 3.3 m); small losses (0.28 / 0.09 s) but Car #25 dropped P8->P11. GreMi graded this incident on 26 Nov (MON-01); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:10.9",
+   "lap": 1,
+   "cars": [
+    "Car #9 (hidden name, slot 6)",
+    "#8 niet_Lars123"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Felt tap into T2",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Car #9 (zynwav) tapped niet_Lars123 into T2 (not alongside, -1.0 m); Lars clearly felt it and slid wide at the apex (12.8 deg, P3->P6), but he also did not brake enough. GreMi graded this incident on 26 Nov (MON-02); his call is copied.",
+   "lines_at_fault": [
+    "Car #9 (hidden name, slot 6)"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Car #9 for not being alongside, but GreMi called it a racing incident (Lars went wide and also braked too little)."
+  },
+  {
+   "n": 3,
+   "time": "0:11.5",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #9 (hidden name, slot 6)",
+    "Car #21 (hidden name, slot 8)",
+    "#50 DevilDriver2396",
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming",
+     "touches": [
+      {
+       "time": "0:12.5",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Moved toward a car alongside under braking",
+   "sev": 2,
+   "confidence": "high",
+   "why": "Lap 1 T2 pack: GreMi moved 2.8 m toward Car #21 (Chushi), who had been alongside (overlap 17 -> 0.8 m), with only 0.3 m left on his far side; the other brushes cost nobody anything (all times gained). GreMi graded this incident on 26 Nov (MON-03); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:11.6",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski",
+    "Car #2 (hidden name, slot 11)",
+    "#95 Fentzy"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T2 brushes (Ethan/Car #2, Ethan/Fentzy); nobody lost time (Ethan gained 0.54 s, Fentzy lost 0.3 s). GreMi agreed: not an incident (MON-04).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 5,
+   "time": "0:14.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#58 NEX",
+    "#13 Jakubm18_F1",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T2 apex brushes between NEX, ItzH, Jakub and Stepino at 43-73 km/h; nobody lost time (max 0.05 s), no spin, no off.",
+   "lines_at_fault": [
+    "#8 ItzH1ddegam1ng",
+    "#58 NEX",
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame ItzH, NEX and Stepino for not being alongside, but nobody lost any time: no harm, not an incident."
+  },
+  {
+   "n": 6,
+   "time": "0:18.2",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski",
+    "#8 niet_Lars123"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 exit, lap 1: Lars lost 0.23 s, Ethan 0.09 s, nobody off. The real incident between them follows at 0:26.7 (incident 8).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 7,
+   "time": "0:23.8",
+   "lap": 1,
+   "cars": [
+    "Car #25 (hidden name, slot 5)",
+    "#95 Fentzy"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at 305 km/h, both on their lines, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "0:25.7",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski",
+    "#8 niet_Lars123",
+    "Car #2 (hidden name, slot 11)",
+    "#50 DevilDriver2396"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski",
+     "touches": [
+      {
+       "time": "0:26.7",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Moved back to the racing line as the car behind went for the pass",
+   "sev": 5,
+   "confidence": "high",
+   "why": "On the straight Ethan moved 1.4 m beyond his expected line toward niet_Lars123 just as Lars pulled out to pass (overlap -5.4 -> 0.45 m, closing 13 km/h); with Ethan on his line there is no touch (+0.76 m). Lars was off for 5 s and lost 3.8 s and P6->P15. Ethan's slide into Devil at 0:28.6 and the 0:30.0 brush are aftermath / no loss. GreMi graded this incident on 26 Nov (MON-05); his call is copied.",
+   "lines_at_fault": [
+    "#8 niet_Lars123",
+    "#50 DevilDriver2396",
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Lars (not alongside) and Devil, but GreMi ruled Ethan at fault for moving back to the line suddenly as Lars went for it (MON-05, STEWARD rule 4)."
+  },
+  {
+   "n": 9,
+   "time": "0:28.6",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino's touches on ItzH (straight 0:29.6, T3 apex 0:34.7) were so slight they did not affect ItzH's car (GreMi MON-07); ItzH's 1.1 s loss comes from NEX at 0:34.1 (incident 10).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "0:31.3",
+   "lap": 1,
+   "cars": [
+    "#58 NEX",
+    "Car #25 (hidden name, slot 5)",
+    "#13 Jakubm18_F1",
+    "#8 ItzH1ddegam1ng",
+    "#95 Fentzy"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#95 Fentzy",
+     "touches": [
+      {
+       "time": "0:32.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    },
+    {
+     "driver": "#58 NEX",
+     "touches": [
+      {
+       "time": "0:34.1",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Late move under braking / no room at the apex",
+   "sev": 3,
+   "confidence": "high",
+   "why": "Into T3 Fentzy moved 2.7 m beyond his expected line toward Jakub, who was coming alongside (overlap -4 -> 1.8 m, closing 35 km/h), while braking 31% earlier than his own laps; Jakub was pushed off for 3.5 s. At the apex NEX moved 1.9 m beyond his line and left ItzH no room (1.4 m, off 0.25 s, lost 1.2 s). Jakub's touch on Car #25 is the aftermath. GreMi graded these on 26 Nov (MON-06 Fentzy sev 3, MON-07 NEX sev 3); his calls are copied.",
+   "lines_at_fault": [
+    "#13 Jakubm18_F1",
+    "#58 NEX"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Jakub and NEX (not alongside) for the braking-zone touches, but GreMi ruled Fentzy moved last minute and NEX left no room for ItzH."
+  },
+  {
+   "n": 11,
+   "time": "0:45.4",
+   "lap": 1,
+   "cars": [
+    "Car #9 (hidden name, slot 6)",
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T5 apex lap 1, nobody lost time (Car #9 gained 0.12 s, Car #2 lost 0.07 s).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 12,
+   "time": "0:50.8",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "#95 Fentzy"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lars tapped Fentzy at the T5 apex on lap 1 (closing 14 km/h); Fentzy lost 0.5 s and a place on lap 1, under the lap 1 line.",
+   "lines_at_fault": [
+    "#8 niet_Lars123"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Lars for not being alongside, but it was a lap 1 tap with 0.5 s lost: not an incident."
+  },
+  {
+   "n": 13,
+   "time": "0:52.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight-line brush at 300 km/h, closing 7 km/h; losses 0.21 / 0.59 s on lap 1.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 14,
+   "time": "0:59.7",
+   "lap": 1,
+   "cars": [
+    "Car #25 (hidden name, slot 5)",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Brush into T6 on lap 1: Car #25 moved 1.2 m toward Devil (alongside, 1.7 m); Devil lost 0.58 s on lap 1, nobody off or spun.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "1:13.3",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski",
+    "Car #25 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at 315 km/h, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 16,
+   "time": "1:15.2",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming",
+     "touches": [
+      {
+       "time": "1:16.2",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Braked too early in front",
+   "sev": 4,
+   "confidence": "high",
+   "why": "Into T7 Car #2 (slot 14) came up the inside (overlap 1.7 m, closing 20 km/h) as GreMi braked earlier than needed (GreMi: 'I just braked too early, that was my fault'); Car #2 spun at 1:16.8 (same movement) and lost 2.9 s and P2->P13. GreMi graded this incident on 26 Nov (MON-08); his call is copied.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": true,
+   "lines_note": "Lines call both on their lines (racing incident); GreMi ruled his own early braking at fault."
+  },
+  {
+   "n": 17,
+   "time": "1:18.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#58 NEX"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T7 apex brush at 1 km/h closing; Stepino gained, NEX lost 0.43 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 18,
+   "time": "1:24.2",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski",
+    "Car #25 (hidden name, slot 5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight-line brush at 300 km/h, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 19,
+   "time": "1:35.7",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#58 NEX",
+    "Car #25 (hidden name, slot 5)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "1:36.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Outbraking on the outside without being alongside",
+   "sev": 4,
+   "confidence": "high",
+   "why": "Stepino tried to go around the outside of Car #25 (alfredebbers) into T2 without ever being alongside (overlap -10.8 -> -0.1 m, closing 24 km/h) and with no room left (-0.9 m); Stepino went off 6.5 s, lost 1.4 s and P9->P12. The NEX/Car #25 brush after is a racing touch. GreMi graded this incident on 26 Nov (MON-09); his call is copied.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": true,
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 20,
+   "time": "1:37.2",
+   "lap": 2,
+   "cars": [
+    "#83 Outdoorflame83",
+    "#50 DevilDriver2396"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#50 DevilDriver2396",
+     "touches": [
+      {
+       "time": "1:38.2",
+       "sev": 1
+      }
+     ],
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Tiny hit when room was left",
+   "sev": 1,
+   "confidence": "high",
+   "why": "At the T2 apex Outdoorflame83 left room (7 m on his side, 1.4 m away from his line) and DevilDriver2396 moved 2.9 m toward him and touched; nobody lost real time. GreMi graded this incident on 26 Nov (MON-10); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 21,
+   "time": "1:42.1",
+   "lap": 2,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 exit brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "1:56.5",
+   "lap": 2,
+   "cars": [
+    "#58 NEX",
+    "Car #25 (hidden name, slot 5)",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #25 (hidden name, slot 5)",
+     "touches": [
+      {
+       "time": "2:00.2",
+       "sev": 1
+      }
+     ],
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Turned in a little early on a car alongside",
+   "sev": 1,
+   "confidence": "high",
+   "why": "Into T3 Jakub came up behind NEX (light tap, nobody lost time); at the T3 apex Car #25 (alfredebbers), alongside Jakub (overlap 4 m), was 0.46 m off his expected line toward him and turned in a little early: slight touch, Jakub lost 0.72 s. GreMi graded this incident on 26 Nov (MON-11); his call is copied.",
+   "lines_at_fault": [
+    "#13 Jakubm18_F1",
+    "Car #25 (hidden name, slot 5)"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": true,
+   "lines_note": "Lines also blame Jakub for the first braking-zone tap with NEX, but that cost nobody anything (GreMi MON-11)."
+  },
+  {
+   "n": 23,
+   "time": "1:58.6",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "1:59.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Slid into a car alongside",
+   "sev": 3,
+   "confidence": "high",
+   "why": "Stepino made a mistake (13 deg slide) at the T3 apex with no room left (-0.07 m), tried to back out and slid into ItzH mildly; ItzH lost 3.6 s and P11->P14. GreMi graded this incident on 26 Nov (MON-12); his call is copied.",
+   "lines_at_fault": [
+    "#8 ItzH1ddegam1ng"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": true,
+   "lines_note": "Lines blame ItzH for being 0.8 m off his line, but Stepino was sliding from his own mistake into him (GreMi MON-12)."
+  },
+  {
+   "n": 24,
+   "time": "2:07.7",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #25 (hidden name, slot 5)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "2:08.7",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Small move into the car ahead at the apex",
+   "sev": 2,
+   "confidence": "high",
+   "why": "At the T4 apex Stepino (barely alongside, 0.6 m) moved 1.45 m beyond his expected line toward Car #25; small touch, Stepino lost 0.84 s himself. GreMi graded this incident on 26 Nov (MON-13); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 25,
+   "time": "2:13.1",
+   "lap": 2,
+   "cars": [
+    "#8 niet_Lars123",
+    "#95 Fentzy",
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (hidden name, slot 14)",
+     "touches": [
+      {
+       "time": "2:14.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Own mistake under braking, caused a crash",
+   "sev": 3,
+   "confidence": "high",
+   "why": "Into T5 Car #2 (slot 14) braked much harder than normal (0.94 vs 0.45), ran out of road (-2.35 m) and moved 1.3 m beyond his line into niet_Lars123, who spun and lost 5 s; the Lars/Fentzy touch is part of it. GreMi graded this incident on 26 Nov (MON-14); his call is copied.",
+   "lines_at_fault": [
+    "#95 Fentzy",
+    "#8 niet_Lars123"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Fentzy (0.6 m off line) and Lars (not alongside), but GreMi ruled Car #2 (slot 14)'s mistake caused it (MON-14)."
+  },
+  {
+   "n": 26,
+   "time": "2:25.3",
+   "lap": 2,
+   "cars": [
+    "#83 Outdoorflame83",
+    "#21 EthanMoonski"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T6 exit tap at 3 km/h closing; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 27,
+   "time": "2:51.5",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight-line brush at 340 km/h; GreMi lost 0.39 s and a place, nobody off.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 28,
+   "time": "2:52.3",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "Car #25 (hidden name, slot 5)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #25 (hidden name, slot 5)",
+     "touches": [
+      {
+       "time": "2:53.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across on the straight into a car alongside",
+   "sev": 3,
+   "confidence": "high",
+   "why": "On the straight Car #25 (alfredebbers) moved 4.0 m beyond his expected line toward Stepino, who was fully alongside (overlap 4.3 m) with 1.3 m left; with Car #25 on his line there is no touch (+5.3 m). GreMi graded this incident on 26 Nov (MON-15); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 29,
+   "time": "2:53.3",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at 344 km/h, nobody lost time (0.24 s).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 30,
+   "time": "3:00.4",
+   "lap": 3,
+   "cars": [
+    "Car #9 (hidden name, slot 6)",
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 apex brush at 60 km/h; nobody lost real time (first touch of GreMi's MON-16, which he did not blame).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 31,
+   "time": "3:01.6",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 apex tap, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 32,
+   "time": "3:07.7",
+   "lap": 3,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 ItzH1ddegam1ng",
+     "touches": [
+      {
+       "time": "3:08.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Cut off a car still alongside",
+   "sev": 4,
+   "confidence": "high",
+   "why": "Car #2 (slot 14) made a mistake but was still well alongside (overlap 3.7 m); ItzH took the shortest line to the next apex (0.9 m off his expected line toward him) and cut him off; Car #2 spun and lost 1.7 s. GreMi graded this incident on 26 Nov (MON-17); his call is copied.",
+   "lines_at_fault": [
+    "#8 ItzH1ddegam1ng"
+   ],
+   "lines_agree": true,
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 33,
+   "time": "3:11.2",
+   "lap": 3,
+   "cars": [
+    "Car #9 (hidden name, slot 6)",
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #9 (hidden name, slot 6)",
+     "touches": [
+      {
+       "time": "3:12.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across on the straight",
+   "sev": 3,
+   "confidence": "high",
+   "why": "On the straight Car #9 (zynwav) moved 1.5 m (1.1 m beyond his line) toward Car #2 (slot 11), who was closing 21 km/h and pulling level (overlap 0.3 m): an unneeded move. GreMi graded this incident on 26 Nov (MON-16); his call is copied.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Car #2 (slot 11) for not being alongside, but GreMi ruled zynwav's move unneeded (MON-16, late move on a straight = defender, rule 6)."
+  },
+  {
+   "n": 34,
+   "time": "3:49.1",
+   "lap": 3,
+   "cars": [
+    "#8 niet_Lars123",
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at 310 km/h, both near their lines (lines: racing incident); nobody lost time.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 35,
+   "time": "4:03.8",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at the T7 apex, closing 2 km/h, losses under 0.3 s. GreMi agreed: not an incident (MON-19).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 36,
+   "time": "4:19.6",
+   "lap": 4,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (hidden name, slot 11)",
+     "touches": [
+      {
+       "time": "4:20.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across under braking into a car alongside",
+   "sev": 3,
+   "confidence": "high",
+   "why": "Into T2 Outdoorflame83 was far enough alongside (overlap 3.0 m) on his line and Car #2 (slot 11) did not leave room while braking (0.74 m left, moved 0.6 m toward him); Outdoorflame lost 0.44 s and a place. GreMi graded this incident on 26 Nov (MON-20); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": false
+  },
+  {
+   "n": 37,
+   "time": "4:23.1",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#58 NEX"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 apex tap, NEX lost 0.42 s. GreMi agreed: not an incident (MON-22).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 38,
+   "time": "4:27.0",
+   "lap": 4,
+   "cars": [
+    "#83 Outdoorflame83",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 exit brush, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 39,
+   "time": "4:43.6",
+   "lap": 4,
+   "cars": [
+    "#21 EthanMoonski",
+    "Car #9 (hidden name, slot 6)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski",
+     "touches": [
+      {
+       "time": "4:44.6",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Not alongside enough, should have backed out",
+   "sev": 5,
+   "confidence": "high",
+   "why": "Ethan only had his front wing at Car #9's rear wheels at the T3 apex (overlap 0.45 m, closing 10 km/h) and left no room; Car #9 (zynwav) spun, lost 2.1 s and P7->P11. GreMi graded this incident on 26 Nov (MON-23); his call is copied.",
+   "lines_at_fault": [
+    "#21 EthanMoonski"
+   ],
+   "lines_agree": true,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 40,
+   "time": "5:25.1",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "Car #9 (hidden name, slot 6)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "5:26.1",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    },
+    {
+     "driver": "Car #9 (hidden name, slot 6)",
+     "touches": [
+      {
+       "time": "5:29.7",
+       "sev": 4
+      },
+      {
+       "time": "5:31.6",
+       "sev": 3
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Slipstream chicken: both moving into each other",
+   "sev": 5,
+   "confidence": "high",
+   "why": "Car #9 (zynwav) slowed before the straight to get Stepino's slipstream and the two drove into each other three times (5:26 alongside on the straight, 5:29.7 and 5:31.6 into T7, closing 45 km/h). GreMi: Stepino sev 4, zyn sev 4 + 3 (= 5). GreMi graded this incident on 26 Nov (MON-24); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 41,
+   "time": "5:44.6",
+   "lap": 5,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #2 (hidden name, slot 11)",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T2 brushes, nobody lost time. GreMi agreed: not an incident (MON-26).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 42,
+   "time": "5:50.4",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "Car #9 (hidden name, slot 6)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #9 (hidden name, slot 6)",
+     "touches": [
+      {
+       "time": "5:51.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Late lunge into T2, not alongside",
+   "sev": 3,
+   "confidence": "high",
+   "why": "Car #9 (zynwav) came from behind into T2 (overlap -4.2 -> 0.2 m, closing 35 km/h), braking 16% later than his own laps; Stepino lost 1.2 s and a place. GreMi graded this incident on 26 Nov (MON-27); his call is copied.",
+   "lines_at_fault": [
+    "Car #9 (hidden name, slot 6)"
+   ],
+   "lines_agree": true,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 43,
+   "time": "5:58.4",
+   "lap": 5,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight-line brush at 319 km/h, nobody lost real time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 44,
+   "time": "6:03.4",
+   "lap": 5,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#95 Fentzy"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight-line brush, closing 28 km/h but nobody lost time (0.25 s).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 45,
+   "time": "6:25.9",
+   "lap": 5,
+   "cars": [
+    "#83 Outdoorflame83",
+    "#50 DevilDriver2396"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight-line brush, nobody lost time. GreMi agreed: not an incident (MON-28).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 46,
+   "time": "6:33.4",
+   "lap": 5,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #2 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T6 exit brush at 0 km/h, nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 47,
+   "time": "6:35.5",
+   "lap": 5,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#95 Fentzy"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T6 apex brush, nobody lost time. GreMi agreed: not an incident (MON-29).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 48,
+   "time": "6:37.3",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "Car #9 (hidden name, slot 6)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "6:38.8",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    },
+    {
+     "driver": "Car #9 (hidden name, slot 6)",
+     "touches": [
+      {
+       "time": "6:38.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Neither left room on the straight",
+   "sev": 3,
+   "confidence": "high",
+   "why": "Side by side on the straight (overlap 1.2-1.7 m): Stepino moved 2.4 m beyond his line and touched Car #9's rear while he still had room, and Car #9 (zynwav) barely left any space when he had it to give; Stepino lost 0.82 s. GreMi graded this incident on 26 Nov (MON-30); his call is copied.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "gremi",
+   "engine_agrees": true
+  },
+  {
+   "n": 49,
+   "time": "6:50.3",
+   "lap": 5,
+   "cars": [
+    "#8 ItzH1ddegam1ng",
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "Car #2 (hidden name, slot 14)",
+     "touches": [
+      {
+       "time": "6:51.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    },
+    {
+     "driver": "#8 ItzH1ddegam1ng",
+     "touches": [
+      {
+       "time": "6:54.2",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Tap from behind, then brake-and-release rear-end",
+   "sev": 4,
+   "confidence": "high",
+   "why": "On the run to T6 Car #2 (slot 14) tapped ItzH (sev 3). At 6:54.2 ItzH braked early, almost fully released the brake and hit the back of Car #2 (that touch is not game-logged in this fact sheet). GreMi graded both touches. GreMi graded this incident on 26 Nov (MON-31); his call is copied.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 14)"
+   ],
+   "lines_agree": false,
+   "source": "gremi",
+   "engine_agrees": false,
+   "lines_note": "Lines blame only Car #2 (slot 14) for the first touch; GreMi also blamed ItzH for the second touch."
+  },
+  {
+   "n": 50,
+   "time": "7:09.3",
+   "lap": 5,
+   "cars": [
+    "Car #9 (hidden name, slot 6)",
+    "#95 Fentzy"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "After the finish line: ignored.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 51,
+   "time": "7:26.7",
+   "lap": 5,
+   "cars": [
+    "Car #25 (hidden name, slot 5)",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "After the finish line: ignored.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [
+  {
+   "driver": "Car #9 (hidden name, slot 6)",
+   "time": "5:25-6:11",
+   "what": "Slipstream chicken: slowed before the big straight to take Stepino's slipstream and started the bad driving (GreMi MON-25)",
+   "sev": 6
+  },
+  {
+   "driver": "#8 Stepino81",
+   "time": "5:25-6:11",
+   "what": "Joined the slipstream games and moved toward zynwav on the main straight (GreMi MON-25)",
+   "sev": 4
+  }
+ ],
+ "summary": {
+  "incidents": 51,
+  "faults": 19,
+  "fault": 15,
+  "both": 4,
+  "ri": 2,
+  "none": 30,
+  "points": {
+   "#3 TTV/GreMi_Gaming": -1,
+   "#21 EthanMoonski": -4,
+   "#95 Fentzy": -0.5,
+   "#58 NEX": -0.5,
+   "#8 Stepino81": -3.0,
+   "#50 DevilDriver2396": 0,
+   "Car #25 (hidden name, slot 5)": -0.5,
+   "Car #2 (hidden name, slot 14)": -1.0,
+   "#8 ItzH1ddegam1ng": -2,
+   "Car #9 (hidden name, slot 6)": -3.5,
+   "Car #2 (hidden name, slot 11)": -0.5
+  },
+  "lines_agreement": "5/16",
+  "engine_agreement": "36/51"
+ }
+}
