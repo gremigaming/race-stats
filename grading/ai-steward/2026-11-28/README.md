@@ -173,3 +173,26 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | Car #3 (hidden name, slot 8) | -1 |
 | #15 Outdoorflame83 | -1 |
 | #6 Stepino81 | -0.5 |
+
+## Baku (2026-11-28_17-09-35_Baku_Race2)
+
+15 incidents: 2 one driver at fault, 3 both at fault, 4 racing incidents, 6 not an incident. Lines agreement 4/9 (where run), engine agreement 6/15.
+
+- 0:07.3 L1 **fault** #23 niet_Lars123 (sev 3, -0.5). Turned in on a car still alongside: Lap 1 T1: niet_Lars123 had just passed Prijo, who was still alongside (2.9 m, 3.7 m at 0.2 s) and steering away (-1.6 m), and came 0.47 m off his expected line (4.8 m across) toward him; Prijo went off 1 s and lost 2.3 s and seven places. The car that moves toward a car holding its line is at fault (GreMi D1).
+- 0:11.2 L1 **both** Car #4 (hidden name, slot 7) (sev 3, -0.5) + #9 vanderdeured (sev 3, -0.5). Rejoin without space + late braking into it: Lap 1 T1 exit: Car #4 (slot 7) came back from a 1.5 s off and moved 6.9 m across into vanderdeured, who braked 33% later than his own laps, was 5.8 m off his expected line and closed 43 km/h without being alongside. Car #4 lost 13.9 s. A rejoin without space hit by a car that could have avoided it = both (GreMi LOS-15). Lines: Lines blame only vanderdeured, but Car #4 was rejoining from the run-off without space (rule 7).
+- 0:16.7 L1 **both** Car #24 (hidden name, slot 11) (sev 3, -0.5) + Car #3 (hidden name, slot 8) (sev 2, 0). Not alongside enough + moved toward the car behind: Lap 1 T2: Car #24 (slot 11) was not far enough alongside (-0.5 m at 0.5 s, 0.58 m at the touch, 104 vs 92 km/h expected) and should have backed out; Car #3 (slot 8) was 0.51 m off his line toward him. Car #3 spun (5.3 s, P5->P8). GreMi MEL-03: the attacker not alongside is at fault even when the car ahead also did something wrong.
+- 0:17.9 L1 **both** #9 vanderdeured (sev 3, -0.5) + Car #4 (hidden name, slot 7) (sev 3, -0.5). Moved into a car alongside, then a car behind hit the spinning car: Lap 1 T2: vanderdeured (alongside 4.2 m, 0.23 m room) was 0.69 m off his line toward niet_Lars123 and spun himself; 1.3 s later Car #4 (slot 7), closing 43 km/h from 9.7 m back, hit the spinning car without being alongside. Car #4 spun (14.1 s), vanderdeured 2.2 s. The first mover owns the spin; Car #4 had time to avoid it (GreMi Q32/Q44).
+- 0:30.4 L1 **ri** -. Not alongside enough, only the attacker lost out: Lap 1 T3: Outdoorflame was never more than 1.6 m alongside Kegis, who had no room left (-0.43 m), and spun himself (6.5 s, P2->P7); Kegis lost nothing. Lines: Lines blame Outdoorflame for not being alongside, but only he lost out: racing incident.
+- 1:02.3 L1 **ri** -. Caught a slow car ahead, tried to avoid: Lap 1 T6: vanderdeured was slow after his spin (35 km/h) and came 1.05 m toward Outdoorflame, who closed 34 km/h and steered away 3.2 m; losses 2.15 / 1.25 s. Lines: Lines blame Outdoorflame for not being alongside, but the car ahead was slow after a spin and Outdoorflame steered away (rule 9): racing incident.
+- 4:15.5 L3 **ri** -. Side by side under braking: Alongside into T3 (2.5 m), both near their lines; Overfast lost 0.94 s and the place.
+- 4:16.4 L2 **ri** -. Touched a car that had already crashed: niet_Lars123 had already crashed (sliding 85 deg, marked retired) on the T11 exit; Prijo, who slowed from far back (70 m 2 s before), touched him at 8 km/h closing and lost 2.95 s. Lines: Lines blame niet_Lars123 (3.8 m off his line, spinning) and Prijo, but the car was already out of control and Prijo slowed and touched at 8 km/h: racing incident.
+- 10:10.8 L5 **fault** #7 Prijo_1926 (sev 3, -0.5). Drifted into a car with no room on the straight: Last lap on the straight Prijo came by at 53 km/h faster and, alongside (4.1 m), was 0.49 m off his line toward vanderdeured, who had no room left (0.45 m); vanderdeured lost 1.1 s and the place.
+
+| driver | points |
+|---|---|
+| Car #4 (hidden name, slot 7) | -1 |
+| #9 vanderdeured | -1 |
+| #23 niet_Lars123 | -0.5 |
+| Car #24 (hidden name, slot 11) | -0.5 |
+| #7 Prijo_1926 | -0.5 |
+| Car #3 (hidden name, slot 8) | 0 |

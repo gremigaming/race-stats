@@ -1,0 +1,428 @@
+{
+ "recording": "2026-11-28_17-09-35_Baku_Race2",
+ "track": "Baku",
+ "judged_at": "2026-11-29T13:36:31+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:06.4",
+   "lap": 1,
+   "cars": [
+    "#1 Overfast-_",
+    "Car #3 (hidden name, slot 8)",
+    "Car #24 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 taps into T1",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Two lap 1 taps at T1 (closing 4 and 16 km/h); Car #3 (slot 8) lost 1.1 s but gained three places, Overfast 0.5 s.",
+   "lines_at_fault": [
+    "Car #24 (hidden name, slot 11)",
+    "#1 Overfast-_"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #24 and Overfast for not being alongside, but nobody was really harmed on lap 1 (Car #3 gained three places): not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:07.3",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123",
+    "#7 Prijo_1926"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#23 niet_Lars123",
+     "touches": [
+      {
+       "time": "0:08.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Turned in on a car still alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 T1: niet_Lars123 had just passed Prijo, who was still alongside (2.9 m, 3.7 m at 0.2 s) and steering away (-1.6 m), and came 0.47 m off his expected line (4.8 m across) toward him; Prijo went off 1 s and lost 2.3 s and seven places. The car that moves toward a car holding its line is at fault (GreMi D1).",
+   "lines_at_fault": [
+    "#23 niet_Lars123"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "0:11.2",
+   "lap": 1,
+   "cars": [
+    "#9 vanderdeured",
+    "Car #4 (hidden name, slot 7)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "Car #4 (hidden name, slot 7)",
+     "touches": [
+      {
+       "time": "0:12.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    },
+    {
+     "driver": "#9 vanderdeured",
+     "touches": [
+      {
+       "time": "0:12.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Rejoin without space + late braking into it",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Lap 1 T1 exit: Car #4 (slot 7) came back from a 1.5 s off and moved 6.9 m across into vanderdeured, who braked 33% later than his own laps, was 5.8 m off his expected line and closed 43 km/h without being alongside. Car #4 lost 13.9 s. A rejoin without space hit by a car that could have avoided it = both (GreMi LOS-15).",
+   "lines_at_fault": [
+    "#9 vanderdeured"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame only vanderdeured, but Car #4 was rejoining from the run-off without space (rule 7).",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 4,
+   "time": "0:16.7",
+   "lap": 1,
+   "cars": [
+    "Car #3 (hidden name, slot 8)",
+    "Car #24 (hidden name, slot 11)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "Car #24 (hidden name, slot 11)",
+     "touches": [
+      {
+       "time": "0:17.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    },
+    {
+     "driver": "Car #3 (hidden name, slot 8)",
+     "touches": [
+      {
+       "time": "0:17.7",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Not alongside enough + moved toward the car behind",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Lap 1 T2: Car #24 (slot 11) was not far enough alongside (-0.5 m at 0.5 s, 0.58 m at the touch, 104 vs 92 km/h expected) and should have backed out; Car #3 (slot 8) was 0.51 m off his line toward him. Car #3 spun (5.3 s, P5->P8). GreMi MEL-03: the attacker not alongside is at fault even when the car ahead also did something wrong.",
+   "lines_at_fault": [
+    "Car #3 (hidden name, slot 8)",
+    "Car #24 (hidden name, slot 11)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 5,
+   "time": "0:17.9",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123",
+    "#9 vanderdeured",
+    "Car #4 (hidden name, slot 7)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#9 vanderdeured",
+     "touches": [
+      {
+       "time": "0:18.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    },
+    {
+     "driver": "Car #4 (hidden name, slot 7)",
+     "touches": [
+      {
+       "time": "0:20.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved into a car alongside, then a car behind hit the spinning car",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Lap 1 T2: vanderdeured (alongside 4.2 m, 0.23 m room) was 0.69 m off his line toward niet_Lars123 and spun himself; 1.3 s later Car #4 (slot 7), closing 43 km/h from 9.7 m back, hit the spinning car without being alongside. Car #4 spun (14.1 s), vanderdeured 2.2 s. The first mover owns the spin; Car #4 had time to avoid it (GreMi Q32/Q44).",
+   "lines_at_fault": [
+    "#9 vanderdeured",
+    "Car #4 (hidden name, slot 7)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 6,
+   "time": "0:30.4",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83",
+    "#5 Kegis"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Not alongside enough, only the attacker lost out",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 T3: Outdoorflame was never more than 1.6 m alongside Kegis, who had no room left (-0.43 m), and spun himself (6.5 s, P2->P7); Kegis lost nothing.",
+   "lines_at_fault": [
+    "#15 Outdoorflame83"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Outdoorflame for not being alongside, but only he lost out: racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 7,
+   "time": "0:43.1",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83",
+    "#7 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T4; losses 0.06 / 0.51 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "1:02.3",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83",
+    "#9 vanderdeured"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Caught a slow car ahead, tried to avoid",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 T6: vanderdeured was slow after his spin (35 km/h) and came 1.05 m toward Outdoorflame, who closed 34 km/h and steered away 3.2 m; losses 2.15 / 1.25 s.",
+   "lines_at_fault": [
+    "#15 Outdoorflame83"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Outdoorflame for not being alongside, but the car ahead was slow after a spin and Outdoorflame steered away (rule 9): racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 9,
+   "time": "2:37.4",
+   "lap": 2,
+   "cars": [
+    "#2 TTV/GreMi_Gaming",
+    "#6 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T5; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 10,
+   "time": "4:15.5",
+   "lap": 3,
+   "cars": [
+    "#1 Overfast-_",
+    "#6 Stepino81"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side under braking",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Alongside into T3 (2.5 m), both near their lines; Overfast lost 0.94 s and the place.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 11,
+   "time": "4:16.4",
+   "lap": 2,
+   "cars": [
+    "#23 niet_Lars123",
+    "#7 Prijo_1926"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Touched a car that had already crashed",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "niet_Lars123 had already crashed (sliding 85 deg, marked retired) on the T11 exit; Prijo, who slowed from far back (70 m 2 s before), touched him at 8 km/h closing and lost 2.95 s.",
+   "lines_at_fault": [
+    "#23 niet_Lars123",
+    "#7 Prijo_1926"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame niet_Lars123 (3.8 m off his line, spinning) and Prijo, but the car was already out of control and Prijo slowed and touched at 8 km/h: racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 12,
+   "time": "4:23.2",
+   "lap": 3,
+   "cars": [
+    "#15 Outdoorflame83",
+    "Car #24 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T3; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "4:41.2",
+   "lap": 3,
+   "cars": [
+    "#2 TTV/GreMi_Gaming",
+    "#6 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T6; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 14,
+   "time": "4:55.3",
+   "lap": 3,
+   "cars": [
+    "#1 Overfast-_",
+    "#6 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the T9 exit; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "10:10.8",
+   "lap": 5,
+   "cars": [
+    "#9 vanderdeured",
+    "#7 Prijo_1926"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#7 Prijo_1926",
+     "touches": [
+      {
+       "time": "10:11.8",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Drifted into a car with no room on the straight",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Last lap on the straight Prijo came by at 53 km/h faster and, alongside (4.1 m), was 0.49 m off his line toward vanderdeured, who had no room left (0.45 m); vanderdeured lost 1.1 s and the place.",
+   "lines_at_fault": [
+    "#7 Prijo_1926"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 15,
+  "faults": 5,
+  "fault": 2,
+  "both": 3,
+  "ri": 4,
+  "none": 6,
+  "lines_agree": "4/9",
+  "engine_agree": "6/15",
+  "points": {
+   "#23 niet_Lars123": -0.5,
+   "Car #4 (hidden name, slot 7)": -1.0,
+   "#9 vanderdeured": -1.0,
+   "Car #24 (hidden name, slot 11)": -0.5,
+   "Car #3 (hidden name, slot 8)": 0,
+   "#7 Prijo_1926": -0.5
+  }
+ }
+}
