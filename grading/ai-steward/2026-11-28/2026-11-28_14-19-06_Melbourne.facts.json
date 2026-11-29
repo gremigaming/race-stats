@@ -518,7 +518,23 @@
 }
 ]
 }
-]
+],
+"gremi_call":{
+"call":"both",
+"at_fault":[
+{
+"driver":"Car #2 (hidden name, slot 3)",
+"sev":4,
+"type":"Not alongside enough (should back out)"
+},
+{
+"driver":"#15 vanderdeured",
+"sev":4,
+"type":"Braked for no reason in front"
+}
+],
+"note":"jay was not far enough ahead and should have backed out; vanderdeured braked for no reason"
+}
 },
 {
 "n":4,

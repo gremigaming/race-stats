@@ -648,7 +648,23 @@
 }
 ]
 }
-]
+],
+"gremi_call":{
+"call":"both",
+"at_fault":[
+{
+"driver":"Car #62 (hidden name, slot 3)",
+"sev":4,
+"type":"Braked too late"
+},
+{
+"driver":"#15 vanderdeured",
+"sev":4,
+"type":"Turned in too late"
+}
+],
+"note":"dragoon brakes too late and vanderdeured turns too late"
+}
 },
 {
 "n":5,
@@ -1376,7 +1392,18 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"gremi_call":{
+"call":"fault",
+"at_fault":[
+{
+"driver":"Car #2 (hidden name, slot 8)",
+"sev":2,
+"type":"Rejoined into a car alongside"
+}
+],
+"note":"agree"
+}
 },
 {
 "n":10,
@@ -2338,7 +2365,39 @@
 }
 ]
 }
-]
+],
+"gremi_call":{
+"call":"both",
+"at_fault":[
+{
+"driver":"Car #69 (hidden name, slot 10)",
+"touches":[
+{
+"touch":1,
+"sev":4
+}
+],
+"sev":4,
+"type":"Rejoined without space"
+},
+{
+"driver":"#2 Prijo_1926",
+"touches":[
+{
+"touch":1,
+"sev":4
+},
+{
+"touch":2,
+"sev":5
+}
+],
+"sev":7,
+"type":"Unsafe rejoin"
+}
+],
+"note":"touch 1: both CryWoLi (rejoin without space) and Prijo (hit CryWoLi), sev 4; touch 2 way worse: Prijo rejoins so aggressively jayferr has no time to avoid it, sev 5; Prijo total 7"
+}
 },
 {
 "n":16,

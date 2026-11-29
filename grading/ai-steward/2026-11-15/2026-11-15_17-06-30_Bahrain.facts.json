@@ -1,0 +1,5915 @@
+{
+"recording":"2026-11-15_17-06-30_Bahrain",
+"track":"Bahrain",
+"info":{
+"weather":0,
+"track_temp":33,
+"air_temp":25,
+"total_laps":5,
+"track_length":5408,
+"session_type":"Race",
+"track":"Bahrain"
+},
+"drivers":{
+"#8 Stepino81":0,
+"#3 TTV/GreMi_Gaming":1,
+"#69 Ayrton_Senna109":2,
+"#86 Overfast-_":3,
+"#8 niet_Lars123":4,
+"#19 toni2608":5,
+"#13 odeezy5033":6,
+"#50 DevilDriver2396":7,
+"#21 [ET8] Hamish":8,
+"Car #91 (hidden name, slot 9)":9,
+"Car #15 (hidden name, slot 10)":10,
+"#21 ZenoK_22":11,
+"#13 Tygo0811":12,
+"Car #69 (hidden name, slot 13)":13,
+"Car #3 (hidden name, slot 14)":14,
+"Car #2 (hidden name, slot 15)":15
+},
+"incidents":[
+{
+"n":1,
+"car_ids":[
+2,
+13
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"Car #69 (hidden name, slot 13)":"racing"
+},
+"start":"0:10.6",
+"end":"0:11.9",
+"t_start":10.6,
+"lap":1,
+"cars":[
+"#69 Ayrton_Senna109",
+"Car #69 (hidden name, slot 13)"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":11.62,
+"time":"0:11.6",
+"t_end":11.87,
+"cars":[
+"#69 Ayrton_Senna109",
+"Car #69 (hidden name, slot 13)"
+],
+"where":"at the apex of T2",
+"lap":1,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"Car #69 (hidden name, slot 13)",
+"overlap_m":-0.66,
+"overlap_history_m":{
+"2.0":-10.0,
+"1.5":-9.1,
+"1.0":-5.7,
+"0.5":-2.9,
+"0.2":-1.4
+},
+"side_gap_m":1.77,
+"closing_kmh":3,
+"inside_car":"Car #69 (hidden name, slot 13)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.04,
+"front_car_holds_line":-0.4,
+"behind_car_holds_line":0.23,
+"both_hold":-0.43
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":87,
+"moved_toward_other_last_1s_m":-4.68,
+"moved_vs_expected_line_toward_other_1s_m":-2.05,
+"deviation_from_expected_line_m":-1.93,
+"room_left_on_far_side_m":9.25,
+"brake_now":0.0,
+"brake_normal_own":0.79,
+"brake_normal_field":0.19,
+"off_track_before_s":0,
+"slip_before_deg":0.5,
+"status":"racing",
+"brake_point_later_than_own_pct":11,
+"apex_speed_over_own_pct":-6
+},
+"Car #69 (hidden name, slot 13)":{
+"role":"behind",
+"speed_kmh":90,
+"moved_toward_other_last_1s_m":4.18,
+"moved_vs_expected_line_toward_other_1s_m":1.99,
+"deviation_from_expected_line_m":-0.95,
+"room_left_on_far_side_m":9.44,
+"brake_now":1.0,
+"brake_normal_own":1.0,
+"brake_normal_field":0.94,
+"off_track_before_s":0,
+"slip_before_deg":0.6,
+"status":"racing",
+"brake_point_later_than_own_pct":-25,
+"apex_speed_over_own_pct":-16
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":23
+},
+"Car #69 (hidden name, slot 13)":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":42
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":-0.29,
+"status_after":"racing",
+"from_pos":4,
+"to_pos":4,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #69 (hidden name, slot 13)",
+"lost_s":-0.22,
+"status_after":"racing",
+"from_pos":6,
+"to_pos":6,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"trex-Leclerc"
+],
+"steps":[
+{
+"call":"racing incident",
+"why":"racing incident (lap 1 first-corner pack)"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":2,
+"car_ids":[
+9,
+11
+],
+"after_finish":false,
+"status_at_first_touch":{
+"Car #91 (hidden name, slot 9)":"racing",
+"#21 ZenoK_22":"racing"
+},
+"start":"0:11.1",
+"end":"0:12.4",
+"t_start":11.1,
+"lap":1,
+"cars":[
+"Car #91 (hidden name, slot 9)",
+"#21 ZenoK_22"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":12.13,
+"time":"0:12.1",
+"t_end":12.43,
+"cars":[
+"Car #91 (hidden name, slot 9)",
+"#21 ZenoK_22"
+],
+"where":"at the apex of T2",
+"lap":1,
+"game_logged_only":false,
+"front":"#21 ZenoK_22",
+"behind":"Car #91 (hidden name, slot 9)",
+"overlap_m":-2.18,
+"overlap_history_m":{
+"2.0":-9.9,
+"1.5":-7.8,
+"1.0":-7.2,
+"0.5":-5.7,
+"0.2":-3.2
+},
+"side_gap_m":0.9,
+"closing_kmh":11,
+"inside_car":"Car #91 (hidden name, slot 9)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.18,
+"front_car_holds_line":0.09,
+"behind_car_holds_line":-0.17,
+"both_hold":0.16
+},
+"per_car":{
+"#21 ZenoK_22":{
+"role":"front",
+"speed_kmh":61,
+"moved_toward_other_last_1s_m":-1.28,
+"moved_vs_expected_line_toward_other_1s_m":-0.09,
+"deviation_from_expected_line_m":0.65,
+"room_left_on_far_side_m":12.15,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":17.4,
+"status":"racing",
+"brake_point_later_than_own_pct":5,
+"apex_speed_over_own_pct":-19
+},
+"Car #91 (hidden name, slot 9)":{
+"role":"behind",
+"speed_kmh":72,
+"moved_toward_other_last_1s_m":1.13,
+"moved_vs_expected_line_toward_other_1s_m":1.26,
+"deviation_from_expected_line_m":-0.85,
+"room_left_on_far_side_m":0.61,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":5.1,
+"status":"racing",
+"brake_point_later_than_own_pct":-1,
+"apex_speed_over_own_pct":-12
+}
+},
+"after":{
+"#21 ZenoK_22":{
+"max_slip_deg":7,
+"off_track_s":0,
+"speed_drop_kmh":-1
+},
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":9
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"Car #91 (hidden name, slot 9)":-0.0,
+"#21 ZenoK_22":0.04
+}
+}
+}
+],
+"consequences":[
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":-0.4,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":3,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#21 ZenoK_22",
+"lost_s":-0.12,
+"status_after":"racing",
+"from_pos":1,
+"to_pos":1,
+"max_slip_deg":6,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":3,
+"car_ids":[
+4,
+5,
+8
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#8 niet_Lars123":"racing",
+"#19 toni2608":"racing",
+"#21 [ET8] Hamish":"racing"
+},
+"start":"0:12.0",
+"end":"0:13.9",
+"t_start":12.0,
+"lap":1,
+"cars":[
+"#8 niet_Lars123",
+"#19 toni2608",
+"#21 [ET8] Hamish"
+],
+"touch_count":2,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":12.98,
+"time":"0:13.0",
+"t_end":14.23,
+"cars":[
+"#19 toni2608",
+"#21 [ET8] Hamish"
+],
+"where":"at the apex of T2",
+"lap":1,
+"game_logged_only":false,
+"front":"#19 toni2608",
+"behind":"#21 [ET8] Hamish",
+"overlap_m":0.67,
+"overlap_history_m":{
+"2.0":18.5,
+"1.5":11.6,
+"1.0":6.7,
+"0.5":2.6,
+"0.2":0.4
+},
+"side_gap_m":1.55,
+"closing_kmh":5,
+"inside_car":"#19 toni2608",
+"hold_line_sim_min_gap_m":{
+"actual":-0.17,
+"front_car_holds_line":3.9,
+"behind_car_holds_line":-1.87,
+"both_hold":-0.82
+},
+"per_car":{
+"#19 toni2608":{
+"role":"front",
+"speed_kmh":69,
+"moved_toward_other_last_1s_m":5.89,
+"moved_vs_expected_line_toward_other_1s_m":4.37,
+"deviation_from_expected_line_m":-4.62,
+"room_left_on_far_side_m":5.78,
+"brake_now":0.56,
+"brake_normal_own":0.42,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.1,
+"status":"racing",
+"brake_point_later_than_own_pct":11,
+"apex_speed_over_own_pct":-11
+},
+"#21 [ET8] Hamish":{
+"role":"behind",
+"speed_kmh":74,
+"moved_toward_other_last_1s_m":-3.2,
+"moved_vs_expected_line_toward_other_1s_m":-2.83,
+"deviation_from_expected_line_m":-4.34,
+"room_left_on_far_side_m":10.32,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.2,
+"status":"racing",
+"brake_point_later_than_own_pct":-5,
+"apex_speed_over_own_pct":-5
+}
+},
+"after":{
+"#19 toni2608":{
+"max_slip_deg":35,
+"off_track_s":0,
+"speed_drop_kmh":17
+},
+"#21 [ET8] Hamish":{
+"max_slip_deg":9,
+"off_track_s":0,
+"speed_drop_kmh":9
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#19 toni2608":0.28,
+"#21 [ET8] Hamish":0.11
+}
+}
+},
+{
+"t":13.38,
+"time":"0:13.4",
+"t_end":13.93,
+"cars":[
+"#8 niet_Lars123",
+"#19 toni2608"
+],
+"where":"at the apex of T2",
+"lap":1,
+"game_logged_only":false,
+"front":"#8 niet_Lars123",
+"behind":"#19 toni2608",
+"overlap_m":1.96,
+"overlap_history_m":{
+"2.0":-15.0,
+"1.5":-6.3,
+"1.0":-0.5,
+"0.5":1.5,
+"0.2":2.2
+},
+"side_gap_m":2.41,
+"closing_kmh":-15,
+"inside_car":"#19 toni2608",
+"hold_line_sim_min_gap_m":{
+"actual":-0.14,
+"front_car_holds_line":-0.81,
+"behind_car_holds_line":4.13,
+"both_hold":-2.11
+},
+"per_car":{
+"#8 niet_Lars123":{
+"role":"front",
+"speed_kmh":77,
+"moved_toward_other_last_1s_m":-0.08,
+"moved_vs_expected_line_toward_other_1s_m":-1.6,
+"deviation_from_expected_line_m":-6.24,
+"room_left_on_far_side_m":9.93,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.0,
+"status":"racing",
+"brake_point_later_than_own_pct":7,
+"apex_speed_over_own_pct":17
+},
+"#19 toni2608":{
+"role":"behind",
+"speed_kmh":61,
+"moved_toward_other_last_1s_m":3.76,
+"moved_vs_expected_line_toward_other_1s_m":3.69,
+"deviation_from_expected_line_m":-5.06,
+"room_left_on_far_side_m":4.42,
+"brake_now":0.0,
+"brake_normal_own":0.19,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.6,
+"status":"racing",
+"brake_point_later_than_own_pct":11,
+"apex_speed_over_own_pct":-11
+}
+},
+"after":{
+"#8 niet_Lars123":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":0
+},
+"#19 toni2608":{
+"max_slip_deg":18,
+"off_track_s":0,
+"speed_drop_kmh":5
+}
+},
+"expected_lines":{
+"at_fault":[
+"#19 toni2608"
+],
+"why":[
+"#19 toni2608: 0.5 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#8 niet_Lars123":0.13,
+"#19 toni2608":0.54
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#8 niet_Lars123",
+"lost_s":0.3,
+"status_after":"racing",
+"from_pos":8,
+"to_pos":9,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#19 toni2608",
+"lost_s":2.38,
+"status_after":"racing",
+"from_pos":13,
+"to_pos":10,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#21 [ET8] Hamish",
+"lost_s":0.65,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":11,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"MEDIUM",
+"type":"Racing incident",
+"drivers":[
+"toni2608",
+"[ET8] Hamish"
+],
+"steps":[
+{
+"call":"toni2608 at fault",
+"why":"toni2608 moved 6.5 m towards the other car before the touch; braked hard to avoid it"
+},
+{
+"call":"racing incident",
+"why":"aftermath of the first contact, it cost time"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":4,
+"car_ids":[
+0,
+2
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#8 Stepino81":"racing",
+"#69 Ayrton_Senna109":"racing"
+},
+"start":"0:14.5",
+"end":"0:16.5",
+"t_start":14.5,
+"lap":1,
+"cars":[
+"#8 Stepino81",
+"#69 Ayrton_Senna109"
+],
+"touch_count":2,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":15.52,
+"time":"0:15.5",
+"t_end":15.62,
+"cars":[
+"#8 Stepino81",
+"#69 Ayrton_Senna109"
+],
+"where":"on the exit of T2",
+"lap":1,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"#8 Stepino81",
+"overlap_m":4.21,
+"overlap_history_m":{
+"2.0":2.1,
+"1.5":3.1,
+"1.0":3.1,
+"0.5":3.6,
+"0.2":4.1
+},
+"side_gap_m":2.2,
+"closing_kmh":-9,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.05,
+"front_car_holds_line":-1.7,
+"behind_car_holds_line":-0.74,
+"both_hold":-2.19
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":145,
+"moved_toward_other_last_1s_m":-1.06,
+"moved_vs_expected_line_toward_other_1s_m":-1.29,
+"deviation_from_expected_line_m":1.66,
+"room_left_on_far_side_m":13.11,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.6,
+"status":"racing",
+"brake_point_later_than_own_pct":11,
+"apex_speed_over_own_pct":-6
+},
+"#8 Stepino81":{
+"role":"behind",
+"speed_kmh":137,
+"moved_toward_other_last_1s_m":3.06,
+"moved_vs_expected_line_toward_other_1s_m":-0.17,
+"deviation_from_expected_line_m":-0.73,
+"room_left_on_far_side_m":-0.35,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.1,
+"status":"racing",
+"brake_point_later_than_own_pct":-27,
+"apex_speed_over_own_pct":5
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":5,
+"off_track_s":0.75,
+"speed_drop_kmh":-2
+},
+"#8 Stepino81":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":16
+}
+}
+},
+{
+"t":16.07,
+"time":"0:16.1",
+"t_end":16.47,
+"cars":[
+"#8 Stepino81",
+"#69 Ayrton_Senna109"
+],
+"where":"on the exit of T2",
+"lap":1,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"#8 Stepino81",
+"overlap_m":1.93,
+"overlap_history_m":{
+"2.0":2.9,
+"1.5":3.5,
+"1.0":3.7,
+"0.5":4.2,
+"0.2":3.1
+},
+"side_gap_m":2.24,
+"closing_kmh":-24,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.05,
+"front_car_holds_line":-1.83,
+"behind_car_holds_line":-0.54,
+"both_hold":-2.2
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":157,
+"moved_toward_other_last_1s_m":-0.44,
+"moved_vs_expected_line_toward_other_1s_m":-0.92,
+"deviation_from_expected_line_m":1.92,
+"room_left_on_far_side_m":9.03,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":4.7,
+"status":"racing",
+"brake_point_later_than_own_pct":11,
+"apex_speed_over_own_pct":-6
+},
+"#8 Stepino81":{
+"role":"behind",
+"speed_kmh":133,
+"moved_toward_other_last_1s_m":1.51,
+"moved_vs_expected_line_toward_other_1s_m":0.03,
+"deviation_from_expected_line_m":-0.59,
+"room_left_on_far_side_m":2.69,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":4.2,
+"status":"racing",
+"brake_point_later_than_own_pct":-27,
+"apex_speed_over_own_pct":5
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":3,
+"off_track_s":0.5,
+"speed_drop_kmh":-5
+},
+"#8 Stepino81":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":-6
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#8 Stepino81",
+"lost_s":0.04,
+"status_after":"racing",
+"from_pos":5,
+"to_pos":5,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":-0.23,
+"status_after":"racing",
+"from_pos":4,
+"to_pos":4,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0.25,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":5,
+"car_ids":[
+7,
+9
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#50 DevilDriver2396":"racing",
+"Car #91 (hidden name, slot 9)":"racing"
+},
+"start":"0:23.3",
+"end":"0:24.8",
+"t_start":23.3,
+"lap":1,
+"cars":[
+"#50 DevilDriver2396",
+"Car #91 (hidden name, slot 9)"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":24.28,
+"time":"0:24.3",
+"t_end":24.78,
+"cars":[
+"#50 DevilDriver2396",
+"Car #91 (hidden name, slot 9)"
+],
+"where":"braking into T3",
+"lap":1,
+"game_logged_only":false,
+"front":"Car #91 (hidden name, slot 9)",
+"behind":"#50 DevilDriver2396",
+"overlap_m":2.59,
+"overlap_history_m":{
+"2.0":-5.3,
+"1.5":-5.1,
+"1.0":-3.9,
+"0.5":0.2,
+"0.2":1.9
+},
+"side_gap_m":2.06,
+"closing_kmh":6,
+"inside_car":"#50 DevilDriver2396",
+"hold_line_sim_min_gap_m":{
+"actual":-0.22,
+"front_car_holds_line":0.1,
+"behind_car_holds_line":-1.99,
+"both_hold":-1.85
+},
+"per_car":{
+"Car #91 (hidden name, slot 9)":{
+"role":"front",
+"speed_kmh":190,
+"moved_toward_other_last_1s_m":0.71,
+"moved_vs_expected_line_toward_other_1s_m":0.94,
+"deviation_from_expected_line_m":0.67,
+"room_left_on_far_side_m":-0.06,
+"brake_now":0.44,
+"brake_normal_own":0.51,
+"brake_normal_field":0.57,
+"off_track_before_s":0,
+"slip_before_deg":1.0,
+"status":"racing",
+"brake_point_later_than_own_pct":-11,
+"apex_speed_over_own_pct":-8
+},
+"#50 DevilDriver2396":{
+"role":"behind",
+"speed_kmh":196,
+"moved_toward_other_last_1s_m":-1.34,
+"moved_vs_expected_line_toward_other_1s_m":-2.03,
+"deviation_from_expected_line_m":2.16,
+"room_left_on_far_side_m":10.76,
+"brake_now":0.81,
+"brake_normal_own":1.0,
+"brake_normal_field":1.0,
+"off_track_before_s":0,
+"slip_before_deg":0.8,
+"status":"racing",
+"brake_point_later_than_own_pct":-13,
+"apex_speed_over_own_pct":-7
+}
+},
+"after":{
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":7,
+"off_track_s":0,
+"speed_drop_kmh":102
+},
+"#50 DevilDriver2396":{
+"max_slip_deg":6,
+"off_track_s":0,
+"speed_drop_kmh":109
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#50 DevilDriver2396",
+"lost_s":-0.46,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":2,
+"max_slip_deg":6,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":-0.39,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":3,
+"max_slip_deg":6,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":6,
+"car_ids":[
+0,
+13
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#8 Stepino81":"racing",
+"Car #69 (hidden name, slot 13)":"racing"
+},
+"start":"0:24.8",
+"end":"0:26.8",
+"t_start":24.8,
+"lap":1,
+"cars":[
+"#8 Stepino81",
+"Car #69 (hidden name, slot 13)"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":25.78,
+"time":"0:25.8",
+"t_end":26.83,
+"cars":[
+"#8 Stepino81",
+"Car #69 (hidden name, slot 13)"
+],
+"where":"braking into T3",
+"lap":1,
+"game_logged_only":false,
+"front":"Car #69 (hidden name, slot 13)",
+"behind":"#8 Stepino81",
+"overlap_m":0.14,
+"overlap_history_m":{
+"2.0":6.2,
+"1.5":1.7,
+"1.0":-0.1,
+"0.5":0.6,
+"0.2":0.4
+},
+"side_gap_m":2.03,
+"closing_kmh":-6,
+"inside_car":"#8 Stepino81",
+"hold_line_sim_min_gap_m":{
+"actual":-0.13,
+"front_car_holds_line":-0.88,
+"behind_car_holds_line":-0.98,
+"both_hold":-1.08
+},
+"per_car":{
+"Car #69 (hidden name, slot 13)":{
+"role":"front",
+"speed_kmh":139,
+"moved_toward_other_last_1s_m":-2.52,
+"moved_vs_expected_line_toward_other_1s_m":-2.2,
+"deviation_from_expected_line_m":-1.76,
+"room_left_on_far_side_m":7.0,
+"brake_now":1.0,
+"brake_normal_own":0.9,
+"brake_normal_field":0.44,
+"off_track_before_s":0,
+"slip_before_deg":5.0,
+"status":"racing",
+"brake_point_later_than_own_pct":-6,
+"apex_speed_over_own_pct":-11
+},
+"#8 Stepino81":{
+"role":"behind",
+"speed_kmh":133,
+"moved_toward_other_last_1s_m":3.99,
+"moved_vs_expected_line_toward_other_1s_m":2.68,
+"deviation_from_expected_line_m":0.37,
+"room_left_on_far_side_m":7.63,
+"brake_now":0.0,
+"brake_normal_own":0.03,
+"brake_normal_field":0.69,
+"off_track_before_s":0,
+"slip_before_deg":6.7,
+"status":"racing",
+"brake_point_later_than_own_pct":-11,
+"apex_speed_over_own_pct":-27
+}
+},
+"after":{
+"Car #69 (hidden name, slot 13)":{
+"max_slip_deg":5,
+"off_track_s":0,
+"speed_drop_kmh":48
+},
+"#8 Stepino81":{
+"max_slip_deg":14,
+"off_track_s":0,
+"speed_drop_kmh":59
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#8 Stepino81",
+"lost_s":0.02,
+"status_after":"racing",
+"from_pos":5,
+"to_pos":6,
+"max_slip_deg":13,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #69 (hidden name, slot 13)",
+"lost_s":-0.39,
+"status_after":"racing",
+"from_pos":6,
+"to_pos":5,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":7,
+"car_ids":[
+3,
+4,
+12
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#86 Overfast-_":"racing",
+"#8 niet_Lars123":"racing",
+"#13 Tygo0811":"racing"
+},
+"start":"0:26.1",
+"end":"0:33.9",
+"t_start":26.1,
+"lap":1,
+"cars":[
+"#86 Overfast-_",
+"#8 niet_Lars123",
+"#13 Tygo0811"
+],
+"touch_count":2,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":27.15,
+"time":"0:27.1",
+"t_end":27.3,
+"cars":[
+"#86 Overfast-_",
+"#13 Tygo0811"
+],
+"where":"at the apex of T3",
+"lap":1,
+"game_logged_only":false,
+"front":"#13 Tygo0811",
+"behind":"#86 Overfast-_",
+"overlap_m":-2.89,
+"overlap_history_m":{
+"2.0":-6.1,
+"1.5":-6.1,
+"1.0":-6.3,
+"0.5":-6.2,
+"0.2":-4.2
+},
+"side_gap_m":0.39,
+"closing_kmh":-3,
+"inside_car":"#86 Overfast-_",
+"hold_line_sim_min_gap_m":{
+"actual":-0.19,
+"front_car_holds_line":-0.19,
+"behind_car_holds_line":-0.19,
+"both_hold":-0.21
+},
+"per_car":{
+"#13 Tygo0811":{
+"role":"front",
+"speed_kmh":93,
+"moved_toward_other_last_1s_m":0.33,
+"moved_vs_expected_line_toward_other_1s_m":-1.19,
+"deviation_from_expected_line_m":-0.82,
+"room_left_on_far_side_m":27.86,
+"brake_now":0.0,
+"brake_normal_own":0.5,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":4.0,
+"status":"racing",
+"brake_point_later_than_own_pct":-27,
+"apex_speed_over_own_pct":-21
+},
+"#86 Overfast-_":{
+"role":"behind",
+"speed_kmh":90,
+"moved_toward_other_last_1s_m":-1.37,
+"moved_vs_expected_line_toward_other_1s_m":-0.17,
+"deviation_from_expected_line_m":-0.07,
+"room_left_on_far_side_m":1.41,
+"brake_now":0.22,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.9,
+"status":"racing"
+}
+},
+"after":{
+"#13 Tygo0811":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":-5
+},
+"#86 Overfast-_":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":44
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#86 Overfast-_":-0.0,
+"#13 Tygo0811":0.01
+}
+}
+},
+{
+"t":27.6,
+"time":"0:27.6",
+"t_end":27.85,
+"cars":[
+"#86 Overfast-_",
+"#8 niet_Lars123"
+],
+"where":"at the apex of T3",
+"lap":1,
+"game_logged_only":false,
+"front":"#86 Overfast-_",
+"behind":"#8 niet_Lars123",
+"overlap_m":-2.27,
+"overlap_history_m":{
+"2.0":-16.3,
+"1.5":-12.3,
+"1.0":-10.1,
+"0.5":-9.2,
+"0.2":-6.1
+},
+"side_gap_m":1.68,
+"closing_kmh":44,
+"inside_car":"#86 Overfast-_",
+"hold_line_sim_min_gap_m":{
+"actual":-0.46,
+"front_car_holds_line":-1.07,
+"behind_car_holds_line":-1.03,
+"both_hold":-1.3
+},
+"per_car":{
+"#86 Overfast-_":{
+"role":"front",
+"speed_kmh":73,
+"moved_toward_other_last_1s_m":-2.07,
+"moved_vs_expected_line_toward_other_1s_m":-0.72,
+"deviation_from_expected_line_m":0.55,
+"room_left_on_far_side_m":2.24,
+"brake_now":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.9,
+"status":"racing"
+},
+"#8 niet_Lars123":{
+"role":"behind",
+"speed_kmh":117,
+"moved_toward_other_last_1s_m":1.0,
+"moved_vs_expected_line_toward_other_1s_m":-0.4,
+"deviation_from_expected_line_m":-0.72,
+"room_left_on_far_side_m":27.54,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.1,
+"status":"racing",
+"brake_point_later_than_own_pct":-2,
+"apex_speed_over_own_pct":-31
+}
+},
+"after":{
+"#86 Overfast-_":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":2
+},
+"#8 niet_Lars123":{
+"max_slip_deg":37,
+"off_track_s":0,
+"speed_drop_kmh":85
+}
+},
+"expected_lines":{
+"at_fault":[
+"#8 niet_Lars123"
+],
+"why":[
+"#8 niet_Lars123: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#86 Overfast-_":-0.05,
+"#8 niet_Lars123":0.22
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#86 Overfast-_",
+"lost_s":-0.03,
+"status_after":"racing",
+"from_pos":8,
+"to_pos":8,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#8 niet_Lars123",
+"lost_s":4.82,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":15,
+"max_slip_deg":36,
+"spun":false,
+"off_track_s":1.25,
+"retired":false
+},
+{
+"car":"#13 Tygo0811",
+"lost_s":0.25,
+"status_after":"racing",
+"from_pos":7,
+"to_pos":7,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Overfast-_",
+"Tygo0811"
+],
+"steps":[
+{
+"call":"not an incident",
+"why":"nothing: nobody lost 1.0 s or was pushed off"
+},
+{
+"call":"racing incident",
+"why":"aftermath of the first contact, it cost time"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":8,
+"car_ids":[
+8,
+14
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#21 [ET8] Hamish":"racing",
+"Car #3 (hidden name, slot 14)":"racing"
+},
+"start":"0:33.9",
+"end":"0:35.1",
+"t_start":33.9,
+"lap":1,
+"cars":[
+"#21 [ET8] Hamish",
+"Car #3 (hidden name, slot 14)"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":34.93,
+"time":"0:34.9",
+"t_end":35.08,
+"cars":[
+"#21 [ET8] Hamish",
+"Car #3 (hidden name, slot 14)"
+],
+"where":"at the apex of T4",
+"lap":1,
+"game_logged_only":false,
+"front":"Car #3 (hidden name, slot 14)",
+"behind":"#21 [ET8] Hamish",
+"overlap_m":-0.15,
+"overlap_history_m":{
+"2.0":-5.1,
+"1.5":-5.4,
+"1.0":-5.9,
+"0.5":-4.2,
+"0.2":-1.5
+},
+"side_gap_m":0.83,
+"closing_kmh":1,
+"inside_car":"#21 [ET8] Hamish",
+"hold_line_sim_min_gap_m":{
+"actual":-0.16,
+"front_car_holds_line":-0.11,
+"behind_car_holds_line":0.62,
+"both_hold":-0.32
+},
+"per_car":{
+"Car #3 (hidden name, slot 14)":{
+"role":"front",
+"speed_kmh":203,
+"moved_toward_other_last_1s_m":-1.85,
+"moved_vs_expected_line_toward_other_1s_m":-1.48,
+"deviation_from_expected_line_m":-2.49,
+"room_left_on_far_side_m":9.98,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0.25,
+"slip_before_deg":4.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-19,
+"apex_speed_over_own_pct":-2
+},
+"#21 [ET8] Hamish":{
+"role":"behind",
+"speed_kmh":204,
+"moved_toward_other_last_1s_m":2.9,
+"moved_vs_expected_line_toward_other_1s_m":2.15,
+"deviation_from_expected_line_m":-1.59,
+"room_left_on_far_side_m":1.25,
+"brake_now":0.31,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.5,
+"status":"racing",
+"apex_speed_over_own_pct":-15
+}
+},
+"after":{
+"Car #3 (hidden name, slot 14)":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":11
+},
+"#21 [ET8] Hamish":{
+"max_slip_deg":8,
+"off_track_s":0,
+"speed_drop_kmh":53
+}
+},
+"expected_lines":{
+"at_fault":[
+"#21 [ET8] Hamish"
+],
+"why":[
+"#21 [ET8] Hamish: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#21 [ET8] Hamish":0.01,
+"Car #3 (hidden name, slot 14)":0.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#21 [ET8] Hamish",
+"lost_s":2.95,
+"status_after":"racing",
+"from_pos":11,
+"to_pos":11,
+"max_slip_deg":8,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #3 (hidden name, slot 14)",
+"lost_s":0.02,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":10,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"[ET8] Hamish",
+"Jessey_ll"
+],
+"steps":[
+{
+"call":"[ET8] Hamish at fault",
+"why":"[ET8] Hamish ran into the car ahead (closing 10 km/h) (second touch)"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#21 [ET8] Hamish was not alongside enough and no line gets him by, so he eases off: expected 201 km/h at the touch, he did 204 km/h"
+]
+},
+{
+"n":9,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"0:38.5",
+"end":"0:40.4",
+"t_start":38.5,
+"lap":1,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":39.54,
+"time":"0:39.5",
+"t_end":40.44,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"at the apex of T6",
+"lap":1,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":-1.18,
+"overlap_history_m":{
+"2.0":-5.6,
+"1.5":-4.9,
+"1.0":-3.9,
+"0.5":-2.1,
+"0.2":-1.6
+},
+"side_gap_m":1.3,
+"closing_kmh":4,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.05,
+"front_car_holds_line":-0.47,
+"behind_car_holds_line":-0.47,
+"both_hold":-0.45
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":77,
+"moved_toward_other_last_1s_m":0.61,
+"moved_vs_expected_line_toward_other_1s_m":0.31,
+"deviation_from_expected_line_m":-1.17,
+"room_left_on_far_side_m":10.92,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0.25,
+"slip_before_deg":4.2,
+"status":"racing",
+"brake_point_later_than_own_pct":-9,
+"apex_speed_over_own_pct":-10
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":80,
+"moved_toward_other_last_1s_m":0.06,
+"moved_vs_expected_line_toward_other_1s_m":-0.62,
+"deviation_from_expected_line_m":0.2,
+"room_left_on_far_side_m":3.84,
+"brake_now":0.0,
+"brake_normal_own":0.31,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-11,
+"apex_speed_over_own_pct":-16
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":6
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":11
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":-0.22,
+"status_after":"racing",
+"from_pos":4,
+"to_pos":4,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":-0.49,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":3,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":10,
+"car_ids":[
+0,
+12
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#8 Stepino81":"racing",
+"#13 Tygo0811":"racing"
+},
+"start":"0:39.6",
+"end":"0:40.9",
+"t_start":39.6,
+"lap":1,
+"cars":[
+"#8 Stepino81",
+"#13 Tygo0811"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":40.56,
+"time":"0:40.6",
+"t_end":40.86,
+"cars":[
+"#8 Stepino81",
+"#13 Tygo0811"
+],
+"where":"at the apex of T6",
+"lap":1,
+"game_logged_only":false,
+"front":"#8 Stepino81",
+"behind":"#13 Tygo0811",
+"overlap_m":-0.32,
+"overlap_history_m":{
+"2.0":-18.0,
+"1.5":-13.6,
+"1.0":-7.7,
+"0.5":-2.8,
+"0.2":-0.9
+},
+"side_gap_m":2.22,
+"closing_kmh":3,
+"inside_car":"#13 Tygo0811",
+"hold_line_sim_min_gap_m":{
+"actual":-0.32,
+"front_car_holds_line":-0.61,
+"behind_car_holds_line":0.52,
+"both_hold":-0.87
+},
+"per_car":{
+"#8 Stepino81":{
+"role":"front",
+"speed_kmh":90,
+"moved_toward_other_last_1s_m":-1.79,
+"moved_vs_expected_line_toward_other_1s_m":-1.8,
+"deviation_from_expected_line_m":-2.32,
+"room_left_on_far_side_m":9.93,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":8.9,
+"status":"racing",
+"brake_point_later_than_own_pct":7,
+"apex_speed_over_own_pct":-7
+},
+"#13 Tygo0811":{
+"role":"behind",
+"speed_kmh":93,
+"moved_toward_other_last_1s_m":4.42,
+"moved_vs_expected_line_toward_other_1s_m":1.23,
+"deviation_from_expected_line_m":-0.62,
+"room_left_on_far_side_m":3.91,
+"brake_now":0.94,
+"brake_normal_own":0.72,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-6,
+"apex_speed_over_own_pct":-19
+}
+},
+"after":{
+"#8 Stepino81":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":14
+},
+"#13 Tygo0811":{
+"max_slip_deg":6,
+"off_track_s":0,
+"speed_drop_kmh":43
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#8 Stepino81",
+"lost_s":-0.0,
+"status_after":"racing",
+"from_pos":6,
+"to_pos":6,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#13 Tygo0811",
+"lost_s":-0.01,
+"status_after":"racing",
+"from_pos":7,
+"to_pos":7,
+"max_slip_deg":6,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":11,
+"car_ids":[
+8,
+14
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#21 [ET8] Hamish":"racing",
+"Car #3 (hidden name, slot 14)":"racing"
+},
+"start":"0:40.6",
+"end":"0:41.9",
+"t_start":40.6,
+"lap":1,
+"cars":[
+"#21 [ET8] Hamish",
+"Car #3 (hidden name, slot 14)"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":41.61,
+"time":"0:41.6",
+"t_end":41.86,
+"cars":[
+"#21 [ET8] Hamish",
+"Car #3 (hidden name, slot 14)"
+],
+"where":"at the apex of T6",
+"lap":1,
+"game_logged_only":false,
+"front":"Car #3 (hidden name, slot 14)",
+"behind":"#21 [ET8] Hamish",
+"overlap_m":-0.71,
+"overlap_history_m":{
+"2.0":-5.8,
+"1.5":-5.5,
+"1.0":-3.7,
+"0.5":-2.2,
+"0.2":-1.2
+},
+"side_gap_m":0.67,
+"closing_kmh":9,
+"inside_car":"#21 [ET8] Hamish",
+"hold_line_sim_min_gap_m":{
+"actual":-0.14,
+"front_car_holds_line":-0.14,
+"behind_car_holds_line":-0.13,
+"both_hold":-0.13
+},
+"per_car":{
+"Car #3 (hidden name, slot 14)":{
+"role":"front",
+"speed_kmh":86,
+"moved_toward_other_last_1s_m":-1.47,
+"moved_vs_expected_line_toward_other_1s_m":-0.12,
+"deviation_from_expected_line_m":-0.01,
+"room_left_on_far_side_m":5.76,
+"brake_now":0.0,
+"brake_normal_own":0.94,
+"brake_normal_field":0.5,
+"off_track_before_s":0,
+"slip_before_deg":1.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-4,
+"apex_speed_over_own_pct":-3
+},
+"#21 [ET8] Hamish":{
+"role":"behind",
+"speed_kmh":95,
+"moved_toward_other_last_1s_m":0.99,
+"moved_vs_expected_line_toward_other_1s_m":-0.19,
+"deviation_from_expected_line_m":0.55,
+"room_left_on_far_side_m":10.13,
+"brake_now":0.25,
+"brake_normal_own":0.12,
+"brake_normal_field":0.38,
+"off_track_before_s":0,
+"slip_before_deg":0.8,
+"status":"racing",
+"brake_point_later_than_own_pct":-4,
+"apex_speed_over_own_pct":4
+}
+},
+"after":{
+"Car #3 (hidden name, slot 14)":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":8
+},
+"#21 [ET8] Hamish":{
+"max_slip_deg":34,
+"off_track_s":0,
+"speed_drop_kmh":29
+}
+},
+"expected_lines":{
+"at_fault":[
+"#21 [ET8] Hamish"
+],
+"why":[
+"#21 [ET8] Hamish: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#21 [ET8] Hamish":0.0,
+"Car #3 (hidden name, slot 14)":0.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#21 [ET8] Hamish",
+"lost_s":2.92,
+"status_after":"racing",
+"from_pos":11,
+"to_pos":11,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #3 (hidden name, slot 14)",
+"lost_s":-0.13,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":10,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#21 [ET8] Hamish was not alongside enough and no line gets him by, so he eases off: expected 94 km/h at the touch, he did 95 km/h"
+]
+},
+{
+"n":12,
+"car_ids":[
+7,
+9
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#50 DevilDriver2396":"racing",
+"Car #91 (hidden name, slot 9)":"racing"
+},
+"start":"0:42.6",
+"end":"0:44.7",
+"t_start":42.6,
+"lap":1,
+"cars":[
+"#50 DevilDriver2396",
+"Car #91 (hidden name, slot 9)"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":43.62,
+"time":"0:43.6",
+"t_end":44.67,
+"cars":[
+"#50 DevilDriver2396",
+"Car #91 (hidden name, slot 9)"
+],
+"where":"on the exit of T6",
+"lap":1,
+"game_logged_only":false,
+"front":"Car #91 (hidden name, slot 9)",
+"behind":"#50 DevilDriver2396",
+"overlap_m":1.96,
+"overlap_history_m":{
+"2.0":3.3,
+"1.5":3.3,
+"1.0":3.1,
+"0.5":2.5,
+"0.2":2.3
+},
+"side_gap_m":2.13,
+"closing_kmh":-2,
+"inside_car":"#50 DevilDriver2396",
+"hold_line_sim_min_gap_m":{
+"actual":-0.07,
+"front_car_holds_line":-0.99,
+"behind_car_holds_line":0.3,
+"both_hold":-0.71
+},
+"per_car":{
+"Car #91 (hidden name, slot 9)":{
+"role":"front",
+"speed_kmh":210,
+"moved_toward_other_last_1s_m":0.05,
+"moved_vs_expected_line_toward_other_1s_m":-0.18,
+"deviation_from_expected_line_m":-1.04,
+"room_left_on_far_side_m":3.11,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.6,
+"status":"racing",
+"brake_point_later_than_own_pct":4,
+"apex_speed_over_own_pct":-6
+},
+"#50 DevilDriver2396":{
+"role":"behind",
+"speed_kmh":208,
+"moved_toward_other_last_1s_m":1.61,
+"moved_vs_expected_line_toward_other_1s_m":1.83,
+"deviation_from_expected_line_m":-0.26,
+"room_left_on_far_side_m":7.42,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-9,
+"apex_speed_over_own_pct":-10
+}
+},
+"after":{
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":83,
+"off_track_s":1.0,
+"speed_drop_kmh":138
+},
+"#50 DevilDriver2396":{
+"max_slip_deg":2,
+"off_track_s":1.0,
+"speed_drop_kmh":-9
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#50 DevilDriver2396":0.38,
+"Car #91 (hidden name, slot 9)":-0.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#50 DevilDriver2396",
+"lost_s":-0.3,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":2,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0.75,
+"retired":false
+},
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":3.31,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":5,
+"max_slip_deg":21,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"DevilDriver2396",
+"[KEI PLUM"
+],
+"steps":[
+{
+"call":"DevilDriver2396 at fault",
+"why":"DevilDriver2396 moved 1.9 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":13,
+"car_ids":[
+1,
+12
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#3 TTV/GreMi_Gaming":"racing",
+"#13 Tygo0811":"racing"
+},
+"start":"0:50.5",
+"end":"0:51.7",
+"t_start":50.5,
+"lap":1,
+"cars":[
+"#3 TTV/GreMi_Gaming",
+"#13 Tygo0811"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":51.5,
+"time":"0:51.5",
+"t_end":51.7,
+"cars":[
+"#3 TTV/GreMi_Gaming",
+"#13 Tygo0811"
+],
+"where":"at the apex of T7",
+"lap":1,
+"game_logged_only":false,
+"front":"#13 Tygo0811",
+"behind":"#3 TTV/GreMi_Gaming",
+"overlap_m":-2.18,
+"overlap_history_m":{
+"2.0":-12.4,
+"1.5":-7.7,
+"1.0":-5.3,
+"0.5":-3.8,
+"0.2":-2.6
+},
+"side_gap_m":0.75,
+"closing_kmh":3,
+"inside_car":"#13 Tygo0811",
+"hold_line_sim_min_gap_m":{
+"actual":0.05,
+"front_car_holds_line":0.04,
+"behind_car_holds_line":0.0,
+"both_hold":-0.01
+},
+"per_car":{
+"#13 Tygo0811":{
+"role":"front",
+"speed_kmh":75,
+"moved_toward_other_last_1s_m":-1.57,
+"moved_vs_expected_line_toward_other_1s_m":-1.02,
+"deviation_from_expected_line_m":-0.57,
+"room_left_on_far_side_m":-0.48,
+"brake_now":0.0,
+"brake_normal_own":0.88,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.9,
+"status":"racing",
+"brake_point_later_than_own_pct":-24,
+"apex_speed_over_own_pct":6
+},
+"#3 TTV/GreMi_Gaming":{
+"role":"behind",
+"speed_kmh":78,
+"moved_toward_other_last_1s_m":0.77,
+"moved_vs_expected_line_toward_other_1s_m":0.36,
+"deviation_from_expected_line_m":0.33,
+"room_left_on_far_side_m":13.29,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-7,
+"apex_speed_over_own_pct":1
+}
+},
+"after":{
+"#13 Tygo0811":{
+"max_slip_deg":1,
+"off_track_s":0,
+"speed_drop_kmh":-2
+},
+"#3 TTV/GreMi_Gaming":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":12
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#3 TTV/GreMi_Gaming":-0.01,
+"#13 Tygo0811":-0.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#3 TTV/GreMi_Gaming",
+"lost_s":-0.21,
+"status_after":"racing",
+"from_pos":7,
+"to_pos":7,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#13 Tygo0811",
+"lost_s":-0.24,
+"status_after":"racing",
+"from_pos":6,
+"to_pos":6,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":14,
+"car_ids":[
+3,
+9
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#86 Overfast-_":"racing",
+"Car #91 (hidden name, slot 9)":"racing"
+},
+"start":"0:50.9",
+"end":"0:52.4",
+"t_start":50.9,
+"lap":1,
+"cars":[
+"#86 Overfast-_",
+"Car #91 (hidden name, slot 9)"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":51.9,
+"time":"0:51.9",
+"t_end":52.4,
+"cars":[
+"#86 Overfast-_",
+"Car #91 (hidden name, slot 9)"
+],
+"where":"at the apex of T7",
+"lap":1,
+"game_logged_only":false,
+"front":"#86 Overfast-_",
+"behind":"Car #91 (hidden name, slot 9)",
+"overlap_m":-0.91,
+"overlap_history_m":{
+"2.0":5.4,
+"1.5":-5.0,
+"1.0":-6.0,
+"0.5":-3.6,
+"0.2":-2.3
+},
+"side_gap_m":1.49,
+"closing_kmh":1,
+"inside_car":"Car #91 (hidden name, slot 9)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.24,
+"front_car_holds_line":-0.24,
+"behind_car_holds_line":-0.24,
+"both_hold":-0.24
+},
+"per_car":{
+"#86 Overfast-_":{
+"role":"front",
+"speed_kmh":74,
+"moved_toward_other_last_1s_m":-3.81,
+"room_left_on_far_side_m":9.27,
+"brake_now":0.0,
+"brake_normal_field":0.05,
+"off_track_before_s":0,
+"slip_before_deg":3.2,
+"status":"racing"
+},
+"Car #91 (hidden name, slot 9)":{
+"role":"behind",
+"speed_kmh":75,
+"moved_toward_other_last_1s_m":6.3,
+"room_left_on_far_side_m":5.29,
+"brake_now":0.12,
+"brake_normal_own":0.0,
+"brake_normal_field":0.38,
+"off_track_before_s":0.75,
+"slip_before_deg":1.0,
+"status":"racing",
+"brake_point_later_than_own_pct":-56,
+"apex_speed_over_own_pct":-15
+}
+},
+"after":{
+"#86 Overfast-_":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":10
+},
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":3,
+"off_track_s":0.25,
+"speed_drop_kmh":32
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#86 Overfast-_":-0.0,
+"Car #91 (hidden name, slot 9)":-0.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#86 Overfast-_",
+"lost_s":0.14,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":9,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":0.27,
+"status_after":"racing",
+"from_pos":8,
+"to_pos":10,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0.25,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Overfast-_",
+"[KEI PLUM"
+],
+"steps":[
+{
+"call":"[KEI PLUM at fault",
+"why":"[KEI PLUM moved 6.7 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":15,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"1:10.2",
+"end":"1:12.8",
+"t_start":70.2,
+"lap":1,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":71.25,
+"time":"1:11.2",
+"t_end":72.3,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"braking into T9",
+"lap":1,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":2.61,
+"overlap_history_m":{
+"2.0":-1.7,
+"1.5":-1.7,
+"1.0":-0.7,
+"0.5":1.7,
+"0.2":2.7
+},
+"side_gap_m":2.08,
+"closing_kmh":-5,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.13,
+"front_car_holds_line":0.13,
+"behind_car_holds_line":-1.97,
+"both_hold":-2.03
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":198,
+"moved_toward_other_last_1s_m":-0.22,
+"moved_vs_expected_line_toward_other_1s_m":0.49,
+"deviation_from_expected_line_m":0.21,
+"room_left_on_far_side_m":2.1,
+"brake_now":1.0,
+"brake_normal_own":0.15,
+"brake_normal_field":0.94,
+"off_track_before_s":0.75,
+"slip_before_deg":2.3,
+"status":"racing",
+"brake_point_later_than_own_pct":17,
+"apex_speed_over_own_pct":0
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":193,
+"moved_toward_other_last_1s_m":-0.72,
+"moved_vs_expected_line_toward_other_1s_m":-1.38,
+"deviation_from_expected_line_m":2.13,
+"room_left_on_far_side_m":6.78,
+"brake_now":1.0,
+"brake_normal_own":1.0,
+"brake_normal_field":0.44,
+"off_track_before_s":0,
+"slip_before_deg":2.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-7,
+"apex_speed_over_own_pct":-22
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":5,
+"off_track_s":0,
+"speed_drop_kmh":76
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":22,
+"off_track_s":0,
+"speed_drop_kmh":100
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.26,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":3,
+"max_slip_deg":22,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":-0.01,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":2,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":16,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"1:39.4",
+"end":"1:45.0",
+"t_start":99.4,
+"lap":2,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":2,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":100.36,
+"time":"1:40.4",
+"t_end":101.21,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"braking into T2",
+"lap":2,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":4.79,
+"overlap_history_m":{
+"2.0":-2.5,
+"1.5":-0.4,
+"1.0":1.2,
+"0.5":3.4,
+"0.2":3.9
+},
+"side_gap_m":2.32,
+"closing_kmh":12,
+"inside_car":"#50 DevilDriver2396",
+"hold_line_sim_min_gap_m":{
+"actual":-0.16,
+"front_car_holds_line":1.65,
+"behind_car_holds_line":-1.73,
+"both_hold":0.15
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":134,
+"moved_toward_other_last_1s_m":3.05,
+"moved_vs_expected_line_toward_other_1s_m":1.65,
+"deviation_from_expected_line_m":-2.05,
+"room_left_on_far_side_m":12.7,
+"brake_now":1.0,
+"brake_normal_own":1.0,
+"brake_normal_field":0.69,
+"off_track_before_s":0,
+"slip_before_deg":0.6,
+"status":"racing",
+"brake_point_later_than_own_pct":-5,
+"apex_speed_over_own_pct":-3
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":146,
+"moved_toward_other_last_1s_m":-0.92,
+"moved_vs_expected_line_toward_other_1s_m":0.6,
+"deviation_from_expected_line_m":-1.39,
+"room_left_on_far_side_m":-0.76,
+"brake_now":1.0,
+"brake_normal_own":1.0,
+"brake_normal_field":0.69,
+"off_track_before_s":0,
+"slip_before_deg":1.2,
+"status":"racing",
+"brake_point_later_than_own_pct":0,
+"apex_speed_over_own_pct":0
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":14,
+"off_track_s":0,
+"speed_drop_kmh":87
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":91
+}
+}
+},
+{
+"t":104.11,
+"time":"1:44.1",
+"t_end":105.01,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"on the exit of T2",
+"lap":2,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":3.48,
+"overlap_history_m":{
+"2.0":6.6,
+"1.5":5.7,
+"1.0":4.9,
+"0.5":4.0,
+"0.2":3.7
+},
+"side_gap_m":2.16,
+"closing_kmh":-2,
+"inside_car":"#50 DevilDriver2396",
+"hold_line_sim_min_gap_m":{
+"actual":-0.01,
+"front_car_holds_line":-0.93,
+"behind_car_holds_line":-0.11,
+"both_hold":-0.8
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":128,
+"moved_toward_other_last_1s_m":-2.02,
+"moved_vs_expected_line_toward_other_1s_m":-0.21,
+"deviation_from_expected_line_m":0.48,
+"room_left_on_far_side_m":8.78,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.1,
+"status":"racing",
+"brake_point_later_than_own_pct":-5,
+"apex_speed_over_own_pct":-3
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":126,
+"moved_toward_other_last_1s_m":3.38,
+"moved_vs_expected_line_toward_other_1s_m":-0.0,
+"deviation_from_expected_line_m":0.43,
+"room_left_on_far_side_m":3.82,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.0,
+"status":"racing",
+"brake_point_later_than_own_pct":0,
+"apex_speed_over_own_pct":0
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":4,
+"off_track_s":0.25,
+"speed_drop_kmh":-9
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":7,
+"off_track_s":0,
+"speed_drop_kmh":-11
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.0,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":3,
+"max_slip_deg":6,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":-0.05,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":2,
+"max_slip_deg":14,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"DevilDriver2396"
+],
+"steps":[
+{
+"call":"DevilDriver2396 at fault",
+"why":"DevilDriver2396 moved 3.2 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":17,
+"car_ids":[
+12,
+14
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#13 Tygo0811":"racing",
+"Car #3 (hidden name, slot 14)":"racing"
+},
+"start":"2:40.5",
+"end":"2:48.7",
+"t_start":160.5,
+"lap":2,
+"cars":[
+"#13 Tygo0811",
+"Car #3 (hidden name, slot 14)"
+],
+"touch_count":2,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":161.5,
+"time":"2:41.5",
+"t_end":161.7,
+"cars":[
+"#13 Tygo0811",
+"Car #3 (hidden name, slot 14)"
+],
+"where":"on a straight",
+"lap":2,
+"game_logged_only":false,
+"front":"#13 Tygo0811",
+"behind":"Car #3 (hidden name, slot 14)",
+"overlap_m":4.25,
+"overlap_history_m":{
+"2.0":-1.0,
+"1.5":-0.0,
+"1.0":0.7,
+"0.5":2.1,
+"0.2":3.3
+},
+"side_gap_m":2.07,
+"closing_kmh":13,
+"hold_line_sim_min_gap_m":{
+"actual":-0.07,
+"front_car_holds_line":1.16,
+"behind_car_holds_line":-1.73,
+"both_hold":-1.43
+},
+"per_car":{
+"#13 Tygo0811":{
+"role":"front",
+"speed_kmh":221,
+"moved_toward_other_last_1s_m":0.37,
+"moved_vs_expected_line_toward_other_1s_m":0.42,
+"deviation_from_expected_line_m":2.42,
+"room_left_on_far_side_m":4.3,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.1,
+"status":"racing"
+},
+"Car #3 (hidden name, slot 14)":{
+"role":"behind",
+"speed_kmh":234,
+"moved_toward_other_last_1s_m":0.8,
+"moved_vs_expected_line_toward_other_1s_m":-0.7,
+"deviation_from_expected_line_m":3.29,
+"room_left_on_far_side_m":4.4,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.0,
+"status":"racing"
+}
+},
+"after":{
+"#13 Tygo0811":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":-3
+},
+"Car #3 (hidden name, slot 14)":{
+"max_slip_deg":3,
+"off_track_s":1.75,
+"speed_drop_kmh":30
+}
+},
+"expected_lines":{
+"at_fault":[
+"Car #3 (hidden name, slot 14)"
+],
+"why":[
+"Car #3 (hidden name, slot 14): 0.6 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#13 Tygo0811":0.01,
+"Car #3 (hidden name, slot 14)":0.62
+}
+}
+},
+{
+"t":166.5,
+"time":"2:46.5",
+"t_end":166.7,
+"cars":[
+"#13 Tygo0811",
+"Car #3 (hidden name, slot 14)"
+],
+"where":"braking into T9",
+"lap":2,
+"game_logged_only":false,
+"front":"#13 Tygo0811",
+"behind":"Car #3 (hidden name, slot 14)",
+"overlap_m":0.95,
+"overlap_history_m":{
+"2.0":3.0,
+"1.5":2.4,
+"1.0":1.6,
+"0.5":0.8,
+"0.2":0.9
+},
+"side_gap_m":1.74,
+"closing_kmh":-3,
+"inside_car":"Car #3 (hidden name, slot 14)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.11,
+"front_car_holds_line":1.77,
+"behind_car_holds_line":-0.11,
+"both_hold":1.77
+},
+"per_car":{
+"#13 Tygo0811":{
+"role":"front",
+"speed_kmh":209,
+"moved_toward_other_last_1s_m":-0.2,
+"moved_vs_expected_line_toward_other_1s_m":1.18,
+"deviation_from_expected_line_m":2.04,
+"room_left_on_far_side_m":2.66,
+"brake_now":0.75,
+"brake_normal_own":0.74,
+"brake_normal_field":0.75,
+"off_track_before_s":0,
+"slip_before_deg":3.1,
+"status":"racing",
+"brake_point_later_than_own_pct":9,
+"apex_speed_over_own_pct":-39
+},
+"Car #3 (hidden name, slot 14)":{
+"role":"behind",
+"speed_kmh":206,
+"moved_toward_other_last_1s_m":1.72,
+"room_left_on_far_side_m":6.46,
+"brake_now":1.0,
+"brake_normal_own":1.0,
+"brake_normal_field":0.44,
+"off_track_before_s":0.25,
+"slip_before_deg":1.6,
+"status":"racing",
+"brake_point_later_than_own_pct":-1,
+"apex_speed_over_own_pct":-28
+}
+},
+"after":{
+"#13 Tygo0811":{
+"max_slip_deg":51,
+"off_track_s":0,
+"speed_drop_kmh":139
+},
+"Car #3 (hidden name, slot 14)":{
+"max_slip_deg":16,
+"off_track_s":0,
+"speed_drop_kmh":122
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#13 Tygo0811":0.07,
+"Car #3 (hidden name, slot 14)":0.25
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#13 Tygo0811",
+"lost_s":0.51,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":10,
+"max_slip_deg":50,
+"spun":true,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #3 (hidden name, slot 14)",
+"lost_s":1.06,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":9,
+"max_slip_deg":16,
+"spun":false,
+"off_track_s":2.25,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Tygo0811",
+"Jessey_ll"
+],
+"steps":[
+{
+"call":"Tygo0811 at fault",
+"why":"Tygo0811 slowed far harder than on his own laps (71 km/h in 40 m, own laps 38) with a car close behind"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":18,
+"car_ids":[
+5,
+12
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#19 toni2608":"racing",
+"#13 Tygo0811":"racing"
+},
+"start":"3:07.2",
+"end":"3:08.4",
+"t_start":187.2,
+"lap":2,
+"cars":[
+"#19 toni2608",
+"#13 Tygo0811"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":188.18,
+"time":"3:08.2",
+"t_end":188.38,
+"cars":[
+"#19 toni2608",
+"#13 Tygo0811"
+],
+"where":"on a straight",
+"lap":2,
+"game_logged_only":false,
+"front":"#19 toni2608",
+"behind":"#13 Tygo0811",
+"overlap_m":4.98,
+"overlap_history_m":{
+"2.0":15.0,
+"1.5":13.3,
+"1.0":11.0,
+"0.5":8.3,
+"0.2":6.8
+},
+"side_gap_m":1.48,
+"closing_kmh":-21,
+"hold_line_sim_min_gap_m":{
+"actual":-0.04,
+"front_car_holds_line":-1.9,
+"behind_car_holds_line":-0.15,
+"both_hold":-1.99
+},
+"per_car":{
+"#19 toni2608":{
+"role":"front",
+"speed_kmh":291,
+"moved_toward_other_last_1s_m":-1.27,
+"moved_vs_expected_line_toward_other_1s_m":-2.01,
+"deviation_from_expected_line_m":2.36,
+"room_left_on_far_side_m":3.48,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.5,
+"status":"racing"
+},
+"#13 Tygo0811":{
+"role":"behind",
+"speed_kmh":270,
+"moved_toward_other_last_1s_m":0.39,
+"moved_vs_expected_line_toward_other_1s_m":1.06,
+"deviation_from_expected_line_m":0.64,
+"room_left_on_far_side_m":7.91,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.3,
+"status":"racing"
+}
+},
+"after":{
+"#19 toni2608":{
+"max_slip_deg":1,
+"off_track_s":0,
+"speed_drop_kmh":-1
+},
+"#13 Tygo0811":{
+"max_slip_deg":1,
+"off_track_s":0,
+"speed_drop_kmh":-2
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#19 toni2608",
+"lost_s":0.33,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":8,
+"max_slip_deg":0,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#13 Tygo0811",
+"lost_s":-0.06,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":10,
+"max_slip_deg":0,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"toni2608",
+"Tygo0811"
+],
+"steps":[
+{
+"call":"racing incident",
+"why":"racing incident"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":19,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"3:13.1",
+"end":"3:14.4",
+"t_start":193.1,
+"lap":3,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":194.09,
+"time":"3:14.1",
+"t_end":194.39,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"on the exit of T2",
+"lap":3,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":1.05,
+"overlap_history_m":{
+"2.0":7.8,
+"1.5":5.7,
+"1.0":4.0,
+"0.5":2.6,
+"0.2":1.6
+},
+"side_gap_m":1.65,
+"closing_kmh":-10,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.21,
+"front_car_holds_line":0.09,
+"behind_car_holds_line":-0.94,
+"both_hold":-0.74
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":131,
+"moved_toward_other_last_1s_m":4.81,
+"moved_vs_expected_line_toward_other_1s_m":1.36,
+"deviation_from_expected_line_m":0.46,
+"room_left_on_far_side_m":3.87,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-1,
+"apex_speed_over_own_pct":19
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":122,
+"moved_toward_other_last_1s_m":-3.63,
+"moved_vs_expected_line_toward_other_1s_m":-1.19,
+"deviation_from_expected_line_m":1.16,
+"room_left_on_far_side_m":8.74,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.1,
+"status":"racing",
+"brake_point_later_than_own_pct":-3,
+"apex_speed_over_own_pct":-6
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":-5
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":-7
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.09,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":3,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":-0.07,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":2,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":20,
+"car_ids":[
+5,
+14
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#19 toni2608":"racing",
+"Car #3 (hidden name, slot 14)":"racing"
+},
+"start":"3:17.0",
+"end":"3:18.3",
+"t_start":197.0,
+"lap":3,
+"cars":[
+"#19 toni2608",
+"Car #3 (hidden name, slot 14)"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":197.97,
+"time":"3:18.0",
+"t_end":198.27,
+"cars":[
+"#19 toni2608",
+"Car #3 (hidden name, slot 14)"
+],
+"where":"braking into T2",
+"lap":3,
+"game_logged_only":false,
+"front":"#19 toni2608",
+"behind":"Car #3 (hidden name, slot 14)",
+"overlap_m":2.47,
+"overlap_history_m":{
+"2.0":2.4,
+"1.5":4.4,
+"1.0":5.1,
+"0.5":3.8,
+"0.2":3.2
+},
+"side_gap_m":2.41,
+"closing_kmh":-15,
+"inside_car":"Car #3 (hidden name, slot 14)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.16,
+"front_car_holds_line":0.62,
+"behind_car_holds_line":-0.19,
+"both_hold":0.54
+},
+"per_car":{
+"#19 toni2608":{
+"role":"front",
+"speed_kmh":129,
+"moved_toward_other_last_1s_m":0.02,
+"moved_vs_expected_line_toward_other_1s_m":0.75,
+"deviation_from_expected_line_m":0.76,
+"room_left_on_far_side_m":1.76,
+"brake_now":0.75,
+"brake_normal_own":0.88,
+"brake_normal_field":0.44,
+"off_track_before_s":0,
+"slip_before_deg":1.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-1,
+"apex_speed_over_own_pct":-5
+},
+"Car #3 (hidden name, slot 14)":{
+"role":"behind",
+"speed_kmh":114,
+"moved_toward_other_last_1s_m":1.91,
+"moved_vs_expected_line_toward_other_1s_m":0.21,
+"deviation_from_expected_line_m":0.05,
+"room_left_on_far_side_m":10.88,
+"brake_now":1.0,
+"brake_normal_own":1.0,
+"brake_normal_field":0.94,
+"off_track_before_s":0,
+"slip_before_deg":0.6,
+"status":"racing",
+"brake_point_later_than_own_pct":-1,
+"apex_speed_over_own_pct":-4
+}
+},
+"after":{
+"#19 toni2608":{
+"max_slip_deg":8,
+"off_track_s":0,
+"speed_drop_kmh":77
+},
+"Car #3 (hidden name, slot 14)":{
+"max_slip_deg":12,
+"off_track_s":0,
+"speed_drop_kmh":73
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#19 toni2608",
+"lost_s":-0.42,
+"status_after":"racing",
+"from_pos":8,
+"to_pos":8,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #3 (hidden name, slot 14)",
+"lost_s":0.14,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":9,
+"max_slip_deg":12,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"toni2608",
+"Jessey_ll"
+],
+"steps":[
+{
+"call":"Jessey_ll at fault",
+"why":"Jessey_ll came off the brake early (4.0 m off the racing line, slowed 26 km/h in 40 m, own laps 49)"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":21,
+"car_ids":[
+5,
+8
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#19 toni2608":"racing",
+"#21 [ET8] Hamish":"racing"
+},
+"start":"3:31.5",
+"end":"3:32.9",
+"t_start":211.5,
+"lap":3,
+"cars":[
+"#19 toni2608",
+"#21 [ET8] Hamish"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":212.49,
+"time":"3:32.5",
+"t_end":212.94,
+"cars":[
+"#19 toni2608",
+"#21 [ET8] Hamish"
+],
+"where":"braking into T3",
+"lap":3,
+"game_logged_only":false,
+"front":"#21 [ET8] Hamish",
+"behind":"#19 toni2608",
+"overlap_m":4.35,
+"overlap_history_m":{
+"2.0":2.5,
+"1.5":0.8,
+"1.0":0.5,
+"0.5":1.8,
+"0.2":3.1
+},
+"side_gap_m":1.97,
+"closing_kmh":21,
+"inside_car":"#21 [ET8] Hamish",
+"hold_line_sim_min_gap_m":{
+"actual":-0.1,
+"front_car_holds_line":-1.84,
+"behind_car_holds_line":-1.86,
+"both_hold":-2.0
+},
+"per_car":{
+"#21 [ET8] Hamish":{
+"role":"front",
+"speed_kmh":142,
+"moved_toward_other_last_1s_m":4.59,
+"moved_vs_expected_line_toward_other_1s_m":2.22,
+"deviation_from_expected_line_m":1.28,
+"room_left_on_far_side_m":7.21,
+"brake_now":0.25,
+"brake_normal_own":0.08,
+"brake_normal_field":0.69,
+"off_track_before_s":0,
+"slip_before_deg":4.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-6,
+"apex_speed_over_own_pct":-9
+},
+"#19 toni2608":{
+"role":"behind",
+"speed_kmh":163,
+"moved_toward_other_last_1s_m":-2.28,
+"moved_vs_expected_line_toward_other_1s_m":-1.27,
+"deviation_from_expected_line_m":-1.19,
+"room_left_on_far_side_m":5.58,
+"brake_now":0.5,
+"brake_normal_own":0.63,
+"brake_normal_field":0.69,
+"off_track_before_s":0,
+"slip_before_deg":3.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-1,
+"apex_speed_over_own_pct":-6
+}
+},
+"after":{
+"#21 [ET8] Hamish":{
+"max_slip_deg":5,
+"off_track_s":0,
+"speed_drop_kmh":58
+},
+"#19 toni2608":{
+"max_slip_deg":6,
+"off_track_s":0,
+"speed_drop_kmh":79
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#19 toni2608",
+"lost_s":0.3,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":9,
+"max_slip_deg":5,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#21 [ET8] Hamish",
+"lost_s":0.06,
+"status_after":"racing",
+"from_pos":8,
+"to_pos":8,
+"max_slip_deg":5,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"toni2608",
+"[ET8] Hamish"
+],
+"steps":[
+{
+"call":"[ET8] Hamish at fault",
+"why":"[ET8] Hamish moved 3.4 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":22,
+"car_ids":[
+5,
+14
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#19 toni2608":"racing",
+"Car #3 (hidden name, slot 14)":"racing"
+},
+"start":"3:36.5",
+"end":"3:38.4",
+"t_start":216.5,
+"lap":3,
+"cars":[
+"#19 toni2608",
+"Car #3 (hidden name, slot 14)"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":217.47,
+"time":"3:37.5",
+"t_end":218.37,
+"cars":[
+"#19 toni2608",
+"Car #3 (hidden name, slot 14)"
+],
+"where":"on the run to T4",
+"lap":3,
+"game_logged_only":false,
+"front":"#19 toni2608",
+"behind":"Car #3 (hidden name, slot 14)",
+"overlap_m":1.1,
+"overlap_history_m":{
+"2.0":0.5,
+"1.5":1.8,
+"1.0":1.9,
+"0.5":1.5,
+"0.2":1.2
+},
+"side_gap_m":1.95,
+"closing_kmh":-3,
+"inside_car":"Car #3 (hidden name, slot 14)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.11,
+"front_car_holds_line":1.76,
+"behind_car_holds_line":-1.23,
+"both_hold":0.15
+},
+"per_car":{
+"#19 toni2608":{
+"role":"front",
+"speed_kmh":203,
+"moved_toward_other_last_1s_m":1.69,
+"moved_vs_expected_line_toward_other_1s_m":1.31,
+"deviation_from_expected_line_m":1.91,
+"room_left_on_far_side_m":2.53,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-34,
+"apex_speed_over_own_pct":-1
+},
+"Car #3 (hidden name, slot 14)":{
+"role":"behind",
+"speed_kmh":200,
+"moved_toward_other_last_1s_m":0.73,
+"moved_vs_expected_line_toward_other_1s_m":0.48,
+"deviation_from_expected_line_m":1.41,
+"room_left_on_far_side_m":10.18,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.4,
+"status":"racing",
+"brake_point_later_than_own_pct":-11,
+"apex_speed_over_own_pct":-7
+}
+},
+"after":{
+"#19 toni2608":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":4
+},
+"Car #3 (hidden name, slot 14)":{
+"max_slip_deg":5,
+"off_track_s":0.25,
+"speed_drop_kmh":10
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#19 toni2608",
+"lost_s":0.46,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":9,
+"max_slip_deg":0,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #3 (hidden name, slot 14)",
+"lost_s":0.32,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":10,
+"max_slip_deg":0,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":23,
+"car_ids":[
+5,
+14
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#19 toni2608":"racing",
+"Car #3 (hidden name, slot 14)":"racing"
+},
+"start":"3:46.6",
+"end":"3:48.7",
+"t_start":226.6,
+"lap":3,
+"cars":[
+"#19 toni2608",
+"Car #3 (hidden name, slot 14)"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":227.63,
+"time":"3:47.6",
+"t_end":228.73,
+"cars":[
+"#19 toni2608",
+"Car #3 (hidden name, slot 14)"
+],
+"where":"at the apex of T6",
+"lap":3,
+"game_logged_only":false,
+"front":"#19 toni2608",
+"behind":"Car #3 (hidden name, slot 14)",
+"overlap_m":-0.1,
+"overlap_history_m":{
+"2.0":16.2,
+"1.5":13.5,
+"1.0":8.7,
+"0.5":3.6,
+"0.2":0.9
+},
+"side_gap_m":1.87,
+"closing_kmh":-4,
+"inside_car":"#19 toni2608",
+"hold_line_sim_min_gap_m":{
+"actual":-0.36,
+"front_car_holds_line":0.7,
+"behind_car_holds_line":-1.26,
+"both_hold":-0.91
+},
+"per_car":{
+"#19 toni2608":{
+"role":"front",
+"speed_kmh":84,
+"moved_toward_other_last_1s_m":4.59,
+"moved_vs_expected_line_toward_other_1s_m":2.73,
+"deviation_from_expected_line_m":-1.16,
+"room_left_on_far_side_m":1.55,
+"brake_now":0.5,
+"brake_normal_own":0.12,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.8,
+"status":"racing",
+"brake_point_later_than_own_pct":8,
+"apex_speed_over_own_pct":-16
+},
+"Car #3 (hidden name, slot 14)":{
+"role":"behind",
+"speed_kmh":80,
+"moved_toward_other_last_1s_m":-2.36,
+"moved_vs_expected_line_toward_other_1s_m":-1.93,
+"deviation_from_expected_line_m":-2.21,
+"room_left_on_far_side_m":8.94,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.7,
+"status":"racing",
+"brake_point_later_than_own_pct":2,
+"apex_speed_over_own_pct":-27
+}
+},
+"after":{
+"#19 toni2608":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":30
+},
+"Car #3 (hidden name, slot 14)":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":15
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#19 toni2608":0.01,
+"Car #3 (hidden name, slot 14)":0.22
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#19 toni2608",
+"lost_s":4.62,
+"status_after":"racing",
+"from_pos":10,
+"to_pos":9,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #3 (hidden name, slot 14)",
+"lost_s":-0.04,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":10,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"MEDIUM",
+"type":"Racing incident",
+"drivers":[
+"toni2608",
+"Jessey_ll"
+],
+"steps":[
+{
+"call":"toni2608 at fault",
+"why":"toni2608 braked 22% later than on his own laps; moved 4.5 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":24,
+"car_ids":[
+12,
+15
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#13 Tygo0811":"racing",
+"Car #2 (hidden name, slot 15)":"racing"
+},
+"start":"3:48.3",
+"end":"3:49.5",
+"t_start":228.3,
+"lap":3,
+"cars":[
+"#13 Tygo0811",
+"Car #2 (hidden name, slot 15)"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":229.27,
+"time":"3:49.3",
+"t_end":229.47,
+"cars":[
+"#13 Tygo0811",
+"Car #2 (hidden name, slot 15)"
+],
+"where":"at the apex of T6",
+"lap":3,
+"game_logged_only":false,
+"front":"Car #2 (hidden name, slot 15)",
+"behind":"#13 Tygo0811",
+"overlap_m":0.47,
+"overlap_history_m":{
+"2.0":10.3,
+"1.5":4.9,
+"1.0":0.2,
+"0.5":-2.1,
+"0.2":-1.1
+},
+"side_gap_m":1.72,
+"closing_kmh":21,
+"inside_car":"#13 Tygo0811",
+"hold_line_sim_min_gap_m":{
+"actual":-0.49,
+"front_car_holds_line":2.84,
+"behind_car_holds_line":1.17,
+"both_hold":-1.21
+},
+"per_car":{
+"Car #2 (hidden name, slot 15)":{
+"role":"front",
+"speed_kmh":41,
+"moved_toward_other_last_1s_m":-8.56,
+"moved_vs_expected_line_toward_other_1s_m":-7.44,
+"deviation_from_expected_line_m":-6.62,
+"room_left_on_far_side_m":2.61,
+"brake_now":0.75,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-2
+},
+"#13 Tygo0811":{
+"role":"behind",
+"speed_kmh":62,
+"moved_toward_other_last_1s_m":3.44,
+"moved_vs_expected_line_toward_other_1s_m":3.94,
+"deviation_from_expected_line_m":-6.55,
+"room_left_on_far_side_m":7.63,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.8,
+"status":"racing",
+"brake_point_later_than_own_pct":-6,
+"apex_speed_over_own_pct":-29
+}
+},
+"after":{
+"Car #2 (hidden name, slot 15)":{
+"max_slip_deg":6,
+"off_track_s":1.25,
+"speed_drop_kmh":12
+},
+"#13 Tygo0811":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":6
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#13 Tygo0811":0.13,
+"Car #2 (hidden name, slot 15)":-2.35
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#13 Tygo0811",
+"lost_s":0.28,
+"status_after":"racing",
+"from_pos":11,
+"to_pos":11,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #2 (hidden name, slot 15)",
+"lost_s":1.2,
+"status_after":"racing",
+"from_pos":12,
+"to_pos":12,
+"max_slip_deg":5,
+"spun":false,
+"off_track_s":0.5,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Tygo0811",
+"jayferr1269"
+],
+"steps":[
+{
+"call":"Tygo0811 at fault",
+"why":"Tygo0811 moved 6.6 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":25,
+"car_ids":[
+0,
+9
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#8 Stepino81":"racing",
+"Car #91 (hidden name, slot 9)":"racing"
+},
+"start":"3:52.5",
+"end":"3:53.8",
+"t_start":232.5,
+"lap":3,
+"cars":[
+"#8 Stepino81",
+"Car #91 (hidden name, slot 9)"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":233.54,
+"time":"3:53.5",
+"t_end":233.84,
+"cars":[
+"#8 Stepino81",
+"Car #91 (hidden name, slot 9)"
+],
+"where":"on the exit of T7",
+"lap":3,
+"game_logged_only":false,
+"front":"Car #91 (hidden name, slot 9)",
+"behind":"#8 Stepino81",
+"overlap_m":0.32,
+"overlap_history_m":{
+"2.0":1.0,
+"1.5":-1.9,
+"1.0":-2.4,
+"0.5":-1.7,
+"0.2":-0.0
+},
+"side_gap_m":1.57,
+"closing_kmh":8,
+"inside_car":"Car #91 (hidden name, slot 9)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.04,
+"front_car_holds_line":-0.07,
+"behind_car_holds_line":0.12,
+"both_hold":0.11
+},
+"per_car":{
+"Car #91 (hidden name, slot 9)":{
+"role":"front",
+"speed_kmh":88,
+"moved_toward_other_last_1s_m":-0.53,
+"moved_vs_expected_line_toward_other_1s_m":-0.85,
+"deviation_from_expected_line_m":-0.37,
+"room_left_on_far_side_m":11.1,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.0,
+"status":"racing",
+"brake_point_later_than_own_pct":-11,
+"apex_speed_over_own_pct":-5
+},
+"#8 Stepino81":{
+"role":"behind",
+"speed_kmh":96,
+"moved_toward_other_last_1s_m":1.95,
+"moved_vs_expected_line_toward_other_1s_m":0.67,
+"deviation_from_expected_line_m":-1.15,
+"room_left_on_far_side_m":0.8,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.9,
+"status":"racing",
+"brake_point_later_than_own_pct":9,
+"apex_speed_over_own_pct":-4
+}
+},
+"after":{
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":-6
+},
+"#8 Stepino81":{
+"max_slip_deg":1,
+"off_track_s":0,
+"speed_drop_kmh":-6
+}
+},
+"expected_lines":{
+"at_fault":[
+"#8 Stepino81"
+],
+"why":[
+"#8 Stepino81: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#8 Stepino81":0.08,
+"Car #91 (hidden name, slot 9)":-0.01
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#8 Stepino81",
+"lost_s":0.13,
+"status_after":"racing",
+"from_pos":5,
+"to_pos":6,
+"max_slip_deg":0,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":-0.01,
+"status_after":"racing",
+"from_pos":6,
+"to_pos":5,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Stepino81",
+"[KEI PLUM"
+],
+"steps":[
+{
+"call":"Stepino81 at fault",
+"why":"Stepino81 moved 2.0 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#8 Stepino81 was not alongside enough and no line gets him by, so he eases off: expected 94 km/h at the touch, he did 96 km/h"
+]
+},
+{
+"n":26,
+"car_ids":[
+5,
+8
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#19 toni2608":"racing",
+"#21 [ET8] Hamish":"racing"
+},
+"start":"3:56.7",
+"end":"4:03.1",
+"t_start":236.7,
+"lap":3,
+"cars":[
+"#19 toni2608",
+"#21 [ET8] Hamish"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":237.69,
+"time":"3:57.7",
+"t_end":237.84,
+"cars":[
+"#19 toni2608",
+"#21 [ET8] Hamish"
+],
+"where":"at the apex of T7",
+"lap":3,
+"game_logged_only":false,
+"front":"#21 [ET8] Hamish",
+"behind":"#19 toni2608",
+"overlap_m":-1.2,
+"overlap_history_m":{
+"2.0":-28.2,
+"1.5":-20.3,
+"1.0":-13.2,
+"0.5":-6.8,
+"0.2":-2.9
+},
+"side_gap_m":1.55,
+"closing_kmh":13,
+"inside_car":"#19 toni2608",
+"hold_line_sim_min_gap_m":{
+"actual":-0.12,
+"front_car_holds_line":-1.1,
+"behind_car_holds_line":-1.09,
+"both_hold":-1.03
+},
+"per_car":{
+"#21 [ET8] Hamish":{
+"role":"front",
+"speed_kmh":71,
+"moved_toward_other_last_1s_m":0.68,
+"moved_vs_expected_line_toward_other_1s_m":-0.45,
+"deviation_from_expected_line_m":0.94,
+"room_left_on_far_side_m":15.52,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.7,
+"status":"racing",
+"brake_point_later_than_own_pct":-2,
+"apex_speed_over_own_pct":-10
+},
+"#19 toni2608":{
+"role":"behind",
+"speed_kmh":83,
+"moved_toward_other_last_1s_m":0.09,
+"moved_vs_expected_line_toward_other_1s_m":-0.31,
+"deviation_from_expected_line_m":-1.59,
+"room_left_on_far_side_m":0.99,
+"brake_now":0.94,
+"brake_normal_own":0.46,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":4.5,
+"status":"racing",
+"brake_point_later_than_own_pct":-16
+}
+},
+"after":{
+"#21 [ET8] Hamish":{
+"max_slip_deg":20,
+"off_track_s":0,
+"speed_drop_kmh":5
+},
+"#19 toni2608":{
+"max_slip_deg":176,
+"off_track_s":0.5,
+"speed_drop_kmh":89
+}
+},
+"expected_lines":{
+"at_fault":[
+"#19 toni2608"
+],
+"why":[
+"#19 toni2608: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#19 toni2608":0.14,
+"#21 [ET8] Hamish":0.01
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#19 toni2608",
+"lost_s":4.47,
+"status_after":"racing",
+"from_pos":9,
+"to_pos":12,
+"max_slip_deg":175,
+"spun":true,
+"off_track_s":2.25,
+"retired":false
+},
+{
+"car":"#21 [ET8] Hamish",
+"lost_s":0.48,
+"status_after":"racing",
+"from_pos":8,
+"to_pos":8,
+"max_slip_deg":20,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"toni2608",
+"[ET8] Hamish"
+],
+"steps":[
+{
+"call":"toni2608 at fault",
+"why":"toni2608 ran into the car ahead (closing 23 km/h)"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#19 toni2608 was not alongside enough and no line gets him by, so he eases off: expected 77 km/h at the touch, he did 83 km/h"
+]
+},
+{
+"n":27,
+"car_ids":[
+0,
+1
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#8 Stepino81":"racing",
+"#3 TTV/GreMi_Gaming":"racing"
+},
+"start":"4:22.1",
+"end":"4:23.4",
+"t_start":262.1,
+"lap":3,
+"cars":[
+"#8 Stepino81",
+"#3 TTV/GreMi_Gaming"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":263.05,
+"time":"4:23.1",
+"t_end":263.45,
+"cars":[
+"#8 Stepino81",
+"#3 TTV/GreMi_Gaming"
+],
+"where":"on a straight",
+"lap":3,
+"game_logged_only":false,
+"front":"#8 Stepino81",
+"behind":"#3 TTV/GreMi_Gaming",
+"overlap_m":3.91,
+"overlap_history_m":{
+"2.0":-7.5,
+"1.5":-5.0,
+"1.0":-2.5,
+"0.5":1.2,
+"0.2":2.6
+},
+"side_gap_m":2.01,
+"closing_kmh":22,
+"hold_line_sim_min_gap_m":{
+"actual":-0.03,
+"front_car_holds_line":1.69,
+"behind_car_holds_line":-0.93,
+"both_hold":-1.8
+},
+"per_car":{
+"#8 Stepino81":{
+"role":"front",
+"speed_kmh":289,
+"moved_toward_other_last_1s_m":1.86,
+"moved_vs_expected_line_toward_other_1s_m":1.37,
+"deviation_from_expected_line_m":2.06,
+"room_left_on_far_side_m":3.01,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.3,
+"status":"racing"
+},
+"#3 TTV/GreMi_Gaming":{
+"role":"behind",
+"speed_kmh":311,
+"moved_toward_other_last_1s_m":-2.35,
+"moved_vs_expected_line_toward_other_1s_m":-1.93,
+"deviation_from_expected_line_m":3.83,
+"room_left_on_far_side_m":6.54,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.5,
+"status":"racing"
+}
+},
+"after":{
+"#8 Stepino81":{
+"max_slip_deg":0,
+"off_track_s":0,
+"speed_drop_kmh":36
+},
+"#3 TTV/GreMi_Gaming":{
+"max_slip_deg":0,
+"off_track_s":0,
+"speed_drop_kmh":79
+}
+},
+"expected_lines":{
+"at_fault":[
+"#3 TTV/GreMi_Gaming"
+],
+"why":[
+"#3 TTV/GreMi_Gaming: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#8 Stepino81":0.07,
+"#3 TTV/GreMi_Gaming":0.2
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#8 Stepino81",
+"lost_s":0.41,
+"status_after":"racing",
+"from_pos":6,
+"to_pos":6,
+"max_slip_deg":0,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#3 TTV/GreMi_Gaming",
+"lost_s":0.0,
+"status_after":"racing",
+"from_pos":7,
+"to_pos":7,
+"max_slip_deg":0,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":28,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"4:43.0",
+"end":"4:44.4",
+"t_start":283.0,
+"lap":4,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":283.97,
+"time":"4:44.0",
+"t_end":284.37,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"on the exit of T2",
+"lap":4,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":4.29,
+"overlap_history_m":{
+"2.0":-4.8,
+"1.5":-1.8,
+"1.0":1.0,
+"0.5":3.1,
+"0.2":3.9
+},
+"side_gap_m":2.11,
+"closing_kmh":4,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.13,
+"front_car_holds_line":1.51,
+"behind_car_holds_line":-2.05,
+"both_hold":-2.03
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":101,
+"moved_toward_other_last_1s_m":3.24,
+"moved_vs_expected_line_toward_other_1s_m":1.89,
+"deviation_from_expected_line_m":1.68,
+"room_left_on_far_side_m":6.54,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":6.2,
+"status":"racing",
+"brake_point_later_than_own_pct":7,
+"apex_speed_over_own_pct":-8
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":105,
+"moved_toward_other_last_1s_m":-2.47,
+"moved_vs_expected_line_toward_other_1s_m":-1.93,
+"deviation_from_expected_line_m":3.69,
+"room_left_on_far_side_m":5.91,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.0,
+"status":"racing",
+"brake_point_later_than_own_pct":3,
+"apex_speed_over_own_pct":-3
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":6,
+"off_track_s":0,
+"speed_drop_kmh":-8
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":5,
+"off_track_s":0,
+"speed_drop_kmh":-8
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.13,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":3,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":0.74,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":2,
+"max_slip_deg":6,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"DevilDriver2396"
+],
+"steps":[
+{
+"call":"DevilDriver2396 at fault",
+"why":"DevilDriver2396 moved 3.5 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":29,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"5:19.5",
+"end":"5:21.1",
+"t_start":319.5,
+"lap":4,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":320.5,
+"time":"5:20.5",
+"t_end":321.15,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"at the apex of T7",
+"lap":4,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":3.63,
+"overlap_history_m":{
+"2.0":15.5,
+"1.5":12.2,
+"1.0":9.2,
+"0.5":6.1,
+"0.2":4.7
+},
+"side_gap_m":2.16,
+"closing_kmh":2,
+"inside_car":"#50 DevilDriver2396",
+"hold_line_sim_min_gap_m":{
+"actual":-0.1,
+"front_car_holds_line":-1.49,
+"behind_car_holds_line":-1.97,
+"both_hold":-2.03
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":72,
+"moved_toward_other_last_1s_m":1.88,
+"moved_vs_expected_line_toward_other_1s_m":1.4,
+"deviation_from_expected_line_m":-1.08,
+"room_left_on_far_side_m":-0.58,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.8,
+"status":"racing",
+"brake_point_later_than_own_pct":16,
+"apex_speed_over_own_pct":-15
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":74,
+"moved_toward_other_last_1s_m":-1.48,
+"moved_vs_expected_line_toward_other_1s_m":-2.31,
+"deviation_from_expected_line_m":1.81,
+"room_left_on_far_side_m":14.47,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.7,
+"status":"racing",
+"brake_point_later_than_own_pct":5,
+"apex_speed_over_own_pct":-3
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":13
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":2,
+"off_track_s":0.25,
+"speed_drop_kmh":2
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.44,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":3,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":0.25,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":2,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"MEDIUM",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"DevilDriver2396"
+],
+"steps":[
+{
+"call":"DevilDriver2396 at fault",
+"why":"DevilDriver2396 braked 44% later than the field; moved 2.6 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":30,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"5:44.8",
+"end":"5:46.1",
+"t_start":344.8,
+"lap":4,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":345.8,
+"time":"5:45.8",
+"t_end":346.1,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"on the exit of T9",
+"lap":4,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"#50 DevilDriver2396",
+"overlap_m":3.58,
+"overlap_history_m":{
+"2.0":2.1,
+"1.5":1.5,
+"1.0":1.4,
+"0.5":2.6,
+"0.2":3.4
+},
+"side_gap_m":2.12,
+"closing_kmh":7,
+"inside_car":"#50 DevilDriver2396",
+"hold_line_sim_min_gap_m":{
+"actual":-0.15,
+"front_car_holds_line":-2.03,
+"behind_car_holds_line":-0.89,
+"both_hold":-2.03
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":157,
+"moved_toward_other_last_1s_m":1.03,
+"moved_vs_expected_line_toward_other_1s_m":-1.18,
+"deviation_from_expected_line_m":-2.4,
+"room_left_on_far_side_m":-0.55,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.4,
+"status":"racing",
+"brake_point_later_than_own_pct":1,
+"apex_speed_over_own_pct":1
+},
+"#50 DevilDriver2396":{
+"role":"behind",
+"speed_kmh":164,
+"moved_toward_other_last_1s_m":0.15,
+"moved_vs_expected_line_toward_other_1s_m":-0.34,
+"deviation_from_expected_line_m":0.47,
+"room_left_on_far_side_m":8.99,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.7,
+"status":"racing",
+"brake_point_later_than_own_pct":8,
+"apex_speed_over_own_pct":-6
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":2,
+"off_track_s":2.25,
+"speed_drop_kmh":-6
+},
+"#50 DevilDriver2396":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":-5
+}
+},
+"expected_lines":{
+"at_fault":[
+"#50 DevilDriver2396"
+],
+"why":[
+"#50 DevilDriver2396: 1.0 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#69 Ayrton_Senna109":0.02,
+"#50 DevilDriver2396":1.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.34,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":3,
+"max_slip_deg":2,
+"spun":false,
+"off_track_s":1.0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":0.18,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":2,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"DevilDriver2396"
+],
+"steps":[
+{
+"call":"racing incident",
+"why":"racing incident"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":31,
+"car_ids":[
+2,
+9
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"Car #91 (hidden name, slot 9)":"racing"
+},
+"start":"6:16.1",
+"end":"6:17.4",
+"t_start":376.1,
+"lap":5,
+"cars":[
+"#69 Ayrton_Senna109",
+"Car #91 (hidden name, slot 9)"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":377.14,
+"time":"6:17.1",
+"t_end":377.39,
+"cars":[
+"#69 Ayrton_Senna109",
+"Car #91 (hidden name, slot 9)"
+],
+"where":"on the exit of T2",
+"lap":5,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"Car #91 (hidden name, slot 9)",
+"overlap_m":0.19,
+"overlap_history_m":{
+"2.0":-8.0,
+"1.5":-4.9,
+"1.0":-2.8,
+"0.5":-1.3,
+"0.2":-0.7
+},
+"side_gap_m":1.27,
+"closing_kmh":10,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.26,
+"front_car_holds_line":-0.28,
+"behind_car_holds_line":-0.03,
+"both_hold":-0.33
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":135,
+"moved_toward_other_last_1s_m":1.73,
+"moved_vs_expected_line_toward_other_1s_m":0.57,
+"deviation_from_expected_line_m":0.16,
+"room_left_on_far_side_m":10.07,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":5.3,
+"status":"racing",
+"brake_point_later_than_own_pct":3,
+"apex_speed_over_own_pct":-13
+},
+"Car #91 (hidden name, slot 9)":{
+"role":"behind",
+"speed_kmh":145,
+"moved_toward_other_last_1s_m":0.59,
+"moved_vs_expected_line_toward_other_1s_m":0.37,
+"deviation_from_expected_line_m":0.48,
+"room_left_on_far_side_m":5.13,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.6,
+"status":"racing",
+"brake_point_later_than_own_pct":2,
+"apex_speed_over_own_pct":-13
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":-8
+},
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":2,
+"off_track_s":0,
+"speed_drop_kmh":6
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":-0.36,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":3,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":0.06,
+"status_after":"racing",
+"from_pos":4,
+"to_pos":4,
+"max_slip_deg":1,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"[KEI PLUM"
+],
+"steps":[
+{
+"call":"Ayrton_Senna109 at fault",
+"why":"Ayrton_Senna109 slowed far harder than on his own laps (136 km/h in 40 m, own laps 59) with a car close behind"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":32,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"6:28.2",
+"end":"6:29.9",
+"t_start":388.2,
+"lap":5,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":389.17,
+"time":"6:29.2",
+"t_end":389.87,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"on the exit of T3",
+"lap":5,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":3.2,
+"overlap_history_m":{
+"2.0":2.3,
+"1.5":3.0,
+"1.0":2.1,
+"0.5":2.8,
+"0.2":2.8
+},
+"side_gap_m":2.04,
+"closing_kmh":-3,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.19,
+"front_car_holds_line":-2.05,
+"behind_car_holds_line":0.85,
+"both_hold":-0.94
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":123,
+"moved_toward_other_last_1s_m":-0.16,
+"moved_vs_expected_line_toward_other_1s_m":-0.73,
+"deviation_from_expected_line_m":-2.15,
+"room_left_on_far_side_m":7.88,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.5,
+"status":"racing",
+"brake_point_later_than_own_pct":-3,
+"apex_speed_over_own_pct":0
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":120,
+"moved_toward_other_last_1s_m":1.09,
+"moved_vs_expected_line_toward_other_1s_m":0.09,
+"deviation_from_expected_line_m":-1.43,
+"room_left_on_far_side_m":12.04,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":1.7,
+"status":"racing",
+"brake_point_later_than_own_pct":2,
+"apex_speed_over_own_pct":-15
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":-3
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":-4
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.29,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":3,
+"max_slip_deg":4,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":0.12,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":2,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"DevilDriver2396"
+],
+"steps":[
+{
+"call":"racing incident",
+"why":"racing incident"
+}
+]
+}
+],
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":33,
+"car_ids":[
+2,
+7,
+9
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing",
+"Car #91 (hidden name, slot 9)":"racing"
+},
+"start":"6:38.9",
+"end":"6:41.4",
+"t_start":398.9,
+"lap":5,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396",
+"Car #91 (hidden name, slot 9)"
+],
+"touch_count":2,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":399.94,
+"time":"6:39.9",
+"t_end":400.04,
+"cars":[
+"#69 Ayrton_Senna109",
+"Car #91 (hidden name, slot 9)"
+],
+"where":"braking into T6",
+"lap":5,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"Car #91 (hidden name, slot 9)",
+"overlap_m":-0.5,
+"overlap_history_m":{
+"2.0":-6.1,
+"1.5":-4.9,
+"1.0":-4.1,
+"0.5":-2.9,
+"0.2":-1.5
+},
+"side_gap_m":0.28,
+"closing_kmh":7,
+"inside_car":"Car #91 (hidden name, slot 9)",
+"hold_line_sim_min_gap_m":{
+"actual":0.05,
+"front_car_holds_line":0.3,
+"behind_car_holds_line":0.16,
+"both_hold":0.11
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":182,
+"moved_toward_other_last_1s_m":1.14,
+"moved_vs_expected_line_toward_other_1s_m":1.71,
+"deviation_from_expected_line_m":1.91,
+"room_left_on_far_side_m":2.45,
+"brake_now":0.38,
+"brake_normal_own":1.0,
+"brake_normal_field":1.0,
+"off_track_before_s":0,
+"slip_before_deg":1.9,
+"status":"racing",
+"brake_point_later_than_own_pct":-8,
+"apex_speed_over_own_pct":-22
+},
+"Car #91 (hidden name, slot 9)":{
+"role":"behind",
+"speed_kmh":189,
+"moved_toward_other_last_1s_m":-1.94,
+"moved_vs_expected_line_toward_other_1s_m":-2.41,
+"deviation_from_expected_line_m":2.15,
+"room_left_on_far_side_m":8.33,
+"brake_now":0.9,
+"brake_normal_own":0.88,
+"brake_normal_field":0.59,
+"off_track_before_s":0,
+"slip_before_deg":1.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-7,
+"apex_speed_over_own_pct":0
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":8,
+"off_track_s":0,
+"speed_drop_kmh":134
+},
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":140
+}
+},
+"expected_lines":{
+"at_fault":[
+"Car #91 (hidden name, slot 9)"
+],
+"why":[
+"Car #91 (hidden name, slot 9): not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#69 Ayrton_Senna109":-0.0,
+"Car #91 (hidden name, slot 9)":-0.0
+}
+}
+},
+{
+"t":401.09,
+"time":"6:41.1",
+"t_end":401.39,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"at the apex of T6",
+"lap":5,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":-0.85,
+"overlap_history_m":{
+"2.0":-8.7,
+"1.5":-8.3,
+"1.0":-6.2,
+"0.5":-2.7,
+"0.2":-1.5
+},
+"side_gap_m":1.67,
+"closing_kmh":5,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.22,
+"front_car_holds_line":0.54,
+"behind_car_holds_line":-0.01,
+"both_hold":-0.14
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":98,
+"moved_toward_other_last_1s_m":0.56,
+"moved_vs_expected_line_toward_other_1s_m":1.86,
+"deviation_from_expected_line_m":1.2,
+"room_left_on_far_side_m":8.93,
+"brake_now":0.44,
+"brake_normal_own":0.62,
+"brake_normal_field":0.12,
+"off_track_before_s":0,
+"slip_before_deg":5.2,
+"status":"racing",
+"brake_point_later_than_own_pct":-9,
+"apex_speed_over_own_pct":-3
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":103,
+"moved_toward_other_last_1s_m":0.96,
+"moved_vs_expected_line_toward_other_1s_m":-0.62,
+"deviation_from_expected_line_m":2.72,
+"room_left_on_far_side_m":7.96,
+"brake_now":0.94,
+"brake_normal_own":0.5,
+"brake_normal_field":0.38,
+"off_track_before_s":0,
+"slip_before_deg":3.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-8,
+"apex_speed_over_own_pct":-22
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":3,
+"off_track_s":0,
+"speed_drop_kmh":24
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":8,
+"off_track_s":0,
+"speed_drop_kmh":47
+}
+},
+"expected_lines":{
+"at_fault":[
+"#69 Ayrton_Senna109"
+],
+"why":[
+"#69 Ayrton_Senna109: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#69 Ayrton_Senna109":-0.04,
+"#50 DevilDriver2396":-0.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.23,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":3,
+"max_slip_deg":7,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":0.64,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":2,
+"max_slip_deg":5,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":0.29,
+"status_after":"racing",
+"from_pos":4,
+"to_pos":4,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"[KEI PLUM"
+],
+"steps":[
+{
+"call":"not an incident",
+"why":"nothing: nobody lost 0.5 s or was pushed off"
+},
+{
+"call":"racing incident",
+"why":"aftermath of the first contact, it cost time"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"Car #91 (hidden name, slot 9) was not alongside enough and no line gets him by, so he eases off: expected 185 km/h at the touch, he did 189 km/h"
+]
+},
+{
+"n":34,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"6:50.6",
+"end":"6:52.4",
+"t_start":410.6,
+"lap":5,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":1,
+"game_contact_severity_max":1,
+"touches":[
+{
+"t":411.61,
+"time":"6:51.6",
+"t_end":412.36,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"at the apex of T7",
+"lap":5,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"#50 DevilDriver2396",
+"overlap_m":0.99,
+"overlap_history_m":{
+"2.0":16.0,
+"1.5":11.7,
+"1.0":7.8,
+"0.5":3.6,
+"0.2":2.5
+},
+"side_gap_m":1.64,
+"closing_kmh":-13,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.15,
+"front_car_holds_line":0.39,
+"behind_car_holds_line":-1.55,
+"both_hold":-0.81
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":79,
+"moved_toward_other_last_1s_m":4.43,
+"moved_vs_expected_line_toward_other_1s_m":2.06,
+"deviation_from_expected_line_m":0.39,
+"room_left_on_far_side_m":2.2,
+"brake_now":0.91,
+"brake_normal_own":0.06,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.3,
+"status":"racing",
+"brake_point_later_than_own_pct":-7,
+"apex_speed_over_own_pct":-18
+},
+"#50 DevilDriver2396":{
+"role":"behind",
+"speed_kmh":67,
+"moved_toward_other_last_1s_m":-1.8,
+"moved_vs_expected_line_toward_other_1s_m":-1.45,
+"deviation_from_expected_line_m":1.23,
+"room_left_on_far_side_m":8.73,
+"brake_now":1.0,
+"brake_normal_own":0.75,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.6,
+"status":"racing",
+"brake_point_later_than_own_pct":-6,
+"apex_speed_over_own_pct":-25
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":27
+},
+"#50 DevilDriver2396":{
+"max_slip_deg":4,
+"off_track_s":0,
+"speed_drop_kmh":19
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":0.31,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":2,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"lost_s":0.32,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":3,
+"max_slip_deg":3,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":"none (engine saw no incident here)",
+"expected_lines":"not run: nobody lost real time, spun, went off or retired"
+},
+{
+"n":35,
+"car_ids":[
+2,
+9
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"Car #91 (hidden name, slot 9)":"racing"
+},
+"start":"7:01.2",
+"end":"7:02.7",
+"t_start":421.2,
+"lap":5,
+"cars":[
+"#69 Ayrton_Senna109",
+"Car #91 (hidden name, slot 9)"
+],
+"touch_count":1,
+"game_contact_severity_max":0,
+"touches":[
+{
+"t":422.2,
+"time":"7:02.2",
+"t_end":422.7,
+"cars":[
+"#69 Ayrton_Senna109",
+"Car #91 (hidden name, slot 9)"
+],
+"where":"on the run to T8",
+"lap":5,
+"game_logged_only":false,
+"front":"Car #91 (hidden name, slot 9)",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":4.45,
+"overlap_history_m":{
+"2.0":11.7,
+"1.5":10.6,
+"1.0":8.2,
+"0.5":6.2,
+"0.2":5.2
+},
+"side_gap_m":2.01,
+"closing_kmh":-14,
+"inside_car":"Car #91 (hidden name, slot 9)",
+"hold_line_sim_min_gap_m":{
+"actual":-0.1,
+"front_car_holds_line":-0.1,
+"behind_car_holds_line":1.98,
+"both_hold":1.98
+},
+"per_car":{
+"Car #91 (hidden name, slot 9)":{
+"role":"front",
+"speed_kmh":311,
+"moved_toward_other_last_1s_m":0.58,
+"room_left_on_far_side_m":5.74,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":0.5,
+"status":"racing",
+"brake_point_later_than_own_pct":-3
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":297,
+"moved_toward_other_last_1s_m":-0.41,
+"moved_vs_expected_line_toward_other_1s_m":0.32,
+"deviation_from_expected_line_m":-2.1,
+"room_left_on_far_side_m":2.91,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.01,
+"off_track_before_s":0,
+"slip_before_deg":0.5,
+"status":"racing",
+"brake_point_later_than_own_pct":-5,
+"apex_speed_over_own_pct":-6
+}
+},
+"after":{
+"Car #91 (hidden name, slot 9)":{
+"max_slip_deg":58,
+"off_track_s":0,
+"speed_drop_kmh":241
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":6,
+"off_track_s":0,
+"speed_drop_kmh":159
+}
+},
+"expected_lines":{
+"at_fault":[
+"Car #91 (hidden name, slot 9)"
+],
+"why":[
+"Car #91 (hidden name, slot 9): 0.5 m off the expected line towards the other car"
+],
+"off_expected_line_m":{
+"#69 Ayrton_Senna109":0.07,
+"Car #91 (hidden name, slot 9)":0.54
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":3.55,
+"status_after":"racing",
+"from_pos":2,
+"to_pos":3,
+"max_slip_deg":5,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #91 (hidden name, slot 9)",
+"lost_s":5.52,
+"status_after":"racing",
+"from_pos":4,
+"to_pos":4,
+"max_slip_deg":13,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"[KEI PLUM"
+],
+"steps":[
+{
+"call":"racing incident",
+"why":"racing incident"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+},
+{
+"n":36,
+"car_ids":[
+1,
+13
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#3 TTV/GreMi_Gaming":"racing",
+"Car #69 (hidden name, slot 13)":"racing"
+},
+"start":"7:04.2",
+"end":"7:05.2",
+"t_start":424.2,
+"lap":5,
+"cars":[
+"#3 TTV/GreMi_Gaming",
+"Car #69 (hidden name, slot 13)"
+],
+"touch_count":1,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":425.23,
+"time":"7:05.2",
+"t_end":425.23,
+"cars":[
+"#3 TTV/GreMi_Gaming",
+"Car #69 (hidden name, slot 13)"
+],
+"where":"at the apex of T8",
+"lap":5,
+"game_logged_only":true,
+"front":"Car #69 (hidden name, slot 13)",
+"behind":"#3 TTV/GreMi_Gaming",
+"overlap_m":-0.63,
+"overlap_history_m":{
+"2.0":-7.6,
+"1.5":-8.6,
+"1.0":-6.7,
+"0.5":-3.4,
+"0.2":-2.0
+},
+"side_gap_m":0.73,
+"closing_kmh":3,
+"inside_car":"Car #69 (hidden name, slot 13)",
+"hold_line_sim_min_gap_m":{
+"actual":0.11,
+"front_car_holds_line":-0.05,
+"behind_car_holds_line":0.12,
+"both_hold":-0.03
+},
+"per_car":{
+"Car #69 (hidden name, slot 13)":{
+"role":"front",
+"speed_kmh":148,
+"moved_toward_other_last_1s_m":-0.97,
+"moved_vs_expected_line_toward_other_1s_m":-0.5,
+"deviation_from_expected_line_m":-0.52,
+"room_left_on_far_side_m":-0.8,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.2,
+"status":"racing",
+"brake_point_later_than_own_pct":5,
+"apex_speed_over_own_pct":-12
+},
+"#3 TTV/GreMi_Gaming":{
+"role":"behind",
+"speed_kmh":151,
+"moved_toward_other_last_1s_m":0.24,
+"moved_vs_expected_line_toward_other_1s_m":0.1,
+"deviation_from_expected_line_m":-0.05,
+"room_left_on_far_side_m":12.53,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":3.7,
+"status":"racing",
+"brake_point_later_than_own_pct":-10,
+"apex_speed_over_own_pct":-16
+}
+},
+"after":{
+"Car #69 (hidden name, slot 13)":{
+"max_slip_deg":8,
+"off_track_s":0,
+"speed_drop_kmh":9
+},
+"#3 TTV/GreMi_Gaming":{
+"max_slip_deg":6,
+"off_track_s":0,
+"speed_drop_kmh":27
+}
+},
+"expected_lines":{
+"at_fault":[
+"#3 TTV/GreMi_Gaming"
+],
+"why":[
+"#3 TTV/GreMi_Gaming: not alongside enough, should back out"
+],
+"off_expected_line_m":{
+"#3 TTV/GreMi_Gaming":0.0,
+"Car #69 (hidden name, slot 13)":0.0
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#3 TTV/GreMi_Gaming",
+"lost_s":0.33,
+"status_after":"racing",
+"from_pos":6,
+"to_pos":5,
+"max_slip_deg":5,
+"spun":false,
+"off_track_s":0,
+"retired":false
+},
+{
+"car":"Car #69 (hidden name, slot 13)",
+"lost_s":0.35,
+"status_after":"racing",
+"from_pos":5,
+"to_pos":4,
+"max_slip_deg":8,
+"spun":false,
+"off_track_s":0,
+"retired":false
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"TTV/GreMi_Gaming",
+"trex-Leclerc"
+],
+"steps":[
+{
+"call":"TTV/GreMi_Gaming at fault",
+"why":"TTV/GreMi_Gaming ran into the car ahead (closing 20 km/h)"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch",
+"expected_lines_notes":[
+"#3 TTV/GreMi_Gaming was not alongside enough and no line gets him by, so he eases off: expected 150 km/h at the touch, he did 152 km/h"
+]
+},
+{
+"n":37,
+"car_ids":[
+2,
+7
+],
+"after_finish":false,
+"status_at_first_touch":{
+"#69 Ayrton_Senna109":"racing",
+"#50 DevilDriver2396":"racing"
+},
+"start":"7:05.5",
+"end":"7:17.5",
+"t_start":425.5,
+"lap":5,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"touch_count":2,
+"game_contact_severity_max":2,
+"touches":[
+{
+"t":426.48,
+"time":"7:06.5",
+"t_end":428.18,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"on the exit of T8",
+"lap":5,
+"game_logged_only":false,
+"front":"#50 DevilDriver2396",
+"behind":"#69 Ayrton_Senna109",
+"overlap_m":4.98,
+"overlap_history_m":{
+"2.0":4.0,
+"1.5":3.8,
+"1.0":4.0,
+"0.5":4.2,
+"0.2":4.5
+},
+"side_gap_m":2.09,
+"closing_kmh":1,
+"inside_car":"#69 Ayrton_Senna109",
+"hold_line_sim_min_gap_m":{
+"actual":-0.08,
+"front_car_holds_line":-0.08,
+"behind_car_holds_line":-1.4,
+"both_hold":-1.4
+},
+"per_car":{
+"#50 DevilDriver2396":{
+"role":"front",
+"speed_kmh":181,
+"moved_toward_other_last_1s_m":2.99,
+"room_left_on_far_side_m":0.65,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0.75,
+"slip_before_deg":3.8,
+"status":"racing",
+"brake_point_later_than_own_pct":8,
+"apex_speed_over_own_pct":-10
+},
+"#69 Ayrton_Senna109":{
+"role":"behind",
+"speed_kmh":182,
+"moved_toward_other_last_1s_m":-2.39,
+"moved_vs_expected_line_toward_other_1s_m":-2.14,
+"deviation_from_expected_line_m":-0.88,
+"room_left_on_far_side_m":8.92,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.9,
+"status":"racing",
+"brake_point_later_than_own_pct":-5,
+"apex_speed_over_own_pct":-6
+}
+},
+"after":{
+"#50 DevilDriver2396":{
+"max_slip_deg":5,
+"off_track_s":0.5,
+"speed_drop_kmh":-8
+},
+"#69 Ayrton_Senna109":{
+"max_slip_deg":53,
+"off_track_s":0.75,
+"speed_drop_kmh":-8
+}
+},
+"expected_lines":{
+"at_fault":"nobody (racing incident)",
+"why":[
+"Both within 0.45 m of their expected lines: racing incident"
+],
+"off_expected_line_m":{
+"#69 Ayrton_Senna109":0.3,
+"#50 DevilDriver2396":0.32
+}
+}
+},
+{
+"t":429.83,
+"time":"7:09.8",
+"t_end":431.48,
+"cars":[
+"#69 Ayrton_Senna109",
+"#50 DevilDriver2396"
+],
+"where":"on a straight",
+"lap":5,
+"game_logged_only":false,
+"front":"#69 Ayrton_Senna109",
+"behind":"#50 DevilDriver2396",
+"overlap_m":4.12,
+"overlap_history_m":{
+"2.0":3.2,
+"1.5":2.9,
+"1.0":3.3,
+"0.5":4.0,
+"0.2":4.2
+},
+"side_gap_m":2.59,
+"closing_kmh":-9,
+"hold_line_sim_min_gap_m":{
+"actual":-0.19,
+"front_car_holds_line":-2.21,
+"behind_car_holds_line":-0.9,
+"both_hold":-2.35
+},
+"per_car":{
+"#69 Ayrton_Senna109":{
+"role":"front",
+"speed_kmh":256,
+"moved_toward_other_last_1s_m":-7.05,
+"moved_vs_expected_line_toward_other_1s_m":-7.49,
+"deviation_from_expected_line_m":-7.87,
+"room_left_on_far_side_m":-1.24,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":2.4,
+"status":"racing"
+},
+"#50 DevilDriver2396":{
+"role":"behind",
+"speed_kmh":246,
+"moved_toward_other_last_1s_m":8.27,
+"moved_vs_expected_line_toward_other_1s_m":7.17,
+"deviation_from_expected_line_m":-5.61,
+"room_left_on_far_side_m":8.81,
+"brake_now":0.0,
+"brake_normal_own":0.0,
+"brake_normal_field":0.0,
+"off_track_before_s":0,
+"slip_before_deg":5.5,
+"status":"racing"
+}
+},
+"after":{
+"#69 Ayrton_Senna109":{
+"max_slip_deg":70,
+"off_track_s":4.0,
+"speed_drop_kmh":163
+},
+"#50 DevilDriver2396":{
+"max_slip_deg":9,
+"off_track_s":4.0,
+"speed_drop_kmh":231
+}
+}
+}
+],
+"consequences":[
+{
+"car":"#69 Ayrton_Senna109",
+"lost_s":4.39,
+"status_after":"racing",
+"from_pos":3,
+"to_pos":5,
+"max_slip_deg":70,
+"spun":true,
+"off_track_s":8.5,
+"retired":false
+},
+{
+"car":"#50 DevilDriver2396",
+"status_after":"retired",
+"from_pos":2,
+"to_pos":8,
+"max_slip_deg":9,
+"spun":false,
+"off_track_s":8.25,
+"retired":true
+}
+],
+"engine_call":[
+{
+"sev":"LOW",
+"type":"Racing incident",
+"drivers":[
+"Ayrton_Senna109",
+"DevilDriver2396"
+],
+"steps":[
+{
+"call":"DevilDriver2396 at fault",
+"why":"DevilDriver2396 moved 3.0 m towards the other car before the touch"
+}
+]
+}
+],
+"expected_lines":"v12 run, see per touch"
+}
+]
+}

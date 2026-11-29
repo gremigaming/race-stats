@@ -870,7 +870,18 @@
 "retired":false
 }
 ],
-"engine_call":"none (engine saw no incident here)"
+"engine_call":"none (engine saw no incident here)",
+"gremi_call":{
+"call":"fault",
+"at_fault":[
+{
+"driver":"Car #13 (hidden name, slot 8)",
+"sev":3,
+"type":"Pushed a car off on the exit"
+}
+],
+"note":"on Rawer, he should have taken the wider line; expected lines a bit off here"
+}
 },
 {
 "n":7,
@@ -2071,7 +2082,18 @@
 }
 ]
 }
-]
+],
+"gremi_call":{
+"call":"fault",
+"at_fault":[
+{
+"driver":"Car #2 (hidden name, slot 10)",
+"sev":5,
+"type":"Ran into the car ahead"
+}
+],
+"note":"rear-ender at fault, sev 5 because of the closing speed"
+}
 },
 {
 "n":16,
@@ -2742,7 +2764,18 @@
 }
 ]
 }
-]
+],
+"gremi_call":{
+"call":"fault",
+"at_fault":[
+{
+"driver":"Car #62 (hidden name, slot 4)",
+"sev":4,
+"type":"Moved across under braking"
+}
+],
+"note":"dragoon at fault for moving so late, sev 4"
+}
 },
 {
 "n":21,
