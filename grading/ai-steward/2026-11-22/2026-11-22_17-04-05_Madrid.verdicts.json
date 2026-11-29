@@ -1,0 +1,966 @@
+{
+ "recording": "2026-11-22_17-04-05_Madrid",
+ "track": "Madrid",
+ "judged_at": "2026-11-29T13:32:37Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.5",
+   "lap": 1,
+   "cars": [
+    "#13 PMR-Sab872",
+    "Car #29 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T1 on lap 1; both gained time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:07.3",
+   "lap": 1,
+   "cars": [
+    "#8 tm swung u",
+    "#2 Prijo_1926"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 tm swung u",
+     "touches": [
+      {
+       "time": "0:08.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Lunge into T1 without being alongside",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Into T1 on lap 1 tm closed 72 km/h on Prijo from behind (-3.7 m at 0.2 s) and braked softer than on his own laps (76% vs 100%); Prijo lost 0.97 s and three places, tm gained three. Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "0:08.8",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "#8 Stepino81",
+    "#8 tm swung u",
+    "#2 braaf-olifant"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 pack into T1",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 T1 pack: the first touches had both cars on their expected lines (lines: racing incident); Stepino lost 0.87 s and five places, braaf ran wide 0.75 s. Nobody lost more than 1 s.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Stepino for not being alongside on the last, exit touch, but that tap cost nothing (tm gained time)."
+  },
+  {
+   "n": 4,
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#91 K7HYRAX",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side into T1; both gained time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 5,
+   "time": "0:10.2",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#85 thomas_opjo"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T1; 0.14 s lost.",
+   "lines_at_fault": [
+    "#85 thomas_opjo"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame #85 thomas_opjo, but nobody lost real time, slid, went off or lost a place: no harm (the lines have no harm gate)."
+  },
+  {
+   "n": 6,
+   "time": "0:20.7",
+   "lap": 1,
+   "cars": [
+    "#8 tm swung u",
+    "#2 braaf-olifant"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side on the straight; 0.23 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "0:26.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the run to a corner",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Side by side on the run to T2 (overlap 2.5-4.8 m), both within 0.45 m of their expected lines; GreMi lost 3.9 s and two places.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "0:27.2",
+   "lap": 1,
+   "cars": [
+    "#2 ToadMarc",
+    "#2 Prijo_1926"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Prijo_1926",
+     "touches": [
+      {
+       "time": "0:28.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across on a straight into a car alongside",
+   "sev": 3,
+   "confidence": "low",
+   "why": "On the run to T2 at 284 km/h Prijo, alongside ToadMarc (overlap 1.7-3.3 m), moved 5.8 m beyond his expected line toward him; with Prijo on his line no touch (+2.7 m). Toad lost 1.9 s on lap 1. Same pair and same move as GreMi's R3-1 (Madrid). Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "#2 Prijo_1926"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines put both within 0.45 m on the first touch and blame Prijo for not being alongside on the second, but the move data and the sim show Prijo coming 5.8 m across on the straight (rule 4, GreMi R3-1)."
+  },
+  {
+   "n": 9,
+   "time": "0:28.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#85 thomas_opjo"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Tap under braking, only the car behind lost out",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Into T2 thomas, not alongside (-2.4 m), touched toni at 1 km/h closing; only thomas lost real time (11.5 s, shared with incident 10), toni 0.69 s.",
+   "lines_at_fault": [
+    "#85 thomas_opjo"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame thomas for not being alongside, but toni only lost 0.69 s; thomas's loss is his own and belongs to incident 10."
+  },
+  {
+   "n": 10,
+   "time": "0:31.0",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#85 thomas_opjo"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#85 thomas_opjo",
+     "touches": [
+      {
+       "time": "0:32.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved into a car at the apex",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At the T2 apex thomas, partly alongside GreMi (1.0-2.1 m), was 0.8 m beyond his expected line toward him (GreMi 0.18 m); GreMi slid 8 deg and lost 3.2 s on lap 1. Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "#85 thomas_opjo"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 11,
+   "time": "0:32.1",
+   "lap": 1,
+   "cars": [
+    "#13 PMR-Sab872",
+    "Car #29 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Taps on the run to T3; nobody lost time.",
+   "lines_at_fault": [
+    "Car #29 (hidden name, slot 11)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Car #29 (hidden name, slot 11), but nobody lost real time, slid, went off or lost a place: no harm (the lines have no harm gate)."
+  },
+  {
+   "n": 12,
+   "time": "0:33.3",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#2 braaf-olifant"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the T2 exit; 0.68 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 13,
+   "time": "0:36.9",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123",
+    "Car #21 (hidden name, slot 14)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Tap from behind, only the car behind lost out",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Into T3 niet_Lars, not alongside (-1.8 m at 0.2 s), tapped Car #21 at 17 km/h; only niet_Lars lost time (1.4 s), Car #21 gained.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 14,
+   "time": "0:43.4",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#2 braaf-olifant"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the run to T4; 0.27 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 15,
+   "time": "1:08.6",
+   "lap": 1,
+   "cars": [
+    "#13 PMR-Sab872",
+    "Car #29 (hidden name, slot 11)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 16,
+   "time": "1:09.2",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "Car #21 (hidden name, slot 14)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; 0.45 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 17,
+   "time": "1:30.4",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "Car #29 (hidden name, slot 11)",
+    "#3 LoloCraxtxt"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 queue at a slow corner",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 queue into T10: Senna (not alongside, 12 km/h) tapped Car #29, who slid 26 deg but lost only 0.38 s, and LoloCraxtxt then tapped the sliding Senna (0.92 s). Light wet lap 1 taps. Wet race (light rain).",
+   "lines_at_fault": [
+    "#3 LoloCraxtxt",
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Senna and LoloCraxtxt for not being alongside, but losses were under 1 s on lap 1 in the wet: lap 1 buffer."
+  },
+  {
+   "n": 18,
+   "time": "1:41.8",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608",
+    "#2 braaf-olifant"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Side by side at the T11 apex; braaf lost 1.07 s on lap 1, toni gained.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 19,
+   "time": "2:01.6",
+   "lap": 2,
+   "cars": [
+    "#91 K7HYRAX",
+    "#3 LoloCraxtxt"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 20,
+   "time": "2:13.9",
+   "lap": 2,
+   "cars": [
+    "#91 K7HYRAX",
+    "#3 LoloCraxtxt"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Touch at the apex, both on their lines",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "At the T2 apex both within 0.45 m of their expected lines (lines: racing incident); both lost 1.0-1.3 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 21,
+   "time": "2:22.7",
+   "lap": 2,
+   "cars": [
+    "#86 Overfast-_",
+    "#8 tm swung u",
+    "Car #21 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_",
+     "touches": [
+      {
+       "time": "2:23.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Not alongside under braking, spun the car ahead",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T3 Overfast was never alongside (-2.4 m at 0.2 s) and closed 20 km/h on Car #21, who spun (170 deg), went off 5 s and lost 5.4 s and six places. Sev 5, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "#8 tm swung u",
+    "#86 Overfast-_"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines also blame tm for running into Overfast 2 s later, but Overfast had just been slowed by his own crash and lost only 0.46 s: tm's tap is the aftermath of the first hit."
+  },
+  {
+   "n": 22,
+   "time": "2:25.1",
+   "lap": 2,
+   "cars": [
+    "#91 K7HYRAX",
+    "#3 LoloCraxtxt"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the exit",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Side by side on the T3 exit (overlap 4.5-17 m); K7 held his line (0.06 m) and LoloCraxtxt lost 0.98 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 23,
+   "time": "2:40.6",
+   "lap": 2,
+   "cars": [
+    "#13 Jakubm18_F1",
+    "#3 LoloCraxtxt"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; 0.34 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 24,
+   "time": "3:48.0",
+   "lap": 3,
+   "cars": [
+    "#8 tm swung u",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at the T1 apex; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 25,
+   "time": "4:10.4",
+   "lap": 3,
+   "cars": [
+    "#86 Overfast-_",
+    "#3 LoloCraxtxt"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T3; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 26,
+   "time": "4:49.2",
+   "lap": 3,
+   "cars": [
+    "#8 tm swung u",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side on the run to T7; 0.34 s lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 27,
+   "time": "5:13.9",
+   "lap": 3,
+   "cars": [
+    "#8 niet_Lars123",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the run to T11; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 28,
+   "time": "5:34.8",
+   "lap": 4,
+   "cars": [
+    "#8 tm swung u",
+    "#13 Jakubm18_F1"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at the T1 apex; nobody lost time.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 29,
+   "time": "5:56.3",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "Car #21 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #21 (hidden name, slot 14)",
+     "touches": [
+      {
+       "time": "5:57.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside at the apex, hit the car ahead",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At T2 Car #21 was not alongside Stepino (-0.2 m at 0.5 s, 0.9 m at 0.2 s) and came in 10 km/h over his line; Stepino, briefly over the kerb (0.25 s), slid 23 deg and lost 7.9 s. Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "Car #21 (hidden name, slot 14)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 30,
+   "time": "6:05.0",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "Car #21 (hidden name, slot 14)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #21 (hidden name, slot 14)",
+     "touches": [
+      {
+       "time": "6:06.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Late braking into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T3, 9 s later, Car #21 braked 15% later than his own laps, was never alongside (-3.1 m at 0.2 s) and closed 16 km/h on Stepino again; Stepino lost two places (the place went to Car #21). Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "Car #21 (hidden name, slot 14)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 31,
+   "time": "6:31.7",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#91 K7HYRAX"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at the T7 apex; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 32,
+   "time": "6:52.9",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81",
+    "#2 Prijo_1926"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side under braking",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Side by side into T7 (overlap 1.6-2.7 m), both within 0.45 m of their expected lines; Stepino slid 19 deg and lost 2.35 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 33,
+   "time": "6:58.2",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#91 K7HYRAX"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "6:59.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved under braking into a car alongside, spun it",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T12 Senna was 0.5 m beyond his expected line toward K7, who was alongside (2.6-2.8 m); with Senna on his line no touch (+0.2 m). K7 spun (65 deg). Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 34,
+   "time": "7:27.9",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#91 K7HYRAX"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "7:28.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Not alongside under braking, closing fast",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Into T2 on the last lap Senna closed 44 km/h on K7 and was not alongside (-0.7 m at 0.2 s) when they first touched, braking less than the field (32% vs 62%); both lost 2.7 s. Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 35,
+   "time": "7:38.4",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#91 K7HYRAX"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "7:39.4",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": 0
+    }
+   ],
+   "type": "Late braking into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Into T3 Senna braked 40% later than his own laps and tapped K7 without being alongside (-1.5 m at 0.2 s); K7 lost 0.72 s, no slide. Light: sev 3, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 36,
+   "time": "7:42.2",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#2 braaf-olifant"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side on the run to T2; nobody lost time.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 37,
+   "time": "7:54.2",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#91 K7HYRAX"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109",
+     "touches": [
+      {
+       "time": "7:55.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran wide on the exit into a car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "On the T5 exit Senna, with K7 alongside (2.0-3.8 m), ran 0.6 m beyond his expected line toward him (lines; 3.4 m by the moves); K7, left 1.3 m, slid 34 deg, lost 1.4 s and the place to Senna. Inside car must leave room on the exit (rule 3). Sev 4, one lower in the wet. Wet race (light rain).",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 38,
+   "time": "8:20.8",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109",
+    "#91 K7HYRAX"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#91 K7HYRAX",
+     "touches": [
+      {
+       "time": "8:21.8",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Divebomb from far back at the apex",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Into T7 on the last lap K7 came from 13 m back (0.5 s before) 60 km/h faster than Senna, braked 14% later than his own laps and arrived 20 km/h over his line; K7 spun himself, Senna slid 14 deg and ran wide. Big hit at speed (6), one lower in the wet. Comes right after four Senna-K7 touches; nothing in the data shows it was on purpose. Wet race (light rain).",
+   "lines_at_fault": [
+    "#91 K7HYRAX"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 39,
+   "time": "8:32.2",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#2 braaf-olifant"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T7; 0.25 s lost.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame #3 TTV/GreMi_Gaming, but nobody lost real time, slid, went off or lost a place: no harm (the lines have no harm gate)."
+  },
+  {
+   "n": 40,
+   "time": "9:13.7",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "#85 thomas_opjo"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Touch at the apex, nobody clearly at fault",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At the T9 apex thomas came up 25 km/h faster and was barely alongside (0.1 m at 0.2 s) as Stepino moved 1.6 m toward him with 0.24 m left; neither expected line avoids it. Stepino lost 0.69 s.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 40,
+  "faults": 11,
+  "fault": 11,
+  "both": 0,
+  "ri": 9,
+  "none": 20,
+  "points": {
+   "#8 tm swung u": -0.5,
+   "#2 Prijo_1926": -0.5,
+   "#85 thomas_opjo": -0.5,
+   "#86 Overfast-_": -1,
+   "Car #21 (hidden name, slot 14)": -1.0,
+   "#69 Ayrton_Senna109": -1.5,
+   "#91 K7HYRAX": -2
+  },
+  "lines_agreement": "13/20",
+  "engine_agreement": "18/40"
+ }
+}

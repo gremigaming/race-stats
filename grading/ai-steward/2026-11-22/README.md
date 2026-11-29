@@ -180,3 +180,38 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026). Lines = v12 expecte
 | #69 Ayrton_Senna109 | -0.5 |
 | #20 QDR_SHW1KS | 0 |
 | #8 tm swung u | 0 |
+
+## Madrid (2026-11-22_17-04-05_Madrid)
+
+40 incidents: 11 one driver at fault, 0 both at fault, 9 racing incidents, 20 not an incident. Lines agreement 13/20 (where run), engine agreement 18/40.
+
+- 0:07.3 L1 **fault** #8 tm swung u (sev 3, -0.5). Lunge into T1 without being alongside: Into T1 on lap 1 tm closed 72 km/h on Prijo from behind (-3.7 m at 0.2 s) and braked softer than on his own laps (76% vs 100%); Prijo lost 0.97 s and three places, tm gained three. Sev 4, one lower in the wet. Wet race (light rain).
+- 0:08.8 L1 **ri** -. Lap 1 pack into T1: Lap 1 T1 pack: the first touches had both cars on their expected lines (lines: racing incident); Stepino lost 0.87 s and five places, braaf ran wide 0.75 s. Nobody lost more than 1 s. Lines: Lines blame Stepino for not being alongside on the last, exit touch, but that tap cost nothing (tm gained time).
+- 0:26.7 L1 **ri** -. Side by side on the run to a corner: Side by side on the run to T2 (overlap 2.5-4.8 m), both within 0.45 m of their expected lines; GreMi lost 3.9 s and two places.
+- 0:27.2 L1 **fault** #2 Prijo_1926 (sev 3, -0.5). Moved across on a straight into a car alongside: On the run to T2 at 284 km/h Prijo, alongside ToadMarc (overlap 1.7-3.3 m), moved 5.8 m beyond his expected line toward him; with Prijo on his line no touch (+2.7 m). Toad lost 1.9 s on lap 1. Same pair and same move as GreMi's R3-1 (Madrid). Sev 4, one lower in the wet. Wet race (light rain). Lines: Lines put both within 0.45 m on the first touch and blame Prijo for not being alongside on the second, but the move data and the sim show Prijo coming 5.8 m across on the straight (rule 4, GreMi R3-1).
+- 0:28.0 L1 **ri** -. Tap under braking, only the car behind lost out: Into T2 thomas, not alongside (-2.4 m), touched toni at 1 km/h closing; only thomas lost real time (11.5 s, shared with incident 10), toni 0.69 s. Lines: Lines blame thomas for not being alongside, but toni only lost 0.69 s; thomas's loss is his own and belongs to incident 10.
+- 0:31.0 L1 **fault** #85 thomas_opjo (sev 3, -0.5). Moved into a car at the apex: At the T2 apex thomas, partly alongside GreMi (1.0-2.1 m), was 0.8 m beyond his expected line toward him (GreMi 0.18 m); GreMi slid 8 deg and lost 3.2 s on lap 1. Sev 4, one lower in the wet. Wet race (light rain).
+- 0:36.9 L1 **ri** -. Tap from behind, only the car behind lost out: Into T3 niet_Lars, not alongside (-1.8 m at 0.2 s), tapped Car #21 at 17 km/h; only niet_Lars lost time (1.4 s), Car #21 gained.
+- 1:30.4 L1 **ri** -. Lap 1 queue at a slow corner: Lap 1 queue into T10: Senna (not alongside, 12 km/h) tapped Car #29, who slid 26 deg but lost only 0.38 s, and LoloCraxtxt then tapped the sliding Senna (0.92 s). Light wet lap 1 taps. Wet race (light rain). Lines: Lines blame Senna and LoloCraxtxt for not being alongside, but losses were under 1 s on lap 1 in the wet: lap 1 buffer.
+- 2:13.9 L2 **ri** -. Touch at the apex, both on their lines: At the T2 apex both within 0.45 m of their expected lines (lines: racing incident); both lost 1.0-1.3 s.
+- 2:22.7 L2 **fault** #86 Overfast-_ (sev 4, -1). Not alongside under braking, spun the car ahead: Into T3 Overfast was never alongside (-2.4 m at 0.2 s) and closed 20 km/h on Car #21, who spun (170 deg), went off 5 s and lost 5.4 s and six places. Sev 5, one lower in the wet. Wet race (light rain). Lines: Lines also blame tm for running into Overfast 2 s later, but Overfast had just been slowed by his own crash and lost only 0.46 s: tm's tap is the aftermath of the first hit.
+- 2:25.1 L2 **ri** -. Side by side on the exit: Side by side on the T3 exit (overlap 4.5-17 m); K7 held his line (0.06 m) and LoloCraxtxt lost 0.98 s.
+- 5:56.3 L4 **fault** Car #21 (hidden name, slot 14) (sev 3, -0.5). Not alongside at the apex, hit the car ahead: At T2 Car #21 was not alongside Stepino (-0.2 m at 0.5 s, 0.9 m at 0.2 s) and came in 10 km/h over his line; Stepino, briefly over the kerb (0.25 s), slid 23 deg and lost 7.9 s. Sev 4, one lower in the wet. Wet race (light rain).
+- 6:05.0 L4 **fault** Car #21 (hidden name, slot 14) (sev 3, -0.5). Late braking into the car ahead: Into T3, 9 s later, Car #21 braked 15% later than his own laps, was never alongside (-3.1 m at 0.2 s) and closed 16 km/h on Stepino again; Stepino lost two places (the place went to Car #21). Sev 4, one lower in the wet. Wet race (light rain).
+- 6:52.9 L4 **ri** -. Side by side under braking: Side by side into T7 (overlap 1.6-2.7 m), both within 0.45 m of their expected lines; Stepino slid 19 deg and lost 2.35 s.
+- 6:58.2 L4 **fault** #69 Ayrton_Senna109 (sev 3, -0.5). Moved under braking into a car alongside, spun it: Into T12 Senna was 0.5 m beyond his expected line toward K7, who was alongside (2.6-2.8 m); with Senna on his line no touch (+0.2 m). K7 spun (65 deg). Sev 4, one lower in the wet. Wet race (light rain).
+- 7:27.9 L5 **fault** #69 Ayrton_Senna109 (sev 3, -0.5). Not alongside under braking, closing fast: Into T2 on the last lap Senna closed 44 km/h on K7 and was not alongside (-0.7 m at 0.2 s) when they first touched, braking less than the field (32% vs 62%); both lost 2.7 s. Sev 4, one lower in the wet. Wet race (light rain).
+- 7:38.4 L5 **fault** #69 Ayrton_Senna109 (sev 2, 0). Late braking into the car ahead: Into T3 Senna braked 40% later than his own laps and tapped K7 without being alongside (-1.5 m at 0.2 s); K7 lost 0.72 s, no slide. Light: sev 3, one lower in the wet. Wet race (light rain).
+- 7:54.2 L5 **fault** #69 Ayrton_Senna109 (sev 3, -0.5). Ran wide on the exit into a car alongside: On the T5 exit Senna, with K7 alongside (2.0-3.8 m), ran 0.6 m beyond his expected line toward him (lines; 3.4 m by the moves); K7, left 1.3 m, slid 34 deg, lost 1.4 s and the place to Senna. Inside car must leave room on the exit (rule 3). Sev 4, one lower in the wet. Wet race (light rain).
+- 8:20.8 L5 **fault** #91 K7HYRAX (sev 5, -2). Divebomb from far back at the apex: Into T7 on the last lap K7 came from 13 m back (0.5 s before) 60 km/h faster than Senna, braked 14% later than his own laps and arrived 20 km/h over his line; K7 spun himself, Senna slid 14 deg and ran wide. Big hit at speed (6), one lower in the wet. Comes right after four Senna-K7 touches; nothing in the data shows it was on purpose. Wet race (light rain).
+- 9:13.7 L5 **ri** -. Touch at the apex, nobody clearly at fault: At the T9 apex thomas came up 25 km/h faster and was barely alongside (0.1 m at 0.2 s) as Stepino moved 1.6 m toward him with 0.24 m left; neither expected line avoids it. Stepino lost 0.69 s.
+
+| driver | points |
+|---|---|
+| #91 K7HYRAX | -2 |
+| #69 Ayrton_Senna109 | -1.5 |
+| #86 Overfast-_ | -1 |
+| Car #21 (hidden name, slot 14) | -1 |
+| #8 tm swung u | -0.5 |
+| #2 Prijo_1926 | -0.5 |
+| #85 thomas_opjo | -0.5 |
