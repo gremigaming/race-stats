@@ -1,0 +1,313 @@
+{
+ "recording": "2026-11-29_14-13-58_Imola",
+ "track": "Imola",
+ "judged_at": "2026-11-29T16:02:17Z",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:09.2",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #69 (hidden name, slot 7)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 side by side on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Side by side at 280 km/h on lap 1 (overlap 1.6-2.2 m for 2 s); both moved toward each other (1.6 m and 1.9 m in the last second) and both ran wide (0.75 s / 1.75 s off) but lost only 0.46 / 0.58 s and no place. Two cars drifting together with small lap 1 losses.",
+   "lines_at_fault": [
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame vanderdeured for 0.5 m, but the per-car data has Car #69 0.8 m past his line toward him while vanderdeured was 0.5 m away from his; mixed evidence and lap 1 losses under 1 s: racing incident."
+  },
+  {
+   "n": 2,
+   "time": "0:13.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T2 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino passed Overfast at the T2 apex (overlap 0.8 m, both within 0.2 m of their lines); neither lost time (-0.46 / 0.0 s).",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 3,
+   "time": "0:28.3",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #69 (hidden name, slot 7)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 scrap into T5, both rejoining",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Same pair straight after incident 1, both just back on track (off 1.25 s / 0.75 s before). Into T5 Car #69 (not alongside, -0.4 m, 12 km/h closing) touched vanderdeured; at the T5 apex vanderdeured came back up the inside (1.2 m overlap) and moved 1.4 m past his line into Car #69. Only vanderdeured lost real time (1.1 s, P6->P7), the car that closed in the second touch.",
+   "lines_at_fault": [
+    "Car #69 (hidden name, slot 7)",
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Car #69 for the first touch and vanderdeured for the second; with both rejoining from the T2 run-off on lap 1 and each having one bad touch, it is a racing incident (lap 1 buffer, GreMi Q12)."
+  },
+  {
+   "n": 4,
+   "time": "1:26.7",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#86 Overfast-_"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "1:26.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Moved across on the straight into a car alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Overfast had been alongside for 2 s at 330 km/h (overlap 1.6-2.2 m, closing only 2 km/h); Stepino moved 2.4 m toward him, 1.4 m beyond his expected line, while Overfast moved away. With Stepino on his line there is no touch (+0.64 m), with Overfast on his it still happens (-1.95 m). Overfast went off 3 s, lost 2.3 s and two places (P2->P4).",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "The v12 lines keep Stepino within 0.3 m of his line, but the per-car data has him 1.4 m beyond it into a car that was alongside for 2 s and the hold-line sim clears him only if he stays put: on a straight any overlap is alongside (GreMi Q5) and moving across into it is a fault."
+  },
+  {
+   "n": 5,
+   "time": "1:32.2",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Pass at the T2 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino passed toni at the T2 apex (3.4 m overlap); neither lost time (-0.36 / -0.17 s), no slide, no off.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame Stepino for 1.3 m, but nobody lost anything: lines have no harm gate."
+  },
+  {
+   "n": 6,
+   "time": "1:37.6",
+   "lap": 2,
+   "cars": [
+    "#2 Prijo_1926",
+    "#86 Overfast-_"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Prijo_1926",
+     "touches": [
+      {
+       "time": "1:37.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Cut across before clear, car with no room",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Prijo passed the slower Overfast (213 vs 178 km/h, still damaged from incident 4) and moved 1.5 m across while Overfast's nose was still 1 m alongside; Overfast had 0.08 m left to the line and was squeezed (slip 7 deg, 26 km/h lost, P4->P6). Lines blame Prijo (0.54 m off his line).",
+   "lines_at_fault": [
+    "#2 Prijo_1926"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 7,
+   "time": "2:51.1",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the T2 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at the T2 apex (5 m overlap); toni lost 0.46 s, Stepino nothing, no slide or off, no place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 8,
+   "time": "3:27.4",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#8 Stepino81",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Two light taps through T7",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "GreMi (-0.6 m, not alongside, 1 km/h closing) tapped Stepino at the T7 apex, then toni (0.1 m, 16 km/h) tapped GreMi on the exit. Losses 0.50 / 0.39 / 0.14 s, no slide, no off, no place lost.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming",
+    "#19 toni2608"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame GreMi and toni for not being alongside, but nobody lost real time or a place: no harm gate in the lines."
+  },
+  {
+   "n": 9,
+   "time": "4:01.7",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608",
+    "Car #69 (hidden name, slot 7)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Clip while pulling out to pass on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At 314 km/h Car #69 (overlap -0.1 m, 16 km/h faster) clipped toni's rear while pulling out to pass; neither moved toward the other (both away from their lines). toni lost 0.37 s and the place, which the faster car was taking anyway (GreMi Q19).",
+   "lines_at_fault": [
+    "Car #69 (hidden name, slot 7)"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": false,
+   "lines_note": "Lines blame Car #69 for not being alongside, but the tap cost toni only 0.37 s and the place was going to the faster car: too small for a fault."
+  },
+  {
+   "n": 10,
+   "time": "5:31.6",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the T2 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi (-0.7 m, 7 km/h closing) touched toni at the T2 apex; neither lost time (-0.43 / -0.27 s), no place lost.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines blame GreMi for not being alongside, but nobody lost anything: no harm gate."
+  },
+  {
+   "n": 11,
+   "time": "6:28.9",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81",
+    "Car #69 (hidden name, slot 7)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #69 (hidden name, slot 7)",
+     "touches": [
+      {
+       "time": "6:28.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Inside car left no room for a car alongside",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Stepino was alongside on the outside through T9 (overlap 2.6-3.7 m for 1 s); Car #69 on the inside moved 4.1 m toward him while Stepino steered 2.6 m away from his line and still got hit. Stepino went off 0.5 s and lost the lead (P1->P2). A car alongside must get room (rule 3) and the car that tried to avoid it is not to blame.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "source": "ai",
+   "engine_agrees": true,
+   "lines_note": "Lines call it a racing incident with Car #69 just at the 0.45 m mark, but Stepino was fully alongside, steered 2.6 m away and still lost the lead: the inside car has to leave room (rule 3, INT1-K)."
+  },
+  {
+   "n": 12,
+   "time": "6:30.0",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#19 toni2608"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the T9 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi (-0.2 m) touched toni at T9 just after incident 11; no time, slide or place lost.",
+   "lines_at_fault": "not run",
+   "lines_agree": null,
+   "source": "ai",
+   "engine_agrees": false
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 12,
+  "faults": 3,
+  "fault": 3,
+  "both": 0,
+  "ri": 3,
+  "none": 6,
+  "points": {
+   "#8 Stepino81": -1,
+   "#2 Prijo_1926": -0.5,
+   "Car #69 (hidden name, slot 7)": -0.5
+  },
+  "lines_agreement": "2/10",
+  "engine_agreement": "6/12"
+ }
+}
