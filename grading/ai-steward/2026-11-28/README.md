@@ -75,3 +75,32 @@ Calls by the AI steward (STEWARD.md, live from 29 Nov 2026), judged again from t
 | #15 vanderdeured | -1 |
 | Car #69 (hidden name, slot 10) | -1 |
 | Car #2 (hidden name, slot 8) | 0 |
+
+## Miami (2026-11-28_15-37-25_Miami)
+
+48 incidents: 6 one driver at fault, 0 both at fault, 10 racing incidents, 32 not an incident. Lines agreement 7/19 (where run), engine agreement 28/48.
+
+- 0:08.1 L1 **fault** Car #13 (hidden name, slot 16) (sev 4, -1). Late dive into T1: Lap 1 T1: Car #13 came from 13.8 m back 1 s before, braked 29% later than his own laps, closed 35 km/h and moved 2.5 m beyond his line into Car #2 (slot 7) with only 0.5 m overlap; Car #2 slid and lost 1.0 s. Late dives count fully on lap 1. The second touch is a game-logged brush.
+- 0:08.3 L1 **ri** -. Lap 1 tap at the T1 apex: Lap 1 T1: Car #69 (slot 9), not alongside (-0.93 m), tapped Outdoorflame (just back from a 0.25 s off) at 10 km/h closing; Outdoorflame slid 21 deg and dropped P2->P6 in the pack but lost only 0.41 s. Lap 1 buffer.
+- 0:08.5 L1 **fault** Car #62 (hidden name, slot 3) (sev 3, -0.5). Late braking into the car ahead: Lap 1 T1: Car #62 braked 23% later than his own laps and closed 23 km/h on PIASTRI without being alongside (-2.0 m at 0.2 s); PIASTRI lost 1.6 s and two places. The second touch (Car #2 slot 15 alongside 2.6 m) cost under 1 s.
+- 0:22.8 L1 **ri** -. Side by side at 280 km/h, both spun: Lap 1 on the run to T2 Car #62 and Car #2 (slot 15) were alongside (1.6-2.1 m) and both braking for the chaos ahead; Car #62 came 4.5 m across but the lines put both within 0.45 m of their expected line (0.38 / 0.22 m). Both spun (2.6 / 1.2 s).
+- 0:25.8 L1 **fault** Car #20 (hidden name, slot 17) (sev 3, -0.5). Moved into the car ahead while barely alongside: Lap 1 on the run to T3 Car #20 (slot 17) came from 8.2 m back 1 s before, only 0.34 m alongside, closing 21 km/h, and was 2.0 m beyond his line toward PIASTRI; PIASTRI lost 1.3 s.
+- 0:52.1 L1 **ri** -. Barely measurable brush at T5: Game-logged brush at T5 (+0.13 m gap, closing 2 km/h) as Stepino dropped back from alongside; both lost about 1 s (1.1 / 1.6 s) on lap 1. Lines: Lines blame Stepino for not being alongside, but the touch is barely measurable at 2 km/h and both lost the same: racing incident.
+- 0:53.4 L1 **fault** Car #20 (hidden name, slot 17) (sev 5, -2). Ran into the car ahead at the apex: Lap 1 T5: Car #20 (slot 17) arrived from far back (-14.5 m at 0.5 s, -6.1 m at 0.2 s), 134 km/h against an expected 122, under full braking, and hit Car #2 (slot 7), who was on his line (-0.13 m); Car #2 spun, lost 13.3 s and three places, Car #20 retired.
+- 0:55.3 L1 **ri** -. Side by side at the apex: Alongside at T5 (3.1-6.7 m), both on their expected lines (lines: racing incident); PIASTRI lost 2.0 s.
+- 1:24.8 L1 **ri** -. Tap from behind, only the hitter lost out: Lap 1 T9: vanderdeured (never alongside, closing 17 km/h, no room on his side) tapped GreMi, who lost 0.12 s; vanderdeured lost 2.1 s himself. Only the car that closed lost time. Lines: Lines blame vanderdeured for not being alongside, but only he lost out: racing incident.
+- 2:58.4 L2 **ri** -. Dive not alongside, only the attacker lost out: At T9 Car #62 came from 8 m back (0.4 m alongside, closing 18 km/h) and touched vanderdeured twice; Car #62 spun (3.9 s), vanderdeured lost 0.48 s. The attacker should have backed out, but only he paid for it. Lines: Lines blame Car #62 for not being alongside, but he was the only one who lost out: racing incident.
+- 6:02.3 L4 **ri** -. Side by side under braking: Fully alongside into T9 (5.1 m) with vanderdeured out of room (-0.29 m); both near their lines; losses 0.54 / 0.8 s.
+- 6:43.5 L5 **ri** -. Three-car battle, T5-T6: Lap 5: at T5 Outdoorflame and DevilDriver were fully alongside (3.4-5.2 m) and both came toward each other (lines 0.56 m Outdoorflame; fact sheet 3.0 m DevilDriver); Outdoorflame lost 2.1 s and a place. Then DevilDriver, back from a 0.75 s off, came across onto Elias (1.2 m off his line toward him); losses 1.0 / 0.44 s. Lines: Lines blame Outdoorflame (0.56 m) and Elias (1.2 m), but at T5 the fact sheet has DevilDriver 3 m beyond his line too and Outdoorflame was the one who lost out, and at T6 DevilDriver was rejoining: racing incident.
+- 6:52.1 L5 **ri** -. Three-car battle into T7: Lap 5: into T7 DevilDriver (alongside 3.7 m, no room on his side) and Elias (0.48 m off his line) touched, then Outdoorflame (not alongside) tapped Elias at the apex. Losses 0.57 / 0.45 / 1.0 s, no slides. Lines: Lines blame Elias (0.48 m) and Outdoorflame (not alongside), but both are small, in a three-way fight with about 1 s lost at most: racing incident.
+- 7:04.3 L5 **fault** #86 Overfast-_ (sev 3, -0.5). Late braking into the car ahead: At T5 Overfast braked 25% later than his own laps, was never alongside (-1.9 m at 0.2 s) and closed 24 km/h on vanderdeured; vanderdeured lost 1.2 s.
+- 7:14.6 L5 **ri** -. Three wide into T9: Last lap three wide into T9: DevilDriver in the middle (3.6 / 3.9 m overlap both sides) braking softer than his own laps (0.38 vs 0.91) drifted 0.5 m toward Outdoorflame, and Elias on the inside came 1.1 m toward DevilDriver. Elias dropped P1->P3, DevilDriver P2->P4 (time lost not measurable). Small moves by two drivers: racing incident.
+- 8:00.1 L5 **fault** #8 Stepino81 (sev 3, -0.5). Late dive not alongside at turn-in: Last lap T9: Stepino was 2.0 m behind 0.5 s before the apex, arrived 0.8-2.6 m alongside closing 16 km/h and was 0.5 m off his line (1.85 m on the fact sheet) toward Car #62, who steered away (-3.7 m); Car #62 lost the place.
+
+| driver | points |
+|---|---|
+| Car #20 (hidden name, slot 17) | -2.5 |
+| Car #13 (hidden name, slot 16) | -1 |
+| Car #62 (hidden name, slot 3) | -0.5 |
+| #86 Overfast-_ | -0.5 |
+| #8 Stepino81 | -0.5 |

@@ -1,0 +1,1036 @@
+{
+ "recording": "2026-11-28_15-37-25_Miami",
+ "track": "Miami",
+ "judged_at": "2026-11-29T13:31:54+00:00",
+ "steward": "AI steward trial",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:06.5",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_",
+    "Car #34 (hidden name, slot 10)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 tap under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T1 (closing 10 km/h); nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 2,
+   "time": "0:08.1",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 7)",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #13 (hidden name, slot 16)",
+     "touches": [
+      {
+       "time": "0:09.1",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -1
+    }
+   ],
+   "type": "Late dive into T1",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Lap 1 T1: Car #13 came from 13.8 m back 1 s before, braked 29% later than his own laps, closed 35 km/h and moved 2.5 m beyond his line into Car #2 (slot 7) with only 0.5 m overlap; Car #2 slid and lost 1.0 s. Late dives count fully on lap 1. The second touch is a game-logged brush.",
+   "lines_at_fault": [
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 3,
+   "time": "0:08.3",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #69 (hidden name, slot 9)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 tap at the T1 apex",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 T1: Car #69 (slot 9), not alongside (-0.93 m), tapped Outdoorflame (just back from a 0.25 s off) at 10 km/h closing; Outdoorflame slid 21 deg and dropped P2->P6 in the pack but lost only 0.41 s. Lap 1 buffer.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 4,
+   "time": "0:08.5",
+   "lap": 1,
+   "cars": [
+    "Car #62 (hidden name, slot 3)",
+    "#81 PIASTRI",
+    "Car #2 (hidden name, slot 15)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #62 (hidden name, slot 3)",
+     "touches": [
+      {
+       "time": "0:09.5",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Late braking into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 T1: Car #62 braked 23% later than his own laps and closed 23 km/h on PIASTRI without being alongside (-2.0 m at 0.2 s); PIASTRI lost 1.6 s and two places. The second touch (Car #2 slot 15 alongside 2.6 m) cost under 1 s.",
+   "lines_at_fault": [
+    "Car #62 (hidden name, slot 3)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 5,
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "#38 NXS Senpaioza",
+    "#2 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 taps at T1",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Two lap 1 taps at T1; nobody lost more than 0.4 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 6,
+   "time": "0:17.4",
+   "lap": 1,
+   "cars": [
+    "Car #69 (hidden name, slot 9)",
+    "#69 N3R0 MASK"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 side by side, T2-T3",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Three brushes between N3R0 MASK and Car #69 (slot 9); nobody lost time (0.21 / -0.12 s).",
+   "lines_at_fault": [
+    "#69 N3R0 MASK"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame N3R0 MASK on the first brush, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 7,
+   "time": "0:19.0",
+   "lap": 1,
+   "cars": [
+    "#38 NXS Senpaioza",
+    "#2 Prijo_1926",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 brushes on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Senpaioza brushed Car #13 and Prijo on the run to T2; nobody lost time.",
+   "lines_at_fault": [
+    "#38 NXS Senpaioza"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Senpaioza for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 8,
+   "time": "0:22.8",
+   "lap": 1,
+   "cars": [
+    "Car #62 (hidden name, slot 3)",
+    "Car #2 (hidden name, slot 15)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at 280 km/h, both spun",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 on the run to T2 Car #62 and Car #2 (slot 15) were alongside (1.6-2.1 m) and both braking for the chaos ahead; Car #62 came 4.5 m across but the lines put both within 0.45 m of their expected line (0.38 / 0.22 m). Both spun (2.6 / 1.2 s).",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 9,
+   "time": "0:25.8",
+   "lap": 1,
+   "cars": [
+    "#81 PIASTRI",
+    "Car #20 (hidden name, slot 17)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #20 (hidden name, slot 17)",
+     "touches": [
+      {
+       "time": "0:26.8",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved into the car ahead while barely alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 on the run to T3 Car #20 (slot 17) came from 8.2 m back 1 s before, only 0.34 m alongside, closing 21 km/h, and was 2.0 m beyond his line toward PIASTRI; PIASTRI lost 1.3 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 10,
+   "time": "0:28.5",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83",
+    "Car #69 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T4; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 11,
+   "time": "0:30.8",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#8 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T4; losses 0.31 / 0.21 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 12,
+   "time": "0:33.7",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "Car #2 (hidden name, slot 7)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the T4 exit (closing 16 km/h); losses 0.26 / 0.45 s.",
+   "lines_at_fault": [
+    "Car #2 (hidden name, slot 7)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #2 (slot 7) for not being alongside, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 13,
+   "time": "0:49.0",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83",
+    "#86 Overfast-_",
+    "Car #69 (hidden name, slot 9)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 taps at T5",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Taps at T5; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 14,
+   "time": "0:52.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Barely measurable brush at T5",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Game-logged brush at T5 (+0.13 m gap, closing 2 km/h) as Stepino dropped back from alongside; both lost about 1 s (1.1 / 1.6 s) on lap 1.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Stepino for not being alongside, but the touch is barely measurable at 2 km/h and both lost the same: racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 15,
+   "time": "0:53.4",
+   "lap": 1,
+   "cars": [
+    "Car #2 (hidden name, slot 7)",
+    "Car #20 (hidden name, slot 17)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #20 (hidden name, slot 17)",
+     "touches": [
+      {
+       "time": "0:54.4",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -2
+    }
+   ],
+   "type": "Ran into the car ahead at the apex",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Lap 1 T5: Car #20 (slot 17) arrived from far back (-14.5 m at 0.5 s, -6.1 m at 0.2 s), 134 km/h against an expected 122, under full braking, and hit Car #2 (slot 7), who was on his line (-0.13 m); Car #2 spun, lost 13.3 s and three places, Car #20 retired.",
+   "lines_at_fault": [
+    "Car #20 (hidden name, slot 17)"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 16,
+   "time": "0:55.3",
+   "lap": 1,
+   "cars": [
+    "Car #62 (hidden name, slot 3)",
+    "#81 PIASTRI"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Alongside at T5 (3.1-6.7 m), both on their expected lines (lines: racing incident); PIASTRI lost 2.0 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 17,
+   "time": "1:00.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T7 (closing -1 km/h); losses 0.84 / 0.89 s on lap 1.",
+   "lines_at_fault": [
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #13 for not being alongside, but nobody lost more than 0.9 s on lap 1: under the lap 1 line.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 18,
+   "time": "1:06.3",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured",
+    "#2 Prijo_1926"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T8; Prijo lost 0.85 s on lap 1.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 19,
+   "time": "1:07.0",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#8 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T8; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 20,
+   "time": "1:24.8",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#15 vanderdeured"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Tap from behind, only the hitter lost out",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 T9: vanderdeured (never alongside, closing 17 km/h, no room on his side) tapped GreMi, who lost 0.12 s; vanderdeured lost 2.1 s himself. Only the car that closed lost time.",
+   "lines_at_fault": [
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame vanderdeured for not being alongside, but only he lost out: racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 21,
+   "time": "1:28.8",
+   "lap": 1,
+   "cars": [
+    "Car #62 (hidden name, slot 3)",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T9 (3.0 m); losses -0.45 / 0.58 s on lap 1.",
+   "lines_at_fault": [
+    "Car #62 (hidden name, slot 3)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #62 for 0.83 m, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 22,
+   "time": "1:41.3",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T1; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 23,
+   "time": "2:30.4",
+   "lap": 2,
+   "cars": [
+    "Car #62 (hidden name, slot 3)",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T6; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 24,
+   "time": "2:31.4",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "#8 Stepino81"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi tapped Stepino at T7 (closing 22 km/h); losses 0.03 / 0.24 s, no slide.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 25,
+   "time": "2:58.4",
+   "lap": 2,
+   "cars": [
+    "Car #62 (hidden name, slot 3)",
+    "#15 vanderdeured"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Dive not alongside, only the attacker lost out",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At T9 Car #62 came from 8 m back (0.4 m alongside, closing 18 km/h) and touched vanderdeured twice; Car #62 spun (3.9 s), vanderdeured lost 0.48 s. The attacker should have backed out, but only he paid for it.",
+   "lines_at_fault": [
+    "Car #62 (hidden name, slot 3)"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Car #62 for not being alongside, but he was the only one who lost out: racing incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 26,
+   "time": "3:43.4",
+   "lap": 3,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#25 EliasHIF2010"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T5; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 27,
+   "time": "3:50.2",
+   "lap": 3,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#25 EliasHIF2010"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside on the run to T7; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 28,
+   "time": "4:04.9",
+   "lap": 3,
+   "cars": [
+    "#2 Prijo_1926",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at T7; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 29,
+   "time": "4:09.1",
+   "lap": 3,
+   "cars": [
+    "Car #2 (hidden name, slot 15)",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T8; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 30,
+   "time": "4:15.7",
+   "lap": 3,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#25 EliasHIF2010"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T9 (2.3-2.5 m); losses -0.1 / 0.47 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 31,
+   "time": "4:46.9",
+   "lap": 4,
+   "cars": [
+    "#86 Overfast-_",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T1 (4.5 m); Overfast lost 0.26 s.",
+   "lines_at_fault": [
+    "#15 vanderdeured"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame vanderdeured for 0.5 m, but nobody lost real time: not an incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 32,
+   "time": "5:13.3",
+   "lap": 4,
+   "cars": [
+    "#2 Prijo_1926",
+    "Car #2 (hidden name, slot 15)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; losses 0.04 / 0.3 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 33,
+   "time": "5:16.3",
+   "lap": 4,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#25 EliasHIF2010"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside on the run to T6; nobody lost time.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 34,
+   "time": "5:23.2",
+   "lap": 4,
+   "cars": [
+    "#86 Overfast-_",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap at 307 km/h; losses 0.32 / 0.42 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 35,
+   "time": "5:32.6",
+   "lap": 4,
+   "cars": [
+    "#2 Prijo_1926",
+    "Car #13 (hidden name, slot 16)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush on the run to T7; losses 0.59 / 0.41 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 36,
+   "time": "5:45.4",
+   "lap": 4,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#25 EliasHIF2010"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T9; Elias lost 0.51 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 37,
+   "time": "6:02.3",
+   "lap": 4,
+   "cars": [
+    "#86 Overfast-_",
+    "#15 vanderdeured"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side under braking",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Fully alongside into T9 (5.1 m) with vanderdeured out of room (-0.29 m); both near their lines; losses 0.54 / 0.8 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 38,
+   "time": "6:14.6",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#25 EliasHIF2010"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside on the run to T2; losses 0.38 / 0.31 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 39,
+   "time": "6:39.6",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#25 EliasHIF2010"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at 330 km/h; losses 0.42 / 0.08 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 40,
+   "time": "6:43.5",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#83 Outdoorflame83",
+    "#25 EliasHIF2010"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Three-car battle, T5-T6",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 5: at T5 Outdoorflame and DevilDriver were fully alongside (3.4-5.2 m) and both came toward each other (lines 0.56 m Outdoorflame; fact sheet 3.0 m DevilDriver); Outdoorflame lost 2.1 s and a place. Then DevilDriver, back from a 0.75 s off, came across onto Elias (1.2 m off his line toward him); losses 1.0 / 0.44 s.",
+   "lines_at_fault": [
+    "#83 Outdoorflame83",
+    "#25 EliasHIF2010"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Outdoorflame (0.56 m) and Elias (1.2 m), but at T5 the fact sheet has DevilDriver 3 m beyond his line too and Outdoorflame was the one who lost out, and at T6 DevilDriver was rejoining: racing incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 41,
+   "time": "6:52.1",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#83 Outdoorflame83",
+    "#25 EliasHIF2010"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Three-car battle into T7",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 5: into T7 DevilDriver (alongside 3.7 m, no room on his side) and Elias (0.48 m off his line) touched, then Outdoorflame (not alongside) tapped Elias at the apex. Losses 0.57 / 0.45 / 1.0 s, no slides.",
+   "lines_at_fault": [
+    "#25 EliasHIF2010",
+    "#83 Outdoorflame83"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Elias (0.48 m) and Outdoorflame (not alongside), but both are small, in a three-way fight with about 1 s lost at most: racing incident.",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 42,
+   "time": "7:04.3",
+   "lap": 5,
+   "cars": [
+    "#86 Overfast-_",
+    "#15 vanderdeured"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_",
+     "touches": [
+      {
+       "time": "7:05.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Late braking into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At T5 Overfast braked 25% later than his own laps, was never alongside (-1.9 m at 0.2 s) and closed 24 km/h on vanderdeured; vanderdeured lost 1.2 s.",
+   "lines_at_fault": [
+    "#86 Overfast-_"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 43,
+   "time": "7:13.6",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming",
+    "Car #2 (hidden name, slot 15)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Alongside at T8; losses 0.39 / 0.31 s.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 44,
+   "time": "7:14.6",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#83 Outdoorflame83",
+    "#25 EliasHIF2010"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Three wide into T9",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Last lap three wide into T9: DevilDriver in the middle (3.6 / 3.9 m overlap both sides) braking softer than his own laps (0.38 vs 0.91) drifted 0.5 m toward Outdoorflame, and Elias on the inside came 1.1 m toward DevilDriver. Elias dropped P1->P3, DevilDriver P2->P4 (time lost not measurable). Small moves by two drivers: racing incident.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 45,
+   "time": "7:24.3",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396",
+    "#83 Outdoorflame83"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap on the exit",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Tap on the T9 exit (closing 14 km/h), both on their lines; no slide or place lost.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 46,
+   "time": "7:39.5",
+   "lap": 5,
+   "cars": [
+    "#86 Overfast-_",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Late lunge at T9, no visible harm",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At T9 Overfast came from 4.5 m back 1 s before to 1.9 m alongside and was 0.9 m off his line toward vanderdeured, who had 0.79 m room; vanderdeured only touched the kerb (off 0.25 s, no slide) and kept the place. Time lost not measurable.",
+   "lines_at_fault": [
+    "#86 Overfast-_"
+   ],
+   "lines_agree": false,
+   "lines_note": "Lines blame Overfast for 0.9 m off his line, but no harm is visible (no slide, no place, vanderdeured kept going): not an incident.",
+   "source": "ai",
+   "engine_agrees": false
+  },
+  {
+   "n": 47,
+   "time": "7:52.6",
+   "lap": 5,
+   "cars": [
+    "#86 Overfast-_",
+    "#15 vanderdeured"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Both cars had already finished.",
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "engine_agrees": true
+  },
+  {
+   "n": 48,
+   "time": "8:00.1",
+   "lap": 5,
+   "cars": [
+    "Car #62 (hidden name, slot 3)",
+    "#8 Stepino81"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81",
+     "touches": [
+      {
+       "time": "8:01.1",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -0.5
+    }
+   ],
+   "type": "Late dive not alongside at turn-in",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Last lap T9: Stepino was 2.0 m behind 0.5 s before the apex, arrived 0.8-2.6 m alongside closing 16 km/h and was 0.5 m off his line (1.85 m on the fact sheet) toward Car #62, who steered away (-3.7 m); Car #62 lost the place.",
+   "lines_at_fault": [
+    "#8 Stepino81"
+   ],
+   "lines_agree": true,
+   "source": "ai",
+   "engine_agrees": true
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 48,
+  "faults": 6,
+  "fault": 6,
+  "both": 0,
+  "ri": 10,
+  "none": 32,
+  "lines_agree": "7/19",
+  "engine_agree": "28/48",
+  "points": {
+   "Car #13 (hidden name, slot 16)": -1,
+   "Car #62 (hidden name, slot 3)": -0.5,
+   "Car #20 (hidden name, slot 17)": -2.5,
+   "#86 Overfast-_": -0.5,
+   "#8 Stepino81": -0.5
+  }
+ }
+}
