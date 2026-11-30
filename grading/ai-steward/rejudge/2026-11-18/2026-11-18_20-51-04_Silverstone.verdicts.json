@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-18_20-51-04_Silverstone",
  "track": "Silverstone",
- "judged_at": "2026-11-30T12:05:50Z",
+ "judged_at": "2026-11-30T12:08:49Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -2248,19 +2248,12 @@
     "#69 Ayrton_Senna109 [S2]",
     "#36 [SSL]RYLAN [S9]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#69 Ayrton_Senna109 [S2]",
-     "sev": 4,
-     "points": -3,
-     "type": "Weaving in front of a close car"
-    }
-   ],
-   "type": "Weaving in front of a close car",
-   "sev": 4,
-   "confidence": "low",
-   "why": "At 320 km/h Senna changed direction three times (1.8 m, 2.6 m, 0.6 m) with Rylan 9 m behind in his slipstream: blocking, reckless.",
+   "call": "none",
+   "at_fault": [],
+   "type": "Moves in front",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Line changes with a car 9.4 m behind (3 direction changes found): smooth drifts on a corner exit or straight with the car behind following, not a block.",
    "source": "ai"
   },
   {
@@ -2356,11 +2349,10 @@
   "ri": 6,
   "none": 19,
   "no_contact_candidates": 42,
-  "no_contact_faults": 1,
+  "no_contact_faults": 0,
   "points": {
    "#2 braaf-olifant [S13]": -5.0,
    "#13 Jakubm18_F1 [S3]": -5.0,
-   "#69 Ayrton_Senna109 [S2]": -3.0,
    "#2 Slywhite [S6]": -1.0,
    "#8 Stepino81 [S1]": -0.5
   }

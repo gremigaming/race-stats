@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-18_20-13-58_Shanghai",
  "track": "Shanghai",
- "judged_at": "2026-11-30T12:03:12Z",
+ "judged_at": "2026-11-30T12:08:49Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -3014,19 +3014,12 @@
     "#2 Lucas_ostepoppen [S16]",
     "#3 Jessey_ll [S13]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#2 Lucas_ostepoppen [S16]",
-     "sev": 4,
-     "points": -3,
-     "type": "Weaving in front of a close car"
-    }
-   ],
-   "type": "Weaving in front of a close car",
-   "sev": 4,
-   "confidence": "medium",
-   "why": "At 285 km/h Lucas changed direction three times with Jessey 5 m behind (moves of 1.5 m+): blocking the slipstream, reckless.",
+   "call": "none",
+   "at_fault": [],
+   "type": "Moves in front",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Line changes with a car 5.0 m behind (3 direction changes found): smooth drifts on a corner exit or straight with the car behind following, not a block.",
    "source": "ai"
   },
   {
@@ -3137,16 +3130,16 @@
   "ri": 5,
   "none": 20,
   "no_contact_candidates": 50,
-  "no_contact_faults": 1,
+  "no_contact_faults": 0,
   "points": {
    "#19 toni2608 [S4]": -14.5,
    "#88 sprintstar-1 [S14]": -11.0,
    "#3 Jessey_ll [S13]": -11.0,
    "#36 [SSL]RYLAN [S17]": -5.0,
-   "#2 Lucas_ostepoppen [S16]": -4.0,
    "#2 braaf-olifant [S11]": -3.5,
    "#19 DDRK [S7]": -3.0,
-   "#8 Stepino81 [S1]": -3.0
+   "#8 Stepino81 [S1]": -3.0,
+   "#2 Lucas_ostepoppen [S16]": -1.0
   }
  }
 }
