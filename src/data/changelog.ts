@@ -22,6 +22,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "driving-tips",
+    date: "2026-11-30",
+    type: "feat",
+    title: "Driving tips on your SR page",
+    message:
+      "Your personal SR page now shows driving tips based on the incidents where you were at fault, compared with the rest of the league: braking, leaving room, overtaking, lap 1, car control and more. Each tip shows how much SR it cost you, your numbers next to the league's and the incidents to watch, plus what you're doing well and getting better at.",
+    destination: "personal-safety",
+  },
+  {
     id: "dirty-streak-trigger-fix",
     date: "2026-11-30",
     type: "fix",

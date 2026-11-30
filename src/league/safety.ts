@@ -35,6 +35,10 @@ export interface SafetyItem {
   replay?: string;
   /** Race viewer link at this contact (?inc= on the recording's clock). */
   watch?: string;
+  /** Contacts: the call's incident type ("Rear-end", "Moved across alongside", ...). */
+  type?: string;
+  /** Contacts: the weather of the race ("Clear", "Storm", ...). */
+  weather?: string;
 }
 
 export interface SafetySession {
