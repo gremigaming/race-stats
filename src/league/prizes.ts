@@ -25,6 +25,9 @@ export interface PrizePerson {
   srPos: number;
   cleanPos: number;
   inPot: boolean;
+  /** Win chance in % in the prize 1 / prize 2 top-5 draw (0 = not in it). */
+  srChance?: number;
+  cleanChance?: number;
   lotteryBlock: "races" | "sr" | "tickets" | null;
   noTicket: Record<string, number>;
 }
@@ -39,12 +42,12 @@ export interface PrizeDraw {
 export interface PrizeResult {
   publishedAt: string;
   drawnAt: string;
-  sr: { name: string; sr: number; races: number } | null;
-  clean: { name: string; perRace: number; points: number; races: number } | null;
+  sr: { name: string; sr: number; races: number; chance?: number } | null;
+  clean: { name: string; perRace: number; points: number; races: number; chance?: number } | null;
   lottery: { name: string; ticket: number; total: number; tickets: number; from: number; to: number; file?: string } | null;
   draws: PrizeDraw[];
-  srTop: { name: string; sr: number; races: number }[];
-  cleanTop: { name: string; perRace: number; points: number; races: number }[];
+  srTop: { name: string; sr: number; races: number; chance?: number }[];
+  cleanTop: { name: string; perRace: number; points: number; races: number; chance?: number }[];
   pot: { total: number; drivers: PrizeLotteryDriver[] };
   vod?: string;
 }
@@ -63,6 +66,9 @@ export interface PrizeMonth {
   sr: { name: string; sr: number; races: number }[];
   clean: { name: string; perRace: number; points: number; races: number }[];
   lottery: { total: number; drivers: PrizeLotteryDriver[] };
+  /** Prize 1 and 2 are weighted draws among the top 5 (GreMi, 30 Nov 2026). cleanDraw has one reserve (no chance). */
+  srDraw?: { name: string; sr: number; races: number; weight: number; chance: number }[];
+  cleanDraw?: { name: string; perRace: number; points: number; races: number; weight: number; chance?: number }[];
   leaders: { sr: string | null; clean: string | null };
   checks: { beingJudged: string[]; unjudged: string[] };
   people?: Record<string, PrizePerson>;
@@ -71,7 +77,7 @@ export interface PrizeMonth {
 
 export interface PrizeData {
   generated: string;
-  rules: { start: string; amount: number; minRaces: number; lotteryMinSr: number; testMonths: string[]; exclude?: string[] };
+  rules: { start: string; amount: number; minRaces: number; lotteryMinSr: number; testMonths: string[]; exclude?: string[]; drawTop?: number };
   months: PrizeMonth[];
 }
 
@@ -105,3 +111,5 @@ export function liveMonth(data: PrizeData | null): PrizeMonth | undefined {
 }
 
 export const fmtPerRace = (n: number) => n.toFixed(2);
+
+export const fmtChance = (n: number) => `${n.toFixed(n >= 10 ? 0 : 1)}%`;

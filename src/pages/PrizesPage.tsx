@@ -9,6 +9,7 @@ import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { useTelemetry } from "../context/TelemetryContext";
 import { displayName } from "../league/league";
 import {
+  fmtChance,
   fmtPerRace,
   ordinal,
   personOf,
@@ -143,6 +144,19 @@ function LiveMonth({ data, month, me }: { data: PrizeData; month: PrizeMonth; me
   const pot = month.lottery;
   const most = Math.max(1, ...pot.drivers.map((d) => d.tickets));
   const toGo = p && !p.qualified ? ` · ${min - p.races} more race${min - p.races === 1 ? "" : "s"} to qualify` : "";
+  const top = data.rules.drawTop ?? 5;
+  const srDraw = month.srDraw ?? month.sr.slice(0, top).map((r) => ({ ...r, chance: 0 }));
+  const cleanDraw = (month.cleanDraw ?? month.clean).slice(0, top);
+  const inDraw = (chance: number | undefined, pos: number) =>
+    !p?.qualified
+      ? toGo
+      : chance
+        ? ` · ${fmtChance(chance)} chance in the draw`
+        : p.sr <= data.rules.lotteryMinSr
+          ? ` · the draw needs SR above ${data.rules.lotteryMinSr}`
+          : pos > top
+            ? ` · top ${top} go into the draw`
+            : "";
   return (
     <>
       {mine && <YourMonth name={mine[0]} p={mine[1]} month={month} min={min} />}
@@ -151,18 +165,18 @@ function LiveMonth({ data, month, me }: { data: PrizeData; month: PrizeMonth; me
           n={1}
           kind="sr"
           title="Highest SR"
-          rule={`Your SR on the last day of the month. Needs ${min}+ races this month.`}
+          rule={`A draw among the top ${top} by SR on the last day of the month: the higher your SR, the bigger your chance.`}
           amount={amount}
-          you={p && <><span className="font-semibold text-amber-200">You</span> {p.sr.toFixed(1)} {p.qualified ? "is" : "would be"} {ordinal(p.srPos)}{toGo}</>}
+          you={p && <><span className="font-semibold text-amber-200">You</span> {p.sr.toFixed(1)} {p.qualified ? "is" : "would be"} {ordinal(p.srPos)}{inDraw(p.srChance, p.srPos)}</>}
         >
-          {month.sr.length === 0 && <Empty text={`Nobody has ${min} races yet this month.`} />}
-          {month.sr.slice(0, 5).map((r, i) => (
+          {srDraw.length === 0 && <Empty text={`Nobody has ${min} races yet this month.`} />}
+          {srDraw.map((r, i) => (
             <Row key={r.name} me={r.name === meName}>
               <span className={cn(mono, "w-5 text-[13px] text-zinc-500")}>{i + 1}</span>
               <span className="min-w-0 flex-1 truncate font-medium">{displayName(r.name)}</span>
               <SrBadge sr={r.sr} />
               <span className={cn(mono, "w-11 text-right font-semibold")}>{r.sr.toFixed(1)}</span>
-              <span className="w-16 text-right text-xs text-zinc-500">{r.races} races</span>
+              <span className={cn(mono, "w-12 text-right text-xs text-purple-200")}>{r.chance ? fmtChance(r.chance) : ""}</span>
             </Row>
           ))}
         </PrizeCard>
@@ -170,17 +184,17 @@ function LiveMonth({ data, month, me }: { data: PrizeData; month: PrizeMonth; me
           n={2}
           kind="clean"
           title="Cleanest month"
-          rule={`Fewest penalty points per race, this month only. Needs ${min}+ races.`}
+          rule={`A draw among the top ${top} with the fewest penalty points per race, this month only: the cleaner, the bigger your chance.`}
           amount={amount}
-          you={p && <><span className="font-semibold text-amber-200">You</span> {fmtPerRace(p.perRace)} per race {p.qualified ? "is" : "would be"} {ordinal(p.cleanPos)}{toGo}</>}
+          you={p && <><span className="font-semibold text-amber-200">You</span> {fmtPerRace(p.perRace)} per race {p.qualified ? "is" : "would be"} {ordinal(p.cleanPos)}{inDraw(p.cleanChance, p.cleanPos)}</>}
         >
-          {month.clean.length === 0 && <Empty text={`Nobody has ${min} races yet this month.`} />}
-          {month.clean.slice(0, 5).map((r, i) => (
+          {cleanDraw.length === 0 && <Empty text={`Nobody has ${min} races yet this month.`} />}
+          {cleanDraw.map((r, i) => (
             <Row key={r.name} me={r.name === meName}>
               <span className={cn(mono, "w-5 text-[13px] text-zinc-500")}>{i + 1}</span>
               <span className="min-w-0 flex-1 truncate font-medium">{displayName(r.name)}</span>
               <span className={cn(mono, "text-right font-semibold")}>{fmtPerRace(r.perRace)} <span className="text-xs font-normal text-zinc-500">/race</span></span>
-              <span className="w-16 text-right text-xs text-zinc-500">{r.races} races</span>
+              <span className={cn(mono, "w-12 text-right text-xs text-emerald-200")}>{"chance" in r && r.chance ? fmtChance(r.chance) : ""}</span>
             </Row>
           ))}
         </PrizeCard>
@@ -276,24 +290,26 @@ function LockedMonth({ month }: { month: PrizeMonth }) {
           title="Highest SR"
           name={r.sr?.name ?? null}
           big={r.sr ? r.sr.sr.toFixed(1) : ""}
-          small={r.sr ? `SR on ${lastDay} · ${r.sr.races} races` : ""}
-          rest={r.srTop.slice(1, 3).map((x, i) => (
-            <div key={x.name} className="flex gap-2.5">
-              <span className={cn(mono, "w-4 text-zinc-500")}>{i + 2}</span>
-              <span className="flex-1">{displayName(x.name)}</span>
-              <span className={mono}>{x.sr.toFixed(1)}</span>
-            </div>
-          ))}
+          small={r.sr ? `SR on ${lastDay} · drawn with a ${fmtChance(r.sr.chance ?? 0)} chance` : ""}
+          rest={r.srTop
+            .filter((x) => x.name !== r.sr?.name)
+            .map((x) => (
+              <div key={x.name} className="flex gap-2.5">
+                <span className={cn(mono, "w-4 text-zinc-500")}>{r.srTop.indexOf(x) + 1}</span>
+                <span className="flex-1">{displayName(x.name)}</span>
+                <span className={mono}>{x.sr.toFixed(1)}</span>
+                <span className={cn(mono, "w-10 text-right text-zinc-500")}>{x.chance ? fmtChance(x.chance) : ""}</span>
+              </div>
+            ))}
         />
         <Winner
           kind="clean"
           title="Cleanest month"
           name={r.clean?.name ?? null}
           big={r.clean ? fmtPerRace(r.clean.perRace) : ""}
-          small={r.clean ? `points per race · ${r.clean.points} points in ${r.clean.races} races` : ""}
+          small={r.clean ? `points per race · ${r.clean.races} races · drawn with a ${fmtChance(r.clean.chance ?? 0)} chance` : ""}
           rest={r.cleanTop
             .filter((x) => x.name !== r.clean?.name)
-            .slice(0, 3)
             .map((x) => (
               <div key={x.name} className={cn("flex gap-2.5", won.has(x.name) && "text-zinc-500")}>
                 <span className={cn(mono, "w-4 text-zinc-500")}>{r.cleanTop.indexOf(x) + 1}</span>
@@ -301,6 +317,7 @@ function LockedMonth({ month }: { month: PrizeMonth }) {
                   {displayName(x.name)} {won.has(x.name) && <span className="text-xs">(already won)</span>}
                 </span>
                 <span className={mono}>{fmtPerRace(x.perRace)}</span>
+                <span className={cn(mono, "w-10 text-right text-zinc-500")}>{x.chance ? fmtChance(x.chance) : ""}</span>
               </div>
             ))}
         />
@@ -396,12 +413,13 @@ function PastWinners({ data }: { data: PrizeData }) {
 function Rules({ data }: { data: PrizeData }) {
   const min = data.rules.minRaces;
   const items: [string, string][] = [
-    ["Who can win", `Every driver with their name shown and ${min}+ races that month. Hidden names, GreMi and test races don't count.`],
-    ["One prize per driver", "Win two and the next driver in line gets the second one. A lottery ticket of a winner is drawn again."],
+    ["Who can win", `Every driver with their name shown, ${min}+ races that month and SR above ${data.rules.lotteryMinSr}. Hidden names, GreMi and test races don't count.`],
+    ["How the draws work", `Prizes 1 and 2 are drawn among the top ${data.rules.drawTop ?? 5}: the better your number, the bigger your chance. The % next to each name is that chance.`],
+    ["One prize per driver", `We draw prize 1, then prize 2, then the lottery. A winner is left out of the next draws: the next driver moves into the top ${data.rules.drawTop ?? 5}, and their lottery tickets are drawn again.`],
     ["What is a clean race?", "No contact you were to blame for and no track limit penalty. A DNF only counts when another driver was to blame for the damage."],
     ["Why only this month?", "Prize 2 starts at zero every month, so a clean month always counts, whatever your SR."],
-    ["Ties", "When two drivers have the same number, the one with more races that month wins."],
-    ["The draw", "Once every race of the month is judged, GreMi draws the lottery live on stream. Winners are contacted on Discord."],
+    ["Ties", "When two drivers have the same number, the one with more races that month ranks higher."],
+    ["The draw", "Once every race of the month is judged, GreMi draws all three prizes live on stream. Winners are contacted on Discord."],
   ];
   return (
     <section className={cn(cardClass, "grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3")}>

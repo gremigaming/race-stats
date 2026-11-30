@@ -3,17 +3,21 @@
 Three prizes of 10 euro per month, from the SR data of this build
 (league/safety.json and league/incidents.json, written by safety_rating.py):
 
-1. Highest SR: the SR on the last day of the month.
-2. Cleanest month: fewest penalty points per race (penaltyBase: the SR penalty
-   points before the SR-tier and streak multipliers), that month's races only.
+1. Highest SR: a draw among the top 5 by SR on the last day of the month,
+   chance weight (SR - 50)^2.
+2. Cleanest month: a draw among the top 5 by fewest penalty points per race
+   (penaltyBase: the SR penalty points before the SR-tier and streak
+   multipliers), that month's races only, chance weight 1 / (points + 0.5)^2.
+   The prize 1 winner is left out and the 6th moves up.
+   (Prizes 1 and 2 as weighted top-5 draws: GreMi, 30 Nov 2026.)
 3. Clean race lottery: one numbered ticket per clean race. A clean race has no
    incident the driver was to blame for and no track limit penalty. A DNF earns
    no ticket (retired, black flagged, no reason), except terminal damage from a
    contact another driver was blamed for. Only drivers with SR above 50 when the
    draw happens take part.
 
-Every prize needs 10+ races that month. One prize per driver: the next driver in
-line moves up (the lottery draws again). Ties go to the driver with more races.
+Every prize needs 10+ races that month and SR above 50. One prize per driver:
+the next driver in line moves up (the lottery draws again). Draw order: 1, 2, lottery. Ties go to the driver with more races.
 GreMi and hidden names never take part. The draw happens on the staff page
 (race-control-stats staff/prizes.py), which saves it in races/prizes.json; a
 published month is locked: this script shows the saved result from then on.
@@ -37,7 +41,22 @@ HIDDEN_RE = re.compile(r" #\d+$")
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
 DEFAULT_RULES = {"start": "2026-12", "testMonths": ["2026-11"], "first": "2026-11", "amount": 10, "minRaces": 10,
-                 "lotteryMinSr": 50, "exclude": ["TTV/GreMi_Gaming"]}
+                 "lotteryMinSr": 50, "exclude": ["TTV/GreMi_Gaming"], "drawTop": 5}
+
+
+def sr_weight(sr):
+    return max(0.0, sr - 50) ** 2
+
+
+def clean_weight(per_race):
+    return 1 / (per_race + 0.5) ** 2
+
+
+def draw_pool(ranked, weight, top, skip=()):
+    """The drivers in a prize draw: the first `top` not in skip, with their win chance in %."""
+    pool = [r for r in ranked if r["name"] not in skip][:top]
+    total = sum(weight(r) for r in pool) or 1
+    return [dict(r, weight=round(weight(r), 4), chance=round(100 * weight(r) / total, 1)) for r in pool]
 
 
 def month_of(file):
@@ -144,8 +163,13 @@ def build_month(key, safety, incidents, rules, saved, now):
     ok = [r for r in rows if r["races"] >= min_races]
     by_sr = sorted(ok, key=lambda r: (-r["sr"], -r["races"], r["name"].lower()))
     by_clean = sorted(ok, key=lambda r: (r["perRace"], -r["races"], r["name"].lower()))
+    top = int(rules.get("drawTop", 5))
+    in_draw = {r["name"] for r in ok if r["sr"] > min_sr}   # prizes 1 and 2: SR above 50 too
+    sr_pool = draw_pool([r for r in by_sr if r["name"] in in_draw], lambda r: sr_weight(r["sr"]), top)
+    clean_ranked = [r for r in by_clean if r["name"] in in_draw]
+    clean_pool = draw_pool(clean_ranked, lambda r: clean_weight(r["perRace"]), top)
     sr_winner = by_sr[0]["name"] if by_sr else None
-    clean_winner = next((r["name"] for r in by_clean if r["name"] != sr_winner), None)
+    clean_winner = by_clean[0]["name"] if by_clean else None
     pot = sorted([r for r in ok if r["tickets"] and r["srNow"] > min_sr], key=lambda r: (-r["tickets"], r["name"].lower()))
     n, lottery = 1, []
     for r in pot:
@@ -161,6 +185,8 @@ def build_month(key, safety, incidents, rules, saved, now):
         """Where a driver below the race minimum would stand with these numbers."""
         return 1 + sum(1 for r in ranked if better(r[key_], value))
 
+    sr_chance = {r["name"]: r["chance"] for r in sr_pool}
+    clean_chance = {r["name"]: r["chance"] for r in clean_pool}
     drivers = {}
     for r in rows:
         q = r["races"] >= min_races
@@ -170,6 +196,7 @@ def build_month(key, safety, incidents, rules, saved, now):
             "srPos": pos_sr.get(r["name"]) if q else would(r["sr"], by_sr, "sr", lambda a, b: a > b),
             "cleanPos": pos_clean.get(r["name"]) if q else would(r["perRace"], by_clean, "perRace", lambda a, b: a < b),
             "inPot": r["name"] in in_pot,
+            "srChance": sr_chance.get(r["name"], 0), "cleanChance": clean_chance.get(r["name"], 0),
             "lotteryBlock": None if r["name"] in in_pot else ("races" if not q else "sr" if r["srNow"] <= min_sr
                                                               else "tickets" if not r["tickets"] else None),
         }
@@ -183,6 +210,13 @@ def build_month(key, safety, incidents, rules, saved, now):
         "clean": [{"name": r["name"], "perRace": r["perRace"], "points": r["points"], "races": r["races"]}
                   for r in by_clean[:10]],
         "lottery": {"total": total, "drivers": lottery},
+        # Prize 1 and 2 draws: the top 5 with their chance; cleanDraw has one reserve per possible prize 1 winner
+        "srDraw": [{"name": r["name"], "sr": r["sr"], "races": r["races"], "weight": r["weight"], "chance": r["chance"]}
+                   for r in sr_pool],
+        "cleanDraw": [{"name": r["name"], "perRace": r["perRace"], "points": r["points"], "races": r["races"],
+                       "weight": round(clean_weight(r["perRace"]), 4),
+                       **({"chance": clean_chance[r["name"]]} if r["name"] in clean_chance else {})}
+                      for r in clean_ranked[:top + 1]],
         "leaders": {"sr": sr_winner, "clean": clean_winner},
         "checks": {"beingJudged": sorted(f for f in files if f in being),
                    "unjudged": sorted(f for f in files if f in unjudged)},
@@ -226,7 +260,7 @@ def main():
         m.pop("people", None)
         for x in m["lottery"]["drivers"]:
             x.pop("files", None)
-    out = {"generated": iso(now), "rules": {k: rules[k] for k in ("start", "amount", "minRaces", "lotteryMinSr", "testMonths", "exclude")},
+    out = {"generated": iso(now), "rules": {k: rules[k] for k in ("start", "amount", "minRaces", "lotteryMinSr", "testMonths", "exclude", "drawTop")},
            "months": months}
     with open(os.path.join(OUT, "prizes.json"), "w") as fh:
         json.dump(out, fh, separators=(",", ":"))

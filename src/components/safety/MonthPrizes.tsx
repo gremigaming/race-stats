@@ -3,7 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { cardClass } from "../Card";
 import { useTelemetry } from "../../context/TelemetryContext";
 import { driverKey } from "../../league/league";
-import { fmtPerRace, liveMonth, ordinal, personOf, timeLeft } from "../../league/prizes";
+import { fmtChance, fmtPerRace, liveMonth, ordinal, personOf, timeLeft } from "../../league/prizes";
 import { cn } from "../../utils/cn";
 
 /** This month's prize standing for one driver, on their personal SR page (mockup "Driver prize card", 30 Nov 2026). */
@@ -19,21 +19,24 @@ export function MonthPrizes({ name }: { name: string }) {
   const p = mine?.[1];
   const races = p?.races ?? 0;
   const short = month.label.split(" ")[0];
+  const top = data.rules.drawTop ?? 5;
+  const drawNote = (pos: number, chance?: number) =>
+    !p?.qualified ? `would be ${ordinal(pos)}` : chance ? `${ordinal(pos)} · ${fmtChance(chance)} chance` : pos > top ? `${ordinal(pos)} · top ${top} drawn` : ordinal(pos);
   const rows: { dot: string; label: string; value: string; note: string; hot?: boolean }[] = p
     ? [
         {
           dot: "bg-purple-400",
           label: "Highest SR",
           value: p.sr.toFixed(1),
-          note: `${p.qualified ? "" : "would be "}${ordinal(p.srPos)}`,
-          hot: p.srPos === 1,
+          note: drawNote(p.srPos, p.srChance),
+          hot: !!p.srChance,
         },
         {
           dot: "bg-emerald-400",
           label: "Cleanest month",
           value: fmtPerRace(p.perRace),
-          note: `${p.qualified ? "" : "would be "}${ordinal(p.cleanPos)}`,
-          hot: p.cleanPos === 1,
+          note: drawNote(p.cleanPos, p.cleanChance),
+          hot: !!p.cleanChance,
         },
         {
           dot: "bg-cyan-400",
