@@ -55,6 +55,11 @@ const PerformancePage = lazy(() =>
     default: module.PerformancePage,
   })),
 );
+const PrizesPage = lazy(() =>
+  import("./pages/PrizesPage").then((module) => ({
+    default: module.PrizesPage,
+  })),
+);
 const SafetyPage = lazy(() =>
   import("./pages/SafetyPage").then((module) => ({
     default: module.SafetyPage,
@@ -216,6 +221,14 @@ function AppRoutes() {
             element={
               <ScopedFormulaRoute>
                 <PerformancePage />
+              </ScopedFormulaRoute>
+            }
+          />
+          <Route
+            path=":formulaKey/prizes"
+            element={
+              <ScopedFormulaRoute>
+                <PrizesPage />
               </ScopedFormulaRoute>
             }
           />

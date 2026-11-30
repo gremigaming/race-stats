@@ -29,6 +29,7 @@ const DESTINATION_PATHS: Record<
   "driver-dna": "/drivers/dna",
   safety: "/safety",
   performance: "/performance",
+  prizes: "/prizes",
   "personal-safety": "/safety?tab=personal",
   race: "/race",
   incidents: "/incidents",

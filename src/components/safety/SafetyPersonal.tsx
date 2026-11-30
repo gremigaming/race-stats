@@ -42,6 +42,7 @@ import { driverKey } from "../../league/league";
 import { RaceIncidentList, useRaceIncidents } from "./RaceIncidents";
 import { RankTile } from "./RankTile";
 import { DrivingTips } from "./DrivingTips";
+import { MonthPrizes } from "./MonthPrizes";
 
 const half = (n: number) => Math.floor(n * 2 + 0.5) / 2;
 
@@ -138,6 +139,7 @@ export function SafetyPersonal({
         </div>
       )}
       <Stats driver={driver} />
+      <MonthPrizes name={driver.name} />
       <DrivingTips driver={driver} data={data} />
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-5">
         <section className={cn(cardClass, "lg:col-span-3")}>

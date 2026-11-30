@@ -13,6 +13,7 @@ export interface ChangelogEntry {
     | "driver-dna"
     | "safety"
     | "performance"
+    | "prizes"
     | "personal-safety"
     | "race"
     | "incidents";
@@ -21,6 +22,16 @@ export interface ChangelogEntry {
 // Curated site updates. Keep these focused on changes visitors can notice;
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
+  {
+    id: "clean-driving-prizes",
+    date: "2026-11-30",
+    type: "feat",
+    title: "Monthly clean driving prizes",
+    message:
+      "Every month, three prizes of €10: the highest SR, the cleanest month (fewest penalty points per race) and a lottery with one ticket for every clean race. You need 10 races that month to take part. The Prizes page shows the live standings and your own month, and your SR page shows where you stand. The prizes start in December; November is a test month.",
+    destination: "prizes",
+    milestone: true,
+  },
   {
     id: "driving-tips",
     date: "2026-11-30",

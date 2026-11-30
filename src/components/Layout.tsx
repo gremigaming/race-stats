@@ -1,5 +1,6 @@
 import {
   ArrowLeft,
+  Award,
   BarChart3,
   Bell,
   CalendarDays,
@@ -115,6 +116,7 @@ export function Layout() {
     section === "head-to-head" ||
     section === "safety" ||
     section === "performance" ||
+    section === "prizes" ||
     section === "insights";
   const isRacesActive =
     section === "sessions" ||
@@ -256,6 +258,9 @@ export function Layout() {
                 </DropdownLink>
                 <DropdownLink to={`/${pageScope}/insights`} icon={BarChart3}>
                   Performance insights
+                </DropdownLink>
+                <DropdownLink to={`/${pageScope}/prizes`} icon={Award}>
+                  Clean driving prizes
                 </DropdownLink>
               </NavGroup>
               <NavGroup
@@ -414,6 +419,9 @@ export function Layout() {
                 </MobileNavLink>
                 <MobileNavLink to={`/${pageScope}/insights`} icon={BarChart3}>
                   Performance insights
+                </MobileNavLink>
+                <MobileNavLink to={`/${pageScope}/prizes`} icon={Award}>
+                  Clean driving prizes
                 </MobileNavLink>
               </div>
               <div className="space-y-1">

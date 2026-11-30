@@ -1,0 +1,107 @@
+import { driverKey } from "./league";
+
+/**
+ * Monthly clean driving prizes (GreMi, 30 Nov 2026): league/prizes.json,
+ * written by scripts/prizes.py after the safety rating. Three prizes of €10:
+ * highest SR, cleanest month (penalty points per race) and a clean race lottery.
+ */
+
+export interface PrizeLotteryDriver {
+  name: string;
+  tickets: number;
+  from: number;
+  to: number;
+  files?: string[];
+}
+
+export interface PrizePerson {
+  races: number;
+  sr: number;
+  srNow: number;
+  points: number;
+  perRace: number;
+  tickets: number;
+  qualified: boolean;
+  srPos: number;
+  cleanPos: number;
+  inPot: boolean;
+  lotteryBlock: "races" | "sr" | "tickets" | null;
+  noTicket: Record<string, number>;
+}
+
+export interface PrizeDraw {
+  ticket: number;
+  name: string;
+  skipped?: boolean;
+  why?: string;
+}
+
+export interface PrizeResult {
+  publishedAt: string;
+  drawnAt: string;
+  sr: { name: string; sr: number; races: number } | null;
+  clean: { name: string; perRace: number; points: number; races: number } | null;
+  lottery: { name: string; ticket: number; total: number; tickets: number; from: number; to: number; file?: string } | null;
+  draws: PrizeDraw[];
+  srTop: { name: string; sr: number; races: number }[];
+  cleanTop: { name: string; perRace: number; points: number; races: number }[];
+  pot: { total: number; drivers: PrizeLotteryDriver[] };
+  vod?: string;
+}
+
+export interface PrizeMonth {
+  key: string;
+  label: string;
+  test: boolean;
+  start: string;
+  end: string;
+  status: "live" | "ended" | "locked";
+  races: number;
+  drivers: number;
+  qualified: number;
+  lastRace: string | null;
+  sr: { name: string; sr: number; races: number }[];
+  clean: { name: string; perRace: number; points: number; races: number }[];
+  lottery: { total: number; drivers: PrizeLotteryDriver[] };
+  leaders: { sr: string | null; clean: string | null };
+  checks: { beingJudged: string[]; unjudged: string[] };
+  people?: Record<string, PrizePerson>;
+  result?: PrizeResult;
+}
+
+export interface PrizeData {
+  generated: string;
+  rules: { start: string; amount: number; minRaces: number; lotteryMinSr: number; testMonths: string[]; exclude?: string[] };
+  months: PrizeMonth[];
+}
+
+/** The person entry for a driver key (lower case display name). */
+export function personOf(month: PrizeMonth | undefined, key: string): [string, PrizePerson] | null {
+  if (!month?.people) return null;
+  for (const [name, p] of Object.entries(month.people)) {
+    if (driverKey(name) === key) return [name, p];
+  }
+  return null;
+}
+
+export function ordinal(n: number): string {
+  const s = ["th", "st", "nd", "rd"];
+  const v = n % 100;
+  return `${n}${s[(v - 20) % 10] ?? s[v] ?? s[0]}`;
+}
+
+/** "3 days left", "12 hours left", "ended". */
+export function timeLeft(endIso: string, now = Date.now()): string {
+  const ms = new Date(endIso).getTime() - now;
+  if (ms <= 0) return "ended";
+  const h = Math.floor(ms / 3_600_000);
+  if (h < 48) return h <= 1 ? "less than 2 hours left" : `${h} hours left`;
+  return `${Math.floor(h / 24)} days left`;
+}
+
+/** The month that is running now (or the newest one). */
+export function liveMonth(data: PrizeData | null): PrizeMonth | undefined {
+  return data?.months.find((m) => m.status === "live") ?? data?.months[0];
+}
+
+export const fmtPerRace = (n: number) => n.toFixed(2);

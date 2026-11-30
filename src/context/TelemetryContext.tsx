@@ -43,6 +43,7 @@ import {
 } from "../league/league";
 import { applySafetyScale, safetyByKey, type SafetyData, type SafetyDriver } from "../league/safety";
 import { performanceByKey, type PerfData, type PerfDriver } from "../league/performance";
+import type { PrizeData } from "../league/prizes";
 import { leagueRevision, loadLeagueJson, loadLeagueSource } from "../league/liveData";
 import {
   allowedFiles,
@@ -72,6 +73,8 @@ export interface LeagueState {
   /** Performance Rating per driver key. Never date-filtered. */
   performance: Map<string, PerfDriver>;
   performanceData: PerfData | null;
+  /** Monthly clean driving prizes (scripts/prizes.py). */
+  prizesData: PrizeData | null;
   /** Race results are visible while telemetry analysis is still finishing. */
   analysisPending: boolean;
 }
@@ -84,6 +87,7 @@ let lastLeague: {
   races: LeagueRace[];
   safety: SafetyData | null;
   performance: PerfData | null;
+  prizes: PrizeData | null;
 } | null = null;
 
 async function fetchLeague(): Promise<{
@@ -91,6 +95,7 @@ async function fetchLeague(): Promise<{
   races: LeagueRace[];
   safety: SafetyData | null;
   performance: PerfData | null;
+  prizes: PrizeData | null;
 }> {
   const source = await loadLeagueSource();
   const { index } = source;
@@ -122,7 +127,8 @@ async function fetchLeague(): Promise<{
     .then(applySafetyScale)
     .catch(() => null);
   const performance = await loadLeagueJson<PerfData>("performance.json", source).catch(() => null);
-  lastLeague = { index, races, safety, performance };
+  const prizes = await loadLeagueJson<PrizeData>("prizes.json", source).catch(() => null);
+  lastLeague = { index, races, safety, performance, prizes };
   return lastLeague;
 }
 
@@ -299,6 +305,7 @@ export function TelemetryProvider({ children }: { children: ReactNode }) {
           safetyData,
           performance,
           performanceData,
+          prizesData: leagueQuery.data.prizes ?? null,
           analysisPending: leagueQuery.data.index.pending === true,
         }
       : null;
