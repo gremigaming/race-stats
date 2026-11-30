@@ -4430,7 +4430,7 @@
    ]
   },
   "s-0b2f143f": {
-   "key": "5845a9d3b0ac",
+   "key": "79e824bd0dc2",
    "by": "GreMi",
    "track": "Mexico",
    "date": "2026-11-11",
@@ -4452,7 +4452,7 @@
    "race_file": "Race_Mexico_2026_11_11_20_03_13.json",
    "at": "2026-11-11T21:13:05Z",
    "recording": "2026-11-11_19-55-20_Mexico_Race.gmtel.gz",
-   "t": 18.7,
+   "t": 18.6,
    "cars": [
     0,
     1,
@@ -4461,8 +4461,8 @@
     16
    ],
    "rulebook": {
-    "verdict": "1 + 15 + 16 at fault",
-    "rule": "V16"
+    "verdict": "1 + 0 at fault",
+    "rule": "V17"
    },
    "contacts": [
     {
@@ -4485,7 +4485,7 @@
      },
      "label": "front",
      "rulebook": "front",
-     "rule": "V16",
+     "rule": "V17",
      "front": 1
     },
     {
@@ -4507,8 +4507,8 @@
       "aftermath": 0.0
      },
      "label": "none",
-     "rulebook": "back",
-     "rule": "V16",
+     "rulebook": "none",
+     "rule": "V17",
      "front": 16
     },
     {
@@ -4530,8 +4530,8 @@
       "aftermath": 0.0
      },
      "label": "none",
-     "rulebook": "front",
-     "rule": "V16",
+     "rulebook": "none",
+     "rule": "V17",
      "front": 16
     },
     {
@@ -4553,14 +4553,14 @@
       "aftermath": 0.0
      },
      "label": "none",
-     "rulebook": "back",
-     "rule": "V16",
+     "rulebook": "front",
+     "rule": "V17",
      "front": 0
     }
    ]
   },
   "s-256fca0f": {
-   "key": "3a8f946662b5",
+   "key": "71e3a6a2953a",
    "by": "GreMi",
    "track": "Brazil",
    "date": "2026-11-15",
@@ -4580,15 +4580,15 @@
    "race_file": "Race_Brazil_2026_11_15_16_35_22.json",
    "at": "2026-11-16T12:19:30Z",
    "recording": "2026-11-15_16-27-27_Brazil_Race.gmtel.gz",
-   "t": 118.5,
+   "t": 118.4,
    "cars": [
     2,
     7,
     8
    ],
    "rulebook": {
-    "verdict": "7 + 8 at fault",
-    "rule": "V16"
+    "verdict": "8 at fault",
+    "rule": "V17"
    },
    "contacts": [
     {
@@ -4610,31 +4610,8 @@
       "aftermath": 0.0
      },
      "label": "none",
-     "rulebook": "front",
-     "rule": "V16",
-     "front": 7
-    },
-    {
-     "a": 7,
-     "b": 8,
-     "t": 118.5,
-     "x": {
-      "gap": 2.0,
-      "closing": -11,
-      "moved_front": -0.24,
-      "moved_back": 3.34,
-      "rejoin_front": 0.0,
-      "rejoin_back": 0.0,
-      "slide": 118,
-      "lost": 4,
-      "off": 1,
-      "cars": 3,
-      "reaction": 0.0,
-      "aftermath": 0.0
-     },
-     "label": "none",
      "rulebook": "back",
-     "rule": "V16",
+     "rule": "V17",
      "front": 7
     },
     {
@@ -4656,14 +4633,14 @@
       "aftermath": 0.0
      },
      "label": "none",
-     "rulebook": "back",
-     "rule": "V16",
+     "rulebook": "none",
+     "rule": "V17",
      "front": 2
     }
    ]
   },
   "s-3d9566e1": {
-   "key": "cba602321d3c",
+   "key": "4d8181145caf",
    "by": "GreMi",
    "track": "Melbourne",
    "date": "2026-11-15",
@@ -4682,7 +4659,7 @@
    "race_file": "Race_Melbourne_2026_11_15_15_39_21.json",
    "at": "2026-11-16T12:21:03Z",
    "recording": "2026-11-15_15-30-36_Melbourne_Race.gmtel.gz",
-   "t": 43.0,
+   "t": 42.8,
    "cars": [
     8,
     9
@@ -4823,60 +4800,6 @@
      "rulebook": "back",
      "rule": "V16",
      "front": 0
-    }
-   ]
-  },
-  "s-4beb167e": {
-   "key": "13e937c44910",
-   "by": "GreMi",
-   "track": "Brazil",
-   "date": "2026-11-04",
-   "kind": "Racing incident",
-   "source": "staff change",
-   "verdict": "Racing incident",
-   "severity": 0,
-   "note": "Close to a crash, both should have left a bit more room",
-   "who": [
-    "319544045435224067"
-   ],
-   "changes": [
-    "Race_Brazil_2026_11_04_20_24_42.json|4|contact|2|0"
-   ],
-   "race_file": "Race_Brazil_2026_11_04_20_24_42.json",
-   "at": "2026-11-05T11:22:47Z",
-   "recording": "2026-11-04_20-17-06_Brazil_Race.gmtel.gz",
-   "t": 99.1,
-   "cars": [
-    4,
-    14
-   ],
-   "rulebook": {
-    "verdict": "Racing incident",
-    "rule": "V16"
-   },
-   "contacts": [
-    {
-     "a": 4,
-     "b": 14,
-     "t": 99.1,
-     "x": {
-      "gap": 2.9,
-      "closing": -9,
-      "moved_front": 3.14,
-      "moved_back": -0.2,
-      "rejoin_front": 0.0,
-      "rejoin_back": 0.0,
-      "slide": 8,
-      "lost": 1,
-      "off": 1,
-      "cars": 2,
-      "reaction": 0.0,
-      "aftermath": 0.0
-     },
-     "label": "none",
-     "rulebook": "none",
-     "rule": "V16",
-     "front": 4
     }
    ]
   },
@@ -5496,7 +5419,7 @@
    ]
   },
   "s-80925abb": {
-   "key": "0de10a0559f5",
+   "key": "f5d238ac0b4c",
    "by": "GreMi",
    "track": "Mexico",
    "date": "2026-11-15",
@@ -5515,14 +5438,14 @@
    "race_file": "Race_Mexico_2026_11_15_15_59_28.json",
    "at": "2026-11-17T07:58:14Z",
    "recording": "2026-11-15_15-50-35_Mexico_Race.gmtel.gz",
-   "t": 125.8,
+   "t": 126.0,
    "cars": [
     3,
     7
    ],
    "rulebook": {
     "verdict": "7 at fault",
-    "rule": "V16"
+    "rule": "V17"
    },
    "contacts": [
     {
@@ -5545,7 +5468,7 @@
      },
      "label": "front",
      "rulebook": "front",
-     "rule": "V16",
+     "rule": "V17",
      "front": 7
     }
    ]
@@ -5607,7 +5530,7 @@
    ]
   },
   "s-8c8720d3": {
-   "key": "36e6ac63e3d6",
+   "key": "60cfb355e474",
    "by": "GreMi",
    "track": "Brazil",
    "date": "2026-11-02",
@@ -5625,7 +5548,7 @@
    "race_file": "Race_Brazil_2026_11_02_19_22_19.json",
    "at": "2026-11-04T13:19:34Z",
    "recording": "2026-11-02_19-14-53_Brazil_Race.gmtel.gz",
-   "t": 7.0,
+   "t": 6.9,
    "cars": [
     0,
     2,
@@ -5793,7 +5716,7 @@
    ]
   },
   "s-de56b5a5": {
-   "key": "2606b90cc9e7",
+   "key": "0583e10df126",
    "by": "GreMi",
    "track": "Silverstone",
    "date": "2026-11-11",
@@ -5812,7 +5735,7 @@
    "race_file": "Race_Silverstone_2026_11_11_20_42_12.json",
    "at": "2026-11-11T21:13:50Z",
    "recording": "2026-11-11_20-32-10_Silverstone_Race.gmtel.gz",
-   "t": 10.6,
+   "t": 10.5,
    "cars": [
     6,
     7
@@ -5848,7 +5771,7 @@
    ]
   },
   "s-e0a25945": {
-   "key": "7d9e3c9e0ef2",
+   "key": "5d25579c4a0b",
    "by": "GreMi",
    "track": "Brazil",
    "date": "2026-11-15",
@@ -5869,7 +5792,7 @@
    "race_file": "Race_Brazil_2026_11_15_16_35_22.json",
    "at": "2026-11-16T10:57:58Z",
    "recording": "2026-11-15_16-27-27_Brazil_Race.gmtel.gz",
-   "t": 9.0,
+   "t": 8.8,
    "cars": [
     10,
     13,
@@ -5877,8 +5800,8 @@
     15
    ],
    "rulebook": {
-    "verdict": "13 + 14 at fault",
-    "rule": "V16"
+    "verdict": "13 + 10 at fault",
+    "rule": "V17"
    },
    "contacts": [
     {
@@ -5901,7 +5824,7 @@
      },
      "label": "front",
      "rulebook": "front",
-     "rule": "V16",
+     "rule": "V17",
      "front": 13
     },
     {
@@ -5923,8 +5846,8 @@
       "aftermath": 0.0
      },
      "label": "none",
-     "rulebook": "front",
-     "rule": "V16",
+     "rulebook": "none",
+     "rule": "V17",
      "front": 14
     },
     {
@@ -5946,9 +5869,86 @@
       "aftermath": 0.0
      },
      "label": "front",
+     "rulebook": "back",
+     "rule": "V17",
+     "front": 13
+    }
+   ]
+  },
+  "s-ed58b197": {
+   "key": "4d7b34528dcf",
+   "by": "GreMi",
+   "track": "Brazil",
+   "date": "2026-11-04",
+   "kind": "Wheelbanging",
+   "source": "staff change",
+   "verdict": "Racing incident",
+   "severity": 0,
+   "note": "Just a little wheelbang in a fast corner",
+   "who": [
+    "319544045435224067"
+   ],
+   "changes": [
+    "Race_Brazil_2026_11_04_20_24_42.json|4|contact|3|0"
+   ],
+   "race_file": "Race_Brazil_2026_11_04_20_24_42.json",
+   "at": "2026-11-05T11:21:11Z",
+   "recording": "2026-11-04_20-17-06_Brazil_Race.gmtel.gz",
+   "t": 178.0,
+   "cars": [
+    4,
+    14
+   ],
+   "rulebook": {
+    "verdict": "4 + 14 at fault",
+    "rule": "V16"
+   },
+   "contacts": [
+    {
+     "a": 4,
+     "b": 14,
+     "t": 167.3,
+     "x": {
+      "gap": 3.4,
+      "closing": -7,
+      "moved_front": 1.84,
+      "moved_back": -0.53,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 6,
+      "lost": 1,
+      "off": 1,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
      "rulebook": "front",
      "rule": "V16",
-     "front": 13
+     "front": 4
+    },
+    {
+     "a": 4,
+     "b": 14,
+     "t": 167.3,
+     "x": {
+      "gap": 3.4,
+      "closing": -7,
+      "moved_front": 1.84,
+      "moved_back": -0.53,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 6,
+      "lost": 1,
+      "off": 1,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "back",
+     "rule": "V16",
+     "front": 4
     }
    ]
   },
@@ -6341,6 +6341,17 @@
    "with_precedents": 58,
    "overrides": 6,
    "date": "2026-11-29",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 93,
+   "inc_rulebook": 33,
+   "inc_with_precedents": 32,
+   "contacts": 133,
+   "rulebook": 58,
+   "with_precedents": 60,
+   "overrides": 6,
+   "date": "2026-11-30",
    "rules": "v1.6"
   }
  ]
