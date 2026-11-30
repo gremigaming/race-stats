@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useBackNavigation } from "../hooks/useBackNavigation";
 import { useStewardSignal } from "../hooks/useStewardSignal";
-import { callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, useBeingJudged, useLeagueCalls, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
+import { aiJudged, callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, useBeingJudged, useLeagueCalls, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
 import { IncidentStrip } from "../components/incidents/IncidentStrip";
 import { CAR_COLORS, IncidentMap, type Clock, type IncidentSeries } from "../components/incidents/IncidentMap";
 import { KIND_META, KIND_ORDER, type IncidentKind } from "../viewer/incidentKinds";
@@ -118,6 +118,16 @@ export function IncidentsPage() {
   );
   const { map: manifests, loading } = useManifests(uids);
   const { data: leagueCalls } = useLeagueCalls();
+  // races the AI steward judged count its calls, not the fault engine's incidents of the race index
+  const aiCount = useMemo(() => {
+    const out = new Map<string, number>();
+    if (!leagueCalls?.length) return out;
+    for (const r of races) {
+      const cs = callsOfRace(r, leagueCalls);
+      if (aiJudged(cs)) out.set(r.uid, cs.length);
+    }
+    return out;
+  }, [races, leagueCalls]);
   const { data: beingJudged } = useBeingJudged();
   /** Races the live steward is still judging: no incidents shown until every call is in (GreMi 30 Nov 2026). */
   const judging = useMemo(() => {
@@ -654,7 +664,7 @@ export function IncidentsPage() {
                   {(track ? races.filter((r) => r.track === track || r.uid === raceUid) : races).map((r) => (
                     <option key={r.uid} value={r.uid} className="bg-zinc-900">
                       {r.track} · {dateLabel(r)}
-                      {r.incidents ? ` · ${r.incidents} incidents` : ""}
+                      {(aiCount.get(r.uid) ?? r.incidents) ? ` · ${aiCount.get(r.uid) ?? r.incidents} incidents` : ""}
                     </option>
                   ))}
                 </select>
