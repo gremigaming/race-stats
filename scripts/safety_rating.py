@@ -102,6 +102,12 @@ def v1_rows(path, names, cols, game_incs):
         if "Race_" in os.path.basename(path): no_verdicts.append(os.path.basename(path))
         return []
     data = json.load(open(vf)); rows = []
+    # AI steward texts name drivers as {S<slot>} (scripts/ai_steward/roster.py): the current name goes in here
+    tok = lambda x: re.sub(r"\{S(\d+)\}", lambda m: names.get(int(m.group(1)), f"car {m.group(1)}"), x) if isinstance(x, str) else x  # noqa: E731
+    for inc in data["incidents"]:
+        for k in ("why", "verdict"): inc[k] = tok(inc.get(k))
+        for c in inc.get("contacts") or []:
+            for k in ("why", "verdict"): c[k] = tok(c.get(k))
     if data.get("held"): being_judged.append(os.path.basename(path))   # live AI steward still judging (ai_steward/live_calls.py)
     for inc in data["incidents"]:
         counted = [c for c in inc["contacts"] if c["rule"] != "R6"]

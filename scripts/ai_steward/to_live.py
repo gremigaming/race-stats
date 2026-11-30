@@ -24,12 +24,28 @@ def clock(s):
     return (int(m.group(1) or 0) * 60 + float(m.group(2))) if m else None
 
 
+def tokens(text, D, roster=None):
+    """Names in a steward text -> {S<slot>} tokens; safety_rating.py puts the driver's current name back at build
+    time, so a later rename (screen name, merge, alias, unmerge) never leaves a wrong name in an incident."""
+    if not text:
+        return text
+    for label, car in sorted(D.items(), key=lambda kv: -len(kv[0])):
+        text = text.replace(label, '{S%d}' % car)
+    text = re.sub(r'\[S(\d+)\]', r'{S\1}', text)
+    for s, v in sorted(((roster or {}).get('slots') or {}).items(), key=lambda kv: -len(kv[1]['name'])):
+        n = v['name']
+        if len(n) >= 4 and not n.startswith('Car #') and int(s) in D.values():
+            text = re.sub(r'(?<![\w{])' + re.escape(n) + r'(?![\w}])', '{S%s}' % s, text)
+    return re.sub(r'#\d+ (\{S\d+\})', r'\1', text)
+
+
 def own(inc):
     return bool((inc.get('precedent') or {}).get('own'))
 
 
-def convert(file, m, V, F):
+def convert(file, m, V, F, roster=None):
     D = F['drivers']; off = m['offset']
+    left = {int(k): v['ai_from'] for k, v in ((roster or {}).get('slots') or {}).items() if v.get('ai_from') is not None}
     FI = {x['n']: x for x in F['incidents']}
     out, problems = [], []
     for v in V['incidents']:
@@ -60,15 +76,19 @@ def convert(file, m, V, F):
             mine = [t for t in tch if af['driver'] in t['cars']]
             near = min(mine or tch, key=lambda t: abs(t['t'] - tt)) if (mine or tch) else None
             other = D.get(next((n for n in (near or {}).get('cars', []) if n != af['driver']), ''), next((c for c in cars if c != car), car))
+            t_live = round((near or {}).get('t', tt) + off, 2)
+            if car in left and t_live >= left[car]:
+                problems.append(f"incident {v['n']}: {af['driver']} was the game's AI by then (driver left): not charged"); continue
             faults.append(car)
-            contacts.append(dict(a=car, b=other, t=round((near or {}).get('t', tt) + off, 2), rule='AI', severity=sev, at_fault=[car],
-                                 verdict=f"{af['driver']} at fault", why=af.get('type') or v.get('type') or ''))
+            contacts.append(dict(a=car, b=other, t=t_live, rule='AI', severity=sev, at_fault=[car],
+                                 verdict='{S%d} at fault' % car if roster else f"{af['driver']} at fault", why=af.get('type') or v.get('type') or ''))
         contacts.sort(key=lambda c: c['t'])
-        names = {c: n for n, c in D.items()}
+        names = {c: ('{S%d}' % c if roster else n) for n, c in D.items()}
         fault_names = [names[c] for c in faults]
         verdict = ('racing incident' if not faults else ' + '.join(fault_names) + ' at fault')
         why = (v.get('why') or '').strip()
         if v.get('lines_note'): why += f" Expected lines: {v['lines_note']}"
+        if roster: why = tokens(why, D, roster)
         rule = 'AG' if v.get('source') == 'gremi' else 'AI'
         for c in contacts: c['rule'] = rule
         out.append(dict(t0=round(t0 + off, 2), t1=round(t1 + off, 2), lap=x.get('lap'), kind='incident', cars=cars,
@@ -93,7 +113,9 @@ def main():
         if not (os.path.exists(vp) and os.path.exists(fp)):
             print(file, ': no AI verdicts yet'); continue
         V, F = json.load(open(vp)), json.load(open(fp))
-        incs, problems = convert(file, m, V, F)
+        rp = os.path.join(SRC, 'roster', file)
+        roster = json.load(open(rp)) if os.path.exists(rp) else None
+        incs, problems = convert(file, m, V, F, roster)
         old = races.get(file)
         if old is not None and file not in before and old.get('source') != 'ai-steward':
             before[file] = old

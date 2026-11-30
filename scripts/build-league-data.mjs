@@ -433,6 +433,33 @@ function findMerges(sessions) {
       }
     }
   }
+  // LINK_V2 (GreMi, 30 Nov 2026): one driver, one car per race. When a name landed on two cars of one
+  // file, it stays only on the car whose nationality is the one that driver shows with his name visible.
+  if (process.env.LINK_V2 === "1") {
+    const nat = new Map();
+    for (const s of sessions) for (const c of s.cars) {
+      const n = c.combo.split("|")[1];
+      if (c.hidden || !n || n === "Unspecified") continue;
+      const k = c.name.toLowerCase();
+      if (!nat.has(k)) nat.set(k, new Map());
+      nat.get(k).set(n, (nat.get(k).get(n) ?? 0) + 1);
+    }
+    const natOf = (name) => [...(nat.get(name.toLowerCase()) ?? new Map())].sort((a, b) => b[1] - a[1])[0]?.[0];
+    for (const s of sessions) {
+      const m = merges.get(s.name);
+      if (!m) continue;
+      const named = new Set(s.cars.filter((c) => !c.hidden).map((c) => c.name.toLowerCase()));
+      const byName = new Map();
+      for (const [ix, to] of m) byName.set(to.toLowerCase(), [...(byName.get(to.toLowerCase()) ?? []), ix]);
+      for (const [to, ixs] of byName) {
+        if (ixs.length < 2 && !named.has(to)) continue;
+        const want = natOf(to);
+        const keep = named.has(to) ? [] : ixs.filter((ix) => s.cars.find((c) => c.index === ix)?.combo.split("|")[1] === want);
+        for (const ix of ixs) if (keep.length !== 1 || ix !== keep[0]) m.delete(ix);
+        console.log(`one name, one car: ${s.name} '${to}' was on cars ${ixs.join(", ")}; kept ${keep.length === 1 ? keep[0] : "none"}`);
+      }
+    }
+  }
   return { merges, list };
 }
 // A merged car takes the driver's name everywhere in the file (results,
@@ -441,10 +468,19 @@ function mergeHidden(name, data, merged) {
   const cars = merged.get(name);
   if (!cars) return;
   const names = new Map();
+  // Two hidden cars with the same hidden name in one race (25 Nov 2026: two "Ferrari '26 #2", a Norwegian
+  // and a South African): swapping that name everywhere renamed BOTH cars to the one driver, so he was
+  // charged for the other car's incidents. With LINK_V2 on, a shared hidden name is renamed on its own car
+  // only (scripts/ai_steward/roster.py checks the same thing per race). Off until GreMi's November re-judge goes live.
+  const linkV2 = process.env.LINK_V2 === "1";
+  const count = new Map();
+  for (const d of data["classification-data"]) count.set(d["driver-name"], (count.get(d["driver-name"]) ?? 0) + 1);
   for (const d of data["classification-data"]) {
     const to = cars.get(d.index);
     if (!to) continue;
-    names.set(d["driver-name"], to);
+    if (linkV2 && count.get(d["driver-name"]) > 1) {
+      d["driver-name"] = to;
+    } else names.set(d["driver-name"], to);
     const p = d["participant-data"];
     if (p) {
       p["show-online-names"] = true;

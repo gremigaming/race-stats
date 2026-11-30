@@ -133,6 +133,11 @@ def dedupe_names(cars):
     for c in cars.values():
         if count[c["name"]] > 1 and c.get("team_name"):
             c["name"] = f"{c['name']} ({c['team_name']})"
+    # still two of them (25 Nov 2026: two hidden Ferrari #2 cars): the car slot tells them apart
+    count = collections.Counter(c["name"] for c in cars.values())
+    for slot, c in cars.items():
+        if count[c["name"]] > 1:
+            c["name"] = f"{c['name']} [car {slot}]"
     return cars
 
 

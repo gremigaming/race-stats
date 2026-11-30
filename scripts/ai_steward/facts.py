@@ -19,7 +19,24 @@ def mmss(t):
     return f"{int(t // 60)}:{t % 60:04.1f}"
 
 
+def roster_of(rec):
+    """The race's checked slot table (roster.py), or None. Its labels end in [S<slot>] (GreMi, 30 Nov 2026)."""
+    import glob
+    for f in glob.glob(os.path.join(HERE, '..', '..', 'grading', 'ai-steward', 'roster', '*.json')):
+        try:
+            r = json.load(open(f))
+        except (OSError, ValueError):
+            continue
+        if (r.get('recording') or '').startswith(rec):
+            return r
+    return None
+
+
 def names(R):
+    ro = roster_of(R.rec)
+    if ro:
+        return {c: ro['slots'][str(c)]['label'] if str(c) in ro['slots'] else f"Car #{p.get('race_number', 0)} (not in the race file) [S{c}]"
+                for c, p in R.drivers.items()}
     out = {}
     for c, p in R.drivers.items():
         shown = p.get('shown') if p.get('shown') is not None else p.get('public')
@@ -193,6 +210,11 @@ def run(rec):
                         touches=touches, consequences=cons))
     info = dict(R.m['info'])
     res = dict(recording=rec, track=R.track, info=info, drivers={nm(c): c for c in R.cars}, incidents=out)
+    ro = roster_of(rec)
+    if ro:   # a human who left: the game's AI drove his car from then on (never charged to him)
+        res['ai_took_over'] = {nm(int(s)): f"from {mmss(v['ai_from'] - ro['offset'])} the game's AI drove this car (the driver left)"
+                               for s, v in ro['slots'].items() if v.get('ai_from') is not None and int(s) in R.cars}
+        res['roster_problems'] = ro.get('problems') or []
     os.makedirs(os.path.join(WORK, 'facts'), exist_ok=True)
     json.dump(res, open(os.path.join(WORK, 'facts', rec + '.json'), 'w'), indent=1, default=float)
     return res
