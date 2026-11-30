@@ -234,7 +234,8 @@ function carsOf(data) {
     const hidden = p["show-online-names"] === false;
     const name = renameDrivers(d["driver-name"] ?? "");
     if (!hidden && !name) return [];   // AI cars are gone above; "ERC | Samy #13" is a real name
-    return [{ index: d.index, name, hidden, shared, combo: `${p["race-number"]}|${p.nationality}|${p.platform}` }];
+    return [{ index: d.index, name, hidden, shared, combo: `${p["race-number"]}|${p.nationality}|${p.platform}`,
+      seat: p["network-id"] == null ? null : `${p["network-id"]}|${p["race-number"]}|${d.team}` }];
   });
 }
 const bestLaps = (data) =>
@@ -243,7 +244,7 @@ const bestLaps = (data) =>
 const slotsOf = (data) =>
   Object.fromEntries(data["classification-data"].map((d) => {
     const p = d["participant-data"] ?? {};
-    return [d.index, { number: p["race-number"] ?? null, team: d.team ?? null, ai: !!p["ai-controlled"],
+    return [d.index, { number: p["race-number"] ?? null, team: d.team ?? null, ai: !!p["ai-controlled"], net: p["network-id"] ?? null,
       hidden: p["show-online-names"] === false, name: renameDrivers(d["driver-name"] ?? "") }];
   }));
 const raceNumbers = (data) =>
@@ -430,6 +431,46 @@ function findMerges(sessions) {
       for (const c of hidden) {
         if (!merges.has(c.file)) merges.set(c.file, new Map());
         merges.get(c.file).set(c.index, to);
+      }
+    }
+  }
+  // LINK_V2 seat link (30 Nov 2026): a hidden car keeps its lobby seat (network id) for the whole stream.
+  // When that seat, with the same race number and team, shows ONE name in another session of the stream,
+  // the hidden car is that driver. Needed when the game reports the platform as "Unknown" in one session
+  // (11 Nov Bahrain: hidden McLaren #3 = Xx_Y0U5_xX81, named at Silverstone 20 min later in the same seat).
+  // From November 2026 only (the re-judged month); older months would rename ~200 more hidden sessions,
+  // GreMi decides on those separately (SEAT_LINK_FROM=2026-01-01 to try it).
+  const seatFrom = Date.parse(`${process.env.SEAT_LINK_FROM || "2026-11-01"}T00:00:00Z`);
+  if (process.env.LINK_V2 === "1") {
+    for (const stream of streams) {
+      if (fileTime(stream[0].name) < seatFrom) continue;
+      const day = stream[0].name.match(/(\d{4})_(\d{2})_(\d{2})_\d{2}_\d{2}_\d{2}\.json$/).slice(1).join("-");
+      // names a seat shows: a visible human, or the AI that took over from a player who left (the game
+      // then shows his real name, like the qualifying rule above)
+      const seats = new Map();
+      for (const s of stream) for (const sl of Object.values(s.slots)) {
+        const shown = sl.ai ? sl.hidden && sl.name && !/#\d+$/.test(sl.name) : !sl.hidden && sl.name;
+        if (!shown || sl.net == null) continue;
+        const seat = `${sl.net}|${sl.number}|${sl.team}`;
+        if (!seats.has(seat)) seats.set(seat, new Set());
+        seats.get(seat).add(sl.name);
+      }
+      for (const s of stream) for (const c of s.cars) {
+        if (!c.hidden || c.shared || !c.seat || merges.get(s.name)?.has(c.index)) continue;
+        const names = [...new Set([...(seats.get(c.seat) ?? [])].map((n) => n.toLowerCase()))];
+        if (names.length !== 1) continue;
+        const to = [...seats.get(c.seat)][0];
+        if (s.cars.some((x) => !x.hidden && x.name.toLowerCase() === names[0])) continue;
+        if ([...(merges.get(s.name)?.values() ?? [])].some((n) => n.toLowerCase() === names[0])) continue;
+        const id = `${day}|${names[0]}|seat`;
+        let entry = list.find((e) => e.id === id);
+        if (!entry) list.push(entry = { id, day, name: to, car: "same lobby seat", hidden: [], files: [], off: unmerged.has(id) });
+        if (!entry.hidden.includes(c.name)) entry.hidden.push(c.name);
+        entry.files.push(s.name);
+        if (entry.off) continue;
+        if (!merges.has(s.name)) merges.set(s.name, new Map());
+        merges.get(s.name).set(c.index, to);
+        console.log(`seat link: ${s.name} car ${c.index} '${c.name}' -> ${to}`);
       }
     }
   }

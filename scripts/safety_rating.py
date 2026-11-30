@@ -542,7 +542,14 @@ try:
     CHANGES = json.load(open(os.path.join(os.environ.get("LEAGUE_RACES_DIR", "races"), "corrections.json"))).get("changes", [])
 except FileNotFoundError:
     CHANGES = []
-FIX = {c["id"]: c for c in CHANGES if c.get("type") == "incident"}
+# November re-judge (scripts/ai_steward/rejudge_live.py): a re-judged race has new calls, so a staff-page incident
+# change made before the re-judge was about a call that is gone; only changes made after it still apply
+try:
+    _REJUDGED = {k: v["rejudged"] for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "grading", "frozen-calls.json")))["races"].items() if v.get("rejudged")}
+except (OSError, ValueError, KeyError):
+    _REJUDGED = {}
+FIX = {c["id"]: c for c in CHANGES if c.get("type") == "incident"
+       and not (c.get("file") in _REJUDGED and (c.get("at") or "") < _REJUDGED[c["file"]])}
 # a change made on the staff page also keeps its contact (race-file time): it stays on that contact even
 # when the items of a race are numbered differently later (a split or a new call moves the counters)
 FIX_INC = {(c["file"], c.get("car"), round(c["inc"]["t"], 1)): c for c in FIX.values() if c.get("inc")}

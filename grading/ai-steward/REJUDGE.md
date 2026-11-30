@@ -56,3 +56,15 @@ them is read by the site). Do NOT run to_live.py and do NOT touch grading/frozen
 2. Set LINK_V2=1 for build-league-data.mjs in site.yml and the live server (one name, one car per race).
 3. SR/PR before/after preview for GreMi; publish on his OK.
 4. The 20 least-sure incidents, with why.
+
+## Wrap-up (30 Nov 2026, branch claude/project-thread-7j86wt, NOT on main until GreMi's OK)
+- `python3 scripts/ai_steward/rejudge_live.py` wrote every re-judge call into grading/frozen-calls.json (79 November
+  race files: 76 judged, 1,312 incidents incl. no-contact calls; 3 without recording dropped = not judged). Entries
+  carry "source": "ai-rejudge" and "rejudged": <UTC time>; the old entries are in engine-calls-before.json.
+- freeze_calls.py: a re-judged race never gets an older staff grade merged back in. safety_rating.py: staff-page
+  incident changes made before "rejudged" are ignored for that race; later ones (protests) still apply.
+- LINK_V2=1 in site.yml (rcs live/league.py reads it from there): one name one car, plus the lobby-seat link
+  (same network id + race number + team in one stream, Nov 2026 on; SEAT_LINK_FROM to widen). 11 Nov Bahrain
+  slot 15 (hidden McLaren #3) = Xx_Y0U5_xX81 (same seat 19 at Silverstone 20 min later); 13 Nov hidden Williams #2
+  = DaddyShandrick; 25 Nov Norwegian Ferrari #2 = Lilleludde2012 (jayferr1269 keeps only his South African car).
+- Single-car corner cuts called fault (4 Nov Brazil, 29 Nov Brazil, 11 Nov Monaco) have no SR row (no victim).

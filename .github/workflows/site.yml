@@ -62,6 +62,7 @@ jobs:
       - name: Turn race files into site data
         env:
           GITHUB_TOKEN: ${{ github.token }}   # stream log; without it the API rate limit can drop it
+          LINK_V2: "1"   # GreMi's November re-judge (30 Nov 2026): one name one car, lobby-seat links
         run: node scripts/build-league-data.mjs
       - name: Fault engine verdicts for the safety rating
         env:

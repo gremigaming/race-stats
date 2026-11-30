@@ -107,7 +107,9 @@ def main(cache, write=True):
             frozen_now += 1
             changed = True
         else:
-            merged = merge(entry["incidents"], fresh)
+            # a re-judged race (scripts/ai_steward/rejudge_live.py) already judged every incident itself:
+            # older staff grades of the engine's calls do not come back in
+            merged = entry["incidents"] if entry.get("rejudged") else merge(entry["incidents"], fresh)
             if merged != entry["incidents"] and write:   # a new staff grade on an old race: that is the call now
                 entry.update(incidents=merged, v=entry.get("v", 1) + 1)
                 changed = True
