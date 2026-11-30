@@ -1,0 +1,1279 @@
+{
+ "recording": "2026-11-11_21-06-49_Monza",
+ "track": "Monza",
+ "judged_at": "2026-11-30T12:04:14Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:05.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#2 braaf-olifant [S7]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S1]",
+     "touches": [
+      {
+       "time": "0:06.1",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:06.1 on a straight: Stepino81 (moved across on a straight into a car alongside (1.1 m)). Effect: braaf-olifant dropped P4 to P5.",
+   "touches": [
+    {
+     "time": "0:06.1",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#2 braaf-olifant [S7]"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S1]"
+     ],
+     "type": "Moved across on a straight",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 2,
+   "time": "0:10.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#58 NEX [S2]",
+    "#2 [QDR] PuckyFucky [S4]",
+    "#2 braaf-olifant [S7]",
+    "#88 sprintstar-1 [S8]",
+    "#21 clish224 [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 clish224 [S10]",
+     "touches": [
+      {
+       "time": "0:11.2",
+       "sev": 7
+      }
+     ],
+     "sev": 7,
+     "points": -12
+    }
+   ],
+   "type": "Braked too late into the pack (lap 1, T4)",
+   "sev": 7,
+   "confidence": "medium",
+   "why": "Lap 1 into T4 clish224 arrived 43-44 km/h faster than braaf-olifant and Stepino81 and hit both from behind (never alongside). Both were pushed on into NEX, sprintstar-1 and [QDR] PuckyFucky: NEX retired, PuckyFucky (from P1) and sprintstar-1 spun. Cars hit first are not at fault for what follows.",
+   "touches": [
+    {
+     "time": "0:11.2",
+     "cars": [
+      "#2 braaf-olifant [S7]",
+      "#21 clish224 [S10]"
+     ],
+     "at_fault": [
+      "#21 clish224 [S10]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 5
+    },
+    {
+     "time": "0:11.4",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#21 clish224 [S10]"
+     ],
+     "at_fault": [
+      "#21 clish224 [S10]"
+     ],
+     "type": "Same lunge, second car hit",
+     "sev": 0
+    },
+    {
+     "time": "0:12.1",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#58 NEX [S2]"
+     ],
+     "at_fault": [],
+     "type": "Pushed on after being hit",
+     "sev": 0
+    },
+    {
+     "time": "0:12.7",
+     "cars": [
+      "#2 braaf-olifant [S7]",
+      "#88 sprintstar-1 [S8]"
+     ],
+     "at_fault": [],
+     "type": "Pushed on after being hit",
+     "sev": 0
+    },
+    {
+     "time": "0:12.9",
+     "cars": [
+      "#2 [QDR] PuckyFucky [S4]",
+      "#2 braaf-olifant [S7]"
+     ],
+     "at_fault": [],
+     "type": "Pushed on after being hit",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 3,
+   "time": "0:12.5",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#69 trex-Leclerc [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:13.5",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#69 trex-Leclerc [S3]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:14.8",
+   "lap": 1,
+   "cars": [
+    "#32 ONWEER-BT [S6]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:15.8",
+     "cars": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "0:15.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#2 braaf-olifant [S7]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Both rejoining after the T4 crash",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Stepino81 and braaf-olifant were both coming back from 2.2 s off track after the lap-1 T4 crash; they touched on the exit, Stepino81 retired. Aftermath of that crash, neither had a clean option.",
+   "touches": [
+    {
+     "time": "0:16.8",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#2 braaf-olifant [S7]"
+     ],
+     "at_fault": [],
+     "type": "Unsafe rejoin into a car",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 6,
+   "time": "0:20.2",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#25 EliasHIF2010 [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#25 EliasHIF2010 [S11]",
+     "touches": [
+      {
+       "time": "0:21.2",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:21.2 on a straight: EliasHIF2010 (ran into the car ahead (best overlap -0.1 m, closing 12 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:21.2",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#25 EliasHIF2010 [S11]"
+     ],
+     "at_fault": [
+      "#25 EliasHIF2010 [S11]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 7,
+   "time": "0:31.2",
+   "lap": 1,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 trex-Leclerc [S3]",
+     "touches": [
+      {
+       "time": "0:32.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:32.2 braking into T5: trex-Leclerc (ran into the car ahead (best overlap -0.2 m, closing 7 km/h)). Effect: toni2608 dropped P1 to P2.",
+   "touches": [
+    {
+     "time": "0:32.2",
+     "cars": [
+      "#69 trex-Leclerc [S3]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [
+      "#69 trex-Leclerc [S3]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 8,
+   "time": "0:46.2",
+   "lap": 1,
+   "cars": [
+    "#32 ONWEER-BT [S6]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 MV_Dylano [S9]",
+     "touches": [
+      {
+       "time": "0:47.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Dived in without being alongside enough",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:47.2 at the apex of T7: MV_Dylano (not alongside enough (1.9 m overlap at turn-in, needs 2.5)). Effect: ONWEER-BT lost 1.2 s, dropped P4 to P5.",
+   "touches": [
+    {
+     "time": "0:47.2",
+     "cars": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [
+      "#21 MV_Dylano [S9]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 9,
+   "time": "1:07.2",
+   "lap": 1,
+   "cars": [
+    "#88 sprintstar-1 [S8]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#88 sprintstar-1 [S8]",
+     "touches": [
+      {
+       "time": "1:08.2",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "1:08.2 on a straight: sprintstar-1 (ran into the car ahead (best overlap -0.1 m, closing 12 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:08.2",
+     "cars": [
+      "#88 sprintstar-1 [S8]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [
+      "#88 sprintstar-1 [S8]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 10,
+   "time": "1:33.6",
+   "lap": 2,
+   "cars": [
+    "#2 [QDR] PuckyFucky [S4]",
+    "#2 braaf-olifant [S7]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 MV_Dylano [S9]",
+     "touches": [
+      {
+       "time": "1:34.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 3,
+   "confidence": "low",
+   "why": "On the straight MV_Dylano moved 1.3 m beyond his line into [QDR] PuckyFucky, who was level with him (his own line would have missed by 1.8 m). PuckyFucky's slide off the T4 exit 10 s later, where braaf-olifant hit him, cannot be tied to that touch.",
+   "touches": [
+    {
+     "time": "1:34.6",
+     "cars": [
+      "#2 [QDR] PuckyFucky [S4]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [
+      "#21 MV_Dylano [S9]"
+     ],
+     "type": "Moved across on a straight",
+     "sev": 6
+    },
+    {
+     "time": "1:39.3",
+     "cars": [
+      "#2 [QDR] PuckyFucky [S4]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "1:44.5",
+     "cars": [
+      "#2 [QDR] PuckyFucky [S4]",
+      "#2 braaf-olifant [S7]"
+     ],
+     "at_fault": [],
+     "type": "Car already sliding",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 11,
+   "time": "1:37.0",
+   "lap": 2,
+   "cars": [
+    "#88 sprintstar-1 [S8]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#88 sprintstar-1 [S8]",
+     "touches": [
+      {
+       "time": "1:38.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Late move across into the car behind",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "1:38.0 braking into T4: sprintstar-1 (ran into the car ahead (best overlap 0.1 m, closing 18 km/h)). Effect: MV_Dylano lost 0.6 s.",
+   "touches": [
+    {
+     "time": "1:38.0",
+     "cars": [
+      "#88 sprintstar-1 [S8]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [
+      "#88 sprintstar-1 [S8]"
+     ],
+     "type": "Late move across into the car behind",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 12,
+   "time": "3:01.3",
+   "lap": 3,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#19 toni2608 [S5]",
+    "#32 ONWEER-BT [S6]",
+    "#88 sprintstar-1 [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#32 ONWEER-BT [S6]",
+     "touches": [
+      {
+       "time": "3:03.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "3:03.6 at the apex of T4: ONWEER-BT (ran into the car ahead (best overlap -0.4 m, closing 6 km/h)). Effect: trex-Leclerc dropped P4 to P5; toni2608 lost 0.7 s.",
+   "touches": [
+    {
+     "time": "3:02.3",
+     "cars": [
+      "#69 trex-Leclerc [S3]",
+      "#88 sprintstar-1 [S8]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "3:02.7",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#88 sprintstar-1 [S8]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "3:03.6",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#32 ONWEER-BT [S6]"
+     ],
+     "at_fault": [
+      "#32 ONWEER-BT [S6]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 13,
+   "time": "3:06.6",
+   "lap": 3,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#32 ONWEER-BT [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "3:07.6",
+     "cars": [
+      "#69 trex-Leclerc [S3]",
+      "#32 ONWEER-BT [S6]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 14,
+   "time": "3:21.3",
+   "lap": 3,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#19 toni2608 [S5]",
+    "#32 ONWEER-BT [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the car behind lost time",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "toni2608 moved 2.6 m across on the T5 exit with trex-Leclerc behind; a tap, only trex-Leclerc lost a place.",
+   "touches": [
+    {
+     "time": "3:22.3",
+     "cars": [
+      "#69 trex-Leclerc [S3]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "3:24.4",
+     "cars": [
+      "#69 trex-Leclerc [S3]",
+      "#32 ONWEER-BT [S6]"
+     ],
+     "at_fault": [],
+     "type": "Moved across on a straight",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 15,
+   "time": "3:47.8",
+   "lap": 3,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#32 ONWEER-BT [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the mover lost time",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "trex-Leclerc moved 1.3 m into ONWEER-BT at the T8 apex; only trex-Leclerc lost time.",
+   "touches": [
+    {
+     "time": "3:48.8",
+     "cars": [
+      "#69 trex-Leclerc [S3]",
+      "#32 ONWEER-BT [S6]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 16,
+   "time": "4:16.4",
+   "lap": 4,
+   "cars": [
+    "#32 ONWEER-BT [S6]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "4:17.4",
+     "cars": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [],
+     "type": "Unsafe rejoin into a car",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 17,
+   "time": "4:28.6",
+   "lap": 4,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 trex-Leclerc [S3]",
+     "touches": [
+      {
+       "time": "4:29.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "4:29.6 at the apex of T4: trex-Leclerc (ran into the car ahead (best overlap -0.0 m, closing 12 km/h)). Effect: MV_Dylano dropped P5 to P6.",
+   "touches": [
+    {
+     "time": "4:29.6",
+     "cars": [
+      "#69 trex-Leclerc [S3]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [
+      "#69 trex-Leclerc [S3]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 18,
+   "time": "4:45.6",
+   "lap": 4,
+   "cars": [
+    "#32 ONWEER-BT [S6]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#32 ONWEER-BT [S6]",
+     "touches": [
+      {
+       "time": "4:46.6",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "4:46.6 at the apex of T5: ONWEER-BT (inside car moved across into the car alongside (2.0 m)). Effect: MV_Dylano lost 2.6 s.",
+   "touches": [
+    {
+     "time": "4:46.6",
+     "cars": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [
+      "#32 ONWEER-BT [S6]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 19,
+   "time": "5:35.9",
+   "lap": 4,
+   "cars": [
+    "#32 ONWEER-BT [S6]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the mover lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "ONWEER-BT moved 2.0 m towards MV_Dylano on the straight; only ONWEER-BT lost time.",
+   "touches": [
+    {
+     "time": "5:36.9",
+     "cars": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [],
+     "type": "Moved across on a straight",
+     "sev": 0
+    },
+    {
+     "time": "5:37.6",
+     "cars": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 20,
+   "time": "5:53.4",
+   "lap": 5,
+   "cars": [
+    "#32 ONWEER-BT [S6]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#32 ONWEER-BT [S6]",
+     "touches": [
+      {
+       "time": "5:54.4",
+       "sev": 6
+      }
+     ],
+     "sev": 6,
+     "points": -8
+    },
+    {
+     "driver": "#21 MV_Dylano [S9]",
+     "touches": [
+      {
+       "time": "5:54.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across into a rejoining car",
+   "sev": 6,
+   "confidence": "low",
+   "why": "MV_Dylano was coming back from 1.0 s off the track alongside ONWEER-BT; ONWEER-BT moved 1.4 m beyond his line into him on the straight (his own line would have missed by 1.4 m) and MV_Dylano spun, losing 14.1 s. MV_Dylano's rejoin left little room, ONWEER-BT's move did the damage.",
+   "touches": [
+    {
+     "time": "5:54.4",
+     "cars": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "at_fault": [
+      "#32 ONWEER-BT [S6]",
+      "#21 MV_Dylano [S9]"
+     ],
+     "type": "Unsafe rejoin into a car",
+     "sev": 6
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 21,
+   "time": "6:46.6",
+   "lap": 5,
+   "cars": [
+    "#88 sprintstar-1 [S8]",
+    "#25 EliasHIF2010 [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#88 sprintstar-1 [S8]",
+     "touches": [
+      {
+       "time": "6:51.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Late move across on a straight",
+   "sev": 3,
+   "confidence": "low",
+   "why": "On the straight sprintstar-1 moved 3.8 m beyond his line across EliasHIF2010, who was right behind and closing (his own line would have missed by 3 m); EliasHIF2010 lost a place.",
+   "touches": [
+    {
+     "time": "6:47.6",
+     "cars": [
+      "#88 sprintstar-1 [S8]",
+      "#25 EliasHIF2010 [S11]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "6:51.0",
+     "cars": [
+      "#88 sprintstar-1 [S8]",
+      "#25 EliasHIF2010 [S11]"
+     ],
+     "at_fault": [
+      "#88 sprintstar-1 [S8]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "unsafe_rejoin-5-3-6",
+   "kind": "unsafe_rejoin",
+   "time": "0:06.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#69 trex-Leclerc [S3]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "toni2608 rejoined with trex-Leclerc 22 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-5-10-6",
+   "kind": "unsafe_rejoin",
+   "time": "0:06.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 clish224 [S10]"
+   ],
+   "call": "fault",
+   "type": "Unsafe rejoin (no contact)",
+   "why": "toni2608 rejoined at 295 km/h with clish224 10 m behind at 313 km/h; clish224 had to avoid (brake +1.00, steer 1.59, gap 1.4 m).",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 5
+  },
+  {
+   "id": "near_miss-7-2-13",
+   "kind": "near_miss",
+   "time": "0:13.1",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant [S7]",
+    "#58 NEX [S2]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.20 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-2-0-13",
+   "kind": "unsafe_rejoin",
+   "time": "0:13.7",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S2]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "NEX rejoined with TTV/GreMi_Gaming 58 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-1-10-15",
+   "kind": "near_miss",
+   "time": "0:15.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#21 clish224 [S10]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-2.06 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-3-4-15",
+   "kind": "near_miss",
+   "time": "0:15.3",
+   "lap": 1,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#2 [QDR] PuckyFucky [S4]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.72 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-10-2-15",
+   "kind": "near_miss",
+   "time": "0:15.5",
+   "lap": 1,
+   "cars": [
+    "#21 clish224 [S10]",
+    "#58 NEX [S2]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.23 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-2-7-16",
+   "kind": "near_miss",
+   "time": "0:16.9",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S2]",
+    "#2 braaf-olifant [S7]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "NEX moved 12.7 m towards braaf-olifant (overlap -0.8 m, gap 0.34 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-7-10-19",
+   "kind": "near_miss",
+   "time": "0:19.1",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant [S7]",
+    "#21 clish224 [S10]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "braaf-olifant moved 3.7 m towards clish224 (overlap 0.6 m, gap 1.20 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-10-7-19",
+   "kind": "near_miss",
+   "time": "0:19.1",
+   "lap": 1,
+   "cars": [
+    "#21 clish224 [S10]",
+    "#2 braaf-olifant [S7]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "clish224 moved 4.5 m towards braaf-olifant (overlap 0.6 m, gap 1.20 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-10-1-20",
+   "kind": "near_miss",
+   "time": "0:20.4",
+   "lap": 1,
+   "cars": [
+    "#21 clish224 [S10]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.00 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-9-1-23",
+   "kind": "near_miss",
+   "time": "0:23.2",
+   "lap": 1,
+   "cars": [
+    "#21 MV_Dylano [S9]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.89 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-0-5-30",
+   "kind": "near_miss",
+   "time": "0:30.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "TTV/GreMi_Gaming moved 2.8 m towards toni2608 with 2.2 m overlap; toni2608 had to avoid (brake +0.44, steer 0.16, wheels off 0, gap 0.20 m).",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S0]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 4
+  },
+  {
+   "id": "near_miss-9-0-49",
+   "kind": "near_miss",
+   "time": "0:49.3",
+   "lap": 1,
+   "cars": [
+    "#21 MV_Dylano [S9]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-2.06 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "wrong_way-7-105",
+   "kind": "wrong_way",
+   "time": "1:45.2",
+   "lap": 2,
+   "cars": [
+    "#2 braaf-olifant [S7]"
+   ],
+   "call": "none",
+   "type": "Turned around after a contact",
+   "why": "braaf-olifant spun in the T4 contact at 1:44.5; aftermath.",
+   "sev": 0,
+   "steward_checked": true
+  },
+  {
+   "id": "near_miss-3-5-184",
+   "kind": "near_miss",
+   "time": "3:04.8",
+   "lap": 3,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "trex-Leclerc moved 4.5 m towards toni2608 (overlap 1.7 m, gap -0.05 m) but the other car did not have to react."
+  },
+  {
+   "id": "weave-3-6-191",
+   "kind": "weave",
+   "time": "3:11.0",
+   "lap": 3,
+   "cars": [
+    "#69 trex-Leclerc [S3]",
+    "#32 ONWEER-BT [S6]"
+   ],
+   "call": "fault",
+   "type": "Weaving in front of a close car",
+   "why": "trex-Leclerc changed direction 3 times on a straight with ONWEER-BT 4.4 m behind.",
+   "at_fault": [
+    {
+     "driver": "#69 trex-Leclerc [S3]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "near_miss-6-9-289",
+   "kind": "near_miss",
+   "time": "4:49.0",
+   "lap": 4,
+   "cars": [
+    "#32 ONWEER-BT [S6]",
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.23 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-9-6-289",
+   "kind": "near_miss",
+   "time": "4:49.6",
+   "lap": 4,
+   "cars": [
+    "#21 MV_Dylano [S9]",
+    "#32 ONWEER-BT [S6]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.23 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-9-6-303",
+   "kind": "unsafe_rejoin",
+   "time": "5:03.7",
+   "lap": 4,
+   "cars": [
+    "#21 MV_Dylano [S9]",
+    "#32 ONWEER-BT [S6]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-2.69 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-9-6-306",
+   "kind": "near_miss",
+   "time": "5:06.8",
+   "lap": 4,
+   "cars": [
+    "#21 MV_Dylano [S9]",
+    "#32 ONWEER-BT [S6]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-2.69 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "wrong_way-9-358",
+   "kind": "wrong_way",
+   "time": "5:58.0",
+   "lap": 5,
+   "cars": [
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  },
+  {
+   "id": "wrong_way-9-362",
+   "kind": "wrong_way",
+   "time": "6:02.9",
+   "lap": 5,
+   "cars": [
+    "#21 MV_Dylano [S9]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  }
+ ],
+ "summary": {
+  "incidents": 21,
+  "faults": 12,
+  "both": 1,
+  "ri": 1,
+  "none": 7,
+  "no_contact_faults": 3,
+  "points": {
+   "#21 clish224 [S10]": -12,
+   "#32 ONWEER-BT [S6]": -12,
+   "#69 trex-Leclerc [S3]": -5,
+   "#19 toni2608 [S5]": -5,
+   "#21 MV_Dylano [S9]": -3,
+   "#3 TTV/GreMi_Gaming [S0]": -3,
+   "#88 sprintstar-1 [S8]": -2.5,
+   "#8 Stepino81 [S1]": -1,
+   "#25 EliasHIF2010 [S11]": -0.5
+  }
+ }
+}

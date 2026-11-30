@@ -1,0 +1,1545 @@
+{
+"recording": "2026-11-13_16-18-12_Texas",
+"track": "Texas",
+"scanned_until": 680.7,
+"field_line_cover": 0.996,
+"laps_total": 5,
+"candidates": [
+{
+"id": "contact-3-7-8-10-8",
+"kind": "contact",
+"t": 8.1,
+"te": 10.3,
+"time": "0:08.1",
+"lap": 1,
+"cars": [
+"#86 Overfast-_ [S3]",
+"#88 sprintstar-1 [S7]",
+"#3 Mercedes '26 #3 [S8]",
+"#8 Stepino81 [S10]"
+],
+"car_ids": [
+3,
+7,
+8,
+10
+],
+"host": false,
+"complete": 1.0,
+"touches": 3,
+"facts_n": 1,
+"severity": 2
+},
+{
+"id": "near_miss-8-0-9",
+"kind": "near_miss",
+"t": 9.0,
+"te": 9.5,
+"time": "0:09.0",
+"lap": 1,
+"cars": [
+"#3 Mercedes '26 #3 [S8]",
+"#20 QDR_SHW1KS [S0]"
+],
+"car_ids": [
+8,
+0
+],
+"host": false,
+"moved_toward_m": 3.2,
+"other_moved_away_m": 1.6,
+"min_gap_m": -0.48,
+"overlap_m": 3.5,
+"other_reaction": {
+"extra_brake": 0.36,
+"steer_away": 1.34,
+"wheels_off": 0,
+"max_slip": 19,
+"slower_than_normal_kmh": null
+},
+"speed": 137
+},
+{
+"id": "contact-0-11-9",
+"kind": "contact",
+"t": 9.8,
+"te": 10.7,
+"time": "0:09.8",
+"lap": 1,
+"cars": [
+"#20 QDR_SHW1KS [S0]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+0,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 2,
+"severity": 1
+},
+{
+"id": "near_miss-10-8-9",
+"kind": "near_miss",
+"t": 9.8,
+"te": 10.2,
+"time": "0:09.8",
+"lap": 1,
+"cars": [
+"#8 Stepino81 [S10]",
+"#3 Mercedes '26 #3 [S8]"
+],
+"car_ids": [
+10,
+8
+],
+"host": false,
+"moved_toward_m": 8.9,
+"other_moved_away_m": 7.1,
+"min_gap_m": -0.15,
+"overlap_m": -0.5,
+"other_reaction": {
+"extra_brake": 0.04,
+"steer_away": 0.56,
+"wheels_off": 0,
+"max_slip": 19,
+"slower_than_normal_kmh": null
+},
+"speed": 85
+},
+{
+"id": "near_miss-10-0-11",
+"kind": "near_miss",
+"t": 11.1,
+"te": 11.5,
+"time": "0:11.1",
+"lap": 1,
+"cars": [
+"#8 Stepino81 [S10]",
+"#20 QDR_SHW1KS [S0]"
+],
+"car_ids": [
+10,
+0
+],
+"host": false,
+"moved_toward_m": 5.3,
+"other_moved_away_m": 1.1,
+"min_gap_m": -0.83,
+"overlap_m": 2.4,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.12,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": null
+},
+"speed": 48
+},
+{
+"id": "near_miss-10-11-11",
+"kind": "near_miss",
+"t": 11.1,
+"te": 11.5,
+"time": "0:11.1",
+"lap": 1,
+"cars": [
+"#8 Stepino81 [S10]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+10,
+11
+],
+"host": false,
+"moved_toward_m": 5.3,
+"other_moved_away_m": -0.3,
+"min_gap_m": -0.28,
+"overlap_m": 3.7,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.19,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 48
+},
+{
+"id": "contact-1-6-11",
+"kind": "contact",
+"t": 11.2,
+"te": 11.7,
+"time": "0:11.2",
+"lap": 1,
+"cars": [
+"#58 NEX [S1]",
+"#2 Williams '26 #2 [S6]"
+],
+"car_ids": [
+1,
+6
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 3,
+"severity": 1
+},
+{
+"id": "unsafe_rejoin-3-6-11",
+"kind": "unsafe_rejoin",
+"t": 11.6,
+"te": 13.3,
+"time": "0:11.6",
+"lap": 1,
+"cars": [
+"#86 Overfast-_ [S3]",
+"#2 Williams '26 #2 [S6]"
+],
+"car_ids": [
+3,
+6
+],
+"host": false,
+"off_s": 1.6,
+"rejoin_speed": 16,
+"other_speed": 86,
+"other_behind_m": 2,
+"min_gap_m": -0.15,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.16,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "unsafe_rejoin-3-7-11",
+"kind": "unsafe_rejoin",
+"t": 11.6,
+"te": 13.3,
+"time": "0:11.6",
+"lap": 1,
+"cars": [
+"#86 Overfast-_ [S3]",
+"#88 sprintstar-1 [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"off_s": 1.6,
+"rejoin_speed": 16,
+"other_speed": 58,
+"other_behind_m": 2,
+"min_gap_m": 8.87,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.38,
+"wheels_off": 4,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "near_miss-1-4-12",
+"kind": "near_miss",
+"t": 12.9,
+"te": 13.5,
+"time": "0:12.9",
+"lap": 1,
+"cars": [
+"#58 NEX [S1]",
+"#15 stijntjegeffie [S4]"
+],
+"car_ids": [
+1,
+4
+],
+"host": false,
+"moved_toward_m": 4.0,
+"other_moved_away_m": 2.7,
+"min_gap_m": -0.1,
+"overlap_m": 1.7,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.12,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": null
+},
+"speed": 120
+},
+{
+"id": "contact-9-10-16",
+"kind": "contact",
+"t": 16.3,
+"te": 16.9,
+"time": "0:16.3",
+"lap": 1,
+"cars": [
+"#19 toni2608 [S9]",
+"#8 Stepino81 [S10]"
+],
+"car_ids": [
+9,
+10
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 4,
+"severity": 0
+},
+{
+"id": "contact-1-4-8-16",
+"kind": "contact",
+"t": 16.7,
+"te": 19.4,
+"time": "0:16.7",
+"lap": 1,
+"cars": [
+"#58 NEX [S1]",
+"#15 stijntjegeffie [S4]",
+"#3 Mercedes '26 #3 [S8]"
+],
+"car_ids": [
+1,
+4,
+8
+],
+"host": false,
+"complete": 1.0,
+"touches": 2,
+"facts_n": 5,
+"severity": 2
+},
+{
+"id": "near_miss-4-5-18",
+"kind": "near_miss",
+"t": 18.9,
+"te": 19.6,
+"time": "0:18.9",
+"lap": 1,
+"cars": [
+"#15 stijntjegeffie [S4]",
+"#3 TTV/GreMi_Gaming [S5]"
+],
+"car_ids": [
+4,
+5
+],
+"host": true,
+"moved_toward_m": 3.2,
+"other_moved_away_m": 1.1,
+"min_gap_m": 0.37,
+"overlap_m": 1.3,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.12,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 271
+},
+{
+"id": "near_miss-1-5-20",
+"kind": "near_miss",
+"t": 20.6,
+"te": 21.3,
+"time": "0:20.6",
+"lap": 1,
+"cars": [
+"#58 NEX [S1]",
+"#3 TTV/GreMi_Gaming [S5]"
+],
+"car_ids": [
+1,
+5
+],
+"host": true,
+"moved_toward_m": 6.1,
+"other_moved_away_m": 3.2,
+"min_gap_m": 0.11,
+"overlap_m": -0.7,
+"other_reaction": {
+"extra_brake": 0.15,
+"steer_away": 0.16,
+"wheels_off": 0,
+"max_slip": 3,
+"slower_than_normal_kmh": null
+},
+"speed": 247
+},
+{
+"id": "near_miss-1-4-21",
+"kind": "near_miss",
+"t": 21.0,
+"te": 21.5,
+"time": "0:21.0",
+"lap": 1,
+"cars": [
+"#58 NEX [S1]",
+"#15 stijntjegeffie [S4]"
+],
+"car_ids": [
+1,
+4
+],
+"host": false,
+"moved_toward_m": 6.1,
+"other_moved_away_m": 4.8,
+"min_gap_m": -1.82,
+"overlap_m": 1.9,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.94,
+"wheels_off": 4,
+"max_slip": 50,
+"slower_than_normal_kmh": null
+},
+"speed": 228
+},
+{
+"id": "contact-10-11-21",
+"kind": "contact",
+"t": 21.2,
+"te": 22.0,
+"time": "0:21.2",
+"lap": 1,
+"cars": [
+"#8 Stepino81 [S10]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+10,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 6,
+"severity": 1
+},
+{
+"id": "contact-7-8-29",
+"kind": "contact",
+"t": 29.4,
+"te": 29.5,
+"time": "0:29.4",
+"lap": 1,
+"cars": [
+"#88 sprintstar-1 [S7]",
+"#3 Mercedes '26 #3 [S8]"
+],
+"car_ids": [
+7,
+8
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 7,
+"severity": 2
+},
+{
+"id": "contact-9-11-44",
+"kind": "contact",
+"t": 44.3,
+"te": 45.0,
+"time": "0:44.3",
+"lap": 1,
+"cars": [
+"#19 toni2608 [S9]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+9,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 8,
+"severity": 1
+},
+{
+"id": "near_miss-9-6-55",
+"kind": "near_miss",
+"t": 55.1,
+"te": 55.1,
+"time": "0:55.1",
+"lap": 1,
+"cars": [
+"#19 toni2608 [S9]",
+"#2 Williams '26 #2 [S6]"
+],
+"car_ids": [
+9,
+6
+],
+"host": false,
+"moved_toward_m": 4.8,
+"other_moved_away_m": 1.7,
+"min_gap_m": 0.15,
+"overlap_m": 3.8,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.0,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": null
+},
+"speed": 293
+},
+{
+"id": "contact-6-11-63",
+"kind": "contact",
+"t": 63.8,
+"te": 64.1,
+"time": "1:03.8",
+"lap": 1,
+"cars": [
+"#2 Williams '26 #2 [S6]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+6,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 9,
+"severity": 1
+},
+{
+"id": "contact-1-5-6-68",
+"kind": "contact",
+"t": 68.1,
+"te": 70.8,
+"time": "1:08.1",
+"lap": 1,
+"cars": [
+"#58 NEX [S1]",
+"#3 TTV/GreMi_Gaming [S5]",
+"#2 Williams '26 #2 [S6]"
+],
+"car_ids": [
+1,
+5,
+6
+],
+"host": true,
+"complete": 1.0,
+"touches": 2,
+"facts_n": 10,
+"severity": 1
+},
+{
+"id": "near_miss-2-6-77",
+"kind": "near_miss",
+"t": 77.4,
+"te": 78.3,
+"time": "1:17.4",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S2]",
+"#2 Williams '26 #2 [S6]"
+],
+"car_ids": [
+2,
+6
+],
+"host": false,
+"moved_toward_m": 7.4,
+"other_moved_away_m": 2.7,
+"min_gap_m": 0.22,
+"overlap_m": -0.3,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.31,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": null
+},
+"speed": 56
+},
+{
+"id": "near_miss-2-7-78",
+"kind": "near_miss",
+"t": 78.4,
+"te": 78.4,
+"time": "1:18.4",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S2]",
+"#88 sprintstar-1 [S7]"
+],
+"car_ids": [
+2,
+7
+],
+"host": false,
+"moved_toward_m": 2.5,
+"other_moved_away_m": -0.4,
+"min_gap_m": 0.07,
+"overlap_m": -0.6,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.27,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 55
+},
+{
+"id": "contact-5-11-95",
+"kind": "contact",
+"t": 95.3,
+"te": 95.5,
+"time": "1:35.3",
+"lap": 1,
+"cars": [
+"#3 TTV/GreMi_Gaming [S5]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+5,
+11
+],
+"host": true,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 11,
+"severity": 1
+},
+{
+"id": "near_miss-10-11-108",
+"kind": "near_miss",
+"t": 108.0,
+"te": 108.2,
+"time": "1:48.0",
+"lap": 2,
+"cars": [
+"#8 Stepino81 [S10]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+10,
+11
+],
+"host": false,
+"moved_toward_m": 1.9,
+"other_moved_away_m": 0.4,
+"min_gap_m": 0.11,
+"overlap_m": 0.2,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.19,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": 12
+},
+"speed": 84
+},
+{
+"id": "contact-2-9-110",
+"kind": "contact",
+"t": 110.3,
+"te": 111.0,
+"time": "1:50.3",
+"lap": 2,
+"cars": [
+"#8 niet_Lars123 [S2]",
+"#19 toni2608 [S9]"
+],
+"car_ids": [
+2,
+9
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 12,
+"severity": 0
+},
+{
+"id": "contact-10-11-115",
+"kind": "contact",
+"t": 115.1,
+"te": 115.3,
+"time": "1:55.1",
+"lap": 2,
+"cars": [
+"#8 Stepino81 [S10]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+10,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 13,
+"severity": 1
+},
+{
+"id": "contact-9-10-128",
+"kind": "contact",
+"t": 128.7,
+"te": 128.8,
+"time": "2:08.7",
+"lap": 2,
+"cars": [
+"#19 toni2608 [S9]",
+"#8 Stepino81 [S10]"
+],
+"car_ids": [
+9,
+10
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 14,
+"severity": 1
+},
+{
+"id": "contact-5-11-140",
+"kind": "contact",
+"t": 140.1,
+"te": 141.1,
+"time": "2:20.1",
+"lap": 2,
+"cars": [
+"#3 TTV/GreMi_Gaming [S5]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+5,
+11
+],
+"host": true,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 15,
+"severity": 1
+},
+{
+"id": "near_miss-11-6-163",
+"kind": "near_miss",
+"t": 163.6,
+"te": 163.9,
+"time": "2:43.6",
+"lap": 2,
+"cars": [
+"#2 Ferrari '26 #2 [S11]",
+"#2 Williams '26 #2 [S6]"
+],
+"car_ids": [
+11,
+6
+],
+"host": false,
+"moved_toward_m": 2.2,
+"other_moved_away_m": 0.7,
+"min_gap_m": 0.38,
+"overlap_m": 4.1,
+"other_reaction": {
+"extra_brake": 0.11,
+"steer_away": 0.34,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": 2
+},
+"speed": 188
+},
+{
+"id": "near_miss-5-1-165",
+"kind": "near_miss",
+"t": 165.6,
+"te": 166.2,
+"time": "2:45.6",
+"lap": 2,
+"cars": [
+"#3 TTV/GreMi_Gaming [S5]",
+"#58 NEX [S1]"
+],
+"car_ids": [
+5,
+1
+],
+"host": true,
+"moved_toward_m": 2.6,
+"other_moved_away_m": 1.1,
+"min_gap_m": 0.34,
+"overlap_m": 3.1,
+"other_reaction": {
+"extra_brake": 0.22,
+"steer_away": 0.16,
+"wheels_off": 0,
+"max_slip": 3,
+"slower_than_normal_kmh": 2
+},
+"speed": 137
+},
+{
+"id": "contact-6-11-166",
+"kind": "contact",
+"t": 166.4,
+"te": 166.8,
+"time": "2:46.4",
+"lap": 2,
+"cars": [
+"#2 Williams '26 #2 [S6]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+6,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 16,
+"severity": 0
+},
+{
+"id": "contact-1-5-187",
+"kind": "contact",
+"t": 187.2,
+"te": 187.5,
+"time": "3:07.2",
+"lap": 2,
+"cars": [
+"#58 NEX [S1]",
+"#3 TTV/GreMi_Gaming [S5]"
+],
+"car_ids": [
+1,
+5
+],
+"host": true,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 17,
+"severity": 0
+},
+{
+"id": "near_miss-1-11-206",
+"kind": "near_miss",
+"t": 206.0,
+"te": 206.2,
+"time": "3:26.0",
+"lap": 3,
+"cars": [
+"#58 NEX [S1]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+1,
+11
+],
+"host": false,
+"moved_toward_m": 2.3,
+"other_moved_away_m": 0.6,
+"min_gap_m": 0.51,
+"overlap_m": -0.4,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.37,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": 11
+},
+"speed": 89
+},
+{
+"id": "contact-5-6-240",
+"kind": "contact",
+"t": 240.2,
+"te": 241.0,
+"time": "4:00.2",
+"lap": 3,
+"cars": [
+"#3 TTV/GreMi_Gaming [S5]",
+"#2 Williams '26 #2 [S6]"
+],
+"car_ids": [
+5,
+6
+],
+"host": true,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 18,
+"severity": 1
+},
+{
+"id": "contact-2-6-11-258",
+"kind": "contact",
+"t": 258.4,
+"te": 267.2,
+"time": "4:18.4",
+"lap": 3,
+"cars": [
+"#8 niet_Lars123 [S2]",
+"#2 Williams '26 #2 [S6]",
+"#2 Ferrari '26 #2 [S11]"
+],
+"car_ids": [
+2,
+6,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 3,
+"facts_n": 19,
+"severity": 1
+},
+{
+"id": "near_miss-11-2-270",
+"kind": "near_miss",
+"t": 270.3,
+"te": 270.5,
+"time": "4:30.3",
+"lap": 3,
+"cars": [
+"#2 Ferrari '26 #2 [S11]",
+"#8 niet_Lars123 [S2]"
+],
+"car_ids": [
+11,
+2
+],
+"host": false,
+"moved_toward_m": 2.2,
+"other_moved_away_m": 0.4,
+"min_gap_m": -0.07,
+"overlap_m": 1.0,
+"other_reaction": {
+"extra_brake": 0.02,
+"steer_away": 0.12,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": 4
+},
+"speed": 153
+}
+],
+"game_contacts": 25,
+"game_penalties": [
+{
+"t": 12.229,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 8,
+"other": 10,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+},
+{
+"t": 12.229,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 10,
+"other": 8,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#8 Stepino81 [S10]"
+},
+{
+"t": 13.793,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 0,
+"other": 11,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S0]"
+},
+{
+"t": 13.963,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 7,
+"other": 3,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#88 sprintstar-1 [S7]"
+},
+{
+"t": 18.708,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#58 NEX [S1]"
+},
+{
+"t": 21.962,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 10,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#8 Stepino81 [S10]"
+},
+{
+"t": 22.157,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 9,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#19 toni2608 [S9]"
+},
+{
+"t": 23.853,
+"code": "PENA",
+"penalty": 16,
+"infringement": 42,
+"car": 4,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 255,
+"car_name": "#15 stijntjegeffie [S4]"
+},
+{
+"t": 25.163,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 1,
+"other": 4,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#58 NEX [S1]"
+},
+{
+"t": 28.629,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 8,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+},
+{
+"t": 34.55,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#58 NEX [S1]"
+},
+{
+"t": 36.326,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 8,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+},
+{
+"t": 76.276,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 77.779,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#8 niet_Lars123 [S2]"
+},
+{
+"t": 90.913,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 5,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#3 TTV/GreMi_Gaming [S5]"
+},
+{
+"t": 97.845,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#58 NEX [S1]"
+},
+{
+"t": 97.869,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 1,
+"other": 255,
+"time": 2,
+"lap": 1,
+"places": 0,
+"car_name": "#58 NEX [S1]"
+},
+{
+"t": 115.614,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S0]"
+},
+{
+"t": 119.39,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 11,
+"other": 10,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 119.438,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 11,
+"other": 10,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 160.527,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 8,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+},
+{
+"t": 160.563,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 8,
+"other": 255,
+"time": 2,
+"lap": 2,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+},
+{
+"t": 163.563,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 8,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+},
+{
+"t": 171.605,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#58 NEX [S1]"
+},
+{
+"t": 173.817,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 174.296,
+"code": "PENA",
+"penalty": 5,
+"infringement": 7,
+"car": 6,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#2 Williams '26 #2 [S6]"
+},
+{
+"t": 185.567,
+"code": "PENA",
+"penalty": 4,
+"infringement": 28,
+"car": 7,
+"other": 255,
+"time": 2,
+"lap": 2,
+"places": 0,
+"car_name": "#88 sprintstar-1 [S7]"
+},
+{
+"t": 186.98,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 186.998,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 11,
+"other": 255,
+"time": 2,
+"lap": 2,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 194.567,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#8 niet_Lars123 [S2]"
+},
+{
+"t": 219.324,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 5,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#3 TTV/GreMi_Gaming [S5]"
+},
+{
+"t": 222.827,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 9,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#19 toni2608 [S9]"
+},
+{
+"t": 224.317,
+"code": "PENA",
+"penalty": 4,
+"infringement": 28,
+"car": 6,
+"other": 255,
+"time": 2,
+"lap": 3,
+"places": 0,
+"car_name": "#2 Williams '26 #2 [S6]"
+},
+{
+"t": 225.342,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 9,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#19 toni2608 [S9]"
+},
+{
+"t": 225.384,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 9,
+"other": 255,
+"time": 2,
+"lap": 3,
+"places": 0,
+"car_name": "#19 toni2608 [S9]"
+},
+{
+"t": 229.979,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 9,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#19 toni2608 [S9]"
+},
+{
+"t": 277.401,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S0]"
+},
+{
+"t": 281.855,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 8,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+},
+{
+"t": 285.697,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 294.484,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S0]"
+},
+{
+"t": 294.502,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 0,
+"other": 255,
+"time": 2,
+"lap": 4,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S0]"
+},
+{
+"t": 309.035,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S0]"
+},
+{
+"t": 372.966,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S0]"
+},
+{
+"t": 382.117,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 382.675,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 6,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#2 Williams '26 #2 [S6]"
+},
+{
+"t": 384.651,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 384.663,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 11,
+"other": 255,
+"time": 2,
+"lap": 4,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 386.729,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#2 Ferrari '26 #2 [S11]"
+},
+{
+"t": 429.213,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 9,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#19 toni2608 [S9]"
+},
+{
+"t": 439.381,
+"code": "PENA",
+"penalty": 4,
+"infringement": 7,
+"car": 8,
+"other": 255,
+"time": 3,
+"lap": 4,
+"places": 0,
+"car_name": "#3 Mercedes '26 #3 [S8]"
+}
+]
+}

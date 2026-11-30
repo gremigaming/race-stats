@@ -1,0 +1,1401 @@
+{
+"recording": "2026-11-15_15-50-35_Mexico",
+"track": "Mexico",
+"scanned_until": 432.7,
+"field_line_cover": 0.996,
+"laps_total": 5,
+"candidates": [
+{
+"id": "contact-5-8-10-11-6",
+"kind": "contact",
+"t": 6.1,
+"te": 8.8,
+"time": "0:06.1",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#69 trex-Leclerc [S8]",
+"#8 lars.mudde [S10]",
+"#13 odeezy5033 [S11]"
+],
+"car_ids": [
+5,
+8,
+10,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 3,
+"facts_n": 1,
+"severity": 2
+},
+{
+"id": "unsafe_rejoin-11-1-8",
+"kind": "unsafe_rejoin",
+"t": 8.1,
+"te": 9.2,
+"time": "0:08.1",
+"lap": 1,
+"cars": [
+"#13 odeezy5033 [S11]",
+"#3 TTV/GreMi_Gaming [S1]"
+],
+"car_ids": [
+11,
+1
+],
+"host": true,
+"off_s": 1.0,
+"rejoin_speed": 201,
+"other_speed": 293,
+"other_behind_m": 17,
+"min_gap_m": -1.74,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.32,
+"steer_away": 0.05,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "unsafe_rejoin-11-9-8",
+"kind": "unsafe_rejoin",
+"t": 8.1,
+"te": 9.2,
+"time": "0:08.1",
+"lap": 1,
+"cars": [
+"#13 odeezy5033 [S11]",
+"#2 f7edd1e [S9]"
+],
+"car_ids": [
+11,
+9
+],
+"host": false,
+"off_s": 1.0,
+"rejoin_speed": 201,
+"other_speed": 289,
+"other_behind_m": 32,
+"min_gap_m": -0.96,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.13,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "unsafe_rejoin-5-9-8",
+"kind": "unsafe_rejoin",
+"t": 8.4,
+"te": 10.1,
+"time": "0:08.4",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#2 f7edd1e [S9]"
+],
+"car_ids": [
+5,
+9
+],
+"host": false,
+"off_s": 1.6,
+"rejoin_speed": 168,
+"other_speed": 293,
+"other_behind_m": 5,
+"min_gap_m": 0.02,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.13,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "unsafe_rejoin-10-1-8",
+"kind": "unsafe_rejoin",
+"t": 8.4,
+"te": 9.6,
+"time": "0:08.4",
+"lap": 1,
+"cars": [
+"#8 lars.mudde [S10]",
+"#3 TTV/GreMi_Gaming [S1]"
+],
+"car_ids": [
+10,
+1
+],
+"host": true,
+"off_s": 1.1,
+"rejoin_speed": 173,
+"other_speed": 278,
+"other_behind_m": 11,
+"min_gap_m": -0.3,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.32,
+"steer_away": 0.03,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "near_miss-5-8-8",
+"kind": "near_miss",
+"t": 8.8,
+"te": 9.0,
+"time": "0:08.8",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+5,
+8
+],
+"host": false,
+"moved_toward_m": 9.8,
+"other_moved_away_m": 7.3,
+"min_gap_m": -1.96,
+"overlap_m": 1.4,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.1,
+"wheels_off": 4,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 186
+},
+{
+"id": "near_miss-5-9-10",
+"kind": "near_miss",
+"t": 10.1,
+"te": 10.4,
+"time": "0:10.1",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#2 f7edd1e [S9]"
+],
+"car_ids": [
+5,
+9
+],
+"host": false,
+"moved_toward_m": 2.7,
+"other_moved_away_m": 0.6,
+"min_gap_m": 0.02,
+"overlap_m": -0.1,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.13,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 165
+},
+{
+"id": "near_miss-11-10-11",
+"kind": "near_miss",
+"t": 11.3,
+"te": 11.9,
+"time": "0:11.3",
+"lap": 1,
+"cars": [
+"#13 odeezy5033 [S11]",
+"#8 lars.mudde [S10]"
+],
+"car_ids": [
+11,
+10
+],
+"host": false,
+"moved_toward_m": 7.4,
+"other_moved_away_m": 5.6,
+"min_gap_m": 0.48,
+"overlap_m": 2.4,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.11,
+"wheels_off": 4,
+"max_slip": 0,
+"slower_than_normal_kmh": null
+},
+"speed": 66
+},
+{
+"id": "near_miss-3-4-15",
+"kind": "near_miss",
+"t": 15.6,
+"te": 15.7,
+"time": "0:15.6",
+"lap": 1,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#86 Overfast-_ [S4]"
+],
+"car_ids": [
+3,
+4
+],
+"host": false,
+"moved_toward_m": 2.2,
+"other_moved_away_m": -0.6,
+"min_gap_m": 1.3,
+"overlap_m": -0.0,
+"other_reaction": {
+"extra_brake": 0.47,
+"steer_away": 0.16,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 293
+},
+{
+"id": "contact-1-2-17",
+"kind": "contact",
+"t": 17.7,
+"te": 18.7,
+"time": "0:17.7",
+"lap": 1,
+"cars": [
+"#3 TTV/GreMi_Gaming [S1]",
+"#15 vanderdeured [S2]"
+],
+"car_ids": [
+1,
+2
+],
+"host": true,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 2,
+"severity": 1
+},
+{
+"id": "contact-3-7-20",
+"kind": "contact",
+"t": 20.5,
+"te": 20.7,
+"time": "0:20.5",
+"lap": 1,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#20 QDR_SHW1KS [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 3,
+"severity": 2
+},
+{
+"id": "contact-0-6-20",
+"kind": "contact",
+"t": 20.7,
+"te": 20.9,
+"time": "0:20.7",
+"lap": 1,
+"cars": [
+"#8 Stepino81 [S0]",
+"#19 toni2608 [S6]"
+],
+"car_ids": [
+0,
+6
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 4,
+"severity": 0
+},
+{
+"id": "unsafe_rejoin-6-5-23",
+"kind": "unsafe_rejoin",
+"t": 23.7,
+"te": 28.2,
+"time": "0:23.7",
+"lap": 1,
+"cars": [
+"#19 toni2608 [S6]",
+"#8 niet_Lars123 [S5]"
+],
+"car_ids": [
+6,
+5
+],
+"host": false,
+"off_s": 4.4,
+"rejoin_speed": 31,
+"other_speed": 84,
+"other_behind_m": 29,
+"min_gap_m": -2.07,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.12,
+"steer_away": 0.34,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "unsafe_rejoin-6-10-23",
+"kind": "unsafe_rejoin",
+"t": 23.7,
+"te": 28.2,
+"time": "0:23.7",
+"lap": 1,
+"cars": [
+"#19 toni2608 [S6]",
+"#8 lars.mudde [S10]"
+],
+"car_ids": [
+6,
+10
+],
+"host": false,
+"off_s": 4.4,
+"rejoin_speed": 31,
+"other_speed": 81,
+"other_behind_m": 35,
+"min_gap_m": -1.98,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.28,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "contact-5-10-25",
+"kind": "contact",
+"t": 25.3,
+"te": 25.7,
+"time": "0:25.3",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#8 lars.mudde [S10]"
+],
+"car_ids": [
+5,
+10
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 5,
+"severity": 0
+},
+{
+"id": "near_miss-6-5-29",
+"kind": "near_miss",
+"t": 29.7,
+"te": 29.7,
+"time": "0:29.7",
+"lap": 1,
+"cars": [
+"#19 toni2608 [S6]",
+"#8 niet_Lars123 [S5]"
+],
+"car_ids": [
+6,
+5
+],
+"host": false,
+"moved_toward_m": 3.1,
+"other_moved_away_m": 1.2,
+"min_gap_m": -2.07,
+"overlap_m": -0.2,
+"other_reaction": {
+"extra_brake": 0.12,
+"steer_away": 0.34,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": null
+},
+"speed": 64
+},
+{
+"id": "contact-3-7-33",
+"kind": "contact",
+"t": 33.4,
+"te": 33.4,
+"time": "0:33.4",
+"lap": 1,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#20 QDR_SHW1KS [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 6,
+"severity": 2
+},
+{
+"id": "contact-5-6-34",
+"kind": "contact",
+"t": 34.9,
+"te": 35.7,
+"time": "0:34.9",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#19 toni2608 [S6]"
+],
+"car_ids": [
+5,
+6
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 7,
+"severity": 0
+},
+{
+"id": "unsafe_rejoin-1-2-38",
+"kind": "unsafe_rejoin",
+"t": 38.3,
+"te": 38.9,
+"time": "0:38.3",
+"lap": 1,
+"cars": [
+"#3 TTV/GreMi_Gaming [S1]",
+"#15 vanderdeured [S2]"
+],
+"car_ids": [
+1,
+2
+],
+"host": true,
+"off_s": 0.5,
+"rejoin_speed": 80,
+"other_speed": 95,
+"other_behind_m": 35,
+"min_gap_m": 9.0,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.98,
+"steer_away": 0.25,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "contact-3-7-39",
+"kind": "contact",
+"t": 39.5,
+"te": 40.3,
+"time": "0:39.5",
+"lap": 1,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#20 QDR_SHW1KS [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"complete": 1.0,
+"touches": 2,
+"facts_n": 8,
+"severity": 2
+},
+{
+"id": "contact-5-10-42",
+"kind": "contact",
+"t": 42.7,
+"te": 43.7,
+"time": "0:42.7",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#8 lars.mudde [S10]"
+],
+"car_ids": [
+5,
+10
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 9,
+"severity": 1
+},
+{
+"id": "contact-5-10-49",
+"kind": "contact",
+"t": 49.6,
+"te": 50.6,
+"time": "0:49.6",
+"lap": 1,
+"cars": [
+"#8 niet_Lars123 [S5]",
+"#8 lars.mudde [S10]"
+],
+"car_ids": [
+5,
+10
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 10,
+"severity": 1
+},
+{
+"id": "unsafe_rejoin-3-8-68",
+"kind": "unsafe_rejoin",
+"t": 68.6,
+"te": 69.4,
+"time": "1:08.6",
+"lap": 1,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+3,
+8
+],
+"host": false,
+"off_s": 0.7,
+"rejoin_speed": 72,
+"other_speed": 121,
+"other_behind_m": 56,
+"min_gap_m": 9.0,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.17,
+"steer_away": 0.42,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "contact-3-7-94",
+"kind": "contact",
+"t": 94.2,
+"te": 99.5,
+"time": "1:34.2",
+"lap": 2,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#20 QDR_SHW1KS [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"complete": 1.0,
+"touches": 2,
+"facts_n": 11,
+"severity": 0
+},
+{
+"id": "contact-3-7-104",
+"kind": "contact",
+"t": 105.0,
+"te": 105.5,
+"time": "1:45.0",
+"lap": 2,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#20 QDR_SHW1KS [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 12,
+"severity": 0
+},
+{
+"id": "contact-3-7-114",
+"kind": "contact",
+"t": 114.1,
+"te": 119.1,
+"time": "1:54.1",
+"lap": 2,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#20 QDR_SHW1KS [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"complete": 1.0,
+"touches": 3,
+"facts_n": 13,
+"severity": 1
+},
+{
+"id": "contact-3-7-125",
+"kind": "contact",
+"t": 126.0,
+"te": 126.1,
+"time": "2:06.0",
+"lap": 2,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#20 QDR_SHW1KS [S7]"
+],
+"car_ids": [
+3,
+7
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 14,
+"severity": 2
+},
+{
+"id": "near_miss-7-3-128",
+"kind": "near_miss",
+"t": 128.0,
+"te": 128.5,
+"time": "2:08.0",
+"lap": 2,
+"cars": [
+"#20 QDR_SHW1KS [S7]",
+"#69 Ayrton_Senna109 [S3]"
+],
+"car_ids": [
+7,
+3
+],
+"host": false,
+"moved_toward_m": 11.5,
+"other_moved_away_m": 10.2,
+"min_gap_m": -0.2,
+"overlap_m": -0.2,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.69,
+"wheels_off": 0,
+"max_slip": 12,
+"slower_than_normal_kmh": 137
+},
+"speed": 51
+},
+{
+"id": "unsafe_rejoin-1-8-148",
+"kind": "unsafe_rejoin",
+"t": 148.0,
+"te": 148.6,
+"time": "2:28.0",
+"lap": 2,
+"cars": [
+"#3 TTV/GreMi_Gaming [S1]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+1,
+8
+],
+"host": true,
+"off_s": 0.5,
+"rejoin_speed": 78,
+"other_speed": 97,
+"other_behind_m": 41,
+"min_gap_m": 9.0,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.67,
+"steer_away": 0.5,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": 6
+}
+},
+{
+"id": "contact-0-4-191",
+"kind": "contact",
+"t": 191.4,
+"te": 191.8,
+"time": "3:11.4",
+"lap": 3,
+"cars": [
+"#8 Stepino81 [S0]",
+"#86 Overfast-_ [S4]"
+],
+"car_ids": [
+0,
+4
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 15,
+"severity": 2
+},
+{
+"id": "unsafe_rejoin-3-2-229",
+"kind": "unsafe_rejoin",
+"t": 229.1,
+"te": 229.8,
+"time": "3:49.1",
+"lap": 3,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#15 vanderdeured [S2]"
+],
+"car_ids": [
+3,
+2
+],
+"host": false,
+"off_s": 0.6,
+"rejoin_speed": 63,
+"other_speed": 85,
+"other_behind_m": 51,
+"min_gap_m": 9.0,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.64,
+"steer_away": 0.28,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": 21
+}
+},
+{
+"id": "near_miss-0-1-253",
+"kind": "near_miss",
+"t": 253.2,
+"te": 254.0,
+"time": "4:13.2",
+"lap": 4,
+"cars": [
+"#8 Stepino81 [S0]",
+"#3 TTV/GreMi_Gaming [S1]"
+],
+"car_ids": [
+0,
+1
+],
+"host": true,
+"moved_toward_m": 6.9,
+"other_moved_away_m": 4.8,
+"min_gap_m": 1.46,
+"overlap_m": -0.0,
+"other_reaction": {
+"extra_brake": 0.4,
+"steer_away": 0.41,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": 22
+},
+"speed": 109
+},
+{
+"id": "contact-2-9-298",
+"kind": "contact",
+"t": 298.7,
+"te": 298.9,
+"time": "4:58.7",
+"lap": 4,
+"cars": [
+"#15 vanderdeured [S2]",
+"#2 f7edd1e [S9]"
+],
+"car_ids": [
+2,
+9
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 16,
+"severity": 0
+},
+{
+"id": "contact-2-9-305",
+"kind": "contact",
+"t": 305.7,
+"te": 306.5,
+"time": "5:05.7",
+"lap": 4,
+"cars": [
+"#15 vanderdeured [S2]",
+"#2 f7edd1e [S9]"
+],
+"car_ids": [
+2,
+9
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 17,
+"severity": 1
+},
+{
+"id": "near_miss-2-11-308",
+"kind": "near_miss",
+"t": 308.6,
+"te": 308.7,
+"time": "5:08.6",
+"lap": 4,
+"cars": [
+"#15 vanderdeured [S2]",
+"#13 odeezy5033 [S11]"
+],
+"car_ids": [
+2,
+11
+],
+"host": false,
+"moved_toward_m": 3.0,
+"other_moved_away_m": 1.7,
+"min_gap_m": 1.03,
+"overlap_m": 1.2,
+"other_reaction": {
+"extra_brake": 0.12,
+"steer_away": 0.31,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": 17
+},
+"speed": 153
+},
+{
+"id": "contact-2-11-311",
+"kind": "contact",
+"t": 311.3,
+"te": 312.1,
+"time": "5:11.3",
+"lap": 4,
+"cars": [
+"#15 vanderdeured [S2]",
+"#13 odeezy5033 [S11]"
+],
+"car_ids": [
+2,
+11
+],
+"host": false,
+"complete": 1.0,
+"touches": 2,
+"facts_n": 18,
+"severity": 2
+},
+{
+"id": "near_miss-3-8-336",
+"kind": "near_miss",
+"t": 336.6,
+"te": 337.1,
+"time": "5:36.6",
+"lap": 5,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+3,
+8
+],
+"host": false,
+"moved_toward_m": 4.8,
+"other_moved_away_m": 3.6,
+"min_gap_m": 0.2,
+"overlap_m": -0.3,
+"other_reaction": {
+"extra_brake": 0.57,
+"steer_away": 0.34,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": 18
+},
+"speed": 98
+},
+{
+"id": "contact-3-8-340",
+"kind": "contact",
+"t": 340.6,
+"te": 341.4,
+"time": "5:40.6",
+"lap": 5,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+3,
+8
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 19,
+"severity": 1
+},
+{
+"id": "near_miss-4-1-348",
+"kind": "near_miss",
+"t": 348.0,
+"te": 348.6,
+"time": "5:48.0",
+"lap": 5,
+"cars": [
+"#86 Overfast-_ [S4]",
+"#3 TTV/GreMi_Gaming [S1]"
+],
+"car_ids": [
+4,
+1
+],
+"host": true,
+"moved_toward_m": 4.7,
+"other_moved_away_m": 3.5,
+"min_gap_m": 0.12,
+"overlap_m": 4.2,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.41,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": 5
+},
+"speed": 68
+},
+{
+"id": "contact-1-4-355",
+"kind": "contact",
+"t": 355.2,
+"te": 355.6,
+"time": "5:55.2",
+"lap": 5,
+"cars": [
+"#3 TTV/GreMi_Gaming [S1]",
+"#86 Overfast-_ [S4]"
+],
+"car_ids": [
+1,
+4
+],
+"host": true,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 20,
+"severity": 0
+},
+{
+"id": "contact-3-8-370",
+"kind": "contact",
+"t": 370.4,
+"te": 370.5,
+"time": "6:10.4",
+"lap": 5,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+3,
+8
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 21,
+"severity": 0
+},
+{
+"id": "contact-3-8-380",
+"kind": "contact",
+"t": 380.7,
+"te": 381.7,
+"time": "6:20.7",
+"lap": 5,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+3,
+8
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 22,
+"severity": 0
+},
+{
+"id": "contact-3-8-393",
+"kind": "contact",
+"t": 393.4,
+"te": 394.1,
+"time": "6:33.4",
+"lap": 5,
+"cars": [
+"#69 Ayrton_Senna109 [S3]",
+"#69 trex-Leclerc [S8]"
+],
+"car_ids": [
+3,
+8
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 23,
+"severity": 1
+}
+],
+"game_contacts": 27,
+"game_penalties": [
+{
+"t": 10.279,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 10,
+"other": 8,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#8 lars.mudde [S10]"
+},
+{
+"t": 10.285,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 8,
+"other": 10,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#69 trex-Leclerc [S8]"
+},
+{
+"t": 11.11,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 5,
+"other": 10,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#8 niet_Lars123 [S5]"
+},
+{
+"t": 12.564,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 10,
+"other": 11,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#8 lars.mudde [S10]"
+},
+{
+"t": 12.6,
+"code": "PENA",
+"penalty": 4,
+"infringement": 3,
+"car": 11,
+"other": 10,
+"time": 3,
+"lap": 1,
+"places": 0,
+"car_name": "#13 odeezy5033 [S11]"
+},
+{
+"t": 39.018,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 6,
+"other": 5,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#19 toni2608 [S6]"
+},
+{
+"t": 105.189,
+"code": "PENA",
+"penalty": 16,
+"infringement": 42,
+"car": 6,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 255,
+"car_name": "#19 toni2608 [S6]"
+},
+{
+"t": 129.893,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 7,
+"other": 3,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#20 QDR_SHW1KS [S7]"
+},
+{
+"t": 133.844,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#8 Stepino81 [S0]"
+},
+{
+"t": 142.275,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#13 odeezy5033 [S11]"
+},
+{
+"t": 142.571,
+"code": "PENA",
+"penalty": 16,
+"infringement": 42,
+"car": 7,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 255,
+"car_name": "#20 QDR_SHW1KS [S7]"
+},
+{
+"t": 197.504,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#8 Stepino81 [S0]"
+},
+{
+"t": 217.05,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#15 vanderdeured [S2]"
+},
+{
+"t": 236.783,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#15 vanderdeured [S2]"
+},
+{
+"t": 277.038,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#8 Stepino81 [S0]"
+},
+{
+"t": 277.056,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 0,
+"other": 255,
+"time": 2,
+"lap": 4,
+"places": 0,
+"car_name": "#8 Stepino81 [S0]"
+},
+{
+"t": 282.632,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 4,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#86 Overfast-_ [S4]"
+},
+{
+"t": 291.304,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#15 vanderdeured [S2]"
+},
+{
+"t": 291.342,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 2,
+"other": 255,
+"time": 2,
+"lap": 4,
+"places": 0,
+"car_name": "#15 vanderdeured [S2]"
+},
+{
+"t": 299.312,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#3 TTV/GreMi_Gaming [S1]"
+},
+{
+"t": 299.626,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#15 vanderdeured [S2]"
+},
+{
+"t": 307.256,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 10,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#8 lars.mudde [S10]"
+},
+{
+"t": 362.032,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 4,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#86 Overfast-_ [S4]"
+},
+{
+"t": 381.65,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 11,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#13 odeezy5033 [S11]"
+},
+{
+"t": 390.027,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 8,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#69 trex-Leclerc [S8]"
+},
+{
+"t": 393.718,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 3,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#69 Ayrton_Senna109 [S3]"
+}
+]
+}

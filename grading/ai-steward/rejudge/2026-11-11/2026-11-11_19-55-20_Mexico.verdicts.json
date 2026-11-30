@@ -1,0 +1,2622 @@
+{
+ "recording": "2026-11-11_19-55-20_Mexico",
+ "track": "Mexico",
+ "judged_at": "2026-11-30T12:04:14Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 start: toni2608 moved 2.0 m across on the straight with Stepino81 right behind (not alongside, 5 km/h closing); a light touch, Stepino81 lost a place.",
+   "touches": [
+    {
+     "time": "0:09.9",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 2,
+   "time": "0:11.0",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#21 EthanMoonski [S15]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S15]",
+     "touches": [
+      {
+       "time": "0:12.0",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "0:12.0 on a straight: EthanMoonski (ran into the car ahead (best overlap 0.5 m, closing 6 km/h)). Effect: TTV/GreMi_Gaming lost 0.8 s, dropped P12 to P14.",
+   "touches": [
+    {
+     "time": "0:12.0",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#21 EthanMoonski [S15]"
+     ],
+     "at_fault": [
+      "#21 EthanMoonski [S15]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "0:16.4",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#75 Ozman1211 [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S3]",
+     "touches": [
+      {
+       "time": "0:17.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:17.4 braking into T1: Alexowitsh77 (ran into the car ahead (best overlap -0.2 m, closing 10 km/h)). Effect: Ozman1211 dropped P2 to P3.",
+   "touches": [
+    {
+     "time": "0:17.4",
+     "cars": [
+      "#2 Alexowitsh77 [S3]",
+      "#75 Ozman1211 [S10]"
+     ],
+     "at_fault": [
+      "#2 Alexowitsh77 [S3]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:16.4",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:17.4",
+     "cars": [
+      "#58 NEX [S4]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Late move across into the car behind",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "0:17.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#15 vanderdeured [S1]",
+    "#69 trex-Leclerc [S14]",
+    "#21 EthanMoonski [S15]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S1]",
+     "touches": [
+      {
+       "time": "0:18.6",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    },
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S0]",
+     "touches": [
+      {
+       "time": "0:22.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Lap 1 pack: ran into the cars ahead (T1-T2)",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 T1/T2 pack: vanderdeured ran into EthanMoonski under braking (22 km/h closing, never alongside), and TTV/GreMi_Gaming tapped clish224 at the T2 apex (13 km/h closing); clish224 lost places. The T1 apex touches between EthanMoonski, clish224 and trex-Leclerc cost nobody time.",
+   "touches": [
+    {
+     "time": "0:18.6",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#21 EthanMoonski [S15]"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S1]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 2
+    },
+    {
+     "time": "0:19.0",
+     "cars": [
+      "#21 EthanMoonski [S15]",
+      "#21 clish224 [S16]"
+     ],
+     "at_fault": [],
+     "type": "Turned in on a car alongside",
+     "sev": 0
+    },
+    {
+     "time": "0:19.5",
+     "cars": [
+      "#69 trex-Leclerc [S14]",
+      "#21 clish224 [S16]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    },
+    {
+     "time": "0:22.3",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#21 clish224 [S16]"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S0]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 6,
+   "time": "0:19.5",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#58 NEX [S4]",
+    "#8 ItzH1ddegam1ng [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 ItzH1ddegam1ng [S8]",
+     "touches": [
+      {
+       "time": "0:20.5",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Dived in without being alongside enough",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:20.5 at the apex of T2: ItzH1ddegam1ng (not alongside enough (-3.3 m overlap at turn-in, needs 2.5)). Effect: Alexowitsh77 dropped P4 to P5.",
+   "touches": [
+    {
+     "time": "0:20.5",
+     "cars": [
+      "#2 Alexowitsh77 [S3]",
+      "#8 ItzH1ddegam1ng [S8]"
+     ],
+     "at_fault": [
+      "#8 ItzH1ddegam1ng [S8]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 3
+    },
+    {
+     "time": "0:22.4",
+     "cars": [
+      "#2 Alexowitsh77 [S3]",
+      "#58 NEX [S4]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 7,
+   "time": "0:19.9",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 GodRichardfalamo [S12]",
+     "touches": [
+      {
+       "time": "0:20.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:20.9 at the apex of T2: GodRichardfalamo (ran into the car ahead (best overlap -0.1 m, closing 17 km/h)). Effect: Aston Martin '26 #14 dropped P9 to P10.",
+   "touches": [
+    {
+     "time": "0:20.9",
+     "cars": [
+      "#69 GodRichardfalamo [S12]",
+      "#14 Aston Martin '26 #14 [S13]"
+     ],
+     "at_fault": [
+      "#69 GodRichardfalamo [S12]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 8,
+   "time": "0:20.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:21.2",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 9,
+   "time": "0:33.5",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 clish224 [S16]",
+     "touches": [
+      {
+       "time": "0:34.5",
+       "sev": 6
+      }
+     ],
+     "sev": 6,
+     "points": -8
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "0:34.5 braking into T3: clish224 (ran into the car ahead (best overlap -0.3 m, closing 50 km/h)). Effect: GodRichardfalamo lost 1.1 s.",
+   "touches": [
+    {
+     "time": "0:34.5",
+     "cars": [
+      "#69 GodRichardfalamo [S12]",
+      "#21 clish224 [S16]"
+     ],
+     "at_fault": [
+      "#21 clish224 [S16]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 6
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 10,
+   "time": "0:33.6",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#14 Aston Martin '26 #14 [S13]",
+    "#69 trex-Leclerc [S14]",
+    "#21 EthanMoonski [S15]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S15]",
+     "touches": [
+      {
+       "time": "0:34.6",
+       "sev": 3
+      },
+      {
+       "time": "0:37.7",
+       "sev": 5
+      }
+     ],
+     "sev": 6,
+     "points": -8
+    }
+   ],
+   "type": "Moved across under braking, then hit the car ahead (lap 1, T3)",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "Braking into T3 EthanMoonski moved 5.5 m beyond his own line across vanderdeured (his own line would have missed him by 4.7 m), then at the T3 apex ran into the back of the Aston Martin #14, who lost 2.3 s and 6 places. vanderdeured is not at fault for the first touch.",
+   "touches": [
+    {
+     "time": "0:34.6",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#21 EthanMoonski [S15]"
+     ],
+     "at_fault": [
+      "#21 EthanMoonski [S15]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    },
+    {
+     "time": "0:35.1",
+     "cars": [
+      "#69 trex-Leclerc [S14]",
+      "#21 EthanMoonski [S15]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "0:37.7",
+     "cars": [
+      "#14 Aston Martin '26 #14 [S13]",
+      "#21 EthanMoonski [S15]"
+     ],
+     "at_fault": [
+      "#21 EthanMoonski [S15]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 5
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 11,
+   "time": "0:35.6",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S4]",
+    "#36 [SSL]RYLAN [S9]",
+    "#75 Ozman1211 [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#58 NEX [S4]",
+     "touches": [
+      {
+       "time": "0:36.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:36.9 at the apex of T4: NEX (ran into the car ahead (best overlap -1.6 m, closing 13 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:36.6",
+     "cars": [
+      "#36 [SSL]RYLAN [S9]",
+      "#75 Ozman1211 [S10]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "0:36.9",
+     "cars": [
+      "#58 NEX [S4]",
+      "#36 [SSL]RYLAN [S9]"
+     ],
+     "at_fault": [
+      "#58 NEX [S4]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 12,
+   "time": "0:38.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#9 zynwav [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#9 zynwav [S11]",
+     "touches": [
+      {
+       "time": "0:39.9",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Unsafe rejoin into a car",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "0:39.9 at the apex of T4: zynwav (front car rejoined into the other car; inside car moved across into the car alongside (4.2 m)). Effect: Stepino81 went off, lost 0.5 s, dropped P9 to P10.",
+   "touches": [
+    {
+     "time": "0:39.9",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#9 zynwav [S11]"
+     ],
+     "at_fault": [
+      "#9 zynwav [S11]"
+     ],
+     "type": "Unsafe rejoin into a car",
+     "sev": 5
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 13,
+   "time": "0:40.2",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S15]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 clish224 [S16]",
+     "touches": [
+      {
+       "time": "0:41.2",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:41.2 at the apex of T4: clish224 (inside car moved across into the car alongside (1.4 m)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:41.2",
+     "cars": [
+      "#21 EthanMoonski [S15]",
+      "#21 clish224 [S16]"
+     ],
+     "at_fault": [
+      "#21 clish224 [S16]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 14,
+   "time": "0:41.4",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 ItzH1ddegam1ng [S8]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); toni2608 dropped P6 to P7.",
+   "touches": [
+    {
+     "time": "0:42.4",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S8]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 15,
+   "time": "0:44.4",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 GodRichardfalamo [S12]",
+     "touches": [
+      {
+       "time": "0:45.4",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    },
+    {
+     "driver": "#8 Stepino81 [S2]",
+     "touches": [
+      {
+       "time": "0:45.4",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Both squeezed side by side at T5",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "At T5 Stepino81 was alongside (4.7 m overlap) on the outside and turned 0.9 m beyond his line in, while GodRichardfalamo on the inside moved 1.1 m beyond his line out: both closed the gap; GodRichardfalamo went off, Stepino81 lost a place.",
+   "touches": [
+    {
+     "time": "0:45.4",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#69 GodRichardfalamo [S12]"
+     ],
+     "at_fault": [
+      "#69 GodRichardfalamo [S12]",
+      "#8 Stepino81 [S2]"
+     ],
+     "type": "Turned in on a car alongside",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 16,
+   "time": "0:44.9",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#69 trex-Leclerc [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: TTV/GreMi_Gaming lost 0.6 s.",
+   "touches": [
+    {
+     "time": "0:45.9",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#69 trex-Leclerc [S14]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 17,
+   "time": "0:53.4",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#21 EthanMoonski [S15]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S15]",
+     "touches": [
+      {
+       "time": "0:54.4",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:54.4 on the exit of T6: EthanMoonski (ran into the car ahead (best overlap 0.2 m, closing 17 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:54.4",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#21 EthanMoonski [S15]"
+     ],
+     "at_fault": [
+      "#21 EthanMoonski [S15]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 18,
+   "time": "1:08.7",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S1]",
+     "touches": [
+      {
+       "time": "1:09.7",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "At the T7 apex vanderdeured ran into the back of GodRichardfalamo at 32 km/h closing (never alongside); GodRichardfalamo went off. The tap at T8 cost nothing.",
+   "touches": [
+    {
+     "time": "1:09.7",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#69 GodRichardfalamo [S12]"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S1]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 5
+    },
+    {
+     "time": "1:14.8",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#69 GodRichardfalamo [S12]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 19,
+   "time": "1:33.8",
+   "lap": 2,
+   "cars": [
+    "#36 [SSL]RYLAN [S9]",
+    "#75 Ozman1211 [S10]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); [SSL]RYLAN went off, lost 4.9 s, dropped P3 to P7; Ozman1211 spun, went off, lost 8.1 s, dropped P2 to P12.",
+   "touches": [
+    {
+     "time": "1:34.8",
+     "cars": [
+      "#36 [SSL]RYLAN [S9]",
+      "#75 Ozman1211 [S10]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "1:39.7",
+     "cars": [
+      "#36 [SSL]RYLAN [S9]",
+      "#75 Ozman1211 [S10]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 20,
+   "time": "1:54.0",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#36 [SSL]RYLAN [S9]",
+    "#69 trex-Leclerc [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the mover lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Stepino81 and trex-Leclerc each moved into [SSL]RYLAN's side at T3; only they lost time (trex-Leclerc spun), [SSL]RYLAN lost nothing.",
+   "touches": [
+    {
+     "time": "1:55.0",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#36 [SSL]RYLAN [S9]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    },
+    {
+     "time": "1:56.4",
+     "cars": [
+      "#36 [SSL]RYLAN [S9]",
+      "#69 trex-Leclerc [S14]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 21,
+   "time": "1:59.3",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:00.3",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#8 Stepino81 [S2]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 22,
+   "time": "2:00.9",
+   "lap": 2,
+   "cars": [
+    "#14 Aston Martin '26 #14 [S13]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1 [S17]",
+     "touches": [
+      {
+       "time": "2:01.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "2:01.9 braking into T3: Jakubm18_F1 (ran into the car ahead (best overlap -0.9 m, closing 8 km/h)). Effect: Aston Martin '26 #14 dropped P16 to P17.",
+   "touches": [
+    {
+     "time": "2:01.9",
+     "cars": [
+      "#14 Aston Martin '26 #14 [S13]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 23,
+   "time": "2:14.6",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 clish224 [S16]",
+     "touches": [
+      {
+       "time": "2:15.6",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "2:15.6 on the exit of T6: clish224 (ran into the car ahead (best overlap -0.2 m, closing 10 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:15.6",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#21 clish224 [S16]"
+     ],
+     "at_fault": [
+      "#21 clish224 [S16]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 24,
+   "time": "2:27.8",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S1]",
+     "touches": [
+      {
+       "time": "2:28.8",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "2:28.8 braking into T7: vanderdeured (ran into the car ahead (best overlap -0.5 m, closing 21 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:28.8",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#69 GodRichardfalamo [S12]"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S1]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    },
+    {
+     "time": "2:34.0",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#69 GodRichardfalamo [S12]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 25,
+   "time": "2:32.3",
+   "lap": 2,
+   "cars": [
+    "#69 trex-Leclerc [S14]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:33.3",
+     "cars": [
+      "#69 trex-Leclerc [S14]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "2:37.4",
+     "cars": [
+      "#69 trex-Leclerc [S14]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 26,
+   "time": "2:54.1",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Stepino81 moved 2.6 m across into TTV/GreMi_Gaming on the run to T1; only Stepino81 lost a place.",
+   "touches": [
+    {
+     "time": "2:55.1",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#8 Stepino81 [S2]"
+     ],
+     "at_fault": [],
+     "type": "Moved across on a straight",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 27,
+   "time": "3:09.0",
+   "lap": 3,
+   "cars": [
+    "#58 NEX [S4]",
+    "#19 toni2608 [S5]",
+    "#8 ItzH1ddegam1ng [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#58 NEX [S4]",
+     "touches": [
+      {
+       "time": "3:10.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "3:10.0 braking into T3: NEX (ran into the car ahead (best overlap -0.7 m, closing 11 km/h)). Effect: toni2608 lost 0.9 s, dropped P4 to P5.",
+   "touches": [
+    {
+     "time": "3:10.0",
+     "cars": [
+      "#58 NEX [S4]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [
+      "#58 NEX [S4]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    },
+    {
+     "time": "3:12.0",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S8]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 28,
+   "time": "4:23.7",
+   "lap": 4,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "4:24.7",
+     "cars": [
+      "#69 GodRichardfalamo [S12]",
+      "#21 clish224 [S16]"
+     ],
+     "at_fault": [],
+     "type": "Turned in on a car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 29,
+   "time": "4:32.4",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#36 [SSL]RYLAN [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "4:33.4",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#36 [SSL]RYLAN [S9]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 30,
+   "time": "4:36.8",
+   "lap": 4,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Jakubm18_F1 tapped GodRichardfalamo under braking (5 km/h closing); only Jakubm18_F1 lost time.",
+   "touches": [
+    {
+     "time": "4:37.8",
+     "cars": [
+      "#69 GodRichardfalamo [S12]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 31,
+   "time": "4:48.3",
+   "lap": 4,
+   "cars": [
+    "#69 trex-Leclerc [S14]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 trex-Leclerc [S14]",
+     "touches": [
+      {
+       "time": "4:49.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across on the exit into the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "4:49.3 on the exit of T5: trex-Leclerc (left the line into the other car (hold-line check)). Effect: Jakubm18_F1 lost 0.6 s.",
+   "touches": [
+    {
+     "time": "4:49.3",
+     "cars": [
+      "#69 trex-Leclerc [S14]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [
+      "#69 trex-Leclerc [S14]"
+     ],
+     "type": "Left the line into the car alongside",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 32,
+   "time": "4:55.8",
+   "lap": 4,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 GodRichardfalamo [S12]",
+     "touches": [
+      {
+       "time": "4:56.8",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Left no room on the exit",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "4:56.8 on the exit of T6: GodRichardfalamo (ran wide on the exit into the car alongside (1.3 m)). Effect: Jakubm18_F1 went off, lost 0.8 s.",
+   "touches": [
+    {
+     "time": "4:56.8",
+     "cars": [
+      "#69 GodRichardfalamo [S12]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [
+      "#69 GodRichardfalamo [S12]"
+     ],
+     "type": "Left no room on the exit",
+     "sev": 5
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 33,
+   "time": "5:01.2",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#36 [SSL]RYLAN [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "5:02.2",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#36 [SSL]RYLAN [S9]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "5:06.7",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#36 [SSL]RYLAN [S9]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 34,
+   "time": "5:01.5",
+   "lap": 4,
+   "cars": [
+    "#69 trex-Leclerc [S14]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "5:02.5",
+     "cars": [
+      "#69 trex-Leclerc [S14]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 35,
+   "time": "5:36.3",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); TTV/GreMi_Gaming lost 0.9 s; toni2608 lost 2.7 s, dropped P7 to P9.",
+   "touches": [
+    {
+     "time": "5:37.3",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 36,
+   "time": "6:01.6",
+   "lap": 5,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#69 trex-Leclerc [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "6:02.6",
+     "cars": [
+      "#69 GodRichardfalamo [S12]",
+      "#69 trex-Leclerc [S14]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 37,
+   "time": "6:20.7",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S0]",
+     "touches": [
+      {
+       "time": "6:25.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    },
+    {
+     "driver": "#8 Stepino81 [S2]",
+     "touches": [
+      {
+       "time": "6:25.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Turned in on a car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "6:25.9 at the apex of T8: TTV/GreMi_Gaming and Stepino81 (turned in too early on a car alongside (0.8 m beyond its line); inside car moved across into the car alongside (2.0 m)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "6:21.7",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#8 Stepino81 [S2]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "6:25.9",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#8 Stepino81 [S2]"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#8 Stepino81 [S2]"
+     ],
+     "type": "Turned in on a car alongside",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 38,
+   "time": "6:21.2",
+   "lap": 5,
+   "cars": [
+    "#21 clish224 [S16]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); clish224 lost 0.9 s; Jakubm18_F1 lost 1.1 s.",
+   "touches": [
+    {
+     "time": "6:22.2",
+     "cars": [
+      "#21 clish224 [S16]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 39,
+   "time": "6:28.6",
+   "lap": 5,
+   "cars": [
+    "#21 clish224 [S16]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1 [S17]",
+     "touches": [
+      {
+       "time": "6:29.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Braking into T7 Jakubm18_F1 ran into clish224 at 23 km/h closing (never alongside). clish224 braked 27% earlier than his own laps (just after his own off at T6), which makes it closer, but the car behind must expect that; clish224 lost a place.",
+   "touches": [
+    {
+     "time": "6:29.6",
+     "cars": [
+      "#21 clish224 [S16]",
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "at_fault": [
+      "#13 Jakubm18_F1 [S17]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 40,
+   "time": "6:30.1",
+   "lap": 5,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 ItzH1ddegam1ng [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "6:35.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "6:35.9 at the apex of T9: toni2608 (ran into the car ahead (best overlap -0.2 m, closing 19 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "6:31.1",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S8]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "6:35.9",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S8]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 41,
+   "time": "6:31.3",
+   "lap": 5,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#20 QDR_SHW1KS [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Touch after the chequered flag.",
+   "touches": [],
+   "source": "ai",
+   "steward_checked": false
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-2-8-9",
+   "kind": "near_miss",
+   "time": "0:09.0",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#8 ItzH1ddegam1ng [S8]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 1.9 m towards ItzH1ddegam1ng (overlap 2.3 m, gap 0.31 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-12-13-14",
+   "kind": "near_miss",
+   "time": "0:14.6",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "GodRichardfalamo moved 3.9 m towards Aston Martin '26 #14 (overlap -0.8 m, gap 0.77 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-4-3-15",
+   "kind": "near_miss",
+   "time": "0:15.0",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S4]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "NEX moved 2.3 m towards Alexowitsh77 (overlap 3.7 m, gap 0.34 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-3-4-15",
+   "kind": "near_miss",
+   "time": "0:15.4",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#58 NEX [S4]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "Alexowitsh77 moved 2.4 m towards NEX with 3.0 m overlap; NEX had to avoid (brake +0.57, steer 0.17, wheels off 0, gap 0.34 m).",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S3]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "near_miss-0-16-18",
+   "kind": "near_miss",
+   "time": "0:18.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 5.2 m towards clish224 (overlap -0.8 m, gap 0.08 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-2-13-20",
+   "kind": "near_miss",
+   "time": "0:20.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 4.8 m towards Aston Martin '26 #14 (overlap 0.7 m, gap 0.09 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-5-8-20",
+   "kind": "near_miss",
+   "time": "0:20.2",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 ItzH1ddegam1ng [S8]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "toni2608 moved 4.8 m towards ItzH1ddegam1ng with 3.3 m overlap; ItzH1ddegam1ng had to avoid (brake +0.88, steer 0.35, wheels off 0, gap 0.28 m).",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "near_miss-11-12-20",
+   "kind": "near_miss",
+   "time": "0:20.8",
+   "lap": 1,
+   "cars": [
+    "#9 zynwav [S11]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "zynwav moved 5.6 m towards GodRichardfalamo (overlap 4.2 m, gap 1.35 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-11-13-20",
+   "kind": "near_miss",
+   "time": "0:20.9",
+   "lap": 1,
+   "cars": [
+    "#9 zynwav [S11]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "zynwav moved 5.6 m towards Aston Martin '26 #14 (overlap 0.6 m, gap 0.49 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-8-0-21",
+   "kind": "unsafe_rejoin",
+   "time": "0:21.1",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S8]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "ItzH1ddegam1ng rejoined with TTV/GreMi_Gaming 41 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-8-17-21",
+   "kind": "unsafe_rejoin",
+   "time": "0:21.1",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S8]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "ItzH1ddegam1ng rejoined with Jakubm18_F1 43 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-16-15-21",
+   "kind": "near_miss",
+   "time": "0:21.4",
+   "lap": 1,
+   "cars": [
+    "#21 clish224 [S16]",
+    "#21 EthanMoonski [S15]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.08 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-17-0-21",
+   "kind": "near_miss",
+   "time": "0:21.5",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S17]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.16 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-13-17-21",
+   "kind": "unsafe_rejoin",
+   "time": "0:21.6",
+   "lap": 1,
+   "cars": [
+    "#14 Aston Martin '26 #14 [S13]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "Aston Martin '26 #14 rejoined with Jakubm18_F1 26 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-12-6-21",
+   "kind": "unsafe_rejoin",
+   "time": "0:21.8",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "GodRichardfalamo rejoined with niketys2 39 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-14-12-21",
+   "kind": "near_miss",
+   "time": "0:21.9",
+   "lap": 1,
+   "cars": [
+    "#69 trex-Leclerc [S14]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "trex-Leclerc moved 5.3 m towards GodRichardfalamo (overlap 2.5 m, gap 0.62 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-17-16-22",
+   "kind": "near_miss",
+   "time": "0:22.3",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S17]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.18 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-0-15-22",
+   "kind": "near_miss",
+   "time": "0:22.5",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#21 EthanMoonski [S15]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 4.1 m towards EthanMoonski (overlap -0.6 m, gap 0.56 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-10-9-22",
+   "kind": "near_miss",
+   "time": "0:22.6",
+   "lap": 1,
+   "cars": [
+    "#75 Ozman1211 [S10]",
+    "#36 [SSL]RYLAN [S9]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Ozman1211 moved 5.1 m towards [SSL]RYLAN (overlap 2.6 m, gap 0.04 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-15-16-23",
+   "kind": "near_miss",
+   "time": "0:23.4",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S15]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.49 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-5-3-24",
+   "kind": "near_miss",
+   "time": "0:24.3",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.96 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-0-16-24",
+   "kind": "near_miss",
+   "time": "0:24.5",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.83 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-3-5-25",
+   "kind": "near_miss",
+   "time": "0:25.6",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.96 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-15-16-29",
+   "kind": "near_miss",
+   "time": "0:29.4",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S15]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "EthanMoonski moved 2.7 m towards clish224 (overlap 3.4 m, gap 0.05 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-12-13-32",
+   "kind": "near_miss",
+   "time": "0:32.4",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "GodRichardfalamo moved 2.0 m towards Aston Martin '26 #14 (overlap 0.2 m, gap 0.36 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-16-13-34",
+   "kind": "near_miss",
+   "time": "0:34.2",
+   "lap": 1,
+   "cars": [
+    "#21 clish224 [S16]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "clish224 moved 1.9 m towards Aston Martin '26 #14 (overlap -0.6 m, gap 0.70 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-16-6-35",
+   "kind": "unsafe_rejoin",
+   "time": "0:35.7",
+   "lap": 1,
+   "cars": [
+    "#21 clish224 [S16]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "clish224 rejoined with niketys2 45 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-1-12-36",
+   "kind": "near_miss",
+   "time": "0:36.0",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "vanderdeured moved 6.7 m towards GodRichardfalamo (overlap -0.4 m, gap 1.39 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-1-2-36",
+   "kind": "near_miss",
+   "time": "0:36.6",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "vanderdeured moved 9.7 m towards Stepino81 (overlap 2.0 m, gap 0.05 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-14-13-36",
+   "kind": "near_miss",
+   "time": "0:36.7",
+   "lap": 1,
+   "cars": [
+    "#69 trex-Leclerc [S14]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "trex-Leclerc moved 4.9 m towards Aston Martin '26 #14 (overlap -0.9 m, gap 0.36 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-5-3-37",
+   "kind": "near_miss",
+   "time": "0:37.2",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 5.6 m towards Alexowitsh77 (overlap 0.1 m, gap 0.01 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-14-1-39",
+   "kind": "near_miss",
+   "time": "0:39.3",
+   "lap": 1,
+   "cars": [
+    "#69 trex-Leclerc [S14]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "trex-Leclerc moved 2.8 m towards vanderdeured (overlap 2.2 m, gap 1.43 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-2-11-40",
+   "kind": "unsafe_rejoin",
+   "time": "0:40.6",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#9 zynwav [S11]"
+   ],
+   "call": "none",
+   "type": "Rejoin after being pushed off",
+   "why": "Stepino81 came back from the run-off where zynwav had just pushed him (0:39.9); aftermath of that incident.",
+   "sev": 0,
+   "steward_checked": true
+  },
+  {
+   "id": "near_miss-1-13-42",
+   "kind": "near_miss",
+   "time": "0:42.2",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#14 Aston Martin '26 #14 [S13]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "vanderdeured moved 5.5 m towards Aston Martin '26 #14 (overlap -0.6 m, gap 0.27 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-11-12-42",
+   "kind": "near_miss",
+   "time": "0:42.6",
+   "lap": 1,
+   "cars": [
+    "#9 zynwav [S11]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.67 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-2-11-43",
+   "kind": "near_miss",
+   "time": "0:43.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#9 zynwav [S11]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "Stepino81 moved 3.9 m towards zynwav with 3.3 m overlap; zynwav had to avoid (brake +0.94, steer 0.22, wheels off 0, gap 0.06 m).",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S2]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 4
+  },
+  {
+   "id": "near_miss-12-11-44",
+   "kind": "near_miss",
+   "time": "0:44.4",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#9 zynwav [S11]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-2.11 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-15-16-47",
+   "kind": "near_miss",
+   "time": "0:47.2",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S15]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "EthanMoonski moved 2.0 m towards clish224 (overlap -0.2 m, gap 0.06 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-4-5-79",
+   "kind": "unsafe_rejoin",
+   "time": "1:19.1",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "NEX rejoined with toni2608 21 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-15-12-95",
+   "kind": "near_miss",
+   "time": "1:35.2",
+   "lap": 2,
+   "cars": [
+    "#21 EthanMoonski [S15]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "EthanMoonski moved 2.1 m towards GodRichardfalamo (overlap -0.6 m, gap 0.20 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-6-17-119",
+   "kind": "near_miss",
+   "time": "1:59.4",
+   "lap": 2,
+   "cars": [
+    "#99 niketys2 [S6]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.87 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-1-12-150",
+   "kind": "near_miss",
+   "time": "2:30.6",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "vanderdeured moved 2.1 m towards GodRichardfalamo (overlap -0.2 m, gap 0.60 m) but the other car did not have to react."
+  },
+  {
+   "id": "corner_cut-14-154",
+   "kind": "corner_cut",
+   "time": "2:34.3",
+   "lap": 2,
+   "cars": [
+    "#69 trex-Leclerc [S14]"
+   ],
+   "call": "none",
+   "type": "Track limits, no car gained on",
+   "why": "trex-Leclerc gained 1.3 s but passed nobody; the game handles track limits."
+  },
+  {
+   "id": "near_miss-8-4-188",
+   "kind": "near_miss",
+   "time": "3:08.9",
+   "lap": 3,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S8]",
+    "#58 NEX [S4]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "ItzH1ddegam1ng moved 2.0 m towards NEX with 2.0 m overlap; NEX had to avoid (brake +0.59, steer 0.12, wheels off 0, gap -0.04 m).",
+   "at_fault": [
+    {
+     "driver": "#8 ItzH1ddegam1ng [S8]",
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "sev": 5
+  },
+  {
+   "id": "unsafe_rejoin-15-4-194",
+   "kind": "unsafe_rejoin",
+   "time": "3:14.9",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S15]",
+    "#58 NEX [S4]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-2.03 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-15-5-194",
+   "kind": "unsafe_rejoin",
+   "time": "3:14.9",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S15]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "EthanMoonski rejoined with toni2608 13 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-4-5-196",
+   "kind": "near_miss",
+   "time": "3:16.2",
+   "lap": 3,
+   "cars": [
+    "#58 NEX [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "NEX moved 3.7 m towards toni2608 (overlap -0.5 m, gap 0.11 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-12-14-235",
+   "kind": "unsafe_rejoin",
+   "time": "3:55.3",
+   "lap": 3,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#69 trex-Leclerc [S14]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "GodRichardfalamo rejoined with trex-Leclerc 49 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-16-14-235",
+   "kind": "unsafe_rejoin",
+   "time": "3:55.8",
+   "lap": 3,
+   "cars": [
+    "#21 clish224 [S16]",
+    "#69 trex-Leclerc [S14]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "clish224 rejoined with trex-Leclerc 36 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-12-16-245",
+   "kind": "near_miss",
+   "time": "4:05.8",
+   "lap": 3,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.13 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "weave-12-16-249",
+   "kind": "weave",
+   "time": "4:09.8",
+   "lap": 4,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#21 clish224 [S16]"
+   ],
+   "call": "fault",
+   "type": "Weaving in front of a close car",
+   "why": "GodRichardfalamo changed direction 3 times on a straight with clish224 6.4 m behind.",
+   "at_fault": [
+    {
+     "driver": "#69 GodRichardfalamo [S12]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "near_miss-8-4-290",
+   "kind": "near_miss",
+   "time": "4:50.2",
+   "lap": 4,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S8]",
+    "#58 NEX [S4]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "ItzH1ddegam1ng moved 3.2 m towards NEX (overlap -0.8 m, gap 0.40 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-12-17-299",
+   "kind": "near_miss",
+   "time": "4:59.4",
+   "lap": 4,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "GodRichardfalamo moved 3.3 m towards Jakubm18_F1 (overlap -0.5 m, gap 0.12 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-14-17-309",
+   "kind": "near_miss",
+   "time": "5:09.8",
+   "lap": 4,
+   "cars": [
+    "#69 trex-Leclerc [S14]",
+    "#13 Jakubm18_F1 [S17]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "trex-Leclerc moved 1.8 m towards Jakubm18_F1 with 1.0 m overlap; Jakubm18_F1 had to avoid (brake +0.73, steer 0.18, wheels off 0, gap 0.17 m).",
+   "at_fault": [
+    {
+     "driver": "#69 trex-Leclerc [S14]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "unsafe_rejoin-0-2-336",
+   "kind": "unsafe_rejoin",
+   "time": "5:36.6",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "TTV/GreMi_Gaming rejoined with Stepino81 25 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-2-0-343",
+   "kind": "near_miss",
+   "time": "5:43.8",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 2.3 m towards TTV/GreMi_Gaming (overlap -0.8 m, gap 0.40 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-2-371",
+   "kind": "near_miss",
+   "time": "6:11.1",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 2.3 m towards Stepino81 (overlap -0.7 m, gap 0.57 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-8-5-381",
+   "kind": "near_miss",
+   "time": "6:21.2",
+   "lap": 5,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S8]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "ItzH1ddegam1ng moved 2.7 m towards toni2608 with 4.5 m overlap; toni2608 had to avoid (brake +0.75, steer 0.06, wheels off 0, gap 0.41 m).",
+   "at_fault": [
+    {
+     "driver": "#8 ItzH1ddegam1ng [S8]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "wrong_way-7-386",
+   "kind": "wrong_way",
+   "time": "6:26.0",
+   "lap": 5,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  },
+  {
+   "id": "near_miss-0-2-389",
+   "kind": "near_miss",
+   "time": "6:29.9",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.07 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-2-0-391",
+   "kind": "near_miss",
+   "time": "6:31.7",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.07 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-17-12-395",
+   "kind": "unsafe_rejoin",
+   "time": "6:35.9",
+   "lap": 5,
+   "cars": [
+    "#13 Jakubm18_F1 [S17]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "Jakubm18_F1 rejoined with GodRichardfalamo 26 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-8-5-397",
+   "kind": "near_miss",
+   "time": "6:37.9",
+   "lap": 5,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S8]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.17 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-5-8-400",
+   "kind": "near_miss",
+   "time": "6:40.9",
+   "lap": 5,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 ItzH1ddegam1ng [S8]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 4.1 m towards ItzH1ddegam1ng (overlap 4.7 m, gap 0.32 m) but the other car did not have to react."
+  }
+ ],
+ "summary": {
+  "incidents": 41,
+  "faults": 19,
+  "both": 3,
+  "ri": 5,
+  "none": 14,
+  "no_contact_faults": 7,
+  "points": {
+   "#69 GodRichardfalamo [S12]": -12,
+   "#21 EthanMoonski [S15]": -11.5,
+   "#8 ItzH1ddegam1ng [S8]": -9,
+   "#21 clish224 [S16]": -9.0,
+   "#8 Stepino81 [S2]": -7,
+   "#15 vanderdeured [S1]": -6.0,
+   "#9 zynwav [S11]": -5,
+   "#2 Alexowitsh77 [S3]": -4,
+   "#69 trex-Leclerc [S14]": -4,
+   "#19 toni2608 [S5]": -3.5,
+   "#3 TTV/GreMi_Gaming [S0]": -2,
+   "#13 Jakubm18_F1 [S17]": -2,
+   "#58 NEX [S4]": -1.5
+  }
+ }
+}
