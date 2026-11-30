@@ -1,5 +1,5 @@
 {
- "title": "Severity 7+ · every one (66)",
+ "title": "Severity 7+ · every one (69)",
  "stream": "severe",
  "rules": "v1.4",
  "incidents": [
@@ -67,6 +67,56 @@
     "gray_score": -0.1
    },
    "claude": "In the list because it's severity 7+. My call: Car #69 (hidden name, slot 10) + #2 Prijo_1926 at fault (rule AG: AG), severity 7, blame on #69 CryWoLi, #2 Prijo_1926. What I saw: GreMi's call: touch 1 on the T5 exit, CryWoLi (Car #69, rejoining after 0.75 s off) came back without space and Prijo hit him, both sev 4; touch 2 Prijo rejoined from 1.25 s off so aggressively that Car #2 (slot 8) had no time to avoid it, sev 5. Prijo 5 + 4/2 = 7, Car #69 4. Expected lines: Lines call touch 1 a racing incident and blame Car #2 (slot 8) for touch 2, but GreMi ruled the rejoins (rule 7, LOS-15).. I'm fairly confident: its 4 contacts don't point the same way (no blame in this touch; Car #69 (hidden name, slot 10) at fault; #2 Prijo_1926 at fault)."
+  },
+  {
+   "id": "sev-11221704-5017",
+   "pick": "severe",
+   "track": "Madrid",
+   "date": "2026-11-22",
+   "type": "Drove into Senna on purpose at T16",
+   "track_temp": 29,
+   "lap": 5,
+   "race_time": "8:21",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-22_17-04-05_Madrid_Race?inc=501.8&car=3,6",
+   "race_file": "Race_Madrid_2026_11_22_17_15_40.json",
+   "recording": "2026-11-22_17-04-05_Madrid_Race.gmtel.gz",
+   "t0": 501.8,
+   "t1": 502.2,
+   "contacts": [
+    {
+     "t": 501.8,
+     "a": 3,
+     "b": 6
+    },
+    {
+     "t": 501.8,
+     "a": 6,
+     "b": 3
+    }
+   ],
+   "drivers": [
+    {
+     "car": 3,
+     "name": "#69 Ayrton_Senna109"
+    },
+    {
+     "car": 6,
+     "name": "#91 K7HYRAX"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "{S6} at fault",
+    "rule": "AI",
+    "severity": 7,
+    "why": "Into T16 on the last lap {S6} came from 13 m back 60 km/h faster, braked late and drove into Senna. With the fight before it, this was revenge. Senna went off and K7 spun.",
+    "at_fault": [
+     "#91 K7HYRAX"
+    ],
+    "contacts": 2,
+    "gray_score": -0.25
+   },
+   "claude": "In the list because it's severity 7+. My call: {S6} at fault (rule AI: AI), severity 7, blame on #91 K7HYRAX. What I saw: Into T16 on the last lap {S6} came from 13 m back 60 km/h faster, braked late and drove into Senna. With the fight before it, this was revenge. Senna went off and K7 spun.. I'm fairly confident: its 2 contacts don't point the same way (no blame in this touch; {S6} at fault)."
   },
   {
    "id": "sev-11221704-4491",
@@ -603,6 +653,61 @@
     "gray_score": 1.07
    },
    "claude": "In the list because it's severity 7+. My call: Stepino81 + toni2608 at fault (rule R8: shared fault), severity 7, blame on #8 Stepino81, #19 toni2608. What I saw: side by side; Stepino81 moved 1.7 m across into the other car; side by side; toni2608 moved 1.1 m across into the other car; side by side; Stepino81 moved 2.2 m across into the other car. I'm fairly confident: more than one car gets the blame, and splitting it is a judgement call."
+  },
+  {
+   "id": "sev-11151706-4264",
+   "pick": "severe",
+   "track": "Sakhir",
+   "date": "2026-11-15",
+   "type": "Rejoined into a car, then swerved into it on the straight",
+   "track_temp": 33,
+   "lap": 5,
+   "race_time": "7:06",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-15_17-06-30_Bahrain_Race?inc=426.5&car=2,7",
+   "race_file": "Race_Sakhir_2026_11_15_17_15_38.json",
+   "recording": "2026-11-15_17-06-30_Bahrain_Race.gmtel.gz",
+   "t0": 426.5,
+   "t1": 431.5,
+   "contacts": [
+    {
+     "t": 426.5,
+     "a": 2,
+     "b": 7
+    },
+    {
+     "t": 426.5,
+     "a": 7,
+     "b": 2
+    },
+    {
+     "t": 429.8,
+     "a": 2,
+     "b": 7
+    }
+   ],
+   "drivers": [
+    {
+     "car": 2,
+     "name": "#69 Ayrton_Senna109"
+    },
+    {
+     "car": 7,
+     "name": "#50 DevilDriver2396"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "{S7} at fault",
+    "rule": "AI",
+    "severity": 7,
+    "why": "Fight for P2: {S7} came back from 0.8 s off the track at the T11 exit and moved 1.5 m into {S2} alongside, then on the straight moved 7.2 m across into him: {S2} spun and lost 4.4 s, {S7} retired.",
+    "at_fault": [
+     "#50 DevilDriver2396"
+    ],
+    "contacts": 3,
+    "gray_score": -0.25
+   },
+   "claude": "In the list because it's severity 7+. My call: {S7} at fault (rule AI: AI), severity 7, blame on #50 DevilDriver2396. What I saw: Fight for P2: {S7} came back from 0.8 s off the track at the T11 exit and moved 1.5 m into {S2} alongside, then on the straight moved 7.2 m across into him: {S2} spun and lost 4.4 s, {S7} retired.. I'm fairly confident: its 3 contacts don't point the same way (no blame in this touch; {S7} at fault; no blame in this touch)."
   },
   {
    "id": "sev-11151627-1184",
@@ -2865,6 +2970,56 @@
    "claude": "In the list because it's severity 7+. My call: Hidden #3 (Mercedes '26) + Overfast-_ at fault (rule V16: V16), severity 8, blame on #86 Overfast-_, Hidden #3 (Mercedes '26). What I saw: Hidden #3 (Mercedes '26) moved 5.6 m towards the other car; Overfast-_ moved 1.8 m towards the other car. I'm fairly confident: its 3 contacts don't point the same way (Hidden #3 (Mercedes '26) at fault; Not an incident; Overfast-_ at fault)."
   },
   {
+   "id": "sev-11131600-300",
+   "pick": "severe",
+   "track": "Las Vegas",
+   "date": "2026-11-13",
+   "type": "Ran into the back of the car ahead",
+   "track_temp": 15,
+   "lap": 1,
+   "race_time": "0:30",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-13_16-00-22_Las_Vegas_Race?inc=30.1&car=1,10",
+   "race_file": "Race_Las_Vegas_Just_in_case_2026_11_13_16_18_12.json",
+   "recording": "2026-11-13_16-00-22_Las_Vegas_Race.gmtel.gz",
+   "t0": 30.1,
+   "t1": 30.8,
+   "contacts": [
+    {
+     "t": 30.1,
+     "a": 1,
+     "b": 10
+    },
+    {
+     "t": 30.1,
+     "a": 10,
+     "b": 1
+    }
+   ],
+   "drivers": [
+    {
+     "car": 1,
+     "name": "#58 NEX"
+    },
+    {
+     "car": 10,
+     "name": "Hidden #3 (Mercedes '26)"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "{S10} at fault",
+    "rule": "AI",
+    "severity": 7,
+    "why": "0:30.1 braking into T4: {S10} (ran into the car ahead (best overlap 0.6 m, closing 51 km/h)). Effect: NEX retired.",
+    "at_fault": [
+     "Hidden #3 (Mercedes '26)"
+    ],
+    "contacts": 2,
+    "gray_score": -0.25
+   },
+   "claude": "In the list because it's severity 7+. My call: {S10} at fault (rule AI: AI), severity 7, blame on Hidden #3 (Mercedes '26). What I saw: 0:30.1 braking into T4: {S10} (ran into the car ahead (best overlap 0.6 m, closing 51 km/h)). Effect: NEX retired.. I'm fairly confident: its 2 contacts don't point the same way (no blame in this touch; {S10} at fault)."
+  },
+  {
    "id": "sev-11112106-2574",
    "pick": "severe",
    "track": "Monza",
@@ -3184,5 +3339,5 @@
    "claude": "In the list because it's severity 7+. My call: daris_2190 at fault (rule R10: kept full throttle into a braking car), severity 10, blame on #21 daris_2190. What I saw: daris_2190 kept full throttle for 1.0 s after hitting DDRK, pushing it along. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
   }
  ],
- "made": "2026-11-29"
+ "made": "2026-11-30"
 }
