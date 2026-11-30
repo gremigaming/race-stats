@@ -4,7 +4,8 @@ versions that wait in setups/registry.json into F1 25 on GreMi's PC.
 
     python3 scripts/setup-apply/keys.py list            # what waits, in game order
     python3 scripts/setup-apply/keys.py plan OUT_DIR [ROW] [new]   # one JSON per computer_batch call
-                                                       # ("new": only tracks with nothing saved yet)
+                                                       # ("new": only tracks with nothing saved yet;
+                                                       #  "stay": save every track from the current garage)
     python3 scripts/setup-apply/keys.py done TRACK KIND V [DATE]   # mark one as saved
 
 The plan starts in a Time Trial garage (F1 2026, Red Bull) on any track, in
@@ -111,7 +112,7 @@ def pending(reg):
     return out
 
 
-def plan(reg, out_dir, row=0, only_new=False):
+def plan(reg, out_dir, row=0, only_new=False, stay=False):
     """row: the track the game is on now (its "row" in the registry), in the
     garage before Session Info is opened."""
     os.makedirs(out_dir, exist_ok=True)
@@ -131,7 +132,7 @@ def plan(reg, out_dir, row=0, only_new=False):
         if only_new and old:
             continue
         tag = f"{t['name'].replace(' ', '-')}-{kind}-V{new['v']}"
-        if t["row"] != row:
+        if t["row"] != row and not stay:
             put(f"switch_check_track-is-{t['name'].replace(' ', '-')}", switch(t["row"] - row))
             put("confirm", CONFIRM)
             put("results_and_balanced_preset", GARAGE)
@@ -156,7 +157,7 @@ def main():
             print(f"{t['name']} - {kind.upper()} - V{new['v']}  ({where}): {new['text']}")
     elif cmd == "plan":
         start_row = int(sys.argv[3]) if len(sys.argv) > 3 else 0
-        for f in plan(reg, sys.argv[2], start_row, "new" in sys.argv[4:]):
+        for f in plan(reg, sys.argv[2], start_row, "new" in sys.argv[4:], "stay" in sys.argv[4:]):
             print(f)
     elif cmd == "done":
         track, kind, v = sys.argv[2].upper(), sys.argv[3].lower(), int(sys.argv[4])
