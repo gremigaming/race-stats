@@ -1,0 +1,446 @@
+{
+ "recording": "2026-11-22_15-14-15_Texas_Race2",
+ "track": "Texas",
+ "judged_at": "2026-11-30T12:19:59Z",
+ "steward": "AI steward, November re-judge (batch 18-22 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
+ "wet": false,
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:10.8",
+   "lap": 1,
+   "cars": [
+    "#6 Stepino81 [S1]",
+    "#5 TTV/GreMi_Gaming [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#6 Stepino81 [S1]",
+     "touches": [
+      {
+       "time": "0:11.8",
+       "sev": 4,
+       "type": "Moved across into a car without being alongside"
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Dived across onto GreMi at T1",
+   "sev": 4,
+   "confidence": "high",
+   "why": "At the T1 apex Stepino was not alongside (1.1 m at turn-in) and moved 7.7 m beyond his expected line onto GreMi, who had moved 4.3 m away to avoid him. GreMi went off for 1 s and lost 1.6 s and a place.",
+   "touches": [
+    {
+     "time": "0:11.8",
+     "cars": [
+      "#6 Stepino81 [S1]",
+      "#5 TTV/GreMi_Gaming [S4]"
+     ],
+     "where": "at the apex of T1",
+     "who": [
+      "#6 Stepino81 [S1]"
+     ],
+     "type": "Moved across into a car without being alongside",
+     "sev": 4
+    }
+   ],
+   "lines_at_fault": [
+    "#6 Stepino81 [S1]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "0:11.8",
+     "flags": [
+      "M2 not alongside enough (1.1 m overlap at turn-in, needs 2.5)",
+      "M4 inside car moved across into the car alongside (7.7 m)"
+     ],
+     "at_fault": [
+      "#6 Stepino81 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "time": "0:25.7",
+   "lap": 1,
+   "cars": [
+    "#6 Stepino81 [S1]",
+    "#5 TTV/GreMi_Gaming [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.7 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:26.7",
+     "cars": [
+      "#6 Stepino81 [S1]",
+      "#5 TTV/GreMi_Gaming [S4]"
+     ],
+     "where": "at the apex of T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:26.7",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.8 m, closing 12 km/h)"
+     ],
+     "at_fault": [
+      "#5 TTV/GreMi_Gaming [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "time": "1:05.9",
+   "lap": 1,
+   "cars": [
+    "#1 QDR_SHW1KS [S2]",
+    "#2 Overfast-_ [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#1 QDR_SHW1KS [S2]",
+     "touches": [
+      {
+       "time": "1:06.9",
+       "sev": 5,
+       "type": "Ran into the car ahead under braking"
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Hit the leader into T7",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Into T7 QDR was never alongside (-0.7 m) and closed 29 km/h into Overfast at the edge of the track; Overfast spun and lost the lead.",
+   "touches": [
+    {
+     "time": "1:06.9",
+     "cars": [
+      "#1 QDR_SHW1KS [S2]",
+      "#2 Overfast-_ [S3]"
+     ],
+     "where": "braking into T7",
+     "who": [
+      "#1 QDR_SHW1KS [S2]"
+     ],
+     "type": "Ran into the car ahead under braking",
+     "sev": 5
+    }
+   ],
+   "lines_at_fault": [
+    "#1 QDR_SHW1KS [S2]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "1:06.9",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.7 m, closing 29 km/h)"
+     ],
+     "at_fault": [
+      "#1 QDR_SHW1KS [S2]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "time": "1:13.2",
+   "lap": 1,
+   "cars": [
+    "#2 Overfast-_ [S3]",
+    "#9 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap into T8 at 20 km/h; neither car lost time.",
+   "touches": [
+    {
+     "time": "1:14.2",
+     "cars": [
+      "#2 Overfast-_ [S3]",
+      "#9 vanderdeured [S5]"
+     ],
+     "where": "braking into T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:14.2",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.7 m, closing 20 km/h)"
+     ],
+     "at_fault": [
+      "#9 vanderdeured [S5]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "time": "1:21.9",
+   "lap": 1,
+   "cars": [
+    "#1 QDR_SHW1KS [S2]",
+    "#2 Overfast-_ [S3]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Pass on a sliding car",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "At T9 Overfast was coming past (2.8 m alongside) while QDR was already sliding (14 deg); neither expected line avoids the touch. Nobody lost real time.",
+   "touches": [
+    {
+     "time": "1:22.9",
+     "cars": [
+      "#1 QDR_SHW1KS [S2]",
+      "#2 Overfast-_ [S3]"
+     ],
+     "where": "at the apex of T9",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:22.9",
+     "flags": [
+      "M4 inside car moved across into the car alongside (2.5 m)"
+     ],
+     "at_fault": [
+      "#2 Overfast-_ [S3]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "time": "1:26.6",
+   "lap": 1,
+   "cars": [
+    "#1 QDR_SHW1KS [S2]",
+    "#9 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side out of T9; vanderdeured drifted wide but nobody lost time.",
+   "touches": [
+    {
+     "time": "1:27.6",
+     "cars": [
+      "#1 QDR_SHW1KS [S2]",
+      "#9 vanderdeured [S5]"
+     ],
+     "where": "on the exit of T9",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "1:28.2",
+     "cars": [
+      "#1 QDR_SHW1KS [S2]",
+      "#9 vanderdeured [S5]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:27.6",
+     "flags": [
+      "M4 ran wide on the exit into the car alongside (1.9 m)"
+     ],
+     "at_fault": [
+      "#9 vanderdeured [S5]"
+     ]
+    },
+    {
+     "time": "1:28.2",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.2 m)"
+     ],
+     "at_fault": [
+      "#9 vanderdeured [S5]"
+     ]
+    }
+   ]
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-5-3-79",
+   "kind": "near_miss",
+   "time": "1:19.0",
+   "lap": 1,
+   "cars": [
+    "#9 vanderdeured [S5]",
+    "#2 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.1 m towards the other car (overlap 2.2 m, closest 0.01 m); the other car reacted only a little (brake +0.15, steer 0.09): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-3-86",
+   "kind": "near_miss",
+   "time": "1:26.5",
+   "lap": 1,
+   "cars": [
+    "#9 vanderdeured [S5]",
+    "#2 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.6 m towards the other car (overlap -0.3 m, closest 0.33 m); the other car reacted only a little (brake +0.00, steer 0.14): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-3-2-100",
+   "kind": "near_miss",
+   "time": "1:40.9",
+   "lap": 1,
+   "cars": [
+    "#2 Overfast-_ [S3]",
+    "#1 QDR_SHW1KS [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 7.7 m towards the other car (overlap 0.2 m, closest -1.36 m); the other car reacted only a little (brake +0.47, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-3-103",
+   "kind": "near_miss",
+   "time": "1:43.1",
+   "lap": 1,
+   "cars": [
+    "#1 QDR_SHW1KS [S2]",
+    "#2 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.8 m towards the other car (overlap 5.0 m, closest -1.95 m); the other car reacted only a little (brake +0.00, steer 0.34): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "wrong_way-2-269",
+   "kind": "wrong_way",
+   "time": "4:29.0",
+   "lap": 3,
+   "cars": [
+    "#1 QDR_SHW1KS [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Turned around after a spin",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Facing the wrong way after a spin/off (1.0 s, 40 km/h max); nobody had to react.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-0-521",
+   "kind": "near_miss",
+   "time": "8:41.4",
+   "lap": 5,
+   "cars": [
+    "#1 QDR_SHW1KS [S2]",
+    "#22 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.9 m towards the other car (overlap 4.7 m, closest 1.28 m); the other car reacted only a little (brake +0.00, steer 0.43): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-0-526",
+   "kind": "near_miss",
+   "time": "8:46.0",
+   "lap": 5,
+   "cars": [
+    "#1 QDR_SHW1KS [S2]",
+    "#22 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.0 m towards the other car (overlap -0.9 m, closest 0.25 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  }
+ ],
+ "summary": {
+  "incidents": 6,
+  "faults": 2,
+  "both": 0,
+  "ri": 1,
+  "none": 3,
+  "no_contact_candidates": 7,
+  "no_contact_faults": 0,
+  "points": {
+   "#1 QDR_SHW1KS [S2]": -5.0,
+   "#6 Stepino81 [S1]": -3.0
+  }
+ }
+}

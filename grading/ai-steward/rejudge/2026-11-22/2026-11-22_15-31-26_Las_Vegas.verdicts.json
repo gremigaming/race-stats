@@ -1,0 +1,2504 @@
+{
+ "recording": "2026-11-22_15-31-26_Las_Vegas",
+ "track": "Las Vegas",
+ "judged_at": "2026-11-30T12:20:48Z",
+ "steward": "AI steward, November re-judge (batch 18-22 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
+ "wet": false,
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:04.5",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S1]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 brush on the straight at 6 km/h closing; 0.18 s lost.",
+   "touches": [
+    {
+     "time": "0:05.5",
+     "cars": [
+      "#86 Overfast-_ [S1]",
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:05.5",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.1 m, closing 6 km/h)"
+     ],
+     "at_fault": [
+      "#86 Overfast-_ [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "time": "0:14.2",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S7]",
+     "touches": [
+      {
+       "time": "0:15.2",
+       "sev": 2,
+       "type": "Moved across into a car alongside"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    },
+    {
+     "driver": "#13 SRSRawer [S6]",
+     "touches": [
+      {
+       "time": "0:15.2",
+       "sev": 2,
+       "type": "Did not leave room when he had it"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Both squeezed at T3",
+   "sev": 2,
+   "confidence": "low",
+   "why": "Lap 1 through T3 side by side (3.8-8 m): Ayrton_Senna moved 1.6 m beyond his line into SRSRawer, and SRSRawer had room to move over but held his line tight. Neither lost much time (0.1 s each), but both could easily have left more room.",
+   "touches": [
+    {
+     "time": "0:15.2",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "at the apex of T3",
+     "who": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#13 SRSRawer [S6]"
+     ],
+     "type": "Moved across into a car alongside",
+     "sev": 2
+    },
+    {
+     "time": "0:18.5",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:15.2",
+     "flags": [
+      "M4 inside car moved across into the car alongside (1.6 m)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S7]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "time": "0:17.3",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S2]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T3 exit: Jakub drifted 3.7 m towards QDR and lost two places himself; QDR lost 0.08 s.",
+   "touches": [
+    {
+     "time": "0:18.3",
+     "cars": [
+      "#20 QDR_SHW1KS [S2]",
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "where": "on the exit of T3",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 4,
+   "time": "0:21.1",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S2]",
+    "#15 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side on the straight; 0.6 / 0.2 s lost, nobody off.",
+   "touches": [
+    {
+     "time": "0:22.1",
+     "cars": [
+      "#20 QDR_SHW1KS [S2]",
+      "#15 vanderdeured [S4]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "0:26.1",
+     "cars": [
+      "#20 QDR_SHW1KS [S2]",
+      "#15 vanderdeured [S4]"
+     ],
+     "where": "on the run to T4",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:22.1",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.5 m)"
+     ],
+     "at_fault": [
+      "#20 QDR_SHW1KS [S2]"
+     ]
+    },
+    {
+     "time": "0:26.1",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (2.1 m)"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "time": "0:23.2",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S1]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at 330 km/h",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Fully alongside at 330 km/h, apple drifted 1.8 m towards Overfast; there is nothing visible on the replay and Overfast's 1.2 s loss is mostly lost tow. Not an incident.",
+   "touches": [
+    {
+     "time": "0:24.2",
+     "cars": [
+      "#86 Overfast-_ [S1]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:24.2",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.8 m)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "time": "0:30.0",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#86 Overfast-_ [S1]",
+    "#20 QDR_SHW1KS [S2]",
+    "#8 Stepino81 [S3]",
+    "#15 vanderdeured [S4]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1 [S13]",
+     "touches": [
+      {
+       "time": "0:31.0",
+       "sev": 3,
+       "type": "Went wide into a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Went wide and started the T4 chain",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Lap 1 T4: Jakub slid wide (8-11 deg) into Stepino, who was alongside, and that started a chain: QDR clipped Stepino and spun out, and vanderdeured and Overfast tangled on the exit. The rest was a lap 1 chain reaction from Jakub's mistake.",
+   "touches": [
+    {
+     "time": "0:31.0",
+     "cars": [
+      "#8 Stepino81 [S3]",
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "where": "at the apex of T4",
+     "who": [
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "type": "Went wide into a car alongside",
+     "sev": 3
+    },
+    {
+     "time": "0:31.0",
+     "cars": [
+      "#20 QDR_SHW1KS [S2]",
+      "#8 Stepino81 [S3]"
+     ],
+     "where": "at the apex of T4",
+     "who": [
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "type": "Went wide into a car alongside",
+     "sev": 3
+    },
+    {
+     "time": "0:31.1",
+     "cars": [
+      "#86 Overfast-_ [S1]",
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "where": "at the apex of T4",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "0:33.1",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#86 Overfast-_ [S1]"
+     ],
+     "where": "on the exit of T4",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "0:33.6",
+     "cars": [
+      "#86 Overfast-_ [S1]",
+      "#15 vanderdeured [S4]"
+     ],
+     "where": "on the exit of T4",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#20 QDR_SHW1KS [S2]",
+    "#8 niet_Lars123 [S0]",
+    "#86 Overfast-_ [S1]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "0:31.0",
+     "flags": [
+      "M3 turned in too early on a car alongside (1.5 m beyond its line)"
+     ],
+     "at_fault": [
+      "#13 Jakubm18_F1 [S13]"
+     ]
+    },
+    {
+     "time": "0:31.0",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.3 m, closing 9 km/h)"
+     ],
+     "at_fault": [
+      "#20 QDR_SHW1KS [S2]"
+     ]
+    },
+    {
+     "time": "0:33.1",
+     "flags": [
+      "M4 ran wide on the exit into the car alongside (1.8 m)"
+     ],
+     "at_fault": [
+      "#86 Overfast-_ [S1]"
+     ]
+    },
+    {
+     "time": "0:33.6",
+     "flags": [
+      "M4 ran wide on the exit into the car alongside (2.2 m)"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "time": "0:32.8",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; 0.3 s lost.",
+   "touches": [
+    {
+     "time": "0:33.8",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "0:33.8",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.1 m, closing 15 km/h)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S7]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "time": "0:37.5",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]",
+    "#3 Jessey_11 [S8]",
+    "#3 TTV/GreMi_Gaming [S11]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Four wide through T5-T6",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Four cars side by side through T5-T6 on lap 1; the first touch had both on their lines. GreMi ran wide for 1.5 s and Senna for 0.5 s, but nobody lost much time.",
+   "touches": [
+    {
+     "time": "0:38.5",
+     "cars": [
+      "#3 Jessey_11 [S8]",
+      "#3 TTV/GreMi_Gaming [S11]"
+     ],
+     "where": "braking into T5",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    },
+    {
+     "time": "0:40.3",
+     "cars": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "at the apex of T5",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    },
+    {
+     "time": "0:45.0",
+     "cars": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "at the apex of T6",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    },
+    {
+     "time": "0:45.9",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "on the exit of T6",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#13 SRSRawer [S6]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "0:38.5",
+     "flags": [
+      "M3 turned in too early on a car alongside (1.0 m beyond its line)"
+     ],
+     "at_fault": [
+      "#3 Jessey_11 [S8]"
+     ]
+    },
+    {
+     "time": "0:40.3",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.9 m, closing 12 km/h)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S7]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "time": "0:42.4",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S1]",
+    "#15 vanderdeured [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_ [S1]",
+     "touches": [
+      {
+       "time": "0:43.4",
+       "sev": 5,
+       "type": "Rejoined into a car alongside"
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Rejoined into a car alongside",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Overfast had been off track for 1.25 s after the T4 chain and came back alongside vanderdeured on the T5 exit, 1.4 m beyond his line; vanderdeured spun and lost 5.5 s, Overfast retired. A car rejoining has to find space.",
+   "touches": [
+    {
+     "time": "0:43.4",
+     "cars": [
+      "#86 Overfast-_ [S1]",
+      "#15 vanderdeured [S4]"
+     ],
+     "where": "on the exit of T5",
+     "who": [
+      "#86 Overfast-_ [S1]"
+     ],
+     "type": "Rejoined into a car alongside",
+     "sev": 5
+    }
+   ],
+   "lines_at_fault": [
+    "#15 vanderdeured [S4]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "0:43.4",
+     "flags": [
+      "M7 car behind rejoined into the other car"
+     ],
+     "at_fault": [
+      "#86 Overfast-_ [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "time": "0:53.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:54.5",
+     "cars": [
+      "#8 Stepino81 [S3]",
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#8 Stepino81 [S3]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "0:54.5",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (2.1 m)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S3]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "time": "0:59.7",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#67 apple829crazy [S12]",
+     "touches": [
+      {
+       "time": "1:00.7",
+       "sev": 3,
+       "type": "Moved across into a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran across at the T7 apex",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At the T7 apex apple, on the inside, ran 3.0 m beyond his line into Ayrton_Senna, who was still partly alongside; with apple on his line there is no touch. Senna lost 0.6 s and the place.",
+   "touches": [
+    {
+     "time": "1:00.7",
+     "cars": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "at the apex of T7",
+     "who": [
+      "#67 apple829crazy [S12]"
+     ],
+     "type": "Moved across into a car alongside",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:00.7",
+     "flags": [
+      "M4 inside car moved across into the car alongside (3.0 m)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "time": "1:06.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Slide on the straight",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At 266 km/h side by side, Jakub slid (30 deg) and drifted 1.4 m towards Stepino; both lost about 0.7 s. A loss of control, not a move.",
+   "touches": [
+    {
+     "time": "1:07.5",
+     "cars": [
+      "#8 Stepino81 [S3]",
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:07.5",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.4 m)"
+     ],
+     "at_fault": [
+      "#13 Jakubm18_F1 [S13]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "time": "1:24.2",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "1:25.2",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "at the apex of T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#67 apple829crazy [S12]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "1:25.2",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.0 m, closing 17 km/h)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "time": "1:24.8",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S7]",
+     "touches": [
+      {
+       "time": "1:25.8",
+       "sev": 3,
+       "type": "Dived in without being alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Dived in at T8",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Ayrton_Senna was never alongside (-5.6 m at turn-in, -1.0 m at the touch) and arrived at the T8 apex 12 km/h faster than his expected line allows; Jessey lost 0.5 s and two places.",
+   "touches": [
+    {
+     "time": "1:25.8",
+     "cars": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "at the apex of T8",
+     "who": [
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "type": "Dived in without being alongside",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "1:25.8",
+     "flags": [
+      "M2 not alongside enough (-5.6 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S7]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "time": "1:27.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1 [S13]",
+     "touches": [
+      {
+       "time": "1:28.3",
+       "sev": 3,
+       "type": "Moved across into a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across at T8",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Fully alongside through T8 (4.3-5.5 m), Jakub moved 2.3 m beyond his expected line into Stepino (lines 1.0 m). Stepino lost 0.6 s; Jakub lost 1.1 s and two places himself.",
+   "touches": [
+    {
+     "time": "1:28.3",
+     "cars": [
+      "#8 Stepino81 [S3]",
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "where": "at the apex of T8",
+     "who": [
+      "#13 Jakubm18_F1 [S13]"
+     ],
+     "type": "Moved across into a car alongside",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": [
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "1:28.3",
+     "flags": [
+      "M4 inside car moved across into the car alongside (2.3 m)"
+     ],
+     "at_fault": [
+      "#13 Jakubm18_F1 [S13]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "time": "1:39.2",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Not an incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Run down the straight; 0.15 s lost.",
+   "touches": [
+    {
+     "time": "1:40.2",
+     "cars": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 17,
+   "time": "1:46.5",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "1:47.5",
+     "cars": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "on the run to T3",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:47.5",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.4 m)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S7]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "time": "1:59.7",
+   "lap": 2,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "2:00.7",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "2:00.7",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.1 m, closing 12 km/h)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S7]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "time": "2:18.9",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side into T6",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Alongside into T6 (2.2-4.5 m); apple drifted 1.5 m towards Senna, but neither expected line avoids the touch. Senna lost 0.4 s.",
+   "touches": [
+    {
+     "time": "2:19.9",
+     "cars": [
+      "#69 Ayrton_Senna109 [S7]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "at the apex of T6",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "2:19.9",
+     "flags": [
+      "M4 inside car moved across into the car alongside (1.5 m)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "time": "3:02.1",
+   "lap": 2,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "3:03.1",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "at the apex of T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#13 SRSRawer [S6]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "3:03.1",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.6 m, closing 3 km/h)"
+     ],
+     "at_fault": [
+      "#13 SRSRawer [S6]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "time": "3:24.7",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side on the run to T3; nobody lost time.",
+   "touches": [
+    {
+     "time": "3:25.7",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "on the run to T3",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 22,
+   "time": "3:29.6",
+   "lap": 3,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#8 Stepino81 [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S3]",
+     "touches": [
+      {
+       "time": "3:30.6",
+       "sev": 2,
+       "type": "Moved across into a car alongside"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across at the T3 apex",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "At the T3 apex Stepino, on the inside, moved 4.9 m (2.8 m beyond his line) into niet_Lars, who was alongside. Small losses (0.2 s).",
+   "touches": [
+    {
+     "time": "3:30.6",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#8 Stepino81 [S3]"
+     ],
+     "where": "at the apex of T3",
+     "who": [
+      "#8 Stepino81 [S3]"
+     ],
+     "type": "Moved across into a car alongside",
+     "sev": 2
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "3:30.6",
+     "flags": [
+      "M4 inside car moved across into the car alongside (2.8 m)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S3]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "time": "3:44.3",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "3:45.3",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#69 Ayrton_Senna109 [S7]"
+     ],
+     "where": "on the exit of T4",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#13 SRSRawer [S6]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "3:45.3",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.1 m, closing 16 km/h)"
+     ],
+     "at_fault": [
+      "#13 SRSRawer [S6]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "time": "3:57.8",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the T6 exit; nobody lost time.",
+   "touches": [
+    {
+     "time": "3:58.8",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "on the exit of T6",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 25,
+   "time": "3:59.3",
+   "lap": 3,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#8 Stepino81 [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S0]",
+     "touches": [
+      {
+       "time": "4:00.3",
+       "sev": 2,
+       "type": "Dived in without being alongside"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Dived in at T6",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "At the T6 apex niet_Lars came from too far back (-2.8 m at turn-in) into a gap that did not exist and tapped Stepino; both lost about 0.3 s.",
+   "touches": [
+    {
+     "time": "4:00.3",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#8 Stepino81 [S3]"
+     ],
+     "where": "at the apex of T6",
+     "who": [
+      "#8 niet_Lars123 [S0]"
+     ],
+     "type": "Dived in without being alongside",
+     "sev": 2
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "4:00.3",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.7 m, closing 7 km/h)"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S0]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "time": "4:20.4",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Jessey came back across on the straight and lost 0.5 s himself.",
+   "touches": [
+    {
+     "time": "4:21.4",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "4:21.4",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.4 m)"
+     ],
+     "at_fault": [
+      "#3 Jessey_11 [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "time": "4:38.7",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "A good move by apple at the T8 apex with a little tap; SRSRawer left room and lost 0.08 s. Not an incident.",
+   "touches": [
+    {
+     "time": "4:39.7",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "at the apex of T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "4:39.7",
+     "flags": [
+      "M4 inside car moved across into the car alongside (1.9 m)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "time": "4:53.4",
+   "lap": 3,
+   "cars": [
+    "#3 Jessey_11 [S8]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "4:54.4",
+     "cars": [
+      "#3 Jessey_11 [S8]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "4:54.4",
+     "flags": [
+      "M7 car behind rejoined into the other car"
+     ],
+     "at_fault": [
+      "#3 Jessey_11 [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "time": "4:58.8",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Apple moved towards SRSRawer at T2, but nobody lost time.",
+   "touches": [
+    {
+     "time": "4:59.8",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "at the apex of T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "4:59.8",
+     "flags": [
+      "M4 inside car moved across into the car alongside (3.3 m)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "time": "5:03.5",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "5:04.5",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "on the run to T3",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 31,
+   "time": "5:18.5",
+   "lap": 4,
+   "cars": [
+    "#3 Jessey_11 [S8]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 Jessey_11 [S8]",
+     "touches": [
+      {
+       "time": "5:19.5",
+       "sev": 3,
+       "type": "Turned in on a car on the inside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Turned in on a car on the inside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At the T4 apex apple was on the inside and would have made the turn; Jessey turned in on the racing line and hit him. Apple lost 1.1 s.",
+   "touches": [
+    {
+     "time": "5:19.5",
+     "cars": [
+      "#3 Jessey_11 [S8]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "at the apex of T4",
+     "who": [
+      "#3 Jessey_11 [S8]"
+     ],
+     "type": "Turned in on a car on the inside",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": [],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "5:19.5",
+     "flags": [
+      "M4 inside car moved across into the car alongside (3.7 m)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "time": "5:28.0",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side through T5-T6; at most 0.14 s lost.",
+   "touches": [
+    {
+     "time": "5:29.0",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "braking into T5",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "5:35.0",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "at the apex of T6",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "5:29.0",
+     "flags": [
+      "M3 turned in too early on a car alongside (1.2 m beyond its line)"
+     ],
+     "at_fault": [
+      "#3 Jessey_11 [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "time": "5:53.7",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Off-track car touched",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Stepino was off track and sliding at 31 km/h in T7; apple came by at 106 km/h, steered 3.5 m away and still touched. Stepino lost 3.2 s.",
+   "touches": [
+    {
+     "time": "5:54.7",
+     "cars": [
+      "#8 Stepino81 [S3]",
+      "#67 apple829crazy [S12]"
+     ],
+     "where": "at the apex of T7",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#67 apple829crazy [S12]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "5:54.7",
+     "flags": [
+      "M7 front car rejoined into the other car",
+      "M2 not alongside enough (-3.7 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#67 apple829crazy [S12]",
+      "#8 Stepino81 [S3]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "time": "6:52.6",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396 [S5]",
+    "#13 PMR-Sab872 [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#50 DevilDriver2396 [S5]",
+     "touches": [
+      {
+       "time": "6:53.6",
+       "sev": 3,
+       "type": "Forced in alongside under braking"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Forced in into T5",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "DevilDriver got alongside into T5 (2.7-3.3 m), 0.4 m beyond his line, and they touched; Sab lost 0.65 s.",
+   "touches": [
+    {
+     "time": "6:53.6",
+     "cars": [
+      "#50 DevilDriver2396 [S5]",
+      "#13 PMR-Sab872 [S9]"
+     ],
+     "where": "braking into T5",
+     "who": [
+      "#50 DevilDriver2396 [S5]"
+     ],
+     "type": "Forced in alongside under braking",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 35,
+   "time": "7:01.1",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396 [S5]",
+    "#13 PMR-Sab872 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "7:02.1",
+     "cars": [
+      "#50 DevilDriver2396 [S5]",
+      "#13 PMR-Sab872 [S9]"
+     ],
+     "where": "on the exit of T6",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 36,
+   "time": "7:05.7",
+   "lap": 5,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "7:06.7",
+     "cars": [
+      "#13 SRSRawer [S6]",
+      "#3 Jessey_11 [S8]"
+     ],
+     "where": "braking into T5",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "7:06.7",
+     "flags": [
+      "M3 turned in too early on a car alongside (1.8 m beyond its line)"
+     ],
+     "at_fault": [
+      "#3 Jessey_11 [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "time": "7:27.5",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396 [S5]",
+    "#13 PMR-Sab872 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tap on the straight; nobody lost time.",
+   "touches": [
+    {
+     "time": "7:28.5",
+     "cars": [
+      "#50 DevilDriver2396 [S5]",
+      "#13 PMR-Sab872 [S9]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "7:29.0",
+     "cars": [
+      "#50 DevilDriver2396 [S5]",
+      "#13 PMR-Sab872 [S9]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "7:28.5",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.3 m, closing 3 km/h)"
+     ],
+     "at_fault": [
+      "#50 DevilDriver2396 [S5]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "time": "7:29.8",
+   "lap": 5,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S0]",
+     "touches": [
+      {
+       "time": "7:30.8",
+       "sev": 1,
+       "type": "Tapped the car ahead at the apex"
+      }
+     ],
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Tap at T7",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "At the T7 apex niet_Lars tapped SRSRawer; nobody lost time, so it stays a warning.",
+   "touches": [
+    {
+     "time": "7:30.8",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#13 SRSRawer [S6]"
+     ],
+     "where": "at the apex of T7",
+     "who": [
+      "#8 niet_Lars123 [S0]"
+     ],
+     "type": "Tapped the car ahead at the apex",
+     "sev": 1
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "7:30.8",
+     "flags": [
+      "M3 turned in too early on a car alongside (0.5 m beyond its line)"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S0]"
+     ]
+    }
+   ]
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-2-4-12",
+   "kind": "near_miss",
+   "time": "0:12.0",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S2]",
+    "#15 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.0 m towards the other car (overlap 1.4 m, closest -0.13 m); the other car reacted only a little (brake +0.00, steer 0.15): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-7-13",
+   "kind": "near_miss",
+   "time": "0:13.1",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.4 m towards the other car (overlap -0.1 m, closest 0.38 m); the other car reacted only a little (brake +0.00, steer 0.31): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-2-13",
+   "kind": "near_miss",
+   "time": "0:13.2",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S4]",
+    "#20 QDR_SHW1KS [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.0 m towards the other car (overlap -0.9 m, closest -0.13 m); the other car reacted only a little (brake +0.05, steer 0.12): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-12-13-13",
+   "kind": "near_miss",
+   "time": "0:13.7",
+   "lap": 1,
+   "cars": [
+    "#67 apple829crazy [S12]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 1.8 m towards the other car (overlap 4.8 m, closest 0.20 m); the other car reacted only a little (brake +0.24, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-3-1-15",
+   "kind": "near_miss",
+   "time": "0:15.0",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#86 Overfast-_ [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.7 m towards the other car (overlap 1.7 m, closest 0.34 m); the other car reacted only a little (brake +0.00, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-1-3-17",
+   "kind": "near_miss",
+   "time": "0:17.4",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S1]",
+    "#8 Stepino81 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.2 m towards the other car (overlap -0.6 m, closest 0.02 m); the other car reacted only a little (brake +0.00, steer 0.19): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-1-2-17",
+   "kind": "near_miss",
+   "time": "0:17.8",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S1]",
+    "#20 QDR_SHW1KS [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.0 m towards the other car (overlap -0.5 m, closest 0.21 m); the other car reacted only a little (brake +0.00, steer 0.28): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-13-12-23",
+   "kind": "near_miss",
+   "time": "0:23.1",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S13]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.4 m towards the other car (overlap -0.4 m, closest -0.03 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-7-23",
+   "kind": "near_miss",
+   "time": "0:23.9",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.0 m towards the other car (overlap 1.0 m, closest -1.07 m); the other car reacted only a little (brake +0.00, steer 0.08): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-13-2-31",
+   "kind": "near_miss",
+   "time": "0:31.0",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S13]",
+    "#20 QDR_SHW1KS [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 7.2 m towards the other car (overlap 4.0 m, closest -1.04 m); the other car reacted only a little (brake +0.62, steer 1.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-1-4-38",
+   "kind": "near_miss",
+   "time": "0:38.7",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S1]",
+    "#15 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.2 m towards the other car (overlap 4.2 m, closest 1.15 m); the other car reacted only a little (brake +1.00, steer 0.38): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-11-12-39",
+   "kind": "unsafe_rejoin",
+   "time": "0:39.3",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S11]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.9 s off; the car behind was 37 m back (closest 9.0 m, brake +0.29, steer 0.33) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-1-40",
+   "kind": "near_miss",
+   "time": "0:40.8",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S4]",
+    "#86 Overfast-_ [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.3 m towards the other car (overlap -0.8 m, closest 1.25 m); the other car reacted only a little (brake +0.00, steer 0.31): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "wrong_way-4-45",
+   "kind": "wrong_way",
+   "time": "0:45.0",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Turned around after a spin",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Facing the wrong way after a spin/off (1.4 s, 46 km/h max); nobody had to react.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-3-13-59",
+   "kind": "near_miss",
+   "time": "0:59.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.5 m towards the other car (overlap 3.4 m, closest 0.86 m); the other car reacted only a little (brake +0.31, steer 0.30): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-6-62",
+   "kind": "near_miss",
+   "time": "1:02.3",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.2 m towards the other car (overlap 1.2 m, closest -0.71 m); the other car reacted only a little (brake +0.00, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-13-3-70",
+   "kind": "near_miss",
+   "time": "1:10.1",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S13]",
+    "#8 Stepino81 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 9.3 m towards the other car (overlap 4.1 m, closest -1.96 m); the other car reacted only a little (brake +0.00, steer 0.07): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-3-13-70",
+   "kind": "near_miss",
+   "time": "1:10.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#13 Jakubm18_F1 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.7 m towards the other car (overlap 3.6 m, closest -1.96 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-12-8-85",
+   "kind": "near_miss",
+   "time": "1:25.6",
+   "lap": 1,
+   "cars": [
+    "#67 apple829crazy [S12]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.8 m towards the other car (overlap 0.2 m, closest -0.12 m); the other car reacted only a little (brake +0.00, steer 0.35): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-9-96",
+   "kind": "near_miss",
+   "time": "1:36.0",
+   "lap": 1,
+   "cars": [
+    "#50 DevilDriver2396 [S5]",
+    "#13 PMR-Sab872 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.4 m towards the other car (overlap -0.7 m, closest 0.12 m); the other car reacted only a little (brake +0.00, steer 0.23): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-6-104",
+   "kind": "near_miss",
+   "time": "1:44.8",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.6 m towards the other car (overlap -0.4 m, closest 0.30 m); the other car reacted only a little (brake +0.06, steer 0.28): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-7-107",
+   "kind": "near_miss",
+   "time": "1:47.4",
+   "lap": 2,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#69 Ayrton_Senna109 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.3 m towards the other car (overlap -0.5 m, closest 0.38 m); the other car reacted only a little (brake +0.00, steer 1.12): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-12-142",
+   "kind": "near_miss",
+   "time": "2:22.8",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.9 m towards the other car (overlap 0.4 m, closest 0.09 m); the other car reacted only a little (brake +0.00, steer 0.00): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-12-6-149",
+   "kind": "near_miss",
+   "time": "2:29.9",
+   "lap": 2,
+   "cars": [
+    "#67 apple829crazy [S12]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.6 m towards the other car (overlap -0.3 m, closest 1.03 m); the other car reacted only a little (brake +0.00, steer 0.09): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "wrong_way-4-174",
+   "kind": "wrong_way",
+   "time": "2:54.0",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Turned around after a spin",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Facing the wrong way after a spin/off (1.1 s, 64 km/h max); nobody had to react.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-12-252",
+   "kind": "near_miss",
+   "time": "4:12.6",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S7]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.1 m towards the other car (overlap -0.8 m, closest -0.11 m); the other car reacted only a little (brake +0.20, steer 0.39): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-3-271",
+   "kind": "near_miss",
+   "time": "4:31.0",
+   "lap": 3,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#8 Stepino81 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 1.8 m towards the other car (overlap -0.8 m, closest 0.09 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-12-6-292",
+   "kind": "near_miss",
+   "time": "4:52.6",
+   "lap": 3,
+   "cars": [
+    "#67 apple829crazy [S12]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.7 m towards the other car (overlap 1.9 m, closest 0.20 m); the other car reacted only a little (brake +0.00, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-8-301",
+   "kind": "near_miss",
+   "time": "5:01.1",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.4 m towards the other car (overlap 1.3 m, closest -0.07 m); the other car reacted only a little (brake +0.00, steer 0.12): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "lift-6-8-316",
+   "kind": "lift",
+   "time": "5:16.2",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#3 Jessey_11 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 16.9 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-6-12-316",
+   "kind": "lift",
+   "time": "5:16.2",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S6]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 19.6 m behind; the car behind barely had to react (brake +0.23, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-8-6-340",
+   "kind": "near_miss",
+   "time": "5:40.2",
+   "lap": 4,
+   "cars": [
+    "#3 Jessey_11 [S8]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.4 m towards the other car (overlap -0.9 m, closest 0.31 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-12-358",
+   "kind": "near_miss",
+   "time": "5:58.3",
+   "lap": 4,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#67 apple829crazy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 1.9 m towards the other car (overlap 5.1 m, closest 0.35 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-8-6-432",
+   "kind": "near_miss",
+   "time": "7:12.0",
+   "lap": 5,
+   "cars": [
+    "#3 Jessey_11 [S8]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.3 m towards the other car (overlap -0.3 m, closest -0.15 m); the other car reacted only a little (brake +0.00, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-6-447",
+   "kind": "near_miss",
+   "time": "7:27.7",
+   "lap": 5,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#13 SRSRawer [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.2 m towards the other car (overlap 2.4 m, closest 0.41 m); the other car reacted only a little (brake +1.00, steer 0.22): normal close racing.",
+   "source": "ai"
+  }
+ ],
+ "summary": {
+  "incidents": 38,
+  "faults": 10,
+  "both": 1,
+  "ri": 4,
+  "none": 23,
+  "no_contact_candidates": 35,
+  "no_contact_faults": 0,
+  "points": {
+   "#86 Overfast-_ [S1]": -5.0,
+   "#13 Jakubm18_F1 [S13]": -2.0,
+   "#69 Ayrton_Senna109 [S7]": -1.5,
+   "#67 apple829crazy [S12]": -1.0,
+   "#3 Jessey_11 [S8]": -1.0,
+   "#50 DevilDriver2396 [S5]": -1.0,
+   "#13 SRSRawer [S6]": -0.5,
+   "#8 Stepino81 [S3]": -0.5,
+   "#8 niet_Lars123 [S0]": -0.5
+  }
+ }
+}
