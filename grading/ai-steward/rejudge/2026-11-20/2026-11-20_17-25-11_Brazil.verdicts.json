@@ -1,0 +1,3406 @@
+{
+ "recording": "2026-11-20_17-25-11_Brazil",
+ "track": "Brazil",
+ "judged_at": "2026-11-30T12:19:31Z",
+ "steward": "AI steward, November re-judge (batch 18-22 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
+ "wet": false,
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:08.2",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S5]",
+    "#13 Jakubm18_F1 [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S5]",
+     "touches": [
+      {
+       "time": "0:09.2",
+       "sev": 5,
+       "type": "Ran into the car ahead under braking"
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Hit the car ahead into T1",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Lap 1 T1: vanderdeured braked 21% later than on his own laps, 17 km/h over the expected speed, and hit jayferr1269 from behind (closing 34 km/h), pushing him 2 m across into Jakub. jayferr lost 3.5 s and three places.",
+   "touches": [
+    {
+     "time": "0:09.2",
+     "cars": [
+      "#2 jayferr1269 [S4]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "braking into T1",
+     "who": [
+      "#15 vanderdeured [S5]"
+     ],
+     "type": "Ran into the car ahead under braking",
+     "sev": 5
+    },
+    {
+     "time": "0:10.0",
+     "cars": [
+      "#2 jayferr1269 [S4]",
+      "#13 Jakubm18_F1 [S10]"
+     ],
+     "where": "braking into T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#15 vanderdeured [S5]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "0:09.2",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.6 m, closing 34 km/h, braked 21% later than own laps)"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S5]"
+     ]
+    },
+    {
+     "time": "0:10.0",
+     "flags": [
+      "M4 inside car moved across into the car alongside (2.2 m)"
+     ],
+     "at_fault": [
+      "#2 jayferr1269 [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "time": "0:08.6",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:09.6",
+     "cars": [
+      "#58 NEX [S3]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 3,
+   "time": "0:12.9",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#19 toni2608 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "T1 exit light contact; niet_Lars, 0.65 m off his line, lost 0.4 s himself.",
+   "touches": [
+    {
+     "time": "0:13.9",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#19 toni2608 [S1]"
+     ],
+     "where": "on the exit of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#8 niet_Lars123 [S0]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": []
+  },
+  {
+   "n": 4,
+   "time": "0:15.8",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:16.8",
+     "cars": [
+      "#58 NEX [S3]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:16.8",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.3 m)"
+     ],
+     "at_fault": [
+      "#58 NEX [S3]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "time": "0:27.2",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:28.2",
+     "cars": [
+      "#58 NEX [S3]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "on the exit of T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:28.2",
+     "flags": [
+      "M7 car behind rejoined into the other car"
+     ],
+     "at_fault": [
+      "#58 NEX [S3]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "time": "0:29.1",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact on the straight; nobody lost time.",
+   "touches": [
+    {
+     "time": "0:30.1",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#21 SRT rbn [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": []
+  },
+  {
+   "n": 7,
+   "time": "0:40.3",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contacts at T5-T6 between the leaders; nobody lost time.",
+   "touches": [
+    {
+     "time": "0:41.3",
+     "cars": [
+      "#58 NEX [S3]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T5",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "0:44.7",
+     "cars": [
+      "#58 NEX [S3]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T6",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 8,
+   "time": "0:59.7",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 1.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "1:00.7",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#2 jayferr1269 [S4]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:00.7",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.3 m)"
+     ],
+     "at_fault": [
+      "#2 jayferr1269 [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "time": "1:08.8",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.4 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "1:09.8",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#3 TTV/GreMi_Gaming [S2]"
+     ],
+     "where": "on the exit of T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:09.8",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.1 m, closing 15 km/h)"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S2]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "time": "1:19.5",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.3 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "1:20.5",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "braking into T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:20.5",
+     "flags": [
+      "M2 not alongside enough (0.4 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "time": "1:25.3",
+   "lap": 2,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Car behind touched, only he lost out",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "At the T1 apex niet_Lars, not alongside and closing 26 km/h, touched jayferr1269; only niet_Lars lost time (5.8 s).",
+   "touches": [
+    {
+     "time": "1:26.3",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#2 jayferr1269 [S4]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#8 niet_Lars123 [S0]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "1:26.3",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.4 m, closing 26 km/h)"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S0]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "time": "2:39.8",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact on the T1 exit; most lost 0.1 s.",
+   "touches": [
+    {
+     "time": "2:40.8",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "on the exit of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 13,
+   "time": "2:50.8",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Just alongside on the straight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "On the straight SRT rbn was only just alongside (0.5 m) and moving away when they touched; both on their expected lines. SRT went off for 1 s and lost 0.8 s.",
+   "touches": [
+    {
+     "time": "2:51.8",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#21 SRT rbn [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "2:51.8",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.5 m, closing 8 km/h)"
+     ],
+     "at_fault": [
+      "#21 SRT rbn [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "time": "2:58.2",
+   "lap": 3,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#21 SRT rbn [S8]",
+     "touches": [
+      {
+       "time": "2:59.2",
+       "sev": 3,
+       "type": "Rejoined off his line into a car"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    },
+    {
+     "driver": "#19 toni2608 [S1]",
+     "touches": [
+      {
+       "time": "2:59.2",
+       "sev": 2,
+       "type": "Closed in without being alongside"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Rejoin meets a fast car behind",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At T3 SRT rbn, back from a 1.2 s off, came back 1.1 m and then 4.8 m off his expected line towards toni, while toni, not alongside, closed 29 km/h. toni lost 1.1 s, SRT lost the place. Each could easily have avoided it.",
+   "touches": [
+    {
+     "time": "2:59.2",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "at the apex of T3",
+     "who": [
+      "#21 SRT rbn [S8]",
+      "#19 toni2608 [S1]"
+     ],
+     "type": "Rejoined off his line into a car",
+     "sev": 3
+    },
+    {
+     "time": "2:59.8",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the exit of T3",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#19 toni2608 [S1]",
+    "#21 SRT rbn [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "2:59.2",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.2 m, closing 29 km/h)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "time": "3:06.4",
+   "lap": 3,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contacts on the run to T6-T7; most lost 0.2 s.",
+   "touches": [
+    {
+     "time": "3:07.4",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the run to T6",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "3:13.1",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the run to T7",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 16,
+   "time": "3:43.2",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 SRT rbn [S8]",
+     "touches": [
+      {
+       "time": "3:44.2",
+       "sev": 3,
+       "type": "Moved across into a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across under braking",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Braking into T1 SRT rbn on the inside moved 1.4 m beyond his line into Stepino, who was alongside (3.5-10.7 m); Stepino lost 0.5 s and the place.",
+   "touches": [
+    {
+     "time": "3:44.2",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "braking into T1",
+     "who": [
+      "#21 SRT rbn [S8]"
+     ],
+     "type": "Moved across into a car alongside",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "3:44.2",
+     "flags": [
+      "M4 inside car moved across into the car alongside (1.4 m)"
+     ],
+     "at_fault": [
+      "#21 SRT rbn [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "time": "3:50.0",
+   "lap": 4,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact at T1; most lost 0.24 s.",
+   "touches": [
+    {
+     "time": "3:51.0",
+     "cars": [
+      "#2 jayferr1269 [S4]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "3:51.0",
+     "flags": [
+      "M2 not alongside enough (2.2 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#2 jayferr1269 [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "time": "4:00.1",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Tight at the T2 apex",
+   "sev": 0,
+   "confidence": "low",
+   "why": "At the T2 apex Stepino was only 1.5-1.9 m alongside on the inside with no room, and SRT rbn, sliding 10 deg, was 0.45 m off his line; Stepino lost 1 s. Neither clearly caused it.",
+   "touches": [
+    {
+     "time": "4:01.1",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "at the apex of T2",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#21 SRT rbn [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "4:01.1",
+     "flags": [
+      "M4 inside car moved across into the car alongside (1.0 m)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S6]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "time": "4:05.5",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the straight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Side by side on the straight (4-7 m); SRT rbn had no road left and Stepino was 0.6 m off his line, but Stepino on his line still touches. Both lost 2-2.5 s.",
+   "touches": [
+    {
+     "time": "4:06.5",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    },
+    {
+     "time": "4:07.5",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#8 Stepino81 [S6]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": []
+  },
+  {
+   "n": 20,
+   "time": "4:20.6",
+   "lap": 4,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "4:21.6",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T7",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "4:21.6",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.7 m, closing 4 km/h)"
+     ],
+     "at_fault": [
+      "#15 stijntjegeffie [S9]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "time": "4:44.9",
+   "lap": 4,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.3 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "4:45.9",
+     "cars": [
+      "#2 jayferr1269 [S4]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "at the apex of T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "4:45.9",
+     "flags": [
+      "M4 inside car moved across into the car alongside (3.6 m)"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S5]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "time": "5:01.3",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "On the T1 exit SRT rbn tapped Stepino at 27 km/h; Stepino lost 0.4 s, SRT 0.7 s himself.",
+   "touches": [
+    {
+     "time": "5:02.3",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the exit of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#21 SRT rbn [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "5:02.3",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.3 m, closing 27 km/h)"
+     ],
+     "at_fault": [
+      "#21 SRT rbn [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "time": "5:26.6",
+   "lap": 5,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contacts on the straight; most lost 0.24 s.",
+   "touches": [
+    {
+     "time": "5:27.6",
+     "cars": [
+      "#2 jayferr1269 [S4]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "5:27.9",
+     "cars": [
+      "#2 jayferr1269 [S4]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "5:27.6",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.2 m, closing 31 km/h)"
+     ],
+     "at_fault": [
+      "#2 jayferr1269 [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "time": "5:27.9",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#21 SRT rbn [S8]",
+     "touches": [
+      {
+       "time": "5:28.9",
+       "sev": 4,
+       "type": "Dived in without being alongside"
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    },
+    {
+     "driver": "#8 Stepino81 [S6]",
+     "touches": [
+      {
+       "time": "5:28.9",
+       "sev": 5,
+       "type": "Moved towards a car alongside"
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Both closed the gap at 217 km/h",
+   "sev": 5,
+   "confidence": "low",
+   "why": "At the T4 apex at 217 km/h SRT rbn put his car only 1.4-1.9 m alongside on the inside with no room, and Stepino moved 1.5 m towards him (0.53 m off his line). SRT spun, both went off for 3 s. Either could have avoided it easily.",
+   "touches": [
+    {
+     "time": "5:28.9",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "at the apex of T4",
+     "who": [
+      "#21 SRT rbn [S8]",
+      "#8 Stepino81 [S6]"
+     ],
+     "type": "Dived in without being alongside",
+     "sev": 5
+    }
+   ],
+   "lines_at_fault": [
+    "#8 Stepino81 [S6]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "5:28.9",
+     "flags": [
+      "M2 not alongside enough (1.4 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#21 SRT rbn [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "time": "5:40.7",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S6]",
+     "touches": [
+      {
+       "time": "5:41.7",
+       "sev": 3,
+       "type": "Moved across on a straight into a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across on the straight",
+   "sev": 3,
+   "confidence": "low",
+   "why": "On the run to T7 Stepino moved 4 m (2 m beyond his line) into SRT rbn, who was alongside; SRT lost 0.5 s.",
+   "touches": [
+    {
+     "time": "5:41.7",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the run to T7",
+     "who": [
+      "#8 Stepino81 [S6]"
+     ],
+     "type": "Moved across on a straight into a car alongside",
+     "sev": 3
+    },
+    {
+     "time": "5:46.6",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the exit of T7",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "5:41.7",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (2.0 m)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S6]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "time": "5:52.7",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "5:53.7",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "braking into T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "5:53.7",
+     "flags": [
+      "M2 not alongside enough (-4.6 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#21 SRT rbn [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "time": "6:00.3",
+   "lap": 6,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Leaders touched at the T1 apex; both lost about 0.5 s.",
+   "touches": [
+    {
+     "time": "6:01.3",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 28,
+   "time": "6:16.8",
+   "lap": 6,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.3 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "6:17.8",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the exit of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "6:21.9",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "6:17.8",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.5 m, closing 14 km/h)"
+     ],
+     "at_fault": [
+      "#21 SRT rbn [S8]"
+     ]
+    },
+    {
+     "time": "6:21.9",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.4 m)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S6]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "time": "6:31.3",
+   "lap": 6,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "6:32.3",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "at the apex of T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "6:32.3",
+     "flags": [
+      "M2 not alongside enough (-1.4 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#21 SRT rbn [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "time": "6:32.6",
+   "lap": 6,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "6:33.6",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T5",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "6:33.6",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.6 m, closing 9 km/h)"
+     ],
+     "at_fault": [
+      "#15 stijntjegeffie [S9]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "time": "6:43.1",
+   "lap": 6,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "6:44.1",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T7",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "6:44.1",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.1 m, closing 8 km/h)"
+     ],
+     "at_fault": [
+      "#15 stijntjegeffie [S9]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "time": "6:59.0",
+   "lap": 6,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.5 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "7:00.0",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the exit of T7",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "7:04.6",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on the run to T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "7:04.6",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.7 m)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S6]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "time": "7:02.2",
+   "lap": 6,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.4 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "7:03.2",
+     "cars": [
+      "#2 jayferr1269 [S4]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "at the apex of T7",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "7:03.2",
+     "flags": [
+      "M2 not alongside enough (-1.1 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#2 jayferr1269 [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "time": "7:14.0",
+   "lap": 6,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S6]",
+     "touches": [
+      {
+       "time": "7:15.0",
+       "sev": 5,
+       "type": "Moved across on a straight into a car alongside"
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Moved across at 270 km/h",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "On the straight at 270 km/h side by side, Stepino moved 2.3 m towards SRT rbn, who held his position, closing the gap from 3.5 to under 2 m; SRT spun and retired.",
+   "touches": [
+    {
+     "time": "7:15.0",
+     "cars": [
+      "#8 Stepino81 [S6]",
+      "#21 SRT rbn [S8]"
+     ],
+     "where": "on a straight",
+     "who": [
+      "#8 Stepino81 [S6]"
+     ],
+     "type": "Moved across on a straight into a car alongside",
+     "sev": 5
+    }
+   ],
+   "lines_at_fault": [],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "7:15.0",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.6 m)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S6]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "time": "13:13.7",
+   "lap": 11,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S1]",
+     "touches": [
+      {
+       "time": "13:14.7",
+       "sev": 3,
+       "type": "Ran into the car ahead"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Tap from behind at T7",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At the T7 apex toni, not alongside and closing 12 km/h, ran into jayferr1269 on his line; both lost about 1 s.",
+   "touches": [
+    {
+     "time": "13:14.7",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#2 jayferr1269 [S4]"
+     ],
+     "where": "at the apex of T7",
+     "who": [
+      "#19 toni2608 [S1]"
+     ],
+     "type": "Ran into the car ahead",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": [
+    "#19 toni2608 [S1]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "13:14.7",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.2 m, closing 12 km/h)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "time": "13:25.5",
+   "lap": 11,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S1]",
+     "touches": [
+      {
+       "time": "13:26.5",
+       "sev": 4,
+       "type": "Ran into the car ahead"
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Pushed past on the T8 exit",
+   "sev": 4,
+   "confidence": "low",
+   "why": "On the T8 exit toni came up 7 km/h faster without being alongside and touched jayferr1269 twice; both went off and jayferr lost 1.6 s and the place. Both drivers were on their lines.",
+   "touches": [
+    {
+     "time": "13:26.5",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#2 jayferr1269 [S4]"
+     ],
+     "where": "on the exit of T8",
+     "who": [
+      "#19 toni2608 [S1]"
+     ],
+     "type": "Ran into the car ahead",
+     "sev": 4
+    },
+    {
+     "time": "13:26.9",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#2 jayferr1269 [S4]"
+     ],
+     "where": "on the exit of T8",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#19 toni2608 [S1]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "13:26.5",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.0 m, closing 7 km/h)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S1]"
+     ]
+    },
+    {
+     "time": "13:26.9",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.8 m, closing 7 km/h)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "time": "13:28.3",
+   "lap": 12,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.3 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "13:29.3",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#15 stijntjegeffie [S9]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "13:29.3",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.4 m, closing 7 km/h)"
+     ],
+     "at_fault": [
+      "#15 stijntjegeffie [S9]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "time": "13:41.9",
+   "lap": 12,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "13:42.9",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "braking into T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "13:42.9",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.3 m, closing 11 km/h)"
+     ],
+     "at_fault": [
+      "#15 stijntjegeffie [S9]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "time": "13:53.1",
+   "lap": 12,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.4 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "13:54.1",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "on the run to T3",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "13:54.1",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.4 m, closing 12 km/h)"
+     ],
+     "at_fault": [
+      "#15 stijntjegeffie [S9]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "time": "14:31.6",
+   "lap": 12,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.4 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "14:32.6",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#15 vanderdeured [S5]"
+     ],
+     "where": "at the apex of T5",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "14:32.6",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.8 m, closing 6 km/h)"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S0]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "time": "14:37.4",
+   "lap": 13,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.4 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "14:38.4",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "braking into T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "14:38.4",
+     "flags": [
+      "M3 turned in too early on a car alongside (1.1 m beyond its line)"
+     ],
+     "at_fault": [
+      "#25 EliasHIF2010 [S7]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "time": "15:03.4",
+   "lap": 13,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Braked where nobody brakes",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "On the run to T3 Elias, partly alongside and braking where nobody brakes, brushed stijntjegeffi and spun; only Elias lost out.",
+   "touches": [
+    {
+     "time": "15:04.4",
+     "cars": [
+      "#25 EliasHIF2010 [S7]",
+      "#15 stijntjegeffie [S9]"
+     ],
+     "where": "on the run to T3",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#25 EliasHIF2010 [S7]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": []
+  },
+  {
+   "n": 43,
+   "time": "19:20.9",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#58 NEX [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S0]",
+     "touches": [
+      {
+       "time": "19:21.9",
+       "sev": 6,
+       "type": "Ran into a slow car ahead"
+      }
+     ],
+     "sev": 6,
+     "points": -8
+    }
+   ],
+   "type": "Hit a slow car into T8",
+   "sev": 6,
+   "confidence": "low",
+   "why": "Into T8 niet_Lars, not alongside, closed 21 km/h on NEX, who was unusually slow (64 km/h); both lost about 15 s. A slow car ahead is visible and has to be avoided.",
+   "touches": [
+    {
+     "time": "19:21.9",
+     "cars": [
+      "#8 niet_Lars123 [S0]",
+      "#58 NEX [S3]"
+     ],
+     "where": "braking into T8",
+     "who": [
+      "#8 niet_Lars123 [S0]"
+     ],
+     "type": "Ran into a slow car ahead",
+     "sev": 6
+    }
+   ],
+   "lines_at_fault": [
+    "#8 niet_Lars123 [S0]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "19:21.9",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.2 m, closing 21 km/h)"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S0]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "time": "19:57.7",
+   "lap": 16,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#58 NEX [S3]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Partly alongside, only he lost out",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "At the T1 apex GreMi was only 1.2-1.8 m alongside on the inside with no room; NEX was 0.65 m off his line, but neither line avoids the touch. GreMi spun and lost three places, NEX nothing.",
+   "touches": [
+    {
+     "time": "19:58.7",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#58 NEX [S3]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#58 NEX [S3]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "19:58.7",
+     "flags": [
+      "M2 not alongside enough (1.2 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S2]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "time": "20:27.4",
+   "lap": 16,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#8 Stepino81 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light contact",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Light contact into T5; toni lost 0.5 s and the place.",
+   "touches": [
+    {
+     "time": "20:28.4",
+     "cars": [
+      "#19 toni2608 [S1]",
+      "#8 Stepino81 [S6]"
+     ],
+     "where": "braking into T5",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "20:28.4",
+     "flags": [
+      "M2 not alongside enough (1.8 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S6]"
+     ]
+    }
+   ]
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "unsafe_rejoin-2-5-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.3",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 2.8 s off; the car behind was 7 m back (closest 5.5 m, brake +0.31, steer 0.69) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-3-2-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.3",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.5 s off; the car behind was 28 m back (closest 9.0 m, brake +0.64, steer 0.45) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-3-10-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.3",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#13 Jakubm18_F1 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.5 s off; the car behind was 44 m back (closest 9.0 m, brake +0.15, steer 0.31) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-10-10",
+   "kind": "near_miss",
+   "time": "0:10.0",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S5]",
+    "#13 Jakubm18_F1 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.1 m towards the other car (overlap -0.5 m, closest 1.32 m); the other car reacted only a little (brake +0.15, steer 0.31): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "corner_cut-10-10",
+   "kind": "corner_cut",
+   "time": "0:10.6",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Track limits (game handles it)",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Cut gained 7.3 s but passed nobody with it (no game penalty); the game handles track limits.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-4-11",
+   "kind": "near_miss",
+   "time": "0:11.2",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S5]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.0 m towards the other car (overlap 0.8 m, closest -0.24 m); the other car reacted only a little (brake +0.94, steer 0.52): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-0-39",
+   "kind": "unsafe_rejoin",
+   "time": "0:39.9",
+   "lap": 1,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.8 s off; the car behind was 44 m back (closest 9.0 m, brake +0.00, steer 1.25) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-10-0-41",
+   "kind": "near_miss",
+   "time": "0:41.5",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S10]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.2 m towards the other car (overlap -0.7 m, closest -2.11 m); the other car reacted only a little (brake +0.00, steer 1.19): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-4-79",
+   "kind": "near_miss",
+   "time": "1:19.4",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.0 m towards the other car (overlap 1.4 m, closest 0.20 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-0-81",
+   "kind": "near_miss",
+   "time": "1:21.9",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 16.4 m towards the other car (overlap 0.6 m, closest 0.88 m); the other car reacted only a little (brake +0.43, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "wrong_way-10-82",
+   "kind": "wrong_way",
+   "time": "1:22.4",
+   "lap": 2,
+   "cars": [
+    "#13 Jakubm18_F1 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Turned around after a spin",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Facing the wrong way after a spin/off (1.4 s, 49 km/h max); nobody had to react.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-5-86",
+   "kind": "near_miss",
+   "time": "1:26.6",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 1.8 m towards the other car (overlap 0.3 m, closest 0.99 m); the other car reacted only a little (brake +0.00, steer 0.31): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-2-88",
+   "kind": "near_miss",
+   "time": "1:28.3",
+   "lap": 2,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 6.7 m towards the other car (overlap -0.2 m, closest -1.67 m); the other car reacted only a little (brake +0.00, steer 0.25): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "weave-6-8-142",
+   "kind": "weave",
+   "time": "2:22.0",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Moves in front",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Line changes with a car 5.3 m behind (4 direction changes found): smooth drifts on a corner exit or straight with the car behind following, not a block.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-5-158",
+   "kind": "near_miss",
+   "time": "2:38.1",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.6 m towards the other car (overlap -0.1 m, closest 0.36 m); the other car reacted only a little (brake +0.72, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-2-162",
+   "kind": "near_miss",
+   "time": "2:42.9",
+   "lap": 3,
+   "cars": [
+    "#15 vanderdeured [S5]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.4 m towards the other car (overlap 3.8 m, closest -0.12 m); the other car reacted only a little (brake +0.00, steer 0.11): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-2-165",
+   "kind": "near_miss",
+   "time": "2:45.3",
+   "lap": 3,
+   "cars": [
+    "#15 vanderdeured [S5]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.3 m towards the other car (overlap 0.9 m, closest 0.02 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-8-174",
+   "kind": "near_miss",
+   "time": "2:54.3",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S6]",
+     "sev": 4,
+     "points": -3,
+     "type": "Squeezed a car alongside (no contact)"
+    }
+   ],
+   "type": "Squeezed a car off the track (no contact)",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Lap 3 at 256 km/h Stepino moved 4.8 m towards SRT rbn, who was alongside, and ran him off: SRT went four wheels off and lost 72 km/h, closest 0 m.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-1-8-183",
+   "kind": "near_miss",
+   "time": "3:03.5",
+   "lap": 3,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.5 m towards the other car (overlap -0.7 m, closest 0.33 m); the other car reacted only a little (brake +0.20, steer 0.42): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-8-227",
+   "kind": "near_miss",
+   "time": "3:47.2",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.5 m towards the other car (overlap 0.9 m, closest -0.21 m); the other car reacted only a little (brake +0.00, steer 0.19): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-5-290",
+   "kind": "near_miss",
+   "time": "4:50.7",
+   "lap": 4,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.4 m towards the other car (overlap 2.5 m, closest 0.23 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-9-7-357",
+   "kind": "near_miss",
+   "time": "5:57.9",
+   "lap": 6,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#25 EliasHIF2010 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 12.8 m towards the other car (overlap -0.1 m, closest 0.72 m); the other car reacted only a little (brake +1.00, steer 0.09): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-8-396",
+   "kind": "near_miss",
+   "time": "6:36.8",
+   "lap": 6,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.0 m towards the other car (overlap 2.8 m, closest 0.19 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-6-8-413",
+   "kind": "near_miss",
+   "time": "6:53.4",
+   "lap": 6,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#21 SRT rbn [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.0 m towards the other car (overlap -0.6 m, closest 0.38 m); the other car reacted only a little (brake +0.48, steer 0.21): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-9-7-429",
+   "kind": "near_miss",
+   "time": "7:09.6",
+   "lap": 7,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#25 EliasHIF2010 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 18.2 m towards the other car (overlap 1.8 m, closest 0.76 m); the other car reacted only a little (brake +1.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-9-433",
+   "kind": "near_miss",
+   "time": "7:13.2",
+   "lap": 7,
+   "cars": [
+    "#25 EliasHIF2010 [S7]",
+    "#15 stijntjegeffie [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.4 m towards the other car (overlap 5.0 m, closest -0.04 m); the other car reacted only a little (brake +0.00, steer 0.12): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-2-921",
+   "kind": "lift",
+   "time": "15:21.4",
+   "lap": 13,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 23.7 m behind; the car behind barely had to react (brake +0.66, steer 0.11).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1007",
+   "kind": "lift",
+   "time": "16:47.8",
+   "lap": 14,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 24.6 m behind; the car behind barely had to react (brake +0.31, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1059",
+   "kind": "lift",
+   "time": "17:39.6",
+   "lap": 14,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 22.5 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-3-0-1060",
+   "kind": "lift",
+   "time": "17:40.3",
+   "lap": 14,
+   "cars": [
+    "#58 NEX [S3]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 18.3 m behind; the car behind barely had to react (brake +0.00, steer 0.12).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-1-1063",
+   "kind": "lift",
+   "time": "17:43.3",
+   "lap": 14,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#19 toni2608 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 20.6 m behind; the car behind barely had to react (brake +0.25, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-1-1100",
+   "kind": "lift",
+   "time": "18:20.7",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#19 toni2608 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 18.7 m behind; the car behind barely had to react (brake +0.45, steer 0.07).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1114",
+   "kind": "lift",
+   "time": "18:34.0",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 13.9 m behind; the car behind barely had to react (brake +0.44, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "brakecheck-3-0-1114",
+   "kind": "brakecheck",
+   "time": "18:34.6",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Braking in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 24.6 m behind; the car behind barely had to react (brake +0.00, steer 0.16).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1118",
+   "kind": "lift",
+   "time": "18:38.3",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 23.6 m behind; the car behind barely had to react (brake +0.44, steer 0.04).",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-0-1135",
+   "kind": "unsafe_rejoin",
+   "time": "18:55.1",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 3.0 s off; the car behind was 25 m back (closest 9.0 m, brake +0.11, steer 0.18) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-3-2-1135",
+   "kind": "unsafe_rejoin",
+   "time": "18:55.3",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 3.6 s off; the car behind was 22 m back (closest 6.6 m, brake +0.00, steer 0.08) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-3-6-1135",
+   "kind": "unsafe_rejoin",
+   "time": "18:55.3",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#8 Stepino81 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 3.6 s off; the car behind was 44 m back (closest 9.0 m, brake +0.12, steer 0.16) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "lift-2-6-1141",
+   "kind": "lift",
+   "time": "19:01.7",
+   "lap": 15,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#8 Stepino81 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 6.7 m behind; the car behind barely had to react (brake +0.00, steer 0.04).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1157",
+   "kind": "lift",
+   "time": "19:17.3",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 16.9 m behind; the car behind barely had to react (brake +0.12, steer 0.38).",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-2-4-1164",
+   "kind": "unsafe_rejoin",
+   "time": "19:24.5",
+   "lap": 15,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.9 s off; the car behind was 49 m back (closest 9.0 m, brake +0.75, steer 0.12) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-6-4-1164",
+   "kind": "unsafe_rejoin",
+   "time": "19:24.9",
+   "lap": 15,
+   "cars": [
+    "#8 Stepino81 [S6]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.9 s off; the car behind was 34 m back (closest 5.1 m, brake +0.75, steer 0.12) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-1-1170",
+   "kind": "lift",
+   "time": "19:30.6",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#19 toni2608 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 7.7 m behind; the car behind barely had to react (brake +0.00, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-3-1170",
+   "kind": "lift",
+   "time": "19:30.6",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 15.4 m behind; the car behind barely had to react (brake +0.31, steer 0.13).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1171",
+   "kind": "lift",
+   "time": "19:31.0",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 6.5 m behind; the car behind barely had to react (brake +0.31, steer 0.07).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-6-1171",
+   "kind": "lift",
+   "time": "19:31.0",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#8 Stepino81 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 23.8 m behind; the car behind barely had to react (brake +0.16, steer 0.08).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-0-2-1171",
+   "kind": "lift",
+   "time": "19:31.7",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 7.1 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-0-4-1171",
+   "kind": "lift",
+   "time": "19:31.7",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 17.2 m behind; the car behind barely had to react (brake +0.84, steer 0.09).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-3-0-1172",
+   "kind": "lift",
+   "time": "19:32.2",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 3.8 m behind; the car behind barely had to react (brake +0.00, steer 0.09).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-2-4-1172",
+   "kind": "lift",
+   "time": "19:32.5",
+   "lap": 15,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 8.2 m behind; the car behind barely had to react (brake +0.84, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-0-2-1173",
+   "kind": "lift",
+   "time": "19:33.0",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 6.8 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-0-4-1173",
+   "kind": "lift",
+   "time": "19:33.0",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 15.4 m behind; the car behind barely had to react (brake +0.84, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1173",
+   "kind": "lift",
+   "time": "19:33.3",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 7.0 m behind; the car behind barely had to react (brake +0.25, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-0-2-1174",
+   "kind": "lift",
+   "time": "19:34.0",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 7.8 m behind; the car behind barely had to react (brake +0.01, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-4-1174",
+   "kind": "lift",
+   "time": "19:34.0",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 24.2 m behind; the car behind barely had to react (brake +1.00, steer 0.13).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-2-4-1174",
+   "kind": "lift",
+   "time": "19:34.3",
+   "lap": 15,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 6.6 m behind; the car behind barely had to react (brake +1.00, steer 0.13).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-3-4-1174",
+   "kind": "lift",
+   "time": "19:34.6",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 15.4 m behind; the car behind barely had to react (brake +1.00, steer 0.04).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-1-1175",
+   "kind": "lift",
+   "time": "19:35.0",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#19 toni2608 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 8.2 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-1-1176",
+   "kind": "lift",
+   "time": "19:36.2",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#19 toni2608 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 9.6 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-0-2-1177",
+   "kind": "lift",
+   "time": "19:37.4",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 8.9 m behind; the car behind barely had to react (brake +0.00, steer 0.05).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-2-4-1177",
+   "kind": "lift",
+   "time": "19:37.7",
+   "lap": 15,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 7.8 m behind; the car behind barely had to react (brake +0.06, steer 0.12).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-3-4-1177",
+   "kind": "lift",
+   "time": "19:37.8",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 19.1 m behind; the car behind barely had to react (brake +0.06, steer 0.12).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1178",
+   "kind": "lift",
+   "time": "19:38.7",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 7.1 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-6-1178",
+   "kind": "lift",
+   "time": "19:38.7",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#8 Stepino81 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 23.6 m behind; the car behind barely had to react (brake +0.00, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-3-2-1179",
+   "kind": "lift",
+   "time": "19:39.1",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 12.7 m behind; the car behind barely had to react (brake +0.00, steer 0.04).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-1-1183",
+   "kind": "lift",
+   "time": "19:43.3",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#19 toni2608 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 10.2 m behind; the car behind barely had to react (brake +0.00, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-9-3-1183",
+   "kind": "lift",
+   "time": "19:43.3",
+   "lap": 15,
+   "cars": [
+    "#15 stijntjegeffie [S9]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 17.7 m behind; the car behind barely had to react (brake +0.08, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-3-1183",
+   "kind": "lift",
+   "time": "19:43.7",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 7.7 m behind; the car behind barely had to react (brake +0.00, steer 0.03).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-1-6-1183",
+   "kind": "lift",
+   "time": "19:43.7",
+   "lap": 15,
+   "cars": [
+    "#19 toni2608 [S1]",
+    "#8 Stepino81 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 19.2 m behind; the car behind barely had to react (brake +0.31, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-3-6-1183",
+   "kind": "lift",
+   "time": "19:43.9",
+   "lap": 15,
+   "cars": [
+    "#58 NEX [S3]",
+    "#8 Stepino81 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 10.9 m behind; the car behind barely had to react (brake +0.31, steer 0.06).",
+   "source": "ai"
+  },
+  {
+   "id": "lift-0-2-1184",
+   "kind": "lift",
+   "time": "19:44.0",
+   "lap": 15,
+   "cars": [
+    "#8 niet_Lars123 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lift in front, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Slowed with a car 6.0 m behind; the car behind barely had to react (brake +0.15, steer 0.05).",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-0-1270",
+   "kind": "near_miss",
+   "time": "21:10.8",
+   "lap": 17,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#8 niet_Lars123 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 18.1 m towards the other car (overlap 2.2 m, closest 0.02 m); the other car reacted only a little (brake +0.27, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-4-3-1361",
+   "kind": "unsafe_rejoin",
+   "time": "22:41.5",
+   "lap": 18,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#58 NEX [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 jayferr1269 [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "type": "Rejoined in front of a close car"
+    }
+   ],
+   "type": "Rejoined in front of a close car",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Lap 18: jayferr1269 came back from a 2.5 s off at 197 km/h with NEX 8 m behind; closest 0 m.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-3-1365",
+   "kind": "near_miss",
+   "time": "22:45.4",
+   "lap": 18,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 7.1 m towards the other car (overlap -0.3 m, closest 0.01 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  }
+ ],
+ "summary": {
+  "incidents": 45,
+  "faults": 7,
+  "both": 2,
+  "ri": 6,
+  "none": 30,
+  "no_contact_candidates": 74,
+  "no_contact_faults": 2,
+  "points": {
+   "#8 Stepino81 [S6]": -14.0,
+   "#8 niet_Lars123 [S0]": -8.0,
+   "#15 vanderdeured [S5]": -5.0,
+   "#21 SRT rbn [S8]": -5.0,
+   "#19 toni2608 [S1]": -4.5,
+   "#2 jayferr1269 [S4]": -0.5
+  }
+ }
+}
