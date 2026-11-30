@@ -24,6 +24,7 @@ import gzip
 import json
 import math
 import os
+import re
 import shutil
 import statistics
 import struct
@@ -65,6 +66,52 @@ GHOST_LON, GHOST_LAT = 3.5, 1.4  # two car centres this close (along, across): d
 TEAMS = ["Mercedes", "Ferrari", "Red Bull Racing", "Williams", "Aston Martin", "Alpine",
          "Racing Bulls", "Haas", "McLaren", "Sauber"]
 TEAMS_26 = TEAMS[:9] + ["Audi", "Cadillac"]
+
+
+R2_INDEX = "https://replays.gremigaming.com/index.json"
+
+
+def r2_starts():
+    """Start times (UTC seconds) of every race the live server (R2) has, or None when it can't be read."""
+    import datetime
+    try:
+        req = urllib.request.Request(R2_INDEX, headers={"User-Agent": "race-stats"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            races = json.load(r).get("races", [])
+        return [datetime.datetime.fromisoformat(x["started"].replace("Z", "+00:00")).timestamp()
+                for x in races if x.get("started")]
+    except Exception as ex:
+        print("R2 race index not readable, only the newest races are kept:", ex)
+        return None
+
+
+def missing_on_r2(rid, starts):
+    """A race after LIVE_FROM that the live server never published (11 Nov 2026 Brazil): the site keeps it,
+    so its incidents can still be watched. Recording names are Amsterdam time."""
+    import datetime, zoneinfo
+    if starts is None:
+        return False
+    try:
+        t = datetime.datetime.strptime(rid[:19], "%Y-%m-%d_%H-%M-%S").replace(tzinfo=zoneinfo.ZoneInfo("Europe/Amsterdam")).timestamp()
+    except ValueError:
+        return False
+    if any(abs(t - x) < 180 for x in starts):
+        return False
+    # only a league race (a race file saved 0-45 min after the recording started, test and non-stream
+    # sessions already left out by build-league-data.mjs), never a practice lobby the live server skipped
+    sess = os.environ.get("LEAGUE_SESSIONS_DIR", os.path.join("public", "league", "sessions"))
+    try:
+        files = os.listdir(sess)
+    except OSError:
+        return False
+    for f in files:
+        m = re.search(r"^Race_.*_(\d{4})_(\d{2})_(\d{2})_(\d{2})_(\d{2})_(\d{2})\.json$", f)
+        if not m:
+            continue
+        ft = datetime.datetime(*map(int, m.groups()), tzinfo=zoneinfo.ZoneInfo("Europe/Amsterdam")).timestamp()
+        if 0 <= ft - t <= 45 * 60:
+            return True
+    return False
 
 
 def http_json(url):
@@ -704,8 +751,10 @@ def main():
             names = sorted((d + ".gmtel.gz" for d in os.listdir(keep)), reverse=True) if os.path.isdir(keep) else []
     windows = test_windows()
     index = []
+    starts = r2_starts()
     for n in names:
-        if len(index) >= KEEP and os.path.basename(n)[:10] >= LIVE_FROM:
+        if len(index) >= KEEP and os.path.basename(n)[:10] >= LIVE_FROM \
+                and not missing_on_r2(os.path.basename(n).replace(".gmtel.gz", ""), starts):
             continue
         if is_test(n, windows):
             print("  skipped (test or personal session)", n)
