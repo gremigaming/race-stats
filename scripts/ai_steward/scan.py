@@ -244,7 +244,7 @@ class Scan:
                 if ts[g1] - ts[g0] < 0.2: continue
                 Sa, Sb = P['S'][g0] - 150, P['S'][g1] + 150
                 qa, qb = np.searchsorted(P['S'], Sa), np.searchsorted(P['S'], Sb)
-                if qa <= 0 or qb >= len(ts) or P['S'][qb] < Sb - 20: continue
+                if qa <= 0 or qa >= len(ts) or qb >= len(ts) or P['S'][qb] < Sb - 20: continue
                 ja = int((Sa % R.L) // scene.BIN) % R.nb; jb = int((Sb % R.L) // scene.BIN) % R.nb
                 own = T[jb] - T[ja] if jb >= ja else T[jb] + (T[-1] - T[ja]) + (T[-1] - T[-2])
                 gain = own - (ts[qb] - ts[qa])
