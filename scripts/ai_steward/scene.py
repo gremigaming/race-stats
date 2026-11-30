@@ -52,6 +52,8 @@ class Race:
             for r in a[ok]:
                 acc[int(r[I['lap_distance']] // BIN) % self.nb].append(r)
         nb = self.nb; R = np.full((nb, 6), np.nan)
+        # share of the lap with a real field line (lap 2+ of 3+ cars): low while a race is still on lap 1-2
+        self.ref_cover = sum(1 for j in range(nb) if len(acc.get(j) or ()) >= 3) / nb
         for j in range(nb):
             rs = acc.get(j)
             if not rs or len(rs) < 3: continue

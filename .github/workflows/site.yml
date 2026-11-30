@@ -91,6 +91,8 @@ jobs:
       # now is listed in grading/second-look.json for review, without changing the call.
       - name: Keep the calls of past races
         run: |
+          # live AI steward calls first (off until grading/ai-steward/live-from.txt names a day), so they get frozen
+          python3 scripts/ai_steward/live_calls.py /tmp/telemetry-cache || echo "live steward calls not applied"
           python3 scripts/telemetry/freeze_calls.py /tmp/telemetry-cache || echo "frozen calls not applied, old races show this build's calls"
           if [ -n "$(git status --porcelain grading/frozen-calls.json grading/second-look.json)" ]; then
             git config user.name "github-actions"

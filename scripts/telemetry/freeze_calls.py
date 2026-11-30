@@ -96,6 +96,8 @@ def main(cache, write=True):
         else:
             fresh = data["incidents"]
         entry = races.get(file)
+        if entry is None and data.get("held"):
+            continue   # the live AI steward has not judged it yet (scripts/ai_steward/live_calls.py): nothing to freeze
         if entry is None:
             st = stamp(file)
             if not write or st is None or now - st < datetime.timedelta(hours=FREEZE_AFTER_H):

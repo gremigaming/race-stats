@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useBackNavigation } from "../hooks/useBackNavigation";
 import { useStewardSignal } from "../hooks/useStewardSignal";
-import { callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, useLeagueCalls, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
+import { callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, useBeingJudged, useLeagueCalls, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
 import { IncidentStrip } from "../components/incidents/IncidentStrip";
 import { CAR_COLORS, IncidentMap, type Clock, type IncidentSeries } from "../components/incidents/IncidentMap";
 import { KIND_META, KIND_ORDER, type IncidentKind } from "../viewer/incidentKinds";
@@ -118,15 +118,25 @@ export function IncidentsPage() {
   );
   const { map: manifests, loading } = useManifests(uids);
   const { data: leagueCalls } = useLeagueCalls();
+  const { data: beingJudged } = useBeingJudged();
+  /** Races the live steward is still judging: no incidents shown until every call is in (GreMi 30 Nov 2026). */
+  const judging = useMemo(() => {
+    const out = new Set<string>();
+    for (const f of beingJudged ?? []) {
+      const r = raceOfFile(races, f);
+      if (r) out.add(r.uid);
+    }
+    return out;
+  }, [beingJudged, races]);
 
   const rowsByRace = useMemo(() => {
     const out = new Map<string, Row[]>();
     for (const r of [...inRange, ...streamRaces, ...(race ? [race] : [])]) {
       const m = manifests.get(r.uid);
-      if (m && !out.has(r.uid)) out.set(r.uid, rowsOf(r, m.manifest, callsOfRace(r, leagueCalls)));
+      if (m && !out.has(r.uid)) out.set(r.uid, judging.has(r.uid) ? [] : rowsOf(r, m.manifest, callsOfRace(r, leagueCalls)));
     }
     return out;
-  }, [inRange, streamRaces, race, manifests, leagueCalls]);
+  }, [inRange, streamRaces, race, manifests, leagueCalls, judging]);
   const rangeRows = useMemo(() => inRange.flatMap((r) => rowsByRace.get(r.uid) ?? []), [inRange, rowsByRace]);
   const raceRows = rowsByRace.get(raceUid) ?? [];
 
@@ -440,6 +450,14 @@ export function IncidentsPage() {
         <span className="ml-auto text-xs text-zinc-500">{listRows.length}</span>
       </div>
       <ul className="min-h-0 flex-1 overflow-y-auto">
+        {[...judging].some((u) => (scope === "range" ? inRange.some((r) => r.uid === u) : u === raceUid)) && (
+          <li className="flex items-center gap-2 border-b border-amber-300/20 bg-amber-300/10 px-3 py-2 text-xs text-amber-200">
+            <span className="size-1.5 shrink-0 animate-pulse rounded-full bg-amber-300" />
+            {scope === "range"
+              ? "Some races are still being judged by the stewards. Their incidents show here once every call is in."
+              : "Being judged: the stewards are still judging this race. Its incidents show here once every call is in."}
+          </li>
+        )}
         {listRows.map((r) => {
           const here = r.uid === raceUid;
           const on = r.id === openId;

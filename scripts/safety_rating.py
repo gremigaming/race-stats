@@ -56,6 +56,7 @@ VERDICTS = os.environ.get("SR_VERDICTS", "/tmp/telemetry-cache/verdicts")
 OUT = os.environ.get("SR_OUT", os.path.join("public", "league"))
 TRACK_LIMITS = re.compile(r"Corner Cutting|Crossed Pit Exit", re.I)   # the only game rulings v1 keeps
 R9_PTS = 20 if V22 else 10   # hitting the same car again on purpose (v2.2 doubles it)
+being_judged = []      # races whose incidents stay hidden until the live AI steward judged them
 no_verdicts = []        # v1: races the fault engine could not judge (no recording)
 
 def v1_points(sev):
@@ -101,6 +102,7 @@ def v1_rows(path, names, cols, game_incs):
         if "Race_" in os.path.basename(path): no_verdicts.append(os.path.basename(path))
         return []
     data = json.load(open(vf)); rows = []
+    if data.get("held"): being_judged.append(os.path.basename(path))   # live AI steward still judging (ai_steward/live_calls.py)
     for inc in data["incidents"]:
         counted = [c for c in inc["contacts"] if c["rule"] != "R6"]
         if not counted or inc["rule"] in ("R1", "R6"): continue
@@ -998,11 +1000,11 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
     out["settings"] = SR_SET   # the numbers this build used (staff page: SR settings)
     for x in drivers: print(f"  SR v2.5 {x['sr']:5.1f}  {x['name']}  ({x['races']} races)")
 os.makedirs(OUT, exist_ok=True)
-if V1: out["rules"] = RULESET; out["unjudged"] = no_verdicts
+if V1: out["rules"] = RULESET; out["unjudged"] = no_verdicts; out["being_judged"] = being_judged
 with open(os.path.join(OUT, "safety.json"), "w") as fh:
     json.dump(out, fh, separators=(",", ":"))
 with open(os.path.join(OUT, "incidents.json"), "w") as fh:
-    json.dump({"incidents": all_incs, **({"scale": out["scale"]} if V25 else {})}, fh, separators=(",", ":"))
+    json.dump({"incidents": all_incs, **({"scale": out["scale"]} if V25 else {}), "being_judged": being_judged}, fh, separators=(",", ":"))
 for x in drivers:   # stream by stream for a few drivers, in the build log
     if x["name"] in ("TTV/GreMi_Gaming", "Lucas_ostepoppen", "FPR_SAMUEL", "Stepino81", "NEX", "DDRK"):
         print(f"  PATH {x['name']}: " + " | ".join(f"{h['date'][5:]} avg {h.get('avg', 0):+.2f} base {h.get('base', 0):.1f} sting {h.get('sting', 0):.1f} SR {h['sr']:.1f}" for h in x["history"] if h["raced"]))

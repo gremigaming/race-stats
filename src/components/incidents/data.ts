@@ -129,6 +129,16 @@ export function useLeagueCalls() {
   });
 }
 
+/** Race files whose incidents the live AI steward is still judging (scripts/ai_steward/live_calls.py):
+ * they show "Being judged" instead of calls that would change a few minutes later. */
+export function useBeingJudged() {
+  return useQuery({
+    queryKey: ["league-being-judged"],
+    queryFn: () => loadLeagueJson<{ being_judged?: string[] }>("incidents.json").then((d) => d.being_judged ?? []),
+    staleTime: 60_000,
+  });
+}
+
 const norm = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, "");
 const FILE_RE = /^Race_(.+)_(\d{4})_(\d\d)_(\d\d)_(\d\d)_(\d\d)_(\d\d)\.json$/;
 

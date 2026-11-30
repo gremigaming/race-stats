@@ -284,6 +284,12 @@ class Session:
                         self.event_detail.append({"t": round(h[7], 3), "code": code, "a": body[4], "b": body[5]})
                     elif code == "RTMT" and len(body) >= 5:
                         self.event_detail.append({"t": round(h[7], 3), "code": code, "car": body[4]})
+                    elif code == "PENA" and len(body) >= 11:
+                        # penalty type, infringement type (game's table: 1 wrong way, 7-9 and 25-29 corner
+                        # cutting / running wide, 3-4 collisions), car, other car, seconds, lap, places gained
+                        self.event_detail.append({"t": round(h[7], 3), "code": code, "penalty": body[4],
+                                                  "infringement": body[5], "car": body[6], "other": body[7],
+                                                  "time": body[8], "lap": body[9], "places": body[10]})
                     if code == "COLL" and len(body) >= 7:
                         self.collisions.append({"t": round(h[7], 3), "a": body[4], "b": body[5],
                                                 "severity": body[6]})

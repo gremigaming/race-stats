@@ -34,6 +34,7 @@ def cache(path, work):
         if rows:
             out[str(c)] = np.array(rows, dtype=np.float64)
     meta = {'drivers': {str(k): v for k, v in s.drivers.items()}, 'coll': s.collisions, 'info': s.info,
+            'pena': [e for e in s.event_detail if e['code'] == 'PENA'],
             'weather': s.weather, 'K': ['t'] + K}
     np.savez_compressed(os.path.join(work, 'npz', base + '.npz'), **out)
     json.dump(meta, open(os.path.join(work, 'npz', base + '.json'), 'w'), default=str)
