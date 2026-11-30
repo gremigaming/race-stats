@@ -429,7 +429,8 @@ export function PrizesPage() {
   // A new month without races yet: show the month that just ended until the first race
   const first = shown[0].races === 0 && shown[1] ? shown[1] : shown[0];
   const month = shown.find((m) => m.key === params.get("month")) ?? first;
-  const startLabel = data.months.find((m) => m.key === data.rules.start)?.label ?? data.rules.start;
+  const [sy, sm] = data.rules.start.split("-").map(Number);
+  const startLabel = new Date(Date.UTC(sy, sm - 1, 1)).toLocaleString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
   const status =
     month.status === "live"
       ? timeLeft(month.end)
