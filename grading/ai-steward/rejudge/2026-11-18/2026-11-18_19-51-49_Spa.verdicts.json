@@ -96,12 +96,39 @@
     "#8 Stepino81 [S1]",
     "#86 Overfast-_ [S3]"
    ],
-   "call": "ri",
-   "at_fault": [],
-   "type": "Side by side at full speed, lap 1",
-   "sev": 0,
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S1]",
+     "touches": [
+      {
+       "time": "0:18.6",
+       "sev": 2,
+       "type": "Both drifted together"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5,
+     "type": "Both drifted together"
+    },
+    {
+     "driver": "#86 Overfast-_ [S3]",
+     "touches": [
+      {
+       "time": "0:18.6",
+       "sev": 2,
+       "type": "Both drifted together"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5,
+     "type": "Both drifted together"
+    }
+   ],
+   "type": "Both drifted together",
+   "sev": 2,
    "confidence": "low",
-   "why": "Lap 1 at 300+ km/h side by side (1.3-2.7 m overlap), both within 0.1 m of their expected lines; Overfast lost 1.1 s, no slide, no place. Nobody moved over.",
+   "why": "Lap 1 at 300+ km/h side by side, both drifted about half a metre towards each other and neither left room; Overfast lost 1.1 s.",
    "touches": [
     {
      "time": "0:18.6",
@@ -117,7 +144,8 @@
    ],
    "lines_at_fault": "not run",
    "source": "ai",
-   "metric_draft": []
+   "metric_draft": [],
+   "round2": true
   },
   {
    "n": 4,
@@ -237,7 +265,7 @@
    "type": "Turned in too early / not alongside enough, both",
    "sev": 3,
    "confidence": "low",
-   "why": "Into T4 Stepino braked 34% later than his own laps and was only 0.9 m alongside at turn-in (needs 2.5 m), but got to 3.8 m; Senna on the outside turned in 1.1 m beyond his expected line onto him. Neither line avoids it (-0.9 / -1.9 m). Both went off about 1 s (0.75 / 1.0 s lost). Each could easily have avoided it: both.",
+   "why": "Into T3 Stepino braked 34% later than his own laps and was only 0.9 m alongside at turn-in (needs 2.5 m), but got to 3.8 m; Senna on the outside turned in 1.1 m beyond his expected line onto him. Neither line avoids it (-0.9 / -1.9 m). Both went off about 1 s (0.75 / 1.0 s lost). Each could easily have avoided it: both.",
    "touches": [
     {
      "time": "0:36.3",
@@ -245,7 +273,7 @@
       "#8 Stepino81 [S1]",
       "#69 Ayrton_Senna109 [S4]"
      ],
-     "where": "braking into T4",
+     "where": "braking into T3",
      "who": [
       "#69 Ayrton_Senna109 [S4]",
       "#8 Stepino81 [S1]"
@@ -291,7 +319,7 @@
       "#8 Stepino81 [S1]",
       "#69 Ayrton_Senna109 [S4]"
      ],
-     "where": "at the apex of T10",
+     "where": "at the apex of T12",
      "who": [],
      "type": "No blame in this touch",
      "sev": 0
@@ -344,7 +372,7 @@
    "type": "Sent it in without being alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "Lap 1 into T15 toni came from behind on the outside (0.7 m overlap at turn-in, 1.9 m at the touch) and braked off the racing line with less grip, brushing ItzH1ddegam1ng; toni lost 1.0 s and a place, ItzH nothing. ItzH then nudged the sliding DDRK as part of the same move (no blame, DDRK lost 0.4 s).",
+   "why": "Lap 1 into T19 toni came from behind on the outside (0.7 m overlap at turn-in, 1.9 m at the touch) and braked off the racing line with less grip, brushing ItzH1ddegam1ng; toni lost 1.0 s and a place, ItzH nothing. ItzH then nudged the sliding DDRK as part of the same move (no blame, DDRK lost 0.4 s).",
    "touches": [
     {
      "time": "1:42.9",
@@ -352,7 +380,7 @@
       "#19 toni2608 [S5]",
       "#8 ItzH1ddegam1ng [S10]"
      ],
-     "where": "braking into T15",
+     "where": "braking into T19",
      "who": [
       "#19 toni2608 [S5]"
      ],
@@ -365,7 +393,7 @@
       "#19 DDRK [S8]",
       "#8 ItzH1ddegam1ng [S10]"
      ],
-     "where": "at the apex of T15",
+     "where": "at the apex of T19",
      "who": [],
      "type": "No blame in this touch",
      "sev": 0
@@ -429,7 +457,7 @@
    "type": "Wheel tap, no effect",
    "sev": 0,
    "confidence": "high",
-   "why": "Tiny wheel tap on the run to T4; nobody lost time, toni was on his line.",
+   "why": "Tiny wheel tap on the run to T3; nobody lost time, toni was on his line.",
    "touches": [
     {
      "time": "2:23.6",
@@ -437,7 +465,7 @@
       "#69 Ayrton_Senna109 [S4]",
       "#19 toni2608 [S5]"
      ],
-     "where": "on the run to T4",
+     "where": "on the run to T3",
      "who": [],
      "type": "No blame in this touch",
      "sev": 0
@@ -514,7 +542,7 @@
    "type": "Squeezed a car alongside at the apex",
    "sev": 3,
    "confidence": "medium",
-   "why": "T4: DDRK was alongside before turn-in (5.0 m overlap); Senna on the inside went 0.5 m beyond his expected line towards him at the apex and DDRK went off 0.8 s and lost the place.",
+   "why": "T3: DDRK was alongside before turn-in (5.0 m overlap); Senna on the inside went 0.5 m beyond his expected line towards him at the apex and DDRK went off 0.8 s and lost the place.",
    "touches": [
     {
      "time": "4:15.4",
@@ -522,7 +550,7 @@
       "#69 Ayrton_Senna109 [S4]",
       "#19 DDRK [S8]"
      ],
-     "where": "at the apex of T4",
+     "where": "at the apex of T3",
      "who": [
       "#69 Ayrton_Senna109 [S4]"
      ],
@@ -558,7 +586,7 @@
       "#69 Ayrton_Senna109 [S4]",
       "#2 Alexowitsh77 [S9]"
      ],
-     "where": "braking into T12",
+     "where": "braking into T13",
      "who": [],
      "type": "No blame in this touch",
      "sev": 0
@@ -591,7 +619,7 @@
    "type": "Side by side, outside car out of road",
    "sev": 0,
    "confidence": "medium",
-   "why": "Fully alongside into T15: Senna on the outside had run out of road (-2.4 m) while ItzH braked a bit early; both lost a little (0.6 / 0.9 s, both off 0.25 s). No clear wrong move by either.",
+   "why": "Fully alongside into T19: Senna on the outside had run out of road (-2.4 m) while ItzH braked a bit early; both lost a little (0.6 / 0.9 s, both off 0.25 s). No clear wrong move by either.",
    "touches": [
     {
      "time": "5:21.4",
@@ -599,7 +627,7 @@
       "#69 Ayrton_Senna109 [S4]",
       "#8 ItzH1ddegam1ng [S10]"
      ],
-     "where": "braking into T15",
+     "where": "braking into T19",
      "who": [],
      "type": "Racing incident",
      "sev": 0
@@ -799,7 +827,7 @@
    "type": "Ran into a slower car at the apex",
    "sev": 4,
    "confidence": "medium",
-   "why": "T12: Senna was slow and sliding (18 deg) after a moment with Alexowitsh just before; DDRK, never alongside (-0.3 m) and with time to see it, kept coming and hit him at 7 km/h closing. Senna spun and lost 5.8 s. The car behind could have slowed more.",
+   "why": "T13: Senna was slow and sliding (18 deg) after a moment with Alexowitsh just before; DDRK, never alongside (-0.3 m) and with time to see it, kept coming and hit him at 7 km/h closing. Senna spun and lost 5.8 s. The car behind could have slowed more.",
    "touches": [
     {
      "time": "6:40.0",
@@ -807,7 +835,7 @@
       "#69 Ayrton_Senna109 [S4]",
       "#19 DDRK [S8]"
      ],
-     "where": "at the apex of T12",
+     "where": "at the apex of T13",
      "who": [
       "#19 DDRK [S8]"
      ],
@@ -1586,5 +1614,6 @@
    "#2 Alexowitsh77 [S9]": -1.0,
    "#86 Overfast-_ [S3]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

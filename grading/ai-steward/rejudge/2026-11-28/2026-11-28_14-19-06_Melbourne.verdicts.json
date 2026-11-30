@@ -108,7 +108,7 @@
    "type": "Not alongside enough + braked where nobody brakes",
    "sev": 5,
    "confidence": "medium",
-   "why": "On the run to T6 jayferr went for the pass closing 21 km/h without being alongside (0.1 m overlap, -1.0 m just before) and should have backed out, while vanderdeured braked (0.65) where nobody brakes; jayferr spun and lost 3 s.",
+   "why": "On the run to T4 jayferr went for the pass closing 21 km/h without being alongside (0.1 m overlap, -1.0 m just before) and should have backed out, while vanderdeured braked (0.65) where nobody brakes; jayferr spun and lost 3 s.",
    "lines_at_fault": [
     "#2 jayferr1269 [S3]"
    ],
@@ -143,7 +143,7 @@
    "type": "Ran into the car ahead",
    "sev": 5,
    "confidence": "high",
-   "why": "Into T10 Overfast was never alongside (-0.4 m, -1.9 m just before), closed 10 km/h with no room on his side and hit the leader Stepino, who was on his line; both spun, Stepino lost 7.4 s and P1->P4.",
+   "why": "Into T9 Overfast was never alongside (-0.4 m, -1.9 m just before), closed 10 km/h with no room on his side and hit the leader Stepino, who was on his line; both spun, Stepino lost 7.4 s and P1->P4.",
    "lines_at_fault": [
     "#86 Overfast-_ [S6]"
    ],
@@ -348,18 +348,13 @@
     "#21 EthanMoonski [S0]",
     "#3 TTV/GreMi_Gaming [S5]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#21 EthanMoonski [S0]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
-   "sev": 4,
-   "type": "Weaving in front of a close car",
-   "why": "Ethan changed direction five times with GreMi 6 m behind: weaving in front of a close car is reckless even without contact.",
-   "confidence": "low"
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 2.3, 2.5, 1.9, 3.6, 2.5 m), not weaving. Weaving means big direction changes.",
+   "confidence": "low",
+   "round2": true
   }
  ],
  "reckless": [],
@@ -378,5 +373,6 @@
    "#21 EthanMoonski": -3,
    "#3 TTV/GreMi_Gaming": -0.5
   }
- }
+ },
+ "turns": "official"
 }

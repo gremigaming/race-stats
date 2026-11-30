@@ -379,17 +379,19 @@
      "touches": [
       {
        "time": "0:34.5",
-       "sev": 6
+       "sev": 4,
+       "type": "Ran into the back of the car ahead"
       }
      ],
-     "sev": 6,
-     "points": -8
+     "sev": 4,
+     "points": -3,
+     "type": "Ran into the back of the car ahead"
     }
    ],
    "type": "Ran into the back of the car ahead",
-   "sev": 6,
+   "sev": 4,
    "confidence": "medium",
-   "why": "0:34.5 braking into T3: clish224 (ran into the car ahead (best overlap -0.3 m, closing 50 km/h)). Effect: GodRichardfalamo lost 1.1 s.",
+   "why": "0:34.5 braking into T4: clish224 (ran into the car ahead (best overlap -0.3 m, closing 50 km/h)). Effect: GodRichardfalamo lost 1.1 s.",
    "touches": [
     {
      "time": "0:34.5",
@@ -405,7 +407,8 @@
     }
    ],
    "source": "ai",
-   "steward_checked": false
+   "steward_checked": false,
+   "round2": true
   },
   {
    "n": 10,
@@ -420,25 +423,23 @@
    "call": "fault",
    "at_fault": [
     {
-     "driver": "#21 EthanMoonski [S15]",
+     "driver": "#15 vanderdeured [S1]",
      "touches": [
       {
        "time": "0:34.6",
-       "sev": 3
-      },
-      {
-       "time": "0:37.7",
-       "sev": 5
+       "sev": 4,
+       "type": "Late lunge / divebomb"
       }
      ],
-     "sev": 6,
-     "points": -8
+     "sev": 4,
+     "points": -3,
+     "type": "Late lunge / divebomb"
     }
    ],
-   "type": "Moved across under braking, then hit the car ahead (lap 1, T3)",
-   "sev": 6,
+   "type": "Braked too late",
+   "sev": 4,
    "confidence": "medium",
-   "why": "Braking into T3 EthanMoonski moved 5.5 m beyond his own line across vanderdeured (his own line would have missed him by 4.7 m), then at the T3 apex ran into the back of the Aston Martin #14, who lost 2.3 s and 6 places. vanderdeured is not at fault for the first touch.",
+   "why": "Braking into T4 EthanMoonski moved over before the braking zone, which is allowed, and vanderdeured still had room but braked too late into him. The touches after it are lap-1 racing incidents.",
    "touches": [
     {
      "time": "0:34.6",
@@ -476,7 +477,8 @@
     }
    ],
    "source": "ai",
-   "steward_checked": true
+   "steward_checked": true,
+   "round2": true
   },
   {
    "n": 11,
@@ -504,7 +506,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "0:36.9 at the apex of T4: NEX (ran into the car ahead (best overlap -1.6 m, closing 13 km/h)). Effect: nobody else lost real time.",
+   "why": "0:36.9 at the apex of T5: NEX (ran into the car ahead (best overlap -1.6 m, closing 13 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:36.6",
@@ -557,7 +559,7 @@
    "type": "Unsafe rejoin into a car",
    "sev": 5,
    "confidence": "medium",
-   "why": "0:39.9 at the apex of T4: zynwav (front car rejoined into the other car; inside car moved across into the car alongside (4.2 m)). Effect: Stepino81 went off, lost 0.5 s, dropped P9 to P10.",
+   "why": "0:39.9 at the apex of T5: zynwav (front car rejoined into the other car; inside car moved across into the car alongside (4.2 m)). Effect: Stepino81 went off, lost 0.5 s, dropped P9 to P10.",
    "touches": [
     {
      "time": "0:39.9",
@@ -600,7 +602,7 @@
    "type": "Moved across into the car alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "0:41.2 at the apex of T4: clish224 (inside car moved across into the car alongside (1.4 m)). Effect: nobody else lost real time.",
+   "why": "0:41.2 at the apex of T5: clish224 (inside car moved across into the car alongside (1.4 m)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:41.2",
@@ -680,10 +682,10 @@
      "points": -3
     }
    ],
-   "type": "Both squeezed side by side at T5",
+   "type": "Both squeezed side by side at T6",
    "sev": 4,
    "confidence": "medium",
-   "why": "At T5 Stepino81 was alongside (4.7 m overlap) on the outside and turned 0.9 m beyond his line in, while GodRichardfalamo on the inside moved 1.1 m beyond his line out: both closed the gap; GodRichardfalamo went off, Stepino81 lost a place.",
+   "why": "At T6 Stepino81 was alongside (4.7 m overlap) on the outside and turned 0.9 m beyond his line in, while GodRichardfalamo on the inside moved 1.1 m beyond his line out: both closed the gap; GodRichardfalamo went off, Stepino81 lost a place.",
    "touches": [
     {
      "time": "0:45.4",
@@ -756,7 +758,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "0:54.4 on the exit of T6: EthanMoonski (ran into the car ahead (best overlap 0.2 m, closing 17 km/h)). Effect: nobody else lost real time.",
+   "why": "0:54.4 on the exit of T7: EthanMoonski (ran into the car ahead (best overlap 0.2 m, closing 17 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:54.4",
@@ -799,7 +801,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 5,
    "confidence": "medium",
-   "why": "At the T7 apex vanderdeured ran into the back of GodRichardfalamo at 32 km/h closing (never alongside); GodRichardfalamo went off. The tap at T8 cost nothing.",
+   "why": "At the T13 apex vanderdeured ran into the back of GodRichardfalamo at 32 km/h closing (never alongside); GodRichardfalamo went off. The tap at T14 cost nothing.",
    "touches": [
     {
      "time": "1:09.7",
@@ -880,7 +882,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "Stepino81 and trex-Leclerc each moved into [SSL]RYLAN's side at T3; only they lost time (trex-Leclerc spun), [SSL]RYLAN lost nothing.",
+   "why": "Stepino81 and trex-Leclerc each moved into [SSL]RYLAN's side at T4; only they lost time (trex-Leclerc spun), [SSL]RYLAN lost nothing.",
    "touches": [
     {
      "time": "1:55.0",
@@ -960,7 +962,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "2:01.9 braking into T3: Jakubm18_F1 (ran into the car ahead (best overlap -0.9 m, closing 8 km/h)). Effect: Aston Martin '26 #14 dropped P16 to P17.",
+   "why": "2:01.9 braking into T4: Jakubm18_F1 (ran into the car ahead (best overlap -0.9 m, closing 8 km/h)). Effect: Aston Martin '26 #14 dropped P16 to P17.",
    "touches": [
     {
      "time": "2:01.9",
@@ -1003,7 +1005,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "2:15.6 on the exit of T6: clish224 (ran into the car ahead (best overlap -0.2 m, closing 10 km/h)). Effect: nobody else lost real time.",
+   "why": "2:15.6 on the exit of T7: clish224 (ran into the car ahead (best overlap -0.2 m, closing 10 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "2:15.6",
@@ -1046,7 +1048,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "2:28.8 braking into T7: vanderdeured (ran into the car ahead (best overlap -0.5 m, closing 21 km/h)). Effect: nobody else lost real time.",
+   "why": "2:28.8 braking into T13: vanderdeured (ran into the car ahead (best overlap -0.5 m, closing 21 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "2:28.8",
@@ -1168,7 +1170,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "3:10.0 braking into T3: NEX (ran into the car ahead (best overlap -0.7 m, closing 11 km/h)). Effect: toni2608 lost 0.9 s, dropped P4 to P5.",
+   "why": "3:10.0 braking into T4: NEX (ran into the car ahead (best overlap -0.7 m, closing 11 km/h)). Effect: toni2608 lost 0.9 s, dropped P4 to P5.",
    "touches": [
     {
      "time": "3:10.0",
@@ -1308,7 +1310,7 @@
    "type": "Moved across on the exit into the car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "4:49.3 on the exit of T5: trex-Leclerc (left the line into the other car (hold-line check)). Effect: Jakubm18_F1 lost 0.6 s.",
+   "why": "4:49.3 on the exit of T6: trex-Leclerc (left the line into the other car (hold-line check)). Effect: Jakubm18_F1 lost 0.6 s.",
    "touches": [
     {
      "time": "4:49.3",
@@ -1351,7 +1353,7 @@
    "type": "Left no room on the exit",
    "sev": 5,
    "confidence": "medium",
-   "why": "4:56.8 on the exit of T6: GodRichardfalamo (ran wide on the exit into the car alongside (1.3 m)). Effect: Jakubm18_F1 went off, lost 0.8 s.",
+   "why": "4:56.8 on the exit of T7: GodRichardfalamo (ran wide on the exit into the car alongside (1.3 m)). Effect: Jakubm18_F1 went off, lost 0.8 s.",
    "touches": [
     {
      "time": "4:56.8",
@@ -1445,12 +1447,39 @@
     "#3 TTV/GreMi_Gaming [S0]",
     "#19 toni2608 [S5]"
    ],
-   "call": "ri",
-   "at_fault": [],
-   "type": "Racing incident",
-   "sev": 0,
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S0]",
+     "touches": [
+      {
+       "time": "5:37.3",
+       "sev": 3,
+       "type": "Both drifted together"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "Both drifted together"
+    },
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "5:37.3",
+       "sev": 3,
+       "type": "Both drifted together"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "Both drifted together"
+    }
+   ],
+   "type": "Both drifted together",
+   "sev": 3,
    "confidence": "low",
-   "why": "Nobody left their line by a clear margin (no metric fires); TTV/GreMi_Gaming lost 0.9 s; toni2608 lost 2.7 s, dropped P7 to P9.",
+   "why": "Side by side, TTV/GreMi_Gaming (1.5 m) and toni2608 (2.9 m) both moved towards each other and neither tried to avoid it; toni lost 2.7 s.",
    "touches": [
     {
      "time": "5:37.3",
@@ -1464,7 +1493,8 @@
     }
    ],
    "source": "ai",
-   "steward_checked": true
+   "steward_checked": true,
+   "round2": true
   },
   {
    "n": 36,
@@ -1531,7 +1561,7 @@
    "type": "Turned in on a car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "6:25.9 at the apex of T8: TTV/GreMi_Gaming and Stepino81 (turned in too early on a car alongside (0.8 m beyond its line); inside car moved across into the car alongside (2.0 m)). Effect: nobody else lost real time.",
+   "why": "6:25.9 at the apex of T14: TTV/GreMi_Gaming and Stepino81 (turned in too early on a car alongside (0.8 m beyond its line); inside car moved across into the car alongside (2.0 m)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "6:21.7",
@@ -1614,7 +1644,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "low",
-   "why": "Braking into T7 Jakubm18_F1 ran into clish224 at 23 km/h closing (never alongside). clish224 braked 27% earlier than his own laps (just after his own off at T6), which makes it closer, but the car behind must expect that; clish224 lost a place.",
+   "why": "Braking into T13 Jakubm18_F1 ran into clish224 at 23 km/h closing (never alongside). clish224 braked 27% earlier than his own laps (just after his own off at T7), which makes it closer, but the car behind must expect that; clish224 lost a place.",
    "touches": [
     {
      "time": "6:29.6",
@@ -1657,7 +1687,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "6:35.9 at the apex of T9: toni2608 (ran into the car ahead (best overlap -0.2 m, closing 19 km/h)). Effect: nobody else lost real time.",
+   "why": "6:35.9 at the apex of T16: toni2608 (ran into the car ahead (best overlap -0.2 m, closing 19 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "6:31.1",
@@ -2399,17 +2429,12 @@
     "#69 GodRichardfalamo [S12]",
     "#21 clish224 [S16]"
    ],
-   "call": "fault",
-   "type": "Weaving in front of a close car",
-   "why": "GodRichardfalamo changed direction 3 times on a straight with clish224 6.4 m behind.",
-   "at_fault": [
-    {
-     "driver": "#69 GodRichardfalamo [S12]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
-   "sev": 4
+   "call": "none",
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 2.3, 3.1, 2.2 m), not weaving. Weaving means big direction changes.",
+   "at_fault": [],
+   "sev": 0,
+   "round2": true
   },
   {
    "id": "near_miss-8-4-290",
@@ -2618,5 +2643,6 @@
    "#13 Jakubm18_F1 [S17]": -2,
    "#58 NEX [S4]": -1.5
   }
- }
+ },
+ "turns": "official"
 }

@@ -340,7 +340,7 @@
    "type": "Light touch while passing",
    "sev": 0,
    "confidence": "high",
-   "why": "Side by side into T3; nobody lost time, the place changed in the overtake."
+   "why": "Side by side into T4; nobody lost time, the place changed in the overtake."
   },
   {
    "n": 15,
@@ -390,7 +390,7 @@
    "type": "Rejoined into a car",
    "sev": 5,
    "confidence": "medium",
-   "why": "Out of T7 toni2608 came back from the run-off (0.5 s off track, no room left) into Jakubm18_F1 alongside, who spun and lost 2 places; the follow-up tap 4 s later is part of the same spin.",
+   "why": "Out of T8 toni2608 came back from the run-off (0.5 s off track, no room left) into Jakubm18_F1 alongside, who spun and lost 2 places; the follow-up tap 4 s later is part of the same spin.",
    "lines_agree": false,
    "lines_note": "Lines: #13 Jakubm18_F1 [S4]: 0.6 m off the expected line towards the other car; #19 toni2608 [S6]: not alongside enough, should back out. Kept: rejoined into a car (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -515,7 +515,7 @@
    "metric_flags": [],
    "call": "ri",
    "at_fault": [],
-   "type": "Side by side at T3, inside car spun",
+   "type": "Side by side at T4, inside car spun",
    "sev": 0,
    "confidence": "medium",
    "why": "Alexowitsh77 (inside, 1.7-2.9 m overlap) moved 0.9 m towards AMS_SemSoeters, who moved 1.8 m away; Alexowitsh77 spun on his own and AMS_SemSoeters lost 0.65 s. No car left its line clearly.",
@@ -551,7 +551,7 @@
    "type": "Ran into the car ahead",
    "sev": 2,
    "confidence": "high",
-   "why": "Braking into T4 ONWEER-BT hit Stepino81 from behind (best overlap -0.3 m, closing 22 km/h, both braked normally); only ONWEER-BT spun, Stepino81 lost nothing.",
+   "why": "Braking into T5 ONWEER-BT hit Stepino81 from behind (best overlap -0.3 m, closing 22 km/h, both braked normally); only ONWEER-BT spun, Stepino81 lost nothing.",
    "lines_agree": true
   },
   {
@@ -1210,18 +1210,13 @@
    ],
    "measured": "3 moves, gap 4.7 m",
    "source": "ai",
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#8 Stepino81 [S2]",
-     "sev": 3,
-     "points": -1
-    }
-   ],
-   "type": "Weaving in front of a car",
-   "sev": 3,
+   "call": "none",
+   "at_fault": [],
+   "type": "Not weaving",
+   "sev": 0,
    "confidence": "low",
-   "why": "Stepino81 changed direction 3 times with ONWEER-BT 4.7 m behind on the straight."
+   "why": "Small steering corrections (direction changes of 1.7, 2.0, 1.8 m), not weaving. Weaving means big direction changes.",
+   "round2": true
   },
   {
    "id": "near_miss-3-8-289",
@@ -1284,5 +1279,6 @@
    "#13 Jakubm18_F1 [S4]": -0.5,
    "#19 DDRK [S3]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

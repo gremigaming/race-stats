@@ -30,7 +30,7 @@
    "type": "Braked too late into the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "0:11.6 braking into T2: Ayrton_Senna109 (ran into the car ahead (best overlap -0.2 m, closing 13 km/h, braked 21% later than own laps)). Effect: toni2608 dropped P1 to P2.",
+   "why": "0:11.6 braking into T1: Ayrton_Senna109 (ran into the car ahead (best overlap -0.2 m, closing 13 km/h, braked 21% later than own laps)). Effect: toni2608 dropped P1 to P2.",
    "touches": [
     {
      "time": "0:11.6",
@@ -85,7 +85,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "0:22.4 at the apex of T4: Ayrton_Senna109 (ran into the car ahead (best overlap -0.5 m, closing 3 km/h)). 0:22.7 at the apex of T4: Overfast-_ (ran into the car ahead (best overlap -0.4 m, closing 16 km/h)). Effect: nobody else lost real time.",
+   "why": "0:22.4 at the apex of T2: Ayrton_Senna109 (ran into the car ahead (best overlap -0.5 m, closing 3 km/h)). 0:22.7 at the apex of T2: Overfast-_ (ran into the car ahead (best overlap -0.4 m, closing 16 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:22.4",
@@ -169,7 +169,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "0:44.8 braking into T7: Ayrton_Senna109 (ran into the car ahead (best overlap -0.8 m, closing 10 km/h)). Effect: nobody else lost real time.",
+   "why": "0:44.8 braking into T6: Ayrton_Senna109 (ran into the car ahead (best overlap -0.8 m, closing 10 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:44.8",
@@ -299,7 +299,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "1:57.1 at the apex of T6: TTV/GreMi_Gaming (ran into the car ahead (best overlap -0.6 m, closing 24 km/h)). Effect: nobody else lost real time.",
+   "why": "1:57.1 at the apex of T5: TTV/GreMi_Gaming (ran into the car ahead (best overlap -0.6 m, closing 24 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "1:57.1",
@@ -359,7 +359,7 @@
    "type": "Contact, only the attacker lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "toni2608 went for the inside of T7 with 0.6 m overlap at turn-in and only lost time himself (3.2 s).",
+   "why": "toni2608 went for the inside of T6 with 0.6 m overlap at turn-in and only lost time himself (3.2 s).",
    "touches": [
     {
      "time": "3:23.9",
@@ -490,19 +490,14 @@
     "#3 TTV/GreMi_Gaming [S1]",
     "#69 Ayrton_Senna109 [S3]"
    ],
-   "call": "fault",
-   "type": "Weaving in front of a close car",
-   "why": "TTV/GreMi_Gaming changed direction 3 times on a straight with Ayrton_Senna109 8.4 m behind.",
-   "at_fault": [
-    {
-     "driver": "#3 TTV/GreMi_Gaming [S1]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
+   "call": "none",
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 1.8, 1.9, 1.9 m), not weaving. Weaving means big direction changes.",
+   "at_fault": [],
    "confidence": "low",
    "steward_checked": true,
-   "sev": 4
+   "sev": 0,
+   "round2": true
   }
  ],
  "summary": {
@@ -517,5 +512,6 @@
    "#69 Ayrton_Senna109 [S3]": -2.5,
    "#86 Overfast-_ [S4]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

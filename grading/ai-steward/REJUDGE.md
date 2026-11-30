@@ -68,3 +68,13 @@ them is read by the site). Do NOT run to_live.py and do NOT touch grading/frozen
   slot 15 (hidden McLaren #3) = Xx_Y0U5_xX81 (same seat 19 at Silverstone 20 min later); 13 Nov hidden Williams #2
   = DaddyShandrick; 25 Nov Norwegian Ferrari #2 = Lilleludde2012 (jayferr1269 keeps only his South African car).
 - Single-car corner cuts called fault (4 Nov Brazil, 29 Nov Brazil, 11 Nov Monaco) have no SR row (no victim).
+
+## Round 2 (30 Nov 2026, after GreMi's 26 graded checks; still held on the branch)
+- `grading/ai-steward/rejudge/round2/overrides.py`: GreMi's answers plus the sweep of every November race for the
+  same mistakes (sev 6+ only for clear intent or a clear move with big damage; both at fault when two cars side by
+  side both drift together; a car that loses control on its own gets 3, plus the car that hit it if avoidable;
+  weaving needs a median direction change of 3 m+, from scan `swing_m`). Applied by
+  `scripts/ai_steward/rejudge_round2.py` (first-round files kept in round2/orig/). 60 calls changed.
+- Official turn numbers: `scripts/ai_steward/turns.py` (top-N bends by heading change, N = official count) used by
+  facts.py from now on; `rejudge_turns.py` renumbered all November texts once (round2/turns.json = mapping).
+- Then `rejudge_live.py` again -> frozen-calls.json (1,299 incidents).

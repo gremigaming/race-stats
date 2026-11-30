@@ -1,0 +1,631 @@
+{
+ "recording": "2026-11-02_20-47-28_Melbourne",
+ "track": "Melbourne",
+ "judged_at": "2026-11-30T11:58:37Z",
+ "steward": "AI steward, November re-judge",
+ "metrics": "grading/ai-steward/rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.4",
+   "lap": 1,
+   "cars": [
+    "#36 [SSL]RYLAN [S0]",
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#8 Stepino81 [S3]",
+    "#9 Haas '26 #9 [S7]",
+    "#13 RB #13 [S11]"
+   ],
+   "touches": 4,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M6 moved across on a straight into a car alongside (1.4 m)",
+    "M1 ran into the car ahead (best overlap 0.4 m, closing 15 km/h)",
+    "M1 ran into the car ahead (best overlap -0.5 m, closing 19 km/h)",
+    "M1 ran into the car ahead (best overlap -0.5 m, closing 4 km/h)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 RB #13 [S11]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across and ran into a car",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "T1 lap 1: the RB #13 moved 1.4 m into RYLAN, who was alongside, and then hit the back of the Haas #9 (closing 15 km/h); only the RB lost real time. The other taps in the pack cost under 0.3 s."
+  },
+  {
+   "n": 2,
+   "time": "0:16.0",
+   "lap": 1,
+   "cars": [
+    "#36 [SSL]RYLAN [S0]",
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#8 Stepino81 [S3]",
+    "#9 Haas '26 #9 [S7]"
+   ],
+   "touches": 4,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.3 m, closing 6 km/h)",
+    "M4 inside car moved across into the car alongside (3.1 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#9 Haas '26 #9 [S7]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Squeezed a car on the run to T3",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Lap 1: the Haas #9 moved 4.6 m across towards GreMi, who had 0.3 m left; GreMi lost 0.9 s and a place."
+  },
+  {
+   "n": 3,
+   "time": "0:18.5",
+   "lap": 1,
+   "cars": [
+    "#19 DDRK [S6]",
+    "#83 Outdoorflame83 [S8]",
+    "#69 GodRichardfalamo [S9]"
+   ],
+   "touches": 2,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -1.0 m, closing 25 km/h)",
+    "M1 ran into the car ahead (best overlap 0.0 m, closing 25 km/h)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#83 Outdoorflame83 [S8]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light touch at 0:19.5, nobody lost real time or a place (ran into the car ahead (best overlap -1.0 m, closing 25 km/h)). Tiny fault, sev 2."
+  },
+  {
+   "n": 4,
+   "time": "0:25.5",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S5]",
+    "#9 Haas '26 #9 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (1.8 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S5]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Squeezed the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "T5 apex: Alexowitsh (inside) moved 1.8 m across into the Haas #9, who was alongside; the Haas lost 0.5 s and 2 places."
+  },
+  {
+   "n": 5,
+   "time": "0:45.8",
+   "lap": 1,
+   "cars": [
+    "#2 Damian [S4]",
+    "#19 DDRK [S6]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M6 moved across on a straight into a car alongside (2.1 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 DDRK [S6]",
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Light touch: moved across on a straight into a car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light touch at 0:46.8, nobody lost real time or a place (moved across on a straight into a car alongside (2.1 m)). Tiny fault, sev 1."
+  },
+  {
+   "n": 6,
+   "time": "1:05.9",
+   "lap": 1,
+   "cars": [
+    "#36 [SSL]RYLAN [S0]",
+    "#19 DDRK [S6]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost time."
+  },
+  {
+   "n": 7,
+   "time": "1:48.8",
+   "lap": 2,
+   "cars": [
+    "#2 Damian [S4]",
+    "#69 GodRichardfalamo [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M6 moved across on a straight into a car alongside (1.5 m)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "GodRichardfalamo moved 1.5 m over while Damian was only partly alongside (2 m); Damian still made the pass."
+  },
+  {
+   "n": 8,
+   "time": "1:51.6",
+   "lap": 2,
+   "cars": [
+    "#2 Alexowitsh77 [S5]",
+    "#19 DDRK [S6]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap 0.1 m, closing 3 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 9,
+   "time": "2:08.4",
+   "lap": 2,
+   "cars": [
+    "#2 Alexowitsh77 [S5]",
+    "#69 GodRichardfalamo [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.0 m, closing 3 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost time."
+  },
+  {
+   "n": 10,
+   "time": "2:19.0",
+   "lap": 2,
+   "cars": [
+    "#2 Alexowitsh77 [S5]",
+    "#69 GodRichardfalamo [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.1 m, closing 11 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost real time."
+  },
+  {
+   "n": 11,
+   "time": "2:26.2",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#9 Haas '26 #9 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (1.4 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S3]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Squeezed the car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Into T9 Stepino (inside) moved 1.4 m into the Haas #9, which had 0.4 m left; the Haas lost 0.8 s."
+  },
+  {
+   "n": 12,
+   "time": "2:28.3",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#2 tylervegt2012 [S10]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (1.7 m)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost real time."
+  },
+  {
+   "n": 13,
+   "time": "2:39.6",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#9 Haas '26 #9 [S7]"
+   ],
+   "touches": 2,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.3 m, closing 4 km/h)",
+    "M6 moved across on a straight into a car alongside (2.8 m)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Stepino moved 2.8 m across into the Haas on the straight but only Stepino lost time."
+  },
+  {
+   "n": 14,
+   "time": "2:54.6",
+   "lap": 3,
+   "cars": [
+    "#9 Haas '26 #9 [S7]",
+    "#2 tylervegt2012 [S10]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (1.8 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 tylervegt2012 [S10]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Squeezed the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "T1 apex: tylervegt (inside) moved 1.8 m across into the Haas #9, who was alongside; the Haas went off, lost 1.1 s and a place."
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-6-8-9",
+   "kind": "near_miss",
+   "time": "0:09.2",
+   "lap": 1,
+   "cars": [
+    "#19 DDRK [S6]",
+    "#83 Outdoorflame83 [S8]"
+   ],
+   "measured": "moved 5.4 m toward, overlap 3.1, gap 0.16, other brake 0.08 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-3-10-9",
+   "kind": "near_miss",
+   "time": "0:09.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#2 tylervegt2012 [S10]"
+   ],
+   "measured": "moved 3.5 m toward, overlap 2.0, gap 0.78, other brake 0.5 steer 0.42 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Not alongside",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Only 2 m overlap in the lap-1 T1 pack."
+  },
+  {
+   "id": "near_miss-2-11-10",
+   "kind": "near_miss",
+   "time": "0:10.9",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#13 RB #13 [S11]"
+   ],
+   "measured": "moved 2.6 m toward, overlap 1.3, gap -1.64, other brake 1.0 steer 0.47 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Not alongside",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Only 1.3 m overlap in the lap-1 T1 pack."
+  },
+  {
+   "id": "near_miss-3-10-13",
+   "kind": "near_miss",
+   "time": "0:13.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S3]",
+    "#2 tylervegt2012 [S10]"
+   ],
+   "measured": "moved 2.8 m toward, overlap -0.7, gap 0.24, other brake 0.0 steer 0.17 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-7-5-21",
+   "kind": "near_miss",
+   "time": "0:21.5",
+   "lap": 1,
+   "cars": [
+    "#9 Haas '26 #9 [S7]",
+    "#2 Alexowitsh77 [S5]"
+   ],
+   "measured": "moved 5.7 m toward, overlap 2.5, gap 0.12, other brake 1.0 steer 0.26 off 0",
+   "source": "ai",
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#9 Haas '26 #9 [S7]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved at a car alongside",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Lap 1: the Haas #9 moved 5.7 m at Alexowitsh, who was alongside (2.5 m) and had to brake hard. Failed squeeze."
+  },
+  {
+   "id": "near_miss-7-2-42",
+   "kind": "near_miss",
+   "time": "0:42.1",
+   "lap": 1,
+   "cars": [
+    "#9 Haas '26 #9 [S7]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "measured": "moved 1.9 m toward, overlap 2.9, gap 0.32, other brake 0.0 steer 0.05 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-4-6-49",
+   "kind": "near_miss",
+   "time": "0:49.6",
+   "lap": 1,
+   "cars": [
+    "#2 Damian [S4]",
+    "#19 DDRK [S6]"
+   ],
+   "measured": "moved 2.7 m toward, overlap -0.2, gap 0.09, other brake 0.33 steer 0.03 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-6-4-52",
+   "kind": "near_miss",
+   "time": "0:52.5",
+   "lap": 1,
+   "cars": [
+    "#19 DDRK [S6]",
+    "#2 Damian [S4]"
+   ],
+   "measured": "moved 2.1 m toward, overlap 1.5, gap 0.67, other brake 0.61 steer 0.12 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Not alongside",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Damian had only 1.5 m overlap."
+  },
+  {
+   "id": "near_miss-6-0-63",
+   "kind": "near_miss",
+   "time": "1:03.9",
+   "lap": 1,
+   "cars": [
+    "#19 DDRK [S6]",
+    "#36 [SSL]RYLAN [S0]"
+   ],
+   "measured": "moved 3.1 m toward, overlap 4.2, gap -0.01, other brake 0.31 steer 0.34 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-9-0-105",
+   "kind": "near_miss",
+   "time": "1:45.2",
+   "lap": 2,
+   "cars": [
+    "#69 GodRichardfalamo [S9]",
+    "#36 [SSL]RYLAN [S0]"
+   ],
+   "measured": "moved 4.9 m toward, overlap -0.3, gap 0.24, other brake 0.0 steer 0.11 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-6-4-108",
+   "kind": "near_miss",
+   "time": "1:48.9",
+   "lap": 2,
+   "cars": [
+    "#19 DDRK [S6]",
+    "#2 Damian [S4]"
+   ],
+   "measured": "moved 4.6 m toward, overlap -0.6, gap 0.94, other brake 0.31 steer 0.19 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-2-7-162",
+   "kind": "near_miss",
+   "time": "2:42.3",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#9 Haas '26 #9 [S7]"
+   ],
+   "measured": "moved 2.6 m toward, overlap 1.2, gap 0.77, other brake 0.0 steer 0.16 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-7-10-198",
+   "kind": "near_miss",
+   "time": "3:18.9",
+   "lap": 3,
+   "cars": [
+    "#9 Haas '26 #9 [S7]",
+    "#2 tylervegt2012 [S10]"
+   ],
+   "measured": "moved 1.9 m toward, overlap -0.8, gap 0.56, other brake 0.0 steer 0.03 off 2",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "corner_cut-2-350",
+   "kind": "corner_cut",
+   "time": "5:50.7",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "measured": "{\"beyond_line_m\": 8.5, \"gained_s\": 2.72, \"wheels_on_grass\": 0, \"cars_passed\": [], \"game\": []}",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Cut without a gain on anyone",
+   "sev": 0,
+   "confidence": "high",
+   "why": "GreMi gained 2.7 s off the track but passed no car; GreMi's rule: only cuts used to get ahead of a car count."
+  }
+ ],
+ "summary": {
+  "incidents": 14,
+  "faults": 7,
+  "both": 0,
+  "ri": 0,
+  "none": 7,
+  "no_contact_faults": 1,
+  "points": {
+   "#9 Haas '26 #9 [S7]": -1.5,
+   "#2 Alexowitsh77 [S5]": -1,
+   "#2 tylervegt2012 [S10]": -1,
+   "#13 RB #13 [S11]": -0.5,
+   "#83 Outdoorflame83 [S8]": -0.5,
+   "#8 Stepino81 [S3]": -0.5,
+   "#19 DDRK [S6]": 0
+  }
+ }
+}

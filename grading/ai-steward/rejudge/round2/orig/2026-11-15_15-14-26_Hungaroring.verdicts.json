@@ -1,0 +1,521 @@
+{
+ "recording": "2026-11-15_15-14-26_Hungaroring",
+ "track": "Hungaroring",
+ "judged_at": "2026-11-30T12:08:12Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:10.6",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S3]",
+     "touches": [
+      {
+       "time": "0:11.6",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Braked too late into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:11.6 braking into T2: Ayrton_Senna109 (ran into the car ahead (best overlap -0.2 m, closing 13 km/h, braked 21% later than own laps)). Effect: toni2608 dropped P1 to P2.",
+   "touches": [
+    {
+     "time": "0:11.6",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S3]"
+     ],
+     "type": "Braked too late into the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 2,
+   "time": "0:21.4",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#86 Overfast-_ [S4]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S3]",
+     "touches": [
+      {
+       "time": "0:22.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    },
+    {
+     "driver": "#86 Overfast-_ [S4]",
+     "touches": [
+      {
+       "time": "0:22.7",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:22.4 at the apex of T4: Ayrton_Senna109 (ran into the car ahead (best overlap -0.5 m, closing 3 km/h)). 0:22.7 at the apex of T4: Overfast-_ (ran into the car ahead (best overlap -0.4 m, closing 16 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:22.4",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#86 Overfast-_ [S4]"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S3]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    },
+    {
+     "time": "0:22.7",
+     "cars": [
+      "#86 Overfast-_ [S4]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [
+      "#86 Overfast-_ [S4]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "0:21.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#69 GodRichardfalamo [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:22.8",
+     "cars": [
+      "#8 Stepino81 [S0]",
+      "#69 GodRichardfalamo [S5]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:43.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S3]",
+     "touches": [
+      {
+       "time": "0:44.8",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:44.8 braking into T7: Ayrton_Senna109 (ran into the car ahead (best overlap -0.8 m, closing 10 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:44.8",
+     "cars": [
+      "#8 Stepino81 [S0]",
+      "#69 Ayrton_Senna109 [S3]"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S3]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "1:04.4",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:05.4",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S1]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 6,
+   "time": "1:11.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:12.2",
+     "cars": [
+      "#8 Stepino81 [S0]",
+      "#69 Ayrton_Senna109 [S3]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 7,
+   "time": "1:31.7",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:32.7",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S1]",
+      "#69 Ayrton_Senna109 [S3]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 8,
+   "time": "1:56.1",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S1]",
+     "touches": [
+      {
+       "time": "1:57.1",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "1:57.1 at the apex of T6: TTV/GreMi_Gaming (ran into the car ahead (best overlap -0.6 m, closing 24 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:57.1",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S1]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S1]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 9,
+   "time": "3:10.5",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); toni2608 dropped P3 to P4.",
+   "touches": [
+    {
+     "time": "3:11.5",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 10,
+   "time": "3:22.9",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the attacker lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "toni2608 went for the inside of T7 with 0.6 m overlap at turn-in and only lost time himself (3.2 s).",
+   "touches": [
+    {
+     "time": "3:23.9",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-1-3-10",
+   "kind": "near_miss",
+   "time": "0:10.4",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 1.9 m towards Ayrton_Senna109 (overlap -0.7 m, gap 0.58 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-4-7-13",
+   "kind": "near_miss",
+   "time": "0:13.9",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S4]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Overfast-_ moved 1.8 m towards toni2608 (overlap 3.8 m, gap 0.04 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-3-67",
+   "kind": "near_miss",
+   "time": "1:07.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 4.0 m towards Ayrton_Senna109 (overlap 0.7 m, gap 0.10 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-3-0-95",
+   "kind": "near_miss",
+   "time": "1:35.2",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.33 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-7-3-198",
+   "kind": "near_miss",
+   "time": "3:18.8",
+   "lap": 3,
+   "cars": [
+    "#19 toni2608 [S7]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 3.8 m towards Ayrton_Senna109 (overlap -0.8 m, gap 0.17 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-6-7-207",
+   "kind": "near_miss",
+   "time": "3:27.6",
+   "lap": 3,
+   "cars": [
+    "#8 niet_Lars123 [S6]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "niet_Lars123 moved 3.9 m towards toni2608 (overlap -0.8 m, gap 0.33 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-7-6-207",
+   "kind": "near_miss",
+   "time": "3:27.6",
+   "lap": 3,
+   "cars": [
+    "#19 toni2608 [S7]",
+    "#8 niet_Lars123 [S6]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 4.7 m towards niet_Lars123 (overlap -0.8 m, gap 0.33 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-1-4-269",
+   "kind": "near_miss",
+   "time": "4:29.9",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#86 Overfast-_ [S4]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 3.1 m towards Overfast-_ (overlap -0.8 m, gap 0.07 m) but the other car did not have to react."
+  },
+  {
+   "id": "weave-1-3-319",
+   "kind": "weave",
+   "time": "5:19.8",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "fault",
+   "type": "Weaving in front of a close car",
+   "why": "TTV/GreMi_Gaming changed direction 3 times on a straight with Ayrton_Senna109 8.4 m behind.",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S1]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 4
+  }
+ ],
+ "summary": {
+  "incidents": 10,
+  "faults": 3,
+  "both": 1,
+  "ri": 1,
+  "none": 5,
+  "no_contact_faults": 1,
+  "points": {
+   "#3 TTV/GreMi_Gaming [S1]": -3.5,
+   "#69 Ayrton_Senna109 [S3]": -2.5,
+   "#86 Overfast-_ [S4]": -0.5
+  }
+ }
+}

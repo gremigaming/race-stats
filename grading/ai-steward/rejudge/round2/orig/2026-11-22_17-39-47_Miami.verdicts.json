@@ -1,0 +1,877 @@
+{
+ "recording": "2026-11-22_17-39-47_Miami",
+ "track": "Miami",
+ "judged_at": "2026-11-30T12:32:36Z",
+ "steward": "AI steward, November re-judge (batch 18-22 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
+ "wet": false,
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.2",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S1]",
+    "#13 Jakubm18_F1 [S3]",
+    "#21 Chushi [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1 [S3]",
+     "touches": [
+      {
+       "time": "0:08.2",
+       "sev": 2,
+       "type": "Ran into the car ahead"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Closed 49 km/h into Chushi at T1",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Lap 1 into T1 Jakub closed 49 km/h into the back of Chushi; the knock-on taps at the apex cost nobody real time.",
+   "touches": [
+    {
+     "time": "0:08.2",
+     "cars": [
+      "#13 Jakubm18_F1 [S3]",
+      "#21 Chushi [S5]"
+     ],
+     "where": "braking into T1",
+     "who": [
+      "#13 Jakubm18_F1 [S3]"
+     ],
+     "type": "Ran into the car ahead",
+     "sev": 2
+    },
+    {
+     "time": "0:08.7",
+     "cars": [
+      "#69 Ayrton_Senna109 [S1]",
+      "#21 Chushi [S5]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    },
+    {
+     "time": "0:08.7",
+     "cars": [
+      "#13 Jakubm18_F1 [S3]",
+      "#21 Chushi [S5]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:08.2",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.2 m, closing 49 km/h)"
+     ],
+     "at_fault": [
+      "#13 Jakubm18_F1 [S3]"
+     ]
+    },
+    {
+     "time": "0:08.7",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.3 m, closing 14 km/h, braked 25% later than own laps)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S1]"
+     ]
+    },
+    {
+     "time": "0:08.7",
+     "flags": [
+      "M2 not alongside enough (-0.2 m overlap at turn-in, needs 2.5)",
+      "M4 inside car moved across into the car alongside (3.2 m)"
+     ],
+     "at_fault": [
+      "#13 Jakubm18_F1 [S3]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "time": "0:08.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side at the T1 apex on lap 1; 0.5 s lost.",
+   "touches": [
+    {
+     "time": "0:09.3",
+     "cars": [
+      "#8 Stepino81 [S0]",
+      "#3 TTV/GreMi_Gaming [S2]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:09.3",
+     "flags": [
+      "M2 not alongside enough (-2.0 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S2]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "time": "0:12.2",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#85 thomas_opjo [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:13.2",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#85 thomas_opjo [S7]"
+     ],
+     "where": "on the exit of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 4,
+   "time": "0:23.1",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#85 thomas_opjo [S7]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S2]",
+     "touches": [
+      {
+       "time": "0:24.1",
+       "sev": 1,
+       "type": "Ran into the car ahead"
+      }
+     ],
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Tapped thomas on the run to T2",
+   "sev": 1,
+   "confidence": "high",
+   "why": "On the run to T2 GreMi, not alongside, closed 7 km/h on thomas_opjo and spun himself; thomas lost 0.1 s.",
+   "touches": [
+    {
+     "time": "0:24.1",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#85 thomas_opjo [S7]"
+     ],
+     "where": "on the run to T2",
+     "who": [
+      "#3 TTV/GreMi_Gaming [S2]"
+     ],
+     "type": "Ran into the car ahead",
+     "sev": 1
+    }
+   ],
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "0:24.1",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.0 m, closing 7 km/h)"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S2]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "time": "0:24.2",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S1]",
+    "#13 Jakubm18_F1 [S3]",
+    "#21 Chushi [S5]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S1]",
+     "touches": [
+      {
+       "time": "0:25.4",
+       "sev": 5,
+       "type": "Stayed on the throttle in contact"
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    },
+    {
+     "driver": "#21 Chushi [S5]",
+     "touches": [
+      {
+       "time": "0:25.2",
+       "sev": 4,
+       "type": "Went in too quick"
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Both too quick into T2, Jakub out",
+   "sev": 5,
+   "confidence": "low",
+   "why": "Into T2 on lap 1 Chushi and Senna both went in too quick: Chushi hit Jakub at the apex and Senna stayed on the throttle into Chushi during the collision. Jakub spun and retired.",
+   "touches": [
+    {
+     "time": "0:25.2",
+     "cars": [
+      "#13 Jakubm18_F1 [S3]",
+      "#21 Chushi [S5]"
+     ],
+     "where": "at the apex of T2",
+     "who": [
+      "#21 Chushi [S5]"
+     ],
+     "type": "Went in too quick",
+     "sev": 4
+    },
+    {
+     "time": "0:25.4",
+     "cars": [
+      "#69 Ayrton_Senna109 [S1]",
+      "#21 Chushi [S5]"
+     ],
+     "where": "at the apex of T2",
+     "who": [
+      "#69 Ayrton_Senna109 [S1]"
+     ],
+     "type": "Stayed on the throttle in contact",
+     "sev": 5
+    },
+    {
+     "time": "0:25.9",
+     "cars": [
+      "#69 Ayrton_Senna109 [S1]",
+      "#21 Chushi [S5]"
+     ],
+     "where": "at the apex of T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#21 Chushi [S5]",
+    "#69 Ayrton_Senna109 [S1]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "0:25.2",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.0 m, closing 5 km/h)"
+     ],
+     "at_fault": [
+      "#21 Chushi [S5]"
+     ]
+    },
+    {
+     "time": "0:25.4",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.3 m, closing 7 km/h)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S1]"
+     ]
+    },
+    {
+     "time": "0:25.9",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.5 m, closing 3 km/h)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "time": "0:43.1",
+   "lap": 1,
+   "cars": [
+    "#2 braaf-olifant [S4]",
+    "#6 toni2608 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:44.1",
+     "cars": [
+      "#2 braaf-olifant [S4]",
+      "#6 toni2608 [S6]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#2 braaf-olifant [S4]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "0:44.1",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.2 m, closing 8 km/h)"
+     ],
+     "at_fault": [
+      "#2 braaf-olifant [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "time": "1:25.5",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S1]",
+    "#85 thomas_opjo [S7]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Contact at T9 on lap 1",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "At the T9 apex on lap 1 thomas_opjo was coming back across while Senna came up 8 km/h faster; both lost a little.",
+   "touches": [
+    {
+     "time": "1:26.5",
+     "cars": [
+      "#69 Ayrton_Senna109 [S1]",
+      "#85 thomas_opjo [S7]"
+     ],
+     "where": "at the apex of T9",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    },
+    {
+     "time": "1:27.1",
+     "cars": [
+      "#69 Ayrton_Senna109 [S1]",
+      "#85 thomas_opjo [S7]"
+     ],
+     "where": "at the apex of T9",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:26.5",
+     "flags": [
+      "M7 front car rejoined into the other car",
+      "M1 ran into the car ahead (best overlap -2.2 m, closing 8 km/h)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S1]",
+      "#85 thomas_opjo [S7]"
+     ]
+    },
+    {
+     "time": "1:27.1",
+     "flags": [
+      "M2 not alongside enough (-2.0 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "time": "2:22.0",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S1]",
+    "#21 Chushi [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S1]",
+     "touches": [
+      {
+       "time": "2:23.0",
+       "sev": 3,
+       "type": "Ran into the car ahead"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Tap from behind at T5",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "At the T5 apex Senna, not alongside, closed 9 km/h into Chushi; Chushi lost 0.7 s.",
+   "touches": [
+    {
+     "time": "2:23.0",
+     "cars": [
+      "#69 Ayrton_Senna109 [S1]",
+      "#21 Chushi [S5]"
+     ],
+     "where": "at the apex of T5",
+     "who": [
+      "#69 Ayrton_Senna109 [S1]"
+     ],
+     "type": "Ran into the car ahead",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "2:23.0",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.9 m, closing 9 km/h)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "time": "2:31.8",
+   "lap": 2,
+   "cars": [
+    "#21 Chushi [S5]",
+    "#2 Prijo_1926 [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 Chushi [S5]",
+     "touches": [
+      {
+       "time": "2:32.8",
+       "sev": 1,
+       "type": "Ran into the car ahead"
+      }
+     ],
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Tap from behind at T7",
+   "sev": 1,
+   "confidence": "high",
+   "why": "At the T7 apex Chushi, not alongside, tapped Prijo at 9 km/h; Prijo gained time.",
+   "touches": [
+    {
+     "time": "2:32.8",
+     "cars": [
+      "#21 Chushi [S5]",
+      "#2 Prijo_1926 [S8]"
+     ],
+     "where": "at the apex of T7",
+     "who": [
+      "#21 Chushi [S5]"
+     ],
+     "type": "Ran into the car ahead",
+     "sev": 1
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "2:32.8",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.3 m, closing 9 km/h)"
+     ],
+     "at_fault": [
+      "#21 Chushi [S5]"
+     ]
+    }
+   ]
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-0-7-8",
+   "kind": "near_miss",
+   "time": "0:08.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#85 thomas_opjo [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 8.1 m towards the other car (overlap 2.3 m, closest 0.42 m); the other car reacted only a little (brake +0.18, steer 0.33): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-4-8",
+   "kind": "near_miss",
+   "time": "0:08.6",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#2 braaf-olifant [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 8.1 m towards the other car (overlap -0.9 m, closest 0.28 m); the other car reacted only a little (brake +0.00, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-4-8",
+   "kind": "near_miss",
+   "time": "0:08.8",
+   "lap": 1,
+   "cars": [
+    "#85 thomas_opjo [S7]",
+    "#2 braaf-olifant [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.3 m towards the other car (overlap -0.8 m, closest -0.63 m); the other car reacted only a little (brake +0.00, steer 0.16): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-3-1-8",
+   "kind": "near_miss",
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S3]",
+    "#69 Ayrton_Senna109 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 6.2 m towards the other car (overlap 0.3 m, closest -0.26 m); the other car reacted only a little (brake +0.85, steer 0.35): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-8-4-10",
+   "kind": "near_miss",
+   "time": "0:10.2",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926 [S8]",
+    "#2 braaf-olifant [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.5 m towards the other car (overlap -0.8 m, closest 0.36 m); the other car reacted only a little (brake +0.00, steer 0.08): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "wrong_way-3-27",
+   "kind": "wrong_way",
+   "time": "0:27.7",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Turned around after a spin",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Facing the wrong way after a spin/off (1.8 s, 96 km/h max); nobody had to react.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-3-28",
+   "kind": "near_miss",
+   "time": "0:28.2",
+   "lap": 1,
+   "cars": [
+    "#21 Chushi [S5]",
+    "#13 Jakubm18_F1 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.3 m towards the other car (overlap 1.3 m, closest 0.06 m); the other car reacted only a little (brake +0.00, steer 1.22): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-1-29",
+   "kind": "near_miss",
+   "time": "0:29.2",
+   "lap": 1,
+   "cars": [
+    "#21 Chushi [S5]",
+    "#69 Ayrton_Senna109 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.4 m towards the other car (overlap 0.4 m, closest 0.30 m); the other car reacted only a little (brake +0.00, steer 0.34): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "weave-6-4-40",
+   "kind": "weave",
+   "time": "0:40.1",
+   "lap": 1,
+   "cars": [
+    "#6 toni2608 [S6]",
+    "#2 braaf-olifant [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Moves in front",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Line changes with a car 4.7 m behind (3 direction changes found): smooth drifts on a corner exit or straight with the car behind following, not a block.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-2-86",
+   "kind": "near_miss",
+   "time": "1:26.7",
+   "lap": 1,
+   "cars": [
+    "#85 thomas_opjo [S7]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.5 m towards the other car (overlap 4.7 m, closest 0.32 m); the other car reacted only a little (brake +0.00, steer 0.30): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-7-1-89",
+   "kind": "near_miss",
+   "time": "1:29.1",
+   "lap": 1,
+   "cars": [
+    "#85 thomas_opjo [S7]",
+    "#69 Ayrton_Senna109 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.0 m towards the other car (overlap 3.9 m, closest -0.14 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-1-155",
+   "kind": "near_miss",
+   "time": "2:35.0",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#69 Ayrton_Senna109 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.5 m towards the other car (overlap -0.6 m, closest 0.27 m); the other car reacted only a little (brake +0.11, steer 0.22): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-1-8-231",
+   "kind": "near_miss",
+   "time": "3:51.4",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S1]",
+    "#2 Prijo_1926 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.3 m towards the other car (overlap 4.7 m, closest 0.75 m); the other car reacted only a little (brake +0.42, steer 0.31): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-8-241",
+   "kind": "near_miss",
+   "time": "4:01.3",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#2 Prijo_1926 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.1 m towards the other car (overlap -0.6 m, closest 0.47 m); the other car reacted only a little (brake +0.03, steer 0.31): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-0-243",
+   "kind": "near_miss",
+   "time": "4:03.5",
+   "lap": 3,
+   "cars": [
+    "#21 Chushi [S5]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.6 m towards the other car (overlap -0.4 m, closest 0.99 m); the other car reacted only a little (brake +0.00, steer 0.23): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-1-0-301",
+   "kind": "near_miss",
+   "time": "5:01.8",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109 [S1]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.7 m towards the other car (overlap 4.4 m, closest -0.08 m); the other car reacted only a little (brake +0.47, steer 0.28): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-2-373",
+   "kind": "near_miss",
+   "time": "6:13.1",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 6.9 m towards the other car (overlap 1.4 m, closest 0.07 m); the other car reacted only a little (brake +0.00, steer 0.18): normal close racing.",
+   "source": "ai"
+  }
+ ],
+ "summary": {
+  "incidents": 9,
+  "faults": 4,
+  "both": 1,
+  "ri": 1,
+  "none": 3,
+  "no_contact_candidates": 17,
+  "no_contact_faults": 0,
+  "points": {
+   "#69 Ayrton_Senna109 [S1]": -6.0,
+   "#21 Chushi [S5]": -3.0,
+   "#13 Jakubm18_F1 [S3]": -0.5
+  }
+ }
+}

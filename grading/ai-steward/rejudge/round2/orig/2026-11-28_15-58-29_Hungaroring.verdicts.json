@@ -1,0 +1,1645 @@
+{
+ "recording": "2026-11-28_15-58-29_Hungaroring",
+ "track": "Hungaroring",
+ "judged_at": "2026-11-30T12:06:26Z",
+ "steward": "AI steward, November re-judge (batch 25-29 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:11.9",
+   "lap": 1,
+   "cars": [
+    "#69 N3R0 MASK [S7]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S2]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "0:11.9",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: not alongside enough",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#8 Stepino81 lost 0.8 s), but the numbers show a wrong move: M2 not alongside enough (-3.0 m overlap at turn-in, needs 2.5). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 2,
+   "time": "0:12.4",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926 [S14]",
+    "#2 jayferr1269 [S4]",
+    "#69 Ayrton_Senna109 [S16]",
+    "#69 CryWoLi [S5]",
+    "#83 Outdoorflame83 [S1]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S16]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "0:12.4",
+       "sev": 3
+      }
+     ]
+    },
+    {
+     "driver": "#83 Outdoorflame83 [S1]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "0:12.4",
+       "sev": 2
+      },
+      {
+       "time": "0:13.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Ran into the car ahead (lap 1 chain)",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Into T1 on lap 1 Ayrton_Senna109 came from 13 m back, closed 21 km/h and hit Outdoorflame83 without being alongside. Outdoorflame then closed 31 km/h on jayferr1269 and moved 1.7 m beyond his line into Prijo_1926, who lost 1.0 s and three places. Senna started it, but Outdoorflame still had room to back out.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#83 Outdoorflame83 [S1]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#69 Ayrton_Senna109",
+    "#83 Outdoorflame83"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 3,
+   "time": "0:14.0",
+   "lap": 1,
+   "cars": [
+    "#34 Enaif_Qadr [S6]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush, only the car behind lost",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Enaif_Qadr, just back from an off and barely alongside, brushed Overfast-_ at T1; only Enaif lost time (2.0 s).",
+   "lines_at_fault": [
+    "#34 Enaif_Qadr [S6]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#34 Enaif_Qadr"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 4,
+   "time": "0:21.9",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926 [S14]",
+    "#69 Ayrton_Senna109 [S16]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side, both on line",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "On the run to T2 on lap 1 Ayrton_Senna109 and CryWoLi were alongside (1.2-1.9 m) and both on their lines, with Senna out of room on the outside; Senna went off and lost 1.2 s. Prijo's later tap on CryWoLi cost nothing.",
+   "lines_at_fault": [
+    "#2 Prijo_1926 [S14]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 Prijo_1926"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 5,
+   "time": "0:22.2",
+   "lap": 1,
+   "cars": [
+    "#15 BestNoah2468 [S13]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Spun himself",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Into T2 on lap 1 Stepino81, dropping back alongside BestNoah2468, moved towards him and spun himself (0.8 s); BestNoah lost nothing.",
+   "lines_at_fault": [
+    "#8 Stepino81 [S2]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 6,
+   "time": "0:22.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#34 Enaif_Qadr [S6]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#34 Enaif_Qadr [S6]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:22.6",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside, closed into the car ahead",
+   "sev": 2,
+   "confidence": "low",
+   "why": "Into T2 on lap 1 Enaif_Qadr, not alongside (-0.25 m), closed 12 km/h on Overfast-_, who also drifted 1.0 m towards him; Enaif spun and GreMi_Gaming, with nowhere to go, clipped the spinning car and lost three places. Lap 1, small severity.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#34 Enaif_Qadr [S6]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#3 TTV/GreMi_Gaming",
+    "#34 Enaif_Qadr"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 7,
+   "time": "0:29.3",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S12]",
+    "#69 Ayrton_Senna109 [S16]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "vanderdeured and Ayrton_Senna109 brushed on the T2 exit; 0.4 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 8,
+   "time": "0:32.3",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brushes, both on line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino81 and jayferr1269 brushed twice on the run to T3, both on their lines; jayferr lost 0.4 s.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 9,
+   "time": "0:34.7",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S0]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "0:34.7",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: moved across on a straight into a car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#3 TTV/GreMi_Gaming lost 0.8 s; #69 CryWoLi lost 0.6 s), but the numbers show a wrong move: M6 moved across on a straight into a car alongside (2.2 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 10,
+   "time": "0:35.2",
+   "lap": 1,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#83 Outdoorflame83 [S1]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#83 Outdoorflame83 [S1]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:35.2",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.6 m, closing 21 km/h). Small severity only.",
+   "lines_at_fault": [
+    "#83 Outdoorflame83 [S1]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#83 Outdoorflame83"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 11,
+   "time": "0:45.2",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 CryWoLi [S5]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:47.1",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#3 TTV/GreMi_Gaming lost 0.5 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.4 m, closing 12 km/h, braked 30% later than own laps). Small severity only.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#69 CryWoLi [S5]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#69 CryWoLi"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 12,
+   "time": "0:46.0",
+   "lap": 1,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#83 Outdoorflame83 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 13,
+   "time": "0:49.5",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926 [S14]",
+    "#69 Ayrton_Senna109 [S16]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#2 Prijo_1926 lost 0.9 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 14,
+   "time": "0:54.4",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926 [S14]",
+    "#34 Enaif_Qadr [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush, only the mover lost",
+   "sev": 0,
+   "confidence": "high",
+   "why": "At T6 Enaif_Qadr, out of room after a short off, came towards Prijo_1926 alongside; only Enaif lost time (1.1 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#34 Enaif_Qadr"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 15,
+   "time": "1:11.3",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin brush, only the rejoining car lost",
+   "sev": 0,
+   "confidence": "high",
+   "why": "SRSRawer came back from an off and moved towards CryWoLi alongside; only SRSRawer lost time (1.2 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 SRSRawer"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 16,
+   "time": "1:14.6",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S11]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "1:14.6",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: inside car moved across into the car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#3 TTV/GreMi_Gaming lost 0.5 s; #13 SRSRawer lost 0.5 s), but the numbers show a wrong move: M4 inside car moved across into the car alongside (2.0 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 SRSRawer"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 17,
+   "time": "1:20.8",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 jayferr1269 [S4]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "1:20.8",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: not alongside enough",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#2 jayferr1269 lost 0.4 s), but the numbers show a wrong move: M2 not alongside enough (1.8 m overlap at turn-in, needs 2.5). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#2 jayferr1269"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 18,
+   "time": "1:36.0",
+   "lap": 2,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#83 Outdoorflame83 [S1]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#83 Outdoorflame83 [S1]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:36.0",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Slid into a car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "On the T1 exit Outdoorflame83 was sliding (26 deg) and came 2.9 m beyond his line into ReekyStingray56 alongside (1.4 m); Reeky lost 0.7 s and a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 19,
+   "time": "1:45.2",
+   "lap": 2,
+   "cars": [
+    "#69 CryWoLi [S5]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 CryWoLi [S5]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:45.2",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Tapped the car ahead",
+   "sev": 2,
+   "confidence": "low",
+   "why": "At the T2 apex CryWoLi, not alongside, tapped Stepino81 at 6 km/h; Stepino, with no room left, lost 0.6 s and a place.",
+   "lines_at_fault": [
+    "#69 CryWoLi [S5]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#69 CryWoLi"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 20,
+   "time": "1:50.0",
+   "lap": 2,
+   "cars": [
+    "#20 QDR_SHW1KS [S10]",
+    "#25 EliasHIF2010 [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#25 EliasHIF2010 [S8]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "1:50.0",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: not alongside enough",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M2 not alongside enough (-0.1 m overlap at turn-in, needs 2.5). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#25 EliasHIF2010"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 21,
+   "time": "1:56.3",
+   "lap": 2,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "ReekyStingray56 and Stepino81 brushed at T3; nobody lost out.",
+   "lines_at_fault": [
+    "#2 ReekyStingray56 [S9]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 22,
+   "time": "1:59.8",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S16]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:59.8",
+       "sev": 2
+      }
+     ]
+    },
+    {
+     "driver": "#69 CryWoLi [S5]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "1:59.8",
+       "sev": 2
+      },
+      {
+       "time": "2:04.6",
+       "sev": 2
+      },
+      {
+       "time": "2:08.8",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Battle with repeated contact",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Through T4-T7 Ayrton_Senna109 and CryWoLi touched four times: Senna closed 16 km/h into T4, CryWoLi moved 2.3 m across on the straight and then closed into Senna twice (12 and 9 km/h) without being alongside. Both could easily have left more space; losses 0.8 / 0.65 s.",
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#69 CryWoLi [S5]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#69 Ayrton_Senna109",
+    "#69 CryWoLi"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 23,
+   "time": "2:30.0",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Ayrton_Senna109 and CryWoLi brushed fully alongside at T9; nothing lost.",
+   "lines_at_fault": [
+    "#69 CryWoLi [S5]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 24,
+   "time": "2:34.6",
+   "lap": 2,
+   "cars": [
+    "#2 Prijo_1926 [S14]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Slid himself",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "jayferr1269, just back from an off, slid next to Prijo_1926 (alongside 3.8 m) and lost 1.85 s himself; Prijo lost nothing.",
+   "lines_at_fault": [
+    "#2 jayferr1269 [S4]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 Prijo_1926"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 25,
+   "time": "2:56.7",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S11]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "2:56.7",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: inside car moved across into the car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M4 inside car moved across into the car alongside (2.6 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 SRSRawer"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 26,
+   "time": "3:00.1",
+   "lap": 3,
+   "cars": [
+    "#15 vanderdeured [S12]",
+    "#2 Kegis [S15]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Kegis slid at T1 and brushed vanderdeured; nothing lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 27,
+   "time": "3:22.4",
+   "lap": 3,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 CryWoLi [S5]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "3:22.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.1 m, closing 15 km/h); M2 not alongside enough (0.3 m overlap at turn-in, needs 2.5). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#69 CryWoLi"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 28,
+   "time": "3:52.9",
+   "lap": 3,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "ReekyStingray56 and CryWoLi brushed alongside braking into T10; 0.2 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 29,
+   "time": "4:02.8",
+   "lap": 4,
+   "cars": [
+    "#25 EliasHIF2010 [S8]",
+    "#69 N3R0 MASK [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brushes",
+   "sev": 0,
+   "confidence": "high",
+   "why": "EliasHIF2010 and N3R0 MASK brushed twice around T1; 0.3 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 30,
+   "time": "4:20.0",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S0]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "4:20.0",
+       "sev": 1
+      }
+     ]
+    },
+    {
+     "driver": "#13 SRSRawer [S11]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "4:20.0",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Both drifted together",
+   "sev": 1,
+   "confidence": "low",
+   "why": "On the T1 exit GreMi_Gaming, just back from an off with no room, and SRSRawer both came about 1.8 m towards each other; SRSRawer lost 0.5 s. Both could have given more room; very light.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 31,
+   "time": "4:50.4",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#2 Prijo_1926 [S14]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Prijo_1926 [S14]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "4:50.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Braking into T5 Prijo_1926 braked 16% later than his own laps and closed 12 km/h into SRSRawer without being alongside; Prijo lost 0.5 s himself.",
+   "lines_at_fault": [
+    "#2 Prijo_1926 [S14]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#2 Prijo_1926"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 32,
+   "time": "5:08.4",
+   "lap": 4,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#34 Enaif_Qadr [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Enaif_Qadr and ReekyStingray56 brushed alongside into T9; nothing lost.",
+   "lines_at_fault": [
+    "#2 ReekyStingray56 [S9]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 33,
+   "time": "5:36.5",
+   "lap": 5,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#2 Prijo_1926 [S14]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S11]",
+     "sev": 6,
+     "points": -8,
+     "touches": [
+      {
+       "time": "5:36.5",
+       "sev": 6
+      }
+     ]
+    }
+   ],
+   "type": "Late block on the straight",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "On the run to T1 at over 300 km/h Prijo_1926 pulled out to pass and SRSRawer moved 5.2 m across beyond his line after him, closing 21 km/h; with SRSRawer on his line there is no touch. Both spun and Prijo lost 5.9 s.",
+   "lines_at_fault": [
+    "#2 Prijo_1926 [S14]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 Prijo_1926"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 34,
+   "time": "5:36.7",
+   "lap": 5,
+   "cars": [
+    "#2 Kegis [S15]",
+    "#2 ReekyStingray56 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Late move, only the mover lost",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Into T1 Kegis got alongside late and came towards ReekyStingray56; only Kegis lost time (1.7 s).",
+   "lines_at_fault": [
+    "#2 Kegis [S15]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 Kegis"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 35,
+   "time": "6:27.7",
+   "lap": 5,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#15 vanderdeured [S12]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S11]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "6:27.7",
+       "sev": 3
+      },
+      {
+       "time": "6:28.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Unsafe rejoin into traffic",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "At T7 SRSRawer came back from a 1.75 s off with no room and moved up to 4.8 m towards the traffic: jayferr1269 braked hard, touched him and lost 1.1 s, then vanderdeured, arriving 46 km/h faster, hit him too.",
+   "lines_at_fault": [
+    "#15 vanderdeured [S12]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#13 SRSRawer",
+    "#2 jayferr1269"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 36,
+   "time": "6:45.7",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish",
+   "sev": 0,
+   "confidence": "high",
+   "why": "The touch came after the chequered flag.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#69 Ayrton_Senna109",
+    "#86 Overfast-_"
+   ],
+   "source": "ai"
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-10-8-13",
+   "kind": "near_miss",
+   "time": "0:13.2",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S10]",
+    "#25 EliasHIF2010 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 1.8 m move with -0.3 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-8-10-14",
+   "kind": "near_miss",
+   "time": "0:14.3",
+   "lap": 1,
+   "cars": [
+    "#25 EliasHIF2010 [S8]",
+    "#20 QDR_SHW1KS [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.3 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-13-2-15",
+   "kind": "near_miss",
+   "time": "0:15.2",
+   "lap": 1,
+   "cars": [
+    "#15 BestNoah2468 [S13]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:21.2 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-16-18",
+   "kind": "near_miss",
+   "time": "0:18.5",
+   "lap": 1,
+   "cars": [
+    "#69 CryWoLi [S5]",
+    "#69 Ayrton_Senna109 [S16]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:20.9 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-16-5-18",
+   "kind": "near_miss",
+   "time": "0:18.7",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:20.9 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-1-25",
+   "kind": "near_miss",
+   "time": "0:25.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#83 Outdoorflame83 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 4.1 m move with 0.6 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-4-25",
+   "kind": "near_miss",
+   "time": "0:25.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:31.3 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-11-25",
+   "kind": "near_miss",
+   "time": "0:25.9",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#13 SRSRawer [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 4.0 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-11-5-27",
+   "kind": "near_miss",
+   "time": "0:27.3",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.2 m move with -0.6 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-12-16-38",
+   "kind": "unsafe_rejoin",
+   "time": "0:38.2",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S12]",
+    "#69 Ayrton_Senna109 [S16]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S12]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "sev": 3,
+   "type": "Unsafe rejoin",
+   "why": "vanderdeured came back from an off 5 m ahead of Ayrton_Senna109, who was 23 km/h faster and had to brake fully (1.0) to avoid him.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-11-4-38",
+   "kind": "near_miss",
+   "time": "0:38.6",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-16-6-46",
+   "kind": "near_miss",
+   "time": "0:46.6",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#34 Enaif_Qadr [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.6 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-16-14-46",
+   "kind": "near_miss",
+   "time": "0:46.9",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#2 Prijo_1926 [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:48.5 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-11-4-69",
+   "kind": "unsafe_rejoin",
+   "time": "1:09.1",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S11]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "sev": 2,
+   "type": "Unsafe rejoin",
+   "why": "SRSRawer came back from an off 2 m ahead of jayferr1269, who had to brake (0.45); the gap stayed near 3 m. Small.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-11-16-74",
+   "kind": "near_miss",
+   "time": "1:14.6",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#69 Ayrton_Senna109 [S16]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.3 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-11-77",
+   "kind": "near_miss",
+   "time": "1:17.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#13 SRSRawer [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 1:13.6 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-16-80",
+   "kind": "near_miss",
+   "time": "1:20.4",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#69 Ayrton_Senna109 [S16]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-11-0-94",
+   "kind": "near_miss",
+   "time": "1:34.7",
+   "lap": 2,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 1.9 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-5-105",
+   "kind": "near_miss",
+   "time": "1:45.3",
+   "lap": 2,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#69 CryWoLi [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.9 m move with -0.3 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-2-105",
+   "kind": "near_miss",
+   "time": "1:45.5",
+   "lap": 2,
+   "cars": [
+    "#2 ReekyStingray56 [S9]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.31, 0 wheels off, +22 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-8-7-111",
+   "kind": "unsafe_rejoin",
+   "time": "1:51.6",
+   "lap": 2,
+   "cars": [
+    "#25 EliasHIF2010 [S8]",
+    "#69 N3R0 MASK [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The other car did not have to react (gap 1.8 m).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-11-129",
+   "kind": "near_miss",
+   "time": "2:09.6",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#13 SRSRawer [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.8 m move with 0.0 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-2-14-134",
+   "kind": "unsafe_rejoin",
+   "time": "2:14.9",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Prijo_1926 [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin with a safe gap",
+   "why": "Stepino81 rejoined with Prijo_1926 37 m back; Prijo did not need to brake.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-14-138",
+   "kind": "near_miss",
+   "time": "2:18.4",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Prijo_1926 [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 6.1 m move with 0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-16-9-195",
+   "kind": "near_miss",
+   "time": "3:15.6",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S16]",
+    "#2 ReekyStingray56 [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S16]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "sev": 3,
+   "type": "Moved across a car alongside",
+   "why": "At 247 km/h Ayrton_Senna109 moved 2.5 m towards ReekyStingray56, who was fully alongside (4.7 m), until the cars nearly touched; Reeky had to brake (0.62).",
+   "confidence": "low"
+  },
+  {
+   "id": "near_miss-4-12-215",
+   "kind": "near_miss",
+   "time": "3:35.2",
+   "lap": 3,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.0 m move with -0.1 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-11-6-225",
+   "kind": "unsafe_rejoin",
+   "time": "3:45.0",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#34 Enaif_Qadr [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S11]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "sev": 2,
+   "type": "Unsafe rejoin",
+   "why": "SRSRawer came back from an off 11 m ahead of Enaif_Qadr, who was 47 km/h faster and had to brake (0.42). Small.",
+   "confidence": "medium"
+  },
+  {
+   "id": "unsafe_rejoin-11-14-264",
+   "kind": "unsafe_rejoin",
+   "time": "4:24.0",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#2 Prijo_1926 [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The rejoin left room: the cars never got closer than 9.0 m.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-12-4-275",
+   "kind": "near_miss",
+   "time": "4:35.5",
+   "lap": 4,
+   "cars": [
+    "#15 vanderdeured [S12]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.3 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-12-291",
+   "kind": "near_miss",
+   "time": "4:51.7",
+   "lap": 4,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.18, 0 wheels off, +7 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-12-4-343",
+   "kind": "near_miss",
+   "time": "5:43.6",
+   "lap": 5,
+   "cars": [
+    "#15 vanderdeured [S12]",
+    "#2 jayferr1269 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S12]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "sev": 3,
+   "type": "Moved across a car alongside",
+   "why": "At 247 km/h vanderdeured moved 1.9 m towards jayferr1269, who was fully alongside (5.1 m), until the cars nearly touched; jayferr had to brake (0.63) and lost speed.",
+   "confidence": "low"
+  },
+  {
+   "id": "unsafe_rejoin-11-12-374",
+   "kind": "unsafe_rejoin",
+   "time": "6:14.3",
+   "lap": 5,
+   "cars": [
+    "#13 SRSRawer [S11]",
+    "#15 vanderdeured [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The rejoin left room: the cars never got closer than 9.0 m.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-11-378",
+   "kind": "near_miss",
+   "time": "6:18.8",
+   "lap": 5,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#13 SRSRawer [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 jayferr1269 [S4]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "sev": 2,
+   "type": "Moved across a car alongside",
+   "why": "jayferr1269 moved 2.2 m towards SRSRawer alongside (3.3 m); SRSRawer braked a little and steered away. Small.",
+   "confidence": "low"
+  },
+  {
+   "id": "near_miss-4-12-382",
+   "kind": "near_miss",
+   "time": "6:22.9",
+   "lap": 5,
+   "cars": [
+    "#2 jayferr1269 [S4]",
+    "#15 vanderdeured [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 6:26.7 between the same cars (judged there).",
+   "confidence": "high"
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 36,
+  "no_contact_candidates": 34,
+  "faults": 21,
+  "both": 3,
+  "ri": 1,
+  "none": 45,
+  "points": {
+   "#13 SRSRawer": -12.5,
+   "#69 Ayrton_Senna109": -2.5,
+   "#69 CryWoLi": -2.5,
+   "#83 Outdoorflame83": -2.0,
+   "#15 vanderdeured": -2,
+   "#34 Enaif_Qadr": -0.5,
+   "#2 jayferr1269": -0.5,
+   "#2 Prijo_1926": -0.5
+  }
+ }
+}

@@ -90,7 +90,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "medium",
-   "why": "toni2608 moved 1.9 m beyond his line into QDR_SHW1KS at the T3 apex and only lost a place himself.",
+   "why": "toni2608 moved 1.9 m beyond his line into QDR_SHW1KS at the T1 apex and only lost a place himself.",
    "touches": [
     {
      "time": "0:09.2",
@@ -148,7 +148,7 @@
    "type": "Contact, only the rejoiner lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "Mercedes '26 #3 came back from 1.2 s off track next to TTV/GreMi_Gaming on the T4 exit; only he lost time.",
+   "why": "Mercedes '26 #3 came back from 1.2 s off track next to TTV/GreMi_Gaming on the T2 exit; only he lost time.",
    "touches": [
     {
      "time": "0:18.1",
@@ -208,17 +208,19 @@
      "touches": [
       {
        "time": "0:28.5",
-       "sev": 6
+       "sev": 5,
+       "type": "Ran into the back of the car ahead"
       }
      ],
-     "sev": 6,
-     "points": -8
+     "sev": 5,
+     "points": -5,
+     "type": "Ran into the back of the car ahead"
     }
    ],
    "type": "Ran into the back of the car ahead",
-   "sev": 6,
+   "sev": 5,
    "confidence": "medium",
-   "why": "0:28.5 at the apex of T5: vanderdeured (ran into the car ahead (best overlap 0.2 m, closing 13 km/h)). Effect: Overfast-_ retired, dropped P6 to P11.",
+   "why": "0:28.5 at the apex of T4: vanderdeured (ran into the car ahead (best overlap 0.2 m, closing 13 km/h)). Effect: Overfast-_ retired, dropped P6 to P11.",
    "touches": [
     {
      "time": "0:28.5",
@@ -234,7 +236,8 @@
     }
    ],
    "source": "ai",
-   "steward_checked": false
+   "steward_checked": false,
+   "round2": true
   },
   {
    "n": 8,
@@ -261,7 +264,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 7,
    "confidence": "medium",
-   "why": "0:30.1 braking into T5: Mercedes '26 #3 (ran into the car ahead (best overlap 0.6 m, closing 51 km/h)). Effect: NEX retired.",
+   "why": "0:30.1 braking into T4: Mercedes '26 #3 (ran into the car ahead (best overlap 0.6 m, closing 51 km/h)). Effect: NEX retired.",
    "touches": [
     {
      "time": "0:30.1",
@@ -333,7 +336,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "0:39.8 at the apex of T6: Williams '26 #2 (ran into the car ahead (best overlap -1.1 m, closing 11 km/h)). Effect: nobody else lost real time.",
+   "why": "0:39.8 at the apex of T9: Williams '26 #2 (ran into the car ahead (best overlap -1.1 m, closing 11 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:39.8",
@@ -376,7 +379,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "0:58.9 at the apex of T8: QDR_SHW1KS (ran into the car ahead (best overlap -0.6 m, closing 17 km/h)). Effect: toni2608 dropped P2 to P3.",
+   "why": "0:58.9 at the apex of T15: QDR_SHW1KS (ran into the car ahead (best overlap -0.6 m, closing 17 km/h)). Effect: toni2608 dropped P2 to P3.",
    "touches": [
     {
      "time": "0:58.9",
@@ -431,7 +434,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "1:21.0 on the run to T9: toni2608 and Williams '26 #2 (ran into the car ahead (best overlap -0.1 m, closing 16 km/h); braked 60% earlier than own laps with a car right behind). Effect: nobody else lost real time.",
+   "why": "1:21.0 on the run to T16: toni2608 and Williams '26 #2 (ran into the car ahead (best overlap -0.1 m, closing 16 km/h); braked 60% earlier than own laps with a car right behind). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "1:21.0",
@@ -502,7 +505,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "sprintstar-1 ran 1.5 m wide on the T9 exit into Williams '26 #2 and only lost time himself.",
+   "why": "sprintstar-1 ran 1.5 m wide on the T16 exit into Williams '26 #2 and only lost time himself.",
    "touches": [
     {
      "time": "1:27.7",
@@ -531,7 +534,7 @@
    "type": "Racing incident",
    "sev": 0,
    "confidence": "low",
-   "why": "After running side by side into T3, toni2608 braked 57% earlier than on his own laps on the run to T4 and sprintstar-1 touched him at 3 km/h closing; both went off (2.1 s / 1.5 s). Neither moved off his line; a small mistake each.",
+   "why": "After running side by side into T1, toni2608 braked 57% earlier than on his own laps on the run to T2 and sprintstar-1 touched him at 3 km/h closing; both went off (2.1 s / 1.5 s). Neither moved off his line; a small mistake each.",
    "touches": [
     {
      "time": "1:42.9",
@@ -570,7 +573,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "stijntjegeffie moved 1.3 m into QDR_SHW1KS at the T4 apex and lost the lead himself; QDR_SHW1KS lost nothing.",
+   "why": "stijntjegeffie moved 1.3 m into QDR_SHW1KS at the T2 apex and lost the lead himself; QDR_SHW1KS lost nothing.",
    "touches": [
     {
      "time": "1:48.6",
@@ -703,7 +706,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "6:23.1 braking into T3: stijntjegeffie (ran into the car ahead (best overlap -0.3 m, closing 17 km/h)). Effect: nobody else lost real time.",
+   "why": "6:23.1 braking into T1: stijntjegeffie (ran into the car ahead (best overlap -0.3 m, closing 17 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "6:23.1",
@@ -1073,5 +1076,6 @@
    "#2 Williams '26 #2 [S8]": -1.5,
    "#20 QDR_SHW1KS [S0]": -1
   }
- }
+ },
+ "turns": "official"
 }

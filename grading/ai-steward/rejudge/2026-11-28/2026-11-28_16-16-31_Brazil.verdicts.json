@@ -192,7 +192,7 @@
    "type": "Lap 1 tap",
    "sev": 0,
    "confidence": "medium",
-   "why": "Prijo_1926 tapped ReekyStingray56 at 4 km/h at T5 on lap 1; Reeky lost 0.8 s, inside the lap-1 buffer.",
+   "why": "Prijo_1926 tapped ReekyStingray56 at 4 km/h at T9 on lap 1; Reeky lost 0.8 s, inside the lap-1 buffer.",
    "lines_at_fault": [
     "#2 Prijo_1926 [S10]"
    ],
@@ -233,7 +233,7 @@
    "type": "Pass, only the defender lost",
    "sev": 0,
    "confidence": "medium",
-   "why": "Into T2 Ayrton_Senna109 was well alongside (4.4 m) and EliasHIF2010 drifted 0.6 m towards him; only Elias lost time after a slide.",
+   "why": "Into T4 Ayrton_Senna109 was well alongside (4.4 m) and EliasHIF2010 drifted 0.6 m towards him; only Elias lost time after a slide.",
    "lines_at_fault": [
     "#25 EliasHIF2010 [S6]"
    ],
@@ -266,7 +266,7 @@
    "type": "Closed into a car alongside",
    "sev": 2,
    "confidence": "low",
-   "why": "On the run to T4 Enaif_Qadr came from 4 m back, closing 20 km/h, and touched Stepino81 with only 1.5 m overlap; Stepino lost 0.6 s and a place.",
+   "why": "On the run to T8 Enaif_Qadr came from 4 m back, closing 20 km/h, and touched Stepino81 with only 1.5 m overlap; Stepino lost 0.6 s and a place.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -334,7 +334,7 @@
    "type": "Side by side, both on line",
    "sev": 0,
    "confidence": "medium",
-   "why": "On the T7 exit BestNoah2468 (1.9 m alongside, falling back) and Stepino81 touched with both on their lines and little room on either side; both went off and lost out. Neither could easily avoid it.",
+   "why": "On the T11 exit BestNoah2468 (1.9 m alongside, falling back) and Stepino81 touched with both on their lines and little room on either side; both went off and lost out. Neither could easily avoid it.",
    "lines_at_fault": [],
    "lines_agree": true,
    "metric_draft": [],
@@ -383,7 +383,7 @@
    "type": "Side by side, both on line",
    "sev": 0,
    "confidence": "medium",
-   "why": "On the T2 exit Ayrton_Senna109 and Kegis were alongside (2.2-2.7 m) and both on their lines; both went off but lost only 0.2 s.",
+   "why": "On the T4 exit Ayrton_Senna109 and Kegis were alongside (2.2-2.7 m) and both on their lines; both went off but lost only 0.2 s.",
    "lines_at_fault": [],
    "lines_agree": true,
    "metric_draft": [],
@@ -481,7 +481,7 @@
    "type": "Tapped the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "At T4 Ayrton_Senna109, not alongside, tapped Kegis at 8 km/h; Kegis, with no room left, lost 0.6 s.",
+   "why": "At T8 Ayrton_Senna109, not alongside, tapped Kegis at 8 km/h; Kegis, with no room left, lost 0.6 s.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#69 Ayrton_Senna109"
@@ -642,7 +642,7 @@
    "type": "Moved across a car alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "On the T7 exit vanderdeured came 2.6 m beyond his line towards GreMi_Gaming, who was fully alongside (4.8 m); GreMi lost 0.7 s.",
+   "why": "On the T11 exit vanderdeured came 2.6 m beyond his line towards GreMi_Gaming, who was fully alongside (4.8 m); GreMi lost 0.7 s.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -1209,18 +1209,13 @@
     "#69 Ayrton_Senna109 [S11]",
     "#2 Kegis [S13]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#69 Ayrton_Senna109 [S11]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
-   "sev": 4,
-   "type": "Weaving in front of a car",
-   "why": "Ayrton_Senna109 changed direction three times in front of Kegis at a 5.4 m gap.",
-   "confidence": "low"
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Not weaving",
+   "why": "Small steering corrections (2 m swings), not weaving. Weaving means big direction changes.",
+   "confidence": "low",
+   "round2": true
   },
   {
    "id": "near_miss-11-13-220",
@@ -1288,5 +1283,6 @@
    "#8 niet_Lars123": -0.5,
    "#15 vanderdeured": -0.5
   }
- }
+ },
+ "turns": "official"
 }

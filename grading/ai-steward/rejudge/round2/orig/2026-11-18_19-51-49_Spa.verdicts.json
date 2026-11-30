@@ -1,0 +1,1590 @@
+{
+ "recording": "2026-11-18_19-51-49_Spa",
+ "track": "Spa",
+ "judged_at": "2026-11-30T12:32:35Z",
+ "steward": "AI steward, November re-judge (batch 18-22 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
+ "wet": false,
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.6",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:08.6",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#19 DDRK [S8]"
+     ],
+     "where": "braking into T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:08.6",
+     "flags": [
+      "M4 inside car moved across into the car alongside (1.8 m)"
+     ],
+     "at_fault": [
+      "#19 DDRK [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "time": "0:07.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:08.8",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#2 Alexowitsh77 [S9]"
+     ],
+     "where": "braking into T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:08.8",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.6 m, closing 17 km/h)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "time": "0:17.6",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side at full speed, lap 1",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Lap 1 at 300+ km/h side by side (1.3-2.7 m overlap), both within 0.1 m of their expected lines; Overfast lost 1.1 s, no slide, no place. Nobody moved over.",
+   "touches": [
+    {
+     "time": "0:18.6",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 4,
+   "time": "0:19.7",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.1 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "0:20.7",
+     "cars": [
+      "#13 Jakubm18_F1 [S7]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "where": "on the run to T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 5,
+   "time": "0:22.7",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S3]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_ [S3]",
+     "touches": [
+      {
+       "time": "0:23.7",
+       "sev": 2,
+       "type": "Went for a closing gap"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Went for a gap that was closing",
+   "sev": 2,
+   "confidence": "low",
+   "why": "Lap 1 straight: Overfast went up the side of Senna with 1.0 m overlap at the start and no room left on his side (0.1 m); the gap was closing as Senna (5.4 m spare, 0.5 m off his line) came back from a short off. Overfast spun and lost 2.4 s, Senna nothing. The attacker could easily have backed out.",
+   "touches": [
+    {
+     "time": "0:23.7",
+     "cars": [
+      "#86 Overfast-_ [S3]",
+      "#69 Ayrton_Senna109 [S4]"
+     ],
+     "where": "on a straight",
+     "who": [
+      "#86 Overfast-_ [S3]"
+     ],
+     "type": "Went for a closing gap",
+     "sev": 2
+    }
+   ],
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": []
+  },
+  {
+   "n": 6,
+   "time": "0:35.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S4]",
+     "touches": [
+      {
+       "time": "0:36.3",
+       "sev": 3,
+       "type": "Turned in too early on a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    },
+    {
+     "driver": "#8 Stepino81 [S1]",
+     "touches": [
+      {
+       "time": "0:36.3",
+       "sev": 3,
+       "type": "Braked too late, not alongside at turn-in"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Turned in too early / not alongside enough, both",
+   "sev": 3,
+   "confidence": "low",
+   "why": "Into T4 Stepino braked 34% later than his own laps and was only 0.9 m alongside at turn-in (needs 2.5 m), but got to 3.8 m; Senna on the outside turned in 1.1 m beyond his expected line onto him. Neither line avoids it (-0.9 / -1.9 m). Both went off about 1 s (0.75 / 1.0 s lost). Each could easily have avoided it: both.",
+   "touches": [
+    {
+     "time": "0:36.3",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#69 Ayrton_Senna109 [S4]"
+     ],
+     "where": "braking into T4",
+     "who": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#8 Stepino81 [S1]"
+     ],
+     "type": "Turned in too early on a car alongside",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "0:36.3",
+     "flags": [
+      "M2 not alongside enough (0.9 m overlap at turn-in, needs 2.5)",
+      "M3 turned in too early on a car alongside (1.1 m beyond its line)"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S1]",
+      "#69 Ayrton_Senna109 [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "time": "1:05.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.2 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "1:06.5",
+     "cars": [
+      "#8 Stepino81 [S1]",
+      "#69 Ayrton_Senna109 [S4]"
+     ],
+     "where": "at the apex of T10",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "1:06.5",
+     "flags": [
+      "M7 front car rejoined into the other car",
+      "M3 turned in too early on a car alongside (1.1 m beyond its line)",
+      "M4 inside car moved across into the car alongside (1.4 m)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#8 Stepino81 [S1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "time": "1:41.9",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#19 DDRK [S8]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "1:42.9",
+       "sev": 2,
+       "type": "Sent it in, not alongside"
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Sent it in without being alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Lap 1 into T15 toni came from behind on the outside (0.7 m overlap at turn-in, 1.9 m at the touch) and braked off the racing line with less grip, brushing ItzH1ddegam1ng; toni lost 1.0 s and a place, ItzH nothing. ItzH then nudged the sliding DDRK as part of the same move (no blame, DDRK lost 0.4 s).",
+   "touches": [
+    {
+     "time": "1:42.9",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "where": "braking into T15",
+     "who": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Sent it in, not alongside",
+     "sev": 2
+    },
+    {
+     "time": "1:45.5",
+     "cars": [
+      "#19 DDRK [S8]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "where": "at the apex of T15",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "1:45.5",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -1.4 m, closing 10 km/h)"
+     ],
+     "at_fault": [
+      "#8 ItzH1ddegam1ng [S10]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "time": "2:15.4",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush during a pass",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Straight brush at 300 km/h while Alexowitsh passed; toni lost 0.3 s, no slide.",
+   "touches": [
+    {
+     "time": "2:16.4",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#2 Alexowitsh77 [S9]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 10,
+   "time": "2:22.6",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Wheel tap, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Tiny wheel tap on the run to T4; nobody lost time, toni was on his line.",
+   "touches": [
+    {
+     "time": "2:23.6",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#19 toni2608 [S5]"
+     ],
+     "where": "on the run to T4",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 11,
+   "time": "2:49.4",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Inside car drifted across under braking",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Into T9 toni on the inside moved 2.1 m beyond his line towards Senna alongside, but nobody lost any time: small racing incident, no penalty.",
+   "touches": [
+    {
+     "time": "2:50.4",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#19 toni2608 [S5]"
+     ],
+     "where": "braking into T9",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "2:50.4",
+     "flags": [
+      "M4 inside car moved across into the car alongside (2.1 m)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "time": "4:14.4",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S4]",
+     "touches": [
+      {
+       "time": "4:15.4",
+       "sev": 3,
+       "type": "Squeezed a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Squeezed a car alongside at the apex",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "T4: DDRK was alongside before turn-in (5.0 m overlap); Senna on the inside went 0.5 m beyond his expected line towards him at the apex and DDRK went off 0.8 s and lost the place.",
+   "touches": [
+    {
+     "time": "4:15.4",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#19 DDRK [S8]"
+     ],
+     "where": "at the apex of T4",
+     "who": [
+      "#69 Ayrton_Senna109 [S4]"
+     ],
+     "type": "Squeezed a car alongside",
+     "sev": 3
+    }
+   ],
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": []
+  },
+  {
+   "n": 13,
+   "time": "4:46.8",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.5 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "4:47.8",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#2 Alexowitsh77 [S9]"
+     ],
+     "where": "braking into T12",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "4:47.8",
+     "flags": [
+      "M2 not alongside enough (-0.7 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#69 Ayrton_Senna109 [S4]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "time": "5:20.4",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side, outside car out of road",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Fully alongside into T15: Senna on the outside had run out of road (-2.4 m) while ItzH braked a bit early; both lost a little (0.6 / 0.9 s, both off 0.25 s). No clear wrong move by either.",
+   "touches": [
+    {
+     "time": "5:21.4",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "where": "braking into T15",
+     "who": [],
+     "type": "Racing incident",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": []
+  },
+  {
+   "n": 15,
+   "time": "5:34.9",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "5:35.9",
+       "sev": 4,
+       "type": "Not alongside, braked too late"
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Dive into La Source, never alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into La Source toni was never alongside (-3.3 m 0.5 s before, -0.8 m at the touch), braked harder than on his own laps and moved 4.7 m across with no room left; ItzH1ddegam1ng spun, lost 6.0 s and P4->P10. Closing speed was low (5 km/h), so a light hit with a big result: sev 4. The second touch is the same spin.",
+   "touches": [
+    {
+     "time": "5:35.9",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "where": "at the apex of T1",
+     "who": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Not alongside, braked too late",
+     "sev": 4
+    },
+    {
+     "time": "5:36.5",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#19 toni2608 [S5]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "5:35.9",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.8 m, closing 5 km/h)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ]
+    },
+    {
+     "time": "5:36.5",
+     "flags": [
+      "M2 not alongside enough (-0.0 m overlap at turn-in, needs 2.5)"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "time": "5:35.6",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.3 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "5:36.6",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#19 DDRK [S8]"
+     ],
+     "where": "at the apex of T1",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "5:36.6",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -2.6 m, closing 18 km/h)"
+     ],
+     "at_fault": [
+      "#19 DDRK [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "time": "5:45.7",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody lost real time (most 0.0 s), nobody spun, went off or lost a place.",
+   "touches": [
+    {
+     "time": "5:46.7",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#19 DDRK [S8]"
+     ],
+     "where": "on the run to T2",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": [
+    "#19 DDRK [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": false,
+   "metric_draft": [
+    {
+     "time": "5:46.7",
+     "flags": [
+      "M1 ran into the car ahead (best overlap 0.0 m, closing 34 km/h)"
+     ],
+     "at_fault": [
+      "#19 DDRK [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "time": "6:39.0",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 DDRK [S8]",
+     "touches": [
+      {
+       "time": "6:40.0",
+       "sev": 4,
+       "type": "Ran into a slow car at the apex"
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Ran into a slower car at the apex",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "T12: Senna was slow and sliding (18 deg) after a moment with Alexowitsh just before; DDRK, never alongside (-0.3 m) and with time to see it, kept coming and hit him at 7 km/h closing. Senna spun and lost 5.8 s. The car behind could have slowed more.",
+   "touches": [
+    {
+     "time": "6:40.0",
+     "cars": [
+      "#69 Ayrton_Senna109 [S4]",
+      "#19 DDRK [S8]"
+     ],
+     "where": "at the apex of T12",
+     "who": [
+      "#19 DDRK [S8]"
+     ],
+     "type": "Ran into a slow car at the apex",
+     "sev": 4
+    }
+   ],
+   "lines_at_fault": [
+    "#19 DDRK [S8]"
+   ],
+   "source": "ai",
+   "lines_agree": true,
+   "metric_draft": [
+    {
+     "time": "6:40.0",
+     "flags": [
+      "M1 ran into the car ahead (best overlap -0.3 m, closing 7 km/h)"
+     ],
+     "at_fault": [
+      "#19 DDRK [S8]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "time": "8:55.2",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#20 QDR_SHW1KS [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish line",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Touch after the finish line.",
+   "touches": [
+    {
+     "time": "8:56.2",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#20 QDR_SHW1KS [S6]"
+     ],
+     "where": "on a straight",
+     "who": [],
+     "type": "No blame in this touch",
+     "sev": 0
+    }
+   ],
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_draft": [
+    {
+     "time": "8:56.2",
+     "flags": [
+      "M6 moved across on a straight into a car alongside (1.2 m)"
+     ],
+     "at_fault": [
+      "#20 QDR_SHW1KS [S6]"
+     ]
+    }
+   ]
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-4-3-8",
+   "kind": "near_miss",
+   "time": "0:08.7",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.4 m towards the other car (overlap 0.2 m, closest -0.09 m); the other car reacted only a little (brake +0.21, steer 0.38): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-7-9",
+   "kind": "near_miss",
+   "time": "0:09.1",
+   "lap": 1,
+   "cars": [
+    "#88 sprintstar-1 [S2]",
+    "#13 Jakubm18_F1 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.0 m towards the other car (overlap 1.8 m, closest -2.05 m); the other car reacted only a little (brake +0.00, steer 0.33): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-2-9-11",
+   "kind": "near_miss",
+   "time": "0:11.9",
+   "lap": 1,
+   "cars": [
+    "#88 sprintstar-1 [S2]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.1 m towards the other car (overlap 3.7 m, closest -1.87 m); the other car reacted only a little (brake +0.00, steer 0.14): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-8-11",
+   "kind": "near_miss",
+   "time": "0:11.9",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.5 m towards the other car (overlap -0.6 m, closest -0.08 m); the other car reacted only a little (brake +0.00, steer 0.12): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-1-4-29",
+   "kind": "near_miss",
+   "time": "0:29.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S1]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.0 m towards the other car (overlap -0.6 m, closest 0.26 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-5-1-36",
+   "kind": "unsafe_rejoin",
+   "time": "0:36.4",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.5 s off; the car behind was 29 m back (closest 9.0 m, brake +0.11, steer 0.53) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-1-36",
+   "kind": "unsafe_rejoin",
+   "time": "0:36.8",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S9]",
+     "sev": 3,
+     "points": -1,
+     "type": "Unsafe rejoin"
+    }
+   ],
+   "type": "Unsafe rejoin in front of a car",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1: Alexowitsh came back from the run-off at 139 km/h with Stepino 7 m behind at 155 km/h; Stepino had to steer away (0.5), closest 0.45 m.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-1-39",
+   "kind": "near_miss",
+   "time": "0:39.2",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.4 m towards the other car (overlap 0.5 m, closest -0.16 m); the other car reacted only a little (brake +0.00, steer 0.25): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-8-40",
+   "kind": "near_miss",
+   "time": "0:40.2",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.3 m towards the other car (overlap -0.2 m, closest 0.08 m); the other car reacted only a little (brake +0.00, steer 0.10): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-1-78",
+   "kind": "near_miss",
+   "time": "1:18.6",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.7 m towards the other car (overlap -0.3 m, closest 0.06 m); the other car reacted only a little (brake +0.78, steer 0.23): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-10-4-103",
+   "kind": "unsafe_rejoin",
+   "time": "1:43.5",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.6 s off; the car behind was 50 m back (closest 9.0 m, brake +0.88, steer 0.31) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-10-9-103",
+   "kind": "unsafe_rejoin",
+   "time": "1:43.5",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Unsafe rejoin in front of a car",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-4-103",
+   "kind": "unsafe_rejoin",
+   "time": "1:43.9",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.6 s off; the car behind was 34 m back (closest 5.2 m, brake +0.88, steer 0.31) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-8-104",
+   "kind": "near_miss",
+   "time": "1:44.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.7 m towards the other car (overlap -0.6 m, closest 0.12 m); the other car reacted only a little (brake +0.00, steer 1.28): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-8-5-104",
+   "kind": "near_miss",
+   "time": "1:44.5",
+   "lap": 1,
+   "cars": [
+    "#19 DDRK [S8]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.4 m towards the other car (overlap -0.9 m, closest 0.12 m); the other car reacted only a little (brake +0.02, steer 0.98): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-10-5-105",
+   "kind": "near_miss",
+   "time": "1:45.7",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 5.7 m towards the other car (overlap 3.9 m, closest -0.23 m); the other car reacted only a little (brake +0.02, steer 0.41): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-5-4-106",
+   "kind": "unsafe_rejoin",
+   "time": "1:46.1",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.5 s off; the car behind was 24 m back (closest 9.0 m, brake +0.88, steer 0.25) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-4-106",
+   "kind": "unsafe_rejoin",
+   "time": "1:46.3",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.6 s off; the car behind was 15 m back (closest 5.2 m, brake +0.88, steer 0.25) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-9-10-106",
+   "kind": "near_miss",
+   "time": "1:46.8",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.1 m towards the other car (overlap -0.8 m, closest 0.14 m); the other car reacted only a little (brake +0.00, steer 0.36): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-9-109",
+   "kind": "near_miss",
+   "time": "1:49.7",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "sev": 4,
+     "points": -3,
+     "type": "Chop on a straight (no contact)"
+    }
+   ],
+   "type": "Moved across into a car alongside (no contact)",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "At 188 km/h toni moved 2.5 m in one second across the racing line (1.4 m past it) towards Alexowitsh, who was fully alongside (3.3 m overlap); Alexowitsh had to steer away (0.66) and they ended 0.08 m apart. A clear move into a car alongside: same as if it hit, sev 4.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-5-173",
+   "kind": "near_miss",
+   "time": "2:53.8",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.5 m towards the other car (overlap -0.6 m, closest -0.18 m); the other car reacted only a little (brake +0.10, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-5-212",
+   "kind": "unsafe_rejoin",
+   "time": "3:32.7",
+   "lap": 2,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.5 s off; the car behind was 56 m back (closest 9.0 m, brake +0.45, steer 0.24) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-8-5-213",
+   "kind": "unsafe_rejoin",
+   "time": "3:33.1",
+   "lap": 2,
+   "cars": [
+    "#19 DDRK [S8]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.5 s off; the car behind was 37 m back (closest 9.0 m, brake +0.45, steer 0.24) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-4-5-213",
+   "kind": "unsafe_rejoin",
+   "time": "3:33.2",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.6 s off; the car behind was 30 m back (closest 9.0 m, brake +0.45, steer 0.24) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-8-9-226",
+   "kind": "near_miss",
+   "time": "3:46.6",
+   "lap": 3,
+   "cars": [
+    "#19 DDRK [S8]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.1 m towards the other car (overlap 3.2 m, closest -0.36 m); the other car reacted only a little (brake +0.00, steer 0.37): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-9-8-229",
+   "kind": "near_miss",
+   "time": "3:49.6",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.3 m towards the other car (overlap -0.9 m, closest 0.27 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-8-258",
+   "kind": "near_miss",
+   "time": "4:18.7",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.1 m towards the other car (overlap -0.3 m, closest 0.09 m); the other car reacted only a little (brake +0.00, steer 0.09): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-0-6-275",
+   "kind": "near_miss",
+   "time": "4:35.1",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#20 QDR_SHW1KS [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.8 m towards the other car (overlap 3.0 m, closest 0.21 m); the other car reacted only a little (brake +0.00, steer 0.03): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-5-321",
+   "kind": "unsafe_rejoin",
+   "time": "5:21.6",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.7 s off; the car behind was 35 m back (closest 9.0 m, brake +0.25, steer 0.38) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-9-8-321",
+   "kind": "unsafe_rejoin",
+   "time": "5:21.6",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S9]",
+    "#19 DDRK [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Unsafe rejoin in front of a car",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-10-4-324",
+   "kind": "near_miss",
+   "time": "5:24.2",
+   "lap": 3,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 6.2 m towards the other car (overlap 0.2 m, closest -0.21 m); the other car reacted only a little (brake +0.00, steer 0.32): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-4-335",
+   "kind": "near_miss",
+   "time": "5:35.7",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.9 m towards the other car (overlap -0.7 m, closest -0.81 m); the other car reacted only a little (brake +1.00, steer 0.42): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-5-336",
+   "kind": "near_miss",
+   "time": "5:36.7",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.7 m towards the other car (overlap 1.5 m, closest -1.77 m); the other car reacted only a little (brake +0.31, steer 1.66): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-4-337",
+   "kind": "near_miss",
+   "time": "5:37.8",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 2.1 m towards the other car (overlap 0.1 m, closest -1.77 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-8-4-348",
+   "kind": "near_miss",
+   "time": "5:48.2",
+   "lap": 4,
+   "cars": [
+    "#19 DDRK [S8]",
+    "#69 Ayrton_Senna109 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.4 m towards the other car (overlap -0.2 m, closest -0.17 m); the other car reacted only a little (brake +0.00, steer 0.06): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-4-9-398",
+   "kind": "near_miss",
+   "time": "6:38.1",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109 [S4]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.1 m towards the other car (overlap 2.3 m, closest -0.41 m); the other car reacted only a little (brake +0.00, steer 0.22): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-5-3-447",
+   "kind": "near_miss",
+   "time": "7:27.5",
+   "lap": 5,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 3.2 m towards the other car (overlap -0.8 m, closest -1.66 m); the other car reacted only a little (brake +0.00, steer 0.33): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "near_miss-8-9-456",
+   "kind": "near_miss",
+   "time": "7:36.6",
+   "lap": 5,
+   "cars": [
+    "#19 DDRK [S8]",
+    "#2 Alexowitsh77 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Close moment, no take-out attempt",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Moved 4.5 m towards the other car (overlap -0.8 m, closest 0.76 m); the other car reacted only a little (brake +0.16, steer 0.37): normal close racing.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-6-0-527",
+   "kind": "unsafe_rejoin",
+   "time": "8:47.3",
+   "lap": 5,
+   "cars": [
+    "#20 QDR_SHW1KS [S6]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, nobody hindered",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Rejoined after 0.5 s off; the car behind was 37 m back (closest 3.1 m, brake +0.18, steer 0.33) and was not really hindered.",
+   "source": "ai"
+  },
+  {
+   "id": "unsafe_rejoin-6-0-528",
+   "kind": "unsafe_rejoin",
+   "time": "8:48.5",
+   "lap": 5,
+   "cars": [
+    "#20 QDR_SHW1KS [S6]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Unsafe rejoin in front of a car",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
+   "source": "ai"
+  }
+ ],
+ "summary": {
+  "incidents": 19,
+  "faults": 5,
+  "both": 1,
+  "ri": 3,
+  "none": 10,
+  "no_contact_candidates": 40,
+  "no_contact_faults": 2,
+  "points": {
+   "#19 toni2608 [S5]": -6.5,
+   "#19 DDRK [S8]": -3.0,
+   "#69 Ayrton_Senna109 [S4]": -2.0,
+   "#8 Stepino81 [S1]": -1.0,
+   "#2 Alexowitsh77 [S9]": -1.0,
+   "#86 Overfast-_ [S3]": -0.5
+  }
+ }
+}

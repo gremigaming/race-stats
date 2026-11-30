@@ -68,7 +68,7 @@
    "type": "Not alongside enough, only himself hurt",
    "sev": 2,
    "confidence": "medium",
-   "why": "Lap 1 T2: GreMi came up the inside without being alongside at turn-in (-1.6 m) and 1.6-2.5 m beyond his line towards Ethan; only GreMi lost out (0.5 s, off 1 s, a place), Ethan lost 0.1 s. Small severity.",
+   "why": "Lap 1 T5: GreMi came up the inside without being alongside at turn-in (-1.6 m) and 1.6-2.5 m beyond his line towards Ethan; only GreMi lost out (0.5 s, off 1 s, a place), Ethan lost 0.1 s. Small severity.",
    "lines_at_fault": [
     "#3 TTV/GreMi_Gaming [S5]"
    ],
@@ -124,7 +124,7 @@
    "type": "Brush at the apex",
    "sev": 0,
    "confidence": "high",
-   "why": "Stepino and QDR brushed at the T3 apex on lap 1; nobody lost time.",
+   "why": "Stepino and QDR brushed at the T6 apex on lap 1; nobody lost time.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -154,7 +154,7 @@
    "type": "Ran wide on the exit into a car alongside",
    "sev": 4,
    "confidence": "high",
-   "why": "On the T3 exit SRSRawer, on the inside with vanderdeured fully alongside (4.0 m), ran 2.0 m beyond his line towards him instead of taking the wider line; vanderdeured went off and lost 0.8 s and a place.",
+   "why": "On the T6 exit SRSRawer, on the inside with vanderdeured fully alongside (4.0 m), ran 2.0 m beyond his line towards him instead of taking the wider line; vanderdeured went off and lost 0.8 s and a place.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#13 SRSRawer"
@@ -174,7 +174,7 @@
    "type": "Light tap",
    "sev": 0,
    "confidence": "high",
-   "why": "SRSRawer tapped jayferr at the T4 apex at 7 km/h; jayferr lost no time.",
+   "why": "SRSRawer tapped jayferr at the T8 apex at 7 km/h; jayferr lost no time.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#13 SRSRawer"
@@ -238,7 +238,7 @@
    "type": "Moved towards a car alongside",
    "sev": 2,
    "confidence": "low",
-   "why": "On the run to T2 QDR came 0.6 m off his line towards Outdoorflame, who was alongside (1.8 m); with QDR on his line there is no touch. Outdoorflame lost only 0.2 s but also the lead. Small severity.",
+   "why": "On the run to T5 QDR came 0.6 m off his line towards Outdoorflame, who was alongside (1.8 m); with QDR on his line there is no touch. Outdoorflame lost only 0.2 s but also the lead. Small severity.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -291,7 +291,7 @@
    "type": "Brush under braking",
    "sev": 0,
    "confidence": "high",
-   "why": "vanderdeured and KLI_DAGOON brushed into T8; 0.2 s lost.",
+   "why": "vanderdeured and KLI_DAGOON brushed into T16; 0.2 s lost.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -344,7 +344,7 @@
    "type": "Side by side on the exit",
    "sev": 0,
    "confidence": "medium",
-   "why": "On the T3 exit Outdoorflame (on his normal line) came across as QDR dropped from alongside (3.3 -> 0.5 m); QDR lost 0.8 s, no place. Neither left his line.",
+   "why": "On the T6 exit Outdoorflame (on his normal line) came across as QDR dropped from alongside (3.3 -> 0.5 m); QDR lost 0.8 s, no place. Neither left his line.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -362,7 +362,7 @@
    "type": "Side by side at the apex",
    "sev": 0,
    "confidence": "high",
-   "why": "Ethan and GreMi side by side at the T3 apex; 0.2-0.3 s lost.",
+   "why": "Ethan and GreMi side by side at the T6 apex; 0.2-0.3 s lost.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -379,26 +379,29 @@
    "at_fault": [
     {
      "driver": "#2 ella5365 [S10]",
-     "sev": 6,
-     "points": -8,
      "touches": [
       {
        "time": "5:08.9",
-       "sev": 6
+       "sev": 5,
+       "type": "Rear-end"
       }
-     ]
+     ],
+     "sev": 5,
+     "points": -5,
+     "type": "Rear-end"
     }
    ],
-   "type": "Ran into the car ahead at high speed",
-   "sev": 6,
+   "type": "Rear-end",
+   "sev": 5,
    "confidence": "high",
-   "why": "ella5365 closed 28 km/h from behind (-1.9 m, never alongside) into the T3 apex and hit jayferr, who spun and lost 3.4 s and P8->P11. High closing speed.",
+   "why": "ella5365 closed 28 km/h from behind (-1.9 m, never alongside) into the T6 apex and hit jayferr, who spun and lost 3.4 s and P8->P11. High closing speed.",
    "lines_at_fault": [],
    "lines_agree": false,
    "metric_draft": [
     "#2 ella5365"
    ],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 16,
@@ -528,7 +531,7 @@
    "type": "Late move under braking",
    "sev": 5,
    "confidence": "medium",
-   "why": "Into T3 KLI_DAGOON moved 2.9 m beyond his line under full braking towards ella5365, who was alongside (0.7-1.9 m); ella lost 1 s and two places. A late move across under braking.",
+   "why": "Into T6 KLI_DAGOON moved 2.9 m beyond his line under full braking towards ella5365, who was alongside (0.7-1.9 m); ella lost 1 s and two places. A late move across under braking.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -546,7 +549,7 @@
    "type": "Barely alongside on the exit",
    "sev": 0,
    "confidence": "low",
-   "why": "On the T3 exit KLI_DAGOON was barely alongside on the inside (0.8-1.2 m) and steered away, vanderdeured stayed on his line; both lost about 0.6 s.",
+   "why": "On the T6 exit KLI_DAGOON was barely alongside on the inside (0.8-1.2 m) and steered away, vanderdeured stayed on his line; both lost about 0.6 s.",
    "lines_at_fault": [
     "#62 KLI_DAGOON [S4]"
    ],
@@ -598,20 +601,22 @@
    "at_fault": [
     {
      "driver": "#2 ella5365 [S10]",
-     "sev": 6,
-     "points": -8,
      "touches": [
       {
        "time": "6:59.8",
-       "sev": 6
+       "sev": 4,
+       "type": "Ran wide on the exit into a car alongside"
       }
-     ]
+     ],
+     "sev": 4,
+     "points": -3,
+     "type": "Ran wide on the exit into a car alongside"
     }
    ],
    "type": "Ran wide on the exit into a car alongside",
-   "sev": 6,
+   "sev": 4,
    "confidence": "medium",
-   "why": "On the T4 exit the two were fully alongside (4.0 m); ella5365 on the inside came 0.6-0.7 m off his line towards KLI_DAGOON (ella on his line: no touch, +0.8 m; KLI on his line: still a touch). Both lost about 10 s.",
+   "why": "On the T8 exit the two were fully alongside (4.0 m); ella5365 on the inside came 0.6-0.7 m off his line towards KLI_DAGOON (ella on his line: no touch, +0.8 m; KLI on his line: still a touch). Both lost about 10 s.",
    "lines_at_fault": [
     "#2 ella5365 [S10]"
    ],
@@ -619,7 +624,8 @@
    "metric_draft": [
     "#2 ella5365"
    ],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   }
  ],
  "no_contact": [
@@ -874,7 +880,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Turning after a crash",
-   "why": "KLI_DAGOON was turning around after the T4 crash (6:58), not driving against the field.",
+   "why": "KLI_DAGOON was turning around after the T8 crash (6:58), not driving against the field.",
    "confidence": "high"
   }
  ],
@@ -893,5 +899,6 @@
    "#3 TTV/GreMi_Gaming": -0.5,
    "#20 QDR_SHW1KS": -0.5
   }
- }
+ },
+ "turns": "official"
 }

@@ -59,7 +59,7 @@
    "type": "Not alongside enough",
    "sev": 5,
    "confidence": "high",
-   "why": "T3 lap 1: Daniel_OO dived from behind (-0.6 m overlap at turn-in, never alongside) into Outdoorflame, who spun and lost 5.5 s and 4 places.",
+   "why": "T5 lap 1: Daniel_OO dived from behind (-0.6 m overlap at turn-in, never alongside) into Outdoorflame, who spun and lost 5.5 s and 4 places.",
    "lines_agree": true
   },
   {
@@ -111,7 +111,7 @@
    "type": "Dive, then slid into the next car",
    "sev": 4,
    "confidence": "medium",
-   "why": "T4 lap 1: GodRichardfalamo dived on Alexowitsh (not alongside, Alexowitsh moved away), then slid 3-4 m across into the Ferrari #2 behind him; the Ferrari lost 1.8 s and 2 places.",
+   "why": "T6 lap 1: GodRichardfalamo dived on Alexowitsh (not alongside, Alexowitsh moved away), then slid 3-4 m across into the Ferrari #2 behind him; the Ferrari lost 1.8 s and 2 places.",
    "lines_agree": false,
    "lines_note": "Lines: Both within 0.45 m of their expected lines: racing incident; #9 GodRichardfalamo [S8]: 0.7 m off the expected line towards the other car; #2 Ferrari '26 #2 [S9]: not alongside enough, should back out; #2 Ferrari '26 #2 [S9]: not alongside enough, should back out. Kept: dive, then slid into the next car (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -191,7 +191,7 @@
    "type": "Not alongside enough",
    "sev": 2,
    "confidence": "low",
-   "why": "Run to T9: GodRichardfalamo was only partly alongside (2.6 m, then 1.7 m) when Daniel_OO moved back to his line (the v12 line has Daniel on his normal line), and God kept pushing and went off at T9; God lost 1 s and a place. The Ferrari tap on Daniel cost nothing.",
+   "why": "Run to T16: GodRichardfalamo was only partly alongside (2.6 m, then 1.7 m) when Daniel_OO moved back to his line (the v12 line has Daniel on his normal line), and God kept pushing and went off at T16; God lost 1 s and a place. The Ferrari tap on Daniel cost nothing.",
    "lines_agree": false,
    "lines_note": "Lines: #9 GodRichardfalamo [S8]: not alongside enough, should back out; #2 Ferrari '26 #2 [S9]: not alongside enough, should back out; #9 GodRichardfalamo [S8]: not alongside enough, should back out. Kept: not alongside enough (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -271,7 +271,7 @@
    "type": "Tap from behind",
    "sev": 2,
    "confidence": "high",
-   "why": "RYLAN tapped Stepino into T3 (closing 18 km/h); small losses."
+   "why": "RYLAN tapped Stepino into T5 (closing 18 km/h); small losses."
   },
   {
    "n": 11,
@@ -593,7 +593,7 @@
    "type": "Not alongside enough",
    "sev": 4,
    "confidence": "low",
-   "why": "T3 last lap: GodRichardfalamo, on the inside with 2.4 m overlap (just short of alongside), moved 1 m beyond his line into RYLAN; both lost 4.2 s, God spun.",
+   "why": "T5 last lap: GodRichardfalamo, on the inside with 2.4 m overlap (just short of alongside), moved 1 m beyond his line into RYLAN; both lost 4.2 s, God spun.",
    "lines_note": "The v12 lines see both within 0.45 m of their lines; the overlap (2.4 m) is right at the alongside line, so low confidence."
   },
   {
@@ -685,7 +685,7 @@
    "type": "Not alongside enough",
    "sev": 4,
    "confidence": "medium",
-   "why": "T5 last lap: the Ferrari #2 stayed on the inside with 0.7-1.9 m overlap (never alongside) into GodRichardfalamo; both spun.",
+   "why": "T8 last lap: the Ferrari #2 stayed on the inside with 0.7-1.9 m overlap (never alongside) into GodRichardfalamo; both spun.",
    "lines_agree": false,
    "lines_note": "Lines: Both within 0.45 m of their expected lines: racing incident; Both within 0.45 m of their expected lines: racing incident. Kept: not alongside enough (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -1099,18 +1099,13 @@
    ],
    "measured": "4 moves, gap 8.2 m",
    "source": "ai",
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#2 Alexowitsh77 [S5]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
-   "type": "Weaving in front of a close car",
-   "sev": 4,
+   "call": "none",
+   "at_fault": [],
+   "type": "Not weaving",
+   "sev": 0,
    "confidence": "medium",
-   "why": "Last lap: Alexowitsh changed direction 4 times on the straight with GreMi 8 m behind: blocking."
+   "why": "Small steering corrections (direction changes of 1.6, 1.6, 2.7, 2.6 m), not weaving. Weaving means big direction changes.",
+   "round2": true
   },
   {
    "id": "near_miss-2-5-403",
@@ -1182,5 +1177,6 @@
    "#36 [SSL]RYLAN [S0]": -1.0,
    "#83 Outdoorflame83 [S10]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

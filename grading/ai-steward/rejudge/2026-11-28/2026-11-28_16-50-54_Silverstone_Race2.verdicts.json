@@ -41,7 +41,7 @@
    "type": "Tap, only the car behind lost",
    "sev": 0,
    "confidence": "high",
-   "why": "Into T1 on lap 1 jayferr1269, never alongside, tapped Ayrton_Senna109; jayferr slid and lost 1.8 s, Senna lost nothing.",
+   "why": "Into T3 on lap 1 jayferr1269, never alongside, tapped Ayrton_Senna109; jayferr slid and lost 1.8 s, Senna lost nothing.",
    "lines_at_fault": [
     "#3 jayferr1269 [S8]"
    ],
@@ -76,7 +76,7 @@
    "type": "Not alongside, closed into the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "At T2 on lap 1 Stepino81, not alongside, closed 13 km/h and was 2.0 m beyond his line towards jayferr1269, who steered away and lost 1.0 s and a place.",
+   "why": "At T4 on lap 1 Stepino81, not alongside, closed 13 km/h and was 2.0 m beyond his line towards jayferr1269, who steered away and lost 1.0 s and a place.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#6 Stepino81"
@@ -108,7 +108,7 @@
    "type": "Not alongside enough, should back out",
    "sev": 5,
    "confidence": "medium",
-   "why": "Into T3 on lap 1 jayferr1269 was 1.7 m behind half a second before and only 0.9 m alongside at the touch; vanderdeured, on his line and steering away, spun with him (3.7 s, off 4 s).",
+   "why": "Into T6 on lap 1 jayferr1269 was 1.7 m behind half a second before and only 0.9 m alongside at the touch; vanderdeured, on his line and steering away, spun with him (3.7 s, off 4 s).",
    "lines_at_fault": [
     "#3 jayferr1269 [S8]"
    ],
@@ -178,7 +178,7 @@
    "type": "Turned in on a car alongside",
    "sev": 4,
    "confidence": "low",
-   "why": "At T11 niet_Lars123 had been alongside before turn-in (2.7-4.2 m) and had no room left; Outdoorflame83 came 0.9 m off his expected line towards him (lines). Lars spun and lost 13.4 s and four places. The fact sheet puts Outdoorflame on his line, so low confidence.",
+   "why": "At T15 niet_Lars123 had been alongside before turn-in (2.7-4.2 m) and had no room left; Outdoorflame83 came 0.9 m off his expected line towards him (lines). Lars spun and lost 13.4 s and four places. The fact sheet puts Outdoorflame on his line, so low confidence.",
    "lines_at_fault": [
     "#15 Outdoorflame83 [S3]"
    ],
@@ -201,7 +201,7 @@
    "type": "Tap, only the car behind lost",
    "sev": 0,
    "confidence": "high",
-   "why": "At T1 Ayrton_Senna109, never alongside and already loose, closed 23 km/h and touched vanderdeured; Senna spun, vanderdeured lost nothing.",
+   "why": "At T3 Ayrton_Senna109, never alongside and already loose, closed 23 km/h and touched vanderdeured; Senna spun, vanderdeured lost nothing.",
    "lines_at_fault": [
     "#20 Ayrton_Senna109 [S2]"
    ],
@@ -279,7 +279,7 @@
    "type": "Both drifted together",
    "sev": 4,
    "confidence": "low",
-   "why": "On the T11 exit jayferr1269 on the inside came 1.8 m beyond his line towards Prijo_1926, who was alongside (2.45 m) and also 0.6 m off his line towards jayferr (lines). Prijo spun and lost 7.6 s. Both could have left room; jayferr moved more.",
+   "why": "On the T15 exit jayferr1269 on the inside came 1.8 m beyond his line towards Prijo_1926, who was alongside (2.45 m) and also 0.6 m off his line towards jayferr (lines). Prijo spun and lost 7.6 s. Both could have left room; jayferr moved more.",
    "lines_at_fault": [
     "#7 Prijo_1926 [S5]"
    ],
@@ -323,7 +323,7 @@
    "type": "Tap from behind + squeeze on the exit",
    "sev": 2,
    "confidence": "low",
-   "why": "On the last lap ReekyStingray56 tapped Kegis into T11 from behind (closing 27 km/h, not alongside); on the exit Kegis, alongside (2.9 m), came 2.2 m towards Reeky, who went off for 1.75 s. Positions stayed the same.",
+   "why": "On the last lap ReekyStingray56 tapped Kegis into T15 from behind (closing 27 km/h, not alongside); on the exit Kegis, alongside (2.9 m), came 2.2 m towards Reeky, who went off for 1.75 s. Positions stayed the same.",
    "lines_at_fault": [
     "#4 ReekyStingray56 [S7]",
     "#5 Kegis [S9]"
@@ -485,7 +485,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Rejoin after being spun",
-   "why": "niet_Lars123 was coming back after being spun at T11; jayferr1269 braked (0.6) and got past.",
+   "why": "niet_Lars123 was coming back after being spun at T15; jayferr1269 braked (0.6) and got past.",
    "confidence": "low"
   },
   {
@@ -584,5 +584,6 @@
    "#4 ReekyStingray56": -0.5,
    "#5 Kegis": -0.5
   }
- }
+ },
+ "turns": "official"
 }

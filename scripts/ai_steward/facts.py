@@ -56,6 +56,10 @@ def phase_txt(R, cx):
     if ph == 'straight' or cx.get('apex') is None:
         return 'on a straight'
     k = R.apex.index(cx['apex']) + 1
+    if not hasattr(R, '_turn_no'):
+        import turns
+        R._turn_no = turns.apex_to_turn(R.apex, R.curv, scene.BIN, R.track)
+    k = R._turn_no.get(k, k)
     return {'approach': f'on the run to T{k}', 'entry': f'braking into T{k}', 'apex': f'at the apex of T{k}',
             'exit': f'on the exit of T{k}'}.get(ph, f'at T{k}')
 

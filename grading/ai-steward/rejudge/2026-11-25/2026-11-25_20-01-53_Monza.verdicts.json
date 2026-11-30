@@ -202,24 +202,39 @@
     "#8 niet_Lars123 [S10]",
     "Car #2 (Ferrari '26, Norwegian) [S11]"
    ],
-   "call": "fault",
+   "call": "both",
    "at_fault": [
     {
      "driver": "#21 EthanMoonski [S4]",
-     "sev": 6,
-     "points": -8,
      "touches": [
       {
        "time": "0:26.7",
-       "sev": 6
+       "sev": 4,
+       "type": "Late move on the straight"
       }
-     ]
+     ],
+     "sev": 4,
+     "points": -3,
+     "type": "Late move on the straight"
+    },
+    {
+     "driver": "#8 niet_Lars123 [S10]",
+     "touches": [
+      {
+       "time": "0:26.7",
+       "sev": 3,
+       "type": "No attempt to avoid"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "No attempt to avoid"
     }
    ],
-   "type": "Late block on the straight",
-   "sev": 6,
+   "type": "Late move + no attempt to avoid",
+   "sev": 4,
    "confidence": "high",
-   "why": "On the straight Ethan moved 1.4 m beyond his line across Lars just as Lars pulled out to pass (overlap -2.7 -> 0.45 m, closing 13 km/h): a late block. Lars was pushed onto the grass for 5 s and fell P6->P15. The later touches (Ethan rejoining, the hidden Ferrari into Devil) are the aftermath.",
+   "why": "On the straight Ethan moved 1.4 m across just as Lars pulled out to pass (late move), and Lars made no real attempt to avoid it; Lars went onto the grass.",
    "lines_at_fault": [
     "#50 DevilDriver2396 [S13]",
     "#8 niet_Lars123 [S10]",
@@ -231,7 +246,8 @@
     "#8 niet_Lars123",
     "Car #2 (Ferrari '26, Norwegian)"
    ],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 9,
@@ -318,7 +334,7 @@
    "type": "Light touch at the apex",
    "sev": 0,
    "confidence": "high",
-   "why": "zynwav and jayferr brushed at the T5 apex on lap 1; nobody lost time.",
+   "why": "zynwav and jayferr brushed at the T7 apex on lap 1; nobody lost time.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#9 zynwav"
@@ -338,7 +354,7 @@
    "type": "Light tap on lap 1",
    "sev": 0,
    "confidence": "high",
-   "why": "Lars tapped Fentzy at the T5 apex on lap 1 (14 km/h); Fentzy lost 0.5 s, under the lap 1 limit.",
+   "why": "Lars tapped Fentzy at the T7 apex on lap 1 (14 km/h); Fentzy lost 0.5 s, under the lap 1 limit.",
    "lines_at_fault": [
     "#8 niet_Lars123 [S10]"
    ],
@@ -378,10 +394,10 @@
    ],
    "call": "none",
    "at_fault": [],
-   "type": "Lap 1 brush into T6",
+   "type": "Lap 1 brush into T8",
    "sev": 0,
    "confidence": "medium",
-   "why": "alfredebbers moved 1.2 m towards Devil into T6 on lap 1; Devil lost 0.6 s, under the lap 1 limit, nobody off.",
+   "why": "alfredebbers moved 1.2 m towards Devil into T8 on lap 1; Devil lost 0.6 s, under the lap 1 limit, nobody off.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#25 alfredebbers"
@@ -442,7 +458,7 @@
    "type": "Braked too early + not alongside enough",
    "sev": 5,
    "confidence": "low",
-   "why": "Into T7 jayferr came from 2.9 m behind (not alongside at turn-in) and moved 2.2 m beyond his line to the inside while GreMi braked earlier than needed; jayferr spun, lost 2.9 s and P2->P13. GreMi's early braking caused it, but jayferr's dive into a gap that was not there was also avoidable.",
+   "why": "Into T11 jayferr came from 2.9 m behind (not alongside at turn-in) and moved 2.2 m beyond his line to the inside while GreMi braked earlier than needed; jayferr spun, lost 2.9 s and P2->P13. GreMi's early braking caused it, but jayferr's dive into a gap that was not there was also avoidable.",
    "lines_at_fault": [],
    "lines_agree": false,
    "metric_draft": [
@@ -667,7 +683,7 @@
    "type": "Moved into a car, small touch",
    "sev": 2,
    "confidence": "medium",
-   "why": "At the T4 apex Stepino, barely alongside (0.6 m), came 1.45 m off his line towards alfredebbers; small touch, only Stepino lost time.",
+   "why": "At the T6 apex Stepino, barely alongside (0.6 m), came 1.45 m off his line towards alfredebbers; small touch, only Stepino lost time.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#8 Stepino81"
@@ -700,7 +716,7 @@
    "type": "Ran out of road into a car alongside",
    "sev": 4,
    "confidence": "medium",
-   "why": "Into T5 jayferr braked much harder than normal (0.94 vs 0.45, 29% earlier), ran out of road (-2.35 m) and came 1.3 m off his line into Lars, who spun and lost 5 s. Lars's brush with Fentzy is part of the same moment.",
+   "why": "Into T7 jayferr braked much harder than normal (0.94 vs 0.45, 29% earlier), ran out of road (-2.35 m) and came 1.3 m off his line into Lars, who spun and lost 5 s. Lars's brush with Fentzy is part of the same moment.",
    "lines_at_fault": [
     "#8 niet_Lars123 [S10]",
     "#95 Fentzy [S12]"
@@ -992,7 +1008,7 @@
    "type": "Brush at the apex",
    "sev": 0,
    "confidence": "high",
-   "why": "Devil and GreMi side by side at the T7 apex, both slightly off their lines; GreMi lost 0.3 s.",
+   "why": "Devil and GreMi side by side at the T11 apex, both slightly off their lines; GreMi lost 0.3 s.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#3 TTV/GreMi_Gaming",
@@ -1143,34 +1159,39 @@
    "at_fault": [
     {
      "driver": "#8 Stepino81 [S0]",
-     "sev": 5,
-     "points": -5,
      "touches": [
       {
        "time": "5:26.1",
-       "sev": 5
+       "sev": 4,
+       "type": "Drove into each other side by side"
       }
-     ]
+     ],
+     "sev": 4,
+     "points": -3,
+     "type": "Drove into each other side by side"
     },
     {
      "driver": "#9 zynwav [S6]",
-     "sev": 6,
-     "points": -8,
      "touches": [
       {
        "time": "5:26.1",
-       "sev": 6
+       "sev": 4,
+       "type": "Drove into each other side by side"
       }
-     ]
+     ],
+     "sev": 4,
+     "points": -3,
+     "type": "Drove into each other side by side"
     }
    ],
    "type": "Drove into each other side by side",
-   "sev": 6,
+   "sev": 4,
    "confidence": "medium",
-   "why": "zynwav slowed before the straight to sit in Stepino's slipstream and the two drove into each other three times (alongside on the straight at 5:26, then into T7 at 44 km/h closing); both could easily have left room.",
+   "why": "zynwav slowed before the straight to sit in Stepino's slipstream and the two drove into each other three times (alongside on the straight at 5:26, then into T11 at 44 km/h closing); both could easily have left room.",
    "lines_at_fault": "not run",
    "metric_draft": [],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 41,
@@ -1416,7 +1437,7 @@
    "type": "Tap from behind + brake-release hit",
    "sev": 5,
    "confidence": "low",
-   "why": "On the run to T6 jayferr tapped ItzH from behind (11 km/h, 0.4 m overlap); seconds later ItzH braked early, released and hit the back of jayferr. Both lost 1.4-1.8 s.",
+   "why": "On the run to T8 jayferr tapped ItzH from behind (11 km/h, 0.4 m overlap); seconds later ItzH braked early, released and hit the back of jayferr. Both lost 1.4-1.8 s.",
    "lines_at_fault": [
     "#2 jayferr1269 [S14]"
    ],
@@ -1479,7 +1500,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Rejoin",
-   "why": "Start, everybody braking for T1.",
+   "why": "Start, everybody braking for T11.",
    "confidence": "high"
   },
   {
@@ -2296,5 +2317,6 @@
    "#13 Jakubm18_F1": -1,
    "#8 niet_Lars123": -0.5
   }
- }
+ },
+ "turns": "official"
 }

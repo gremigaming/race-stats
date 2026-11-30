@@ -1,0 +1,430 @@
+{
+ "recording": "2026-11-13_15-48-04_Austria",
+ "track": "Austria",
+ "judged_at": "2026-11-30T12:05:33Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:09.2",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S7]",
+    "#15 vanderdeured [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the attacker lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Wet lap 1: toni2608 went for the inside of T2 with 0.9 m overlap at turn-in and tapped vanderdeured; under 1 s lost each, toni2608 lost a place himself.",
+   "touches": [
+    {
+     "time": "0:10.2",
+     "cars": [
+      "#19 toni2608 [S7]",
+      "#15 vanderdeured [S8]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 2,
+   "time": "0:09.8",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S0]",
+    "#15 stijntjegeffie [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:10.8",
+     "cars": [
+      "#20 QDR_SHW1KS [S0]",
+      "#15 stijntjegeffie [S5]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "0:29.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S7]",
+    "#15 vanderdeured [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:30.0",
+     "cars": [
+      "#19 toni2608 [S7]",
+      "#15 vanderdeured [S8]"
+     ],
+     "at_fault": [],
+     "type": "Left the line into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:39.2",
+   "lap": 1,
+   "cars": [
+    "#15 stijntjegeffie [S5]",
+    "#3 TTV/GreMi_Gaming [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:40.2",
+     "cars": [
+      "#15 stijntjegeffie [S5]",
+      "#3 TTV/GreMi_Gaming [S6]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "0:41.3",
+   "lap": 1,
+   "cars": [
+    "#2 DaddyShandrick [S2]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: toni2608 lost 0.6 s.",
+   "touches": [
+    {
+     "time": "0:42.3",
+     "cars": [
+      "#2 DaddyShandrick [S2]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 6,
+   "time": "1:01.2",
+   "lap": 1,
+   "cars": [
+    "#2 DaddyShandrick [S2]",
+    "#15 vanderdeured [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the mover lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "vanderdeured moved 1.8 m into DaddyShandrick on the T6 exit and only lost a place himself.",
+   "touches": [
+    {
+     "time": "1:02.2",
+     "cars": [
+      "#2 DaddyShandrick [S2]",
+      "#15 vanderdeured [S8]"
+     ],
+     "at_fault": [],
+     "type": "Left the line into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 7,
+   "time": "1:05.6",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#86 Overfast-_ [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#58 NEX [S1]",
+     "touches": [
+      {
+       "time": "1:06.6",
+       "sev": 6
+      }
+     ],
+     "sev": 6,
+     "points": -8
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "1:06.6 on the run to T7: NEX (moved across on a straight into a car alongside (1.6 m)). Effect: Overfast-_ retired, spun, went off, lost 20.4 s, dropped P4 to P8.",
+   "touches": [
+    {
+     "time": "1:06.6",
+     "cars": [
+      "#58 NEX [S1]",
+      "#86 Overfast-_ [S4]"
+     ],
+     "at_fault": [
+      "#58 NEX [S1]"
+     ],
+     "type": "Moved across on a straight",
+     "sev": 6
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 8,
+   "time": "1:44.0",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S7]",
+    "#15 vanderdeured [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S7]",
+     "touches": [
+      {
+       "time": "1:45.0",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "1:45.0 at the apex of T3: toni2608 (inside car moved across into the car alongside (2.4 m)). Effect: vanderdeured went off, dropped P5 to P6.",
+   "touches": [
+    {
+     "time": "1:45.0",
+     "cars": [
+      "#19 toni2608 [S7]",
+      "#15 vanderdeured [S8]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S7]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 9,
+   "time": "2:14.9",
+   "lap": 2,
+   "cars": [
+    "#8 niet_Lars123 [S3]",
+    "#19 toni2608 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:15.9",
+     "cars": [
+      "#8 niet_Lars123 [S3]",
+      "#19 toni2608 [S7]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 10,
+   "time": "6:10.4",
+   "lap": 5,
+   "cars": [
+    "#20 QDR_SHW1KS [S0]",
+    "#15 stijntjegeffie [S5]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); QDR_SHW1KS spun.",
+   "touches": [
+    {
+     "time": "6:11.4",
+     "cars": [
+      "#20 QDR_SHW1KS [S0]",
+      "#15 stijntjegeffie [S5]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-7-2-26",
+   "kind": "near_miss",
+   "time": "0:26.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S7]",
+    "#2 DaddyShandrick [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 2.8 m towards DaddyShandrick (overlap 0.3 m, gap 0.27 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-2-3-28",
+   "kind": "near_miss",
+   "time": "0:28.5",
+   "lap": 1,
+   "cars": [
+    "#2 DaddyShandrick [S2]",
+    "#8 niet_Lars123 [S3]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.19 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-4-1-42",
+   "kind": "near_miss",
+   "time": "0:42.8",
+   "lap": 1,
+   "cars": [
+    "#86 Overfast-_ [S4]",
+    "#58 NEX [S1]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Overfast-_ moved 5.5 m towards NEX (overlap 2.9 m, gap 0.38 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-1-4-62",
+   "kind": "near_miss",
+   "time": "1:02.9",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#86 Overfast-_ [S4]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "NEX moved 1.8 m towards Overfast-_ (overlap 2.2 m, gap 0.09 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-1-4-67",
+   "kind": "unsafe_rejoin",
+   "time": "1:07.7",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#86 Overfast-_ [S4]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "NEX rejoined with Overfast-_ 8 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-3-2-379",
+   "kind": "unsafe_rejoin",
+   "time": "6:19.2",
+   "lap": 5,
+   "cars": [
+    "#8 niet_Lars123 [S3]",
+    "#2 DaddyShandrick [S2]"
+   ],
+   "call": "fault",
+   "type": "Unsafe rejoin (no contact)",
+   "why": "niet_Lars123 rejoined at 159 km/h with DaddyShandrick 40 m behind at 225 km/h; DaddyShandrick had to avoid (brake +0.00, steer 0.50, gap 1.7 m).",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S3]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 4
+  }
+ ],
+ "summary": {
+  "incidents": 10,
+  "faults": 2,
+  "both": 0,
+  "ri": 1,
+  "none": 7,
+  "no_contact_faults": 1,
+  "points": {
+   "#58 NEX [S1]": -8,
+   "#19 toni2608 [S7]": -3,
+   "#8 niet_Lars123 [S3]": -3
+  }
+ }
+}

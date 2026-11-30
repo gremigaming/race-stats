@@ -1,0 +1,121 @@
+{
+ "recording": "2026-11-25_19-18-09_Catalunya",
+ "track": "Catalunya",
+ "judged_at": "2026-11-30T12:02:55Z",
+ "steward": "AI steward, November re-judge (batch 25-29 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:15.3",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S0]",
+    "#9 zynwav [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#9 zynwav [S8]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "0:15.3",
+       "sev": 3
+      }
+     ]
+    }
+   ],
+   "type": "Moved across on the exit into a car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "On the exit of T1 Hidde was alongside on the inside (2.5 m overlap, ahead a second earlier) and zynwav came 1.2 m off his expected line towards him with Hidde's line clear (holding line = 0.1 m gap). Light touch, Hidde lost 0.25 s and P4.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 2,
+   "time": "0:29.0",
+   "lap": 1,
+   "cars": [
+    "#2 Kegis [S6]",
+    "#8 ItzH1ddegam1ng [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#8 ItzH1ddegam1ng lost 0.3 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 3,
+   "time": "0:45.0",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S0]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#8 ItzH1ddegam1ng lost 0.9 s; #8 Stepino81 lost 0.4 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-3-1-15",
+   "kind": "near_miss",
+   "time": "0:15.2",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S3]",
+    "#8 Stepino81 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 7.1 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-3-36",
+   "kind": "near_miss",
+   "time": "0:36.2",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S4]",
+    "#25 alfredebbers [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 3,
+  "no_contact_candidates": 2,
+  "faults": 1,
+  "both": 0,
+  "ri": 0,
+  "none": 4,
+  "points": {
+   "#9 zynwav": -1
+  }
+ }
+}

@@ -89,32 +89,49 @@
    "call": "both",
    "at_fault": [
     {
+     "driver": "#3 Xx_Y0U5_xX81 [S14]",
+     "touches": [
+      {
+       "time": "0:08.5",
+       "sev": 6,
+       "type": "Turned into a car, then slowed far below the field"
+      }
+     ],
+     "sev": 6,
+     "points": -8,
+     "type": "Turned into a car, then slowed far below the field"
+    },
+    {
      "driver": "#20 OMZHicko_16 [S12]",
      "touches": [
       {
        "time": "0:08.5",
-       "sev": 6
+       "sev": 3,
+       "type": "Did not avoid a slow car"
       }
      ],
-     "sev": 6,
-     "points": -8
+     "sev": 3,
+     "points": -1,
+     "type": "Did not avoid a slow car"
     },
     {
      "driver": "#20 QDR_SHW1KS [S5]",
      "touches": [
       {
        "time": "0:08.9",
-       "sev": 7
+       "sev": 3,
+       "type": "Did not avoid a slow car"
       }
      ],
-     "sev": 7,
-     "points": -12
+     "sev": 3,
+     "points": -1,
+     "type": "Did not avoid a slow car"
     }
    ],
-   "type": "Ran into a slow car at the start",
-   "sev": 7,
+   "type": "Dangerous start",
+   "sev": 6,
    "confidence": "low",
-   "why": "At the start Xx_Y0U5_xX81 was slow and drifted 2-3 m across; OMZHicko_16 (62 km/h closing) and then QDR_SHW1KS (78 km/h closing) came from 12 m back and ran into him, never alongside. Cars behind a slow starter must avoid him; Xx_Y0U5_xX81 retired after the second hit. The expected line is not reliable on the start straight, so his drift is not counted against him.",
+   "why": "At the start Xx_Y0U5_xX81 turned into ItzH1ddegam1ng and then slowed far below the field into T1, driving unpredictably. OMZHicko_16 and QDR_SHW1KS both came from behind and could have done more to avoid him.",
    "touches": [
     {
      "time": "0:08.5",
@@ -142,7 +159,8 @@
     }
    ],
    "source": "ai",
-   "steward_checked": true
+   "steward_checked": true,
+   "round2": true
   },
   {
    "n": 4,
@@ -205,17 +223,17 @@
      "touches": [
       {
        "time": "0:13.0",
-       "sev": 4
+       "sev": 3
       }
      ],
-     "sev": 4,
-     "points": -3
+     "sev": 3,
+     "points": -1
     }
    ],
-   "type": "Moved into a car alongside on the exit, then both drifted together (lap 1, T1-T2)",
+   "type": "Moved into a car alongside on the exit, then both drifted together (lap 1, T1-T3)",
    "sev": 7,
    "confidence": "medium",
-   "why": "On the T1 exit Alexowitsh77 moved 3.2 m beyond his line into NickLx alongside (2.2-4.0 m overlap); NickLx went off and dropped 9 places. On the run to T2 Alexowitsh77 (2.1 m) and Stepino81 (1.5 m) both moved towards each other side by side; Stepino81 lost 7.8 s. NickLx coming back on into QDR_SHW1KS under braking is aftermath and cost nobody time.",
+   "why": "On the T1 exit Alexowitsh77 moved 3.2 m beyond his line into NickLx alongside (2.2-4.0 m overlap); NickLx went off and dropped 9 places. On the run to T3 Alexowitsh77 (2.1 m) and Stepino81 (1.5 m) both moved towards each other side by side; Stepino81 lost 7.8 s. NickLx coming back on into QDR_SHW1KS under braking is aftermath and cost nobody time.",
    "touches": [
     {
      "time": "0:10.5",
@@ -254,7 +272,8 @@
     }
    ],
    "source": "ai",
-   "steward_checked": true
+   "steward_checked": true,
+   "round2": true
   },
   {
    "n": 6,
@@ -298,7 +317,7 @@
    "type": "Light touch, no effect",
    "sev": 0,
    "confidence": "medium",
-   "why": "zynwav moved 1.9 m across in front of QDR_SHW1KS on the run to T2 (his own line would have missed); nobody lost time.",
+   "why": "zynwav moved 1.9 m across in front of QDR_SHW1KS on the run to T3 (his own line would have missed); nobody lost time.",
    "touches": [
     {
      "time": "0:14.4",
@@ -339,7 +358,7 @@
    "type": "Moved across into the car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "0:14.5 braking into T2: [SSL]RYLAN (inside car moved across into the car alongside (1.1 m)). Effect: NEX dropped P2 to P3.",
+   "why": "0:14.5 braking into T3: [SSL]RYLAN (inside car moved across into the car alongside (1.1 m)). Effect: NEX dropped P2 to P3.",
    "touches": [
     {
      "time": "0:14.5",
@@ -370,7 +389,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "[QDR] PuckyFucky moved 3.1 m beyond his line into trex-Leclerc at the T2 apex; only PuckyFucky lost time.",
+   "why": "[QDR] PuckyFucky moved 3.1 m beyond his line into trex-Leclerc at the T3 apex; only PuckyFucky lost time.",
    "touches": [
     {
      "time": "0:16.7",
@@ -399,7 +418,7 @@
    "type": "Light touch, no effect",
    "sev": 0,
    "confidence": "medium",
-   "why": "trex-Leclerc moved 1.1 m across in front of QDR_SHW1KS at the T3 apex; nobody lost time.",
+   "why": "trex-Leclerc moved 1.1 m across in front of QDR_SHW1KS at the T4 apex; nobody lost time.",
    "touches": [
     {
      "time": "0:20.1",
@@ -440,7 +459,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "0:22.1 at the apex of T3: OMZHicko_16 (ran into the car ahead (best overlap -0.8 m, closing 11 km/h)). Effect: nobody else lost real time.",
+   "why": "0:22.1 at the apex of T4: OMZHicko_16 (ran into the car ahead (best overlap -0.8 m, closing 11 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:22.1",
@@ -570,7 +589,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "0:35.5 braking into T4: [QDR] PuckyFucky (ran into the car ahead (best overlap -0.3 m, closing 7 km/h)). Effect: zynwav dropped P10 to P11.",
+   "why": "0:35.5 braking into T6: [QDR] PuckyFucky (ran into the car ahead (best overlap -0.3 m, closing 7 km/h)). Effect: zynwav dropped P10 to P11.",
    "touches": [
     {
      "time": "0:35.5",
@@ -613,7 +632,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "0:39.6 braking into T5: QDR_SHW1KS (ran into the car ahead (best overlap -0.5 m, closing 19 km/h)). Effect: nobody else lost real time.",
+   "why": "0:39.6 braking into T7: QDR_SHW1KS (ran into the car ahead (best overlap -0.5 m, closing 19 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "0:39.6",
@@ -644,7 +663,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "medium",
-   "why": "toni2608 ran 2.6 m wide on the T5 exit into [QDR] PuckyFucky; only toni2608 lost time.",
+   "why": "toni2608 ran 2.6 m wide on the T7 exit into [QDR] PuckyFucky; only toni2608 lost time.",
    "touches": [
     {
      "time": "0:43.1",
@@ -673,7 +692,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "ItzH1ddegam1ng moved 2.3 m beyond his line into QDR_SHW1KS on the T5 exit; only ItzH1ddegam1ng lost places.",
+   "why": "ItzH1ddegam1ng moved 2.3 m beyond his line into QDR_SHW1KS on the T7 exit; only ItzH1ddegam1ng lost places.",
    "touches": [
     {
      "time": "0:43.9",
@@ -886,7 +905,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "zynwav moved 1.2 m into ItzH1ddegam1ng on the T7 exit and went off himself; ItzH1ddegam1ng lost nothing.",
+   "why": "zynwav moved 1.2 m into ItzH1ddegam1ng on the T13 exit and went off himself; ItzH1ddegam1ng lost nothing.",
    "touches": [
     {
      "time": "1:08.4",
@@ -969,7 +988,7 @@
    "type": "Turned in on a car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "1:18.9 braking into T8: [QDR] PuckyFucky (turned in too early on a car alongside (0.9 m beyond its line)). 1:20.9 at the apex of T8: PMR-Sab872 (inside car moved across into the car alongside (1.6 m)). Effect: trex-Leclerc dropped P10 to P11; ItzH1ddegam1ng dropped P11 to P12.",
+   "why": "1:18.9 braking into T15: [QDR] PuckyFucky (turned in too early on a car alongside (0.9 m beyond its line)). 1:20.9 at the apex of T15: PMR-Sab872 (inside car moved across into the car alongside (1.6 m)). Effect: trex-Leclerc dropped P10 to P11; ItzH1ddegam1ng dropped P11 to P12.",
    "touches": [
     {
      "time": "1:18.3",
@@ -1050,7 +1069,7 @@
    "type": "Dived in without being alongside enough",
    "sev": 5,
    "confidence": "medium",
-   "why": "1:20.5 braking into T8: toni2608 (not alongside enough (1.9 m overlap at turn-in, needs 2.5)). 1:22.0 at the apex of T8: braaf-olifant (ran into the car ahead (best overlap -0.6 m, closing 15 km/h)). Effect: NickLx went off, dropped P15 to P16.",
+   "why": "1:20.5 braking into T15: toni2608 (not alongside enough (1.9 m overlap at turn-in, needs 2.5)). 1:22.0 at the apex of T15: braaf-olifant (ran into the car ahead (best overlap -0.6 m, closing 15 km/h)). Effect: NickLx went off, dropped P15 to P16.",
    "touches": [
     {
      "time": "1:20.5",
@@ -1105,7 +1124,7 @@
    "type": "Light touch, no effect",
    "sev": 0,
    "confidence": "medium",
-   "why": "ItzH1ddegam1ng moved 1.3 m across in front of OMZHicko_16 on the run to T9; only OMZHicko_16 lost a place.",
+   "why": "ItzH1ddegam1ng moved 1.3 m across in front of OMZHicko_16 on the run to T16; only OMZHicko_16 lost a place.",
    "touches": [
     {
      "time": "1:24.2",
@@ -1134,7 +1153,7 @@
    "type": "Light touch, no effect",
    "sev": 0,
    "confidence": "low",
-   "why": "Jakubm18_F1 tapped ONWEER-BT under braking for T9 at 2 km/h closing; lap 1, under 1 s lost each.",
+   "why": "Jakubm18_F1 tapped ONWEER-BT under braking for T16 at 2 km/h closing; lap 1, under 1 s lost each.",
    "touches": [
     {
      "time": "1:25.3",
@@ -1158,12 +1177,39 @@
     "#20 QDR_SHW1KS [S5]",
     "#13 Jakubm18_F1 [S10]"
    ],
-   "call": "ri",
-   "at_fault": [],
-   "type": "Racing incident",
-   "sev": 0,
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#20 QDR_SHW1KS [S5]",
+     "touches": [
+      {
+       "time": "1:29.4",
+       "sev": 4,
+       "type": "Late lunge / divebomb"
+      }
+     ],
+     "sev": 4,
+     "points": -3,
+     "type": "Late lunge / divebomb"
+    },
+    {
+     "driver": "#13 Jakubm18_F1 [S10]",
+     "touches": [
+      {
+       "time": "1:29.4",
+       "sev": 3,
+       "type": "Lost control"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "Lost control"
+    }
+   ],
+   "type": "Late lunge + lost control",
+   "sev": 4,
    "confidence": "low",
-   "why": "Jakubm18_F1 was already sliding (13-25 deg) on the T9 exit when QDR_SHW1KS, closing at 35 km/h, touched him; QDR_SHW1KS spun and lost 16.2 s. Nobody moved off his line; a car sliding on its own and a car arriving fast behind it: both had a hard time avoiding it.",
+   "why": "Jakubm18_F1 lost his car and was slow at the apex; QDR_SHW1KS came from far back (35 km/h faster) and hit his side.",
    "touches": [
     {
      "time": "1:29.4",
@@ -1187,7 +1233,8 @@
     }
    ],
    "source": "ai",
-   "steward_checked": true
+   "steward_checked": true,
+   "round2": true
   },
   {
    "n": 32,
@@ -1214,7 +1261,7 @@
    "type": "Moved across into the car alongside",
    "sev": 4,
    "confidence": "medium",
-   "why": "1:29.8 at the apex of T9: NickLx (inside car moved across into the car alongside (3.8 m)). Effect: toni2608 lost 1.3 s, dropped P15 to P17.",
+   "why": "1:29.8 at the apex of T16: NickLx (inside car moved across into the car alongside (3.8 m)). Effect: toni2608 lost 1.3 s, dropped P15 to P17.",
    "touches": [
     {
      "time": "1:29.8",
@@ -1257,7 +1304,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "1:30.8 on the exit of T9: Alexowitsh77 (ran into the car ahead (best overlap 0.6 m, closing 10 km/h)). Effect: nobody else lost real time.",
+   "why": "1:30.8 on the exit of T16: Alexowitsh77 (ran into the car ahead (best overlap 0.6 m, closing 10 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "1:30.8",
@@ -1455,7 +1502,7 @@
    "type": "Left the line into the car alongside",
    "sev": 3,
    "confidence": "low",
-   "why": "2:11.8 at the apex of T5: Jakubm18_F1 (left the line into the other car (hold-line check)). Effect: PMR-Sab872 dropped P7 to P8.",
+   "why": "2:11.8 at the apex of T7: Jakubm18_F1 (left the line into the other car (hold-line check)). Effect: PMR-Sab872 dropped P7 to P8.",
    "touches": [
     {
      "time": "2:11.8",
@@ -1606,7 +1653,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "2:26.6 on the run to T6: OMZHicko_16 (ran into the car ahead (best overlap -0.3 m, closing 10 km/h)). Effect: nobody else lost real time.",
+   "why": "2:26.6 on the run to T9: OMZHicko_16 (ran into the car ahead (best overlap -0.3 m, closing 10 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "2:26.6",
@@ -1707,7 +1754,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "2:54.7 at the apex of T8: braaf-olifant (ran into the car ahead (best overlap -0.4 m, closing 18 km/h)). Effect: nobody else lost real time.",
+   "why": "2:54.7 at the apex of T15: braaf-olifant (ran into the car ahead (best overlap -0.4 m, closing 18 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "2:54.7",
@@ -1762,7 +1809,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "2:58.7 on the run to T9: OMZHicko_16 (ran into the car ahead (best overlap 0.1 m, closing 13 km/h)). 3:00.4 at the apex of T9: zynwav (inside car moved across into the car alongside (1.9 m)). Effect: ItzH1ddegam1ng dropped P11 to P12.",
+   "why": "2:58.7 on the run to T16: OMZHicko_16 (ran into the car ahead (best overlap 0.1 m, closing 13 km/h)). 3:00.4 at the apex of T16: zynwav (inside car moved across into the car alongside (1.9 m)). Effect: ItzH1ddegam1ng dropped P11 to P12.",
    "touches": [
     {
      "time": "2:58.7",
@@ -1817,7 +1864,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 3,
    "confidence": "medium",
-   "why": "3:04.5 on the exit of T9: NickLx (ran into the car ahead (best overlap -0.5 m, closing 6 km/h)). Effect: ItzH1ddegam1ng dropped P11 to P13.",
+   "why": "3:04.5 on the exit of T16: NickLx (ran into the car ahead (best overlap -0.5 m, closing 6 km/h)). Effect: ItzH1ddegam1ng dropped P11 to P13.",
    "touches": [
     {
      "time": "3:04.5",
@@ -1958,7 +2005,7 @@
    "type": "Dived in without being alongside enough",
    "sev": 3,
    "confidence": "medium",
-   "why": "3:20.6 braking into T2: OMZHicko_16 and ItzH1ddegam1ng (not alongside enough (1.2 m overlap at turn-in, needs 2.5); turned in too early on a car alongside (0.9 m beyond its line)). Effect: nobody else lost real time.",
+   "why": "3:20.6 braking into T3: OMZHicko_16 and ItzH1ddegam1ng (not alongside enough (1.2 m overlap at turn-in, needs 2.5); turned in too early on a car alongside (0.9 m beyond its line)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "3:20.6",
@@ -2019,7 +2066,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "ItzH1ddegam1ng moved 1.9 m into OMZHicko_16 on the T3 exit; only ItzH1ddegam1ng lost a place.",
+   "why": "ItzH1ddegam1ng moved 1.9 m into OMZHicko_16 on the T4 exit; only ItzH1ddegam1ng lost a place.",
    "touches": [
     {
      "time": "3:28.7",
@@ -2154,7 +2201,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "4:24.7 on the run to T9: TTV/GreMi_Gaming (ran into the car ahead (best overlap 0.2 m, closing 23 km/h)). Effect: nobody else lost real time.",
+   "why": "4:24.7 on the run to T16: TTV/GreMi_Gaming (ran into the car ahead (best overlap 0.2 m, closing 23 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "4:24.7",
@@ -2226,7 +2273,7 @@
    "type": "Moved across on a straight",
    "sev": 3,
    "confidence": "medium",
-   "why": "4:50.7 on the run to T2: ItzH1ddegam1ng (moved across on a straight into a car alongside (2.0 m)). Effect: toni2608 lost 0.6 s.",
+   "why": "4:50.7 on the run to T3: ItzH1ddegam1ng (moved across on a straight into a car alongside (2.0 m)). Effect: toni2608 lost 0.6 s.",
    "touches": [
     {
      "time": "4:50.7",
@@ -2281,7 +2328,7 @@
    "type": "Late move across into the car behind",
    "sev": 3,
    "confidence": "medium",
-   "why": "4:59.5 at the apex of T3: ItzH1ddegam1ng (ran into the car ahead (best overlap -0.9 m, closing 8 km/h)). 4:59.6 at the apex of T3: braaf-olifant (ran into the car ahead (best overlap 0.4 m, closing 11 km/h)). Effect: toni2608 lost 0.5 s.",
+   "why": "4:59.5 at the apex of T4: ItzH1ddegam1ng (ran into the car ahead (best overlap -0.9 m, closing 8 km/h)). 4:59.6 at the apex of T4: braaf-olifant (ran into the car ahead (best overlap 0.4 m, closing 11 km/h)). Effect: toni2608 lost 0.5 s.",
    "touches": [
     {
      "time": "4:59.5",
@@ -2365,7 +2412,7 @@
    "type": "Dived in without being alongside enough",
    "sev": 3,
    "confidence": "medium",
-   "why": "On the straight OMZHicko_16 moved 3.0 m across in front of trex-Leclerc (no fault for that tap, nobody lost time); at T8 trex-Leclerc then went for the inside with 0.1 m overlap and hit him: OMZHicko_16 lost a place.",
+   "why": "On the straight OMZHicko_16 moved 3.0 m across in front of trex-Leclerc (no fault for that tap, nobody lost time); at T15 trex-Leclerc then went for the inside with 0.1 m overlap and hit him: OMZHicko_16 lost a place.",
    "touches": [
     {
      "time": "5:52.7",
@@ -2428,7 +2475,7 @@
    "type": "Moved across on a straight",
    "sev": 6,
    "confidence": "medium",
-   "why": "6:00.2 on the run to T5: Stepino81 (moved across on a straight into a car alongside (2.8 m)). Effect: QDR_SHW1KS lost 12.2 s.",
+   "why": "6:00.2 on the run to T7: Stepino81 (moved across on a straight into a car alongside (2.8 m)). Effect: QDR_SHW1KS lost 12.2 s.",
    "touches": [
     {
      "time": "5:56.1",
@@ -2481,7 +2528,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "6:02.5 on the run to T9: toni2608 (ran into the car ahead (best overlap -0.2 m, closing 14 km/h)). Effect: nobody else lost real time.",
+   "why": "6:02.5 on the run to T16: toni2608 (ran into the car ahead (best overlap -0.2 m, closing 14 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "6:02.5",
@@ -2553,7 +2600,7 @@
    "type": "Moved across into the car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "6:22.0 at the apex of T3: [QDR] PuckyFucky (inside car moved across into the car alongside (3.3 m)). Effect: NEX dropped P4 to P5.",
+   "why": "6:22.0 at the apex of T4: [QDR] PuckyFucky (inside car moved across into the car alongside (3.3 m)). Effect: NEX dropped P4 to P5.",
    "touches": [
     {
      "time": "6:22.0",
@@ -2625,7 +2672,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "6:39.8 braking into T5: NEX (ran into the car ahead (best overlap -0.9 m, closing 13 km/h)). Effect: nobody else lost real time.",
+   "why": "6:39.8 braking into T7: NEX (ran into the car ahead (best overlap -0.9 m, closing 13 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "6:36.1",
@@ -2708,7 +2755,7 @@
    "type": "Ran into the back of the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "6:38.8 braking into T5: [SSL]RYLAN (ran into the car ahead (best overlap -0.6 m, closing 14 km/h)). Effect: nobody else lost real time.",
+   "why": "6:38.8 braking into T7: [SSL]RYLAN (ran into the car ahead (best overlap -0.6 m, closing 14 km/h)). Effect: nobody else lost real time.",
    "touches": [
     {
      "time": "6:38.8",
@@ -2811,7 +2858,7 @@
    "type": "Racing incident (numbers unreliable)",
    "sev": 0,
    "confidence": "low",
-   "why": "At the T9 apex on the last lap the measured lines are not usable (toni2608 25 m off his line, both brake numbers off the scale); toni2608 and OMZHicko_16 both lost places. No clear move can be shown.",
+   "why": "At the T16 apex on the last lap the measured lines are not usable (toni2608 25 m off his line, both brake numbers off the scale); toni2608 and OMZHicko_16 both lost places. No clear move can be shown.",
    "touches": [
     {
      "time": "7:38.5",
@@ -3171,19 +3218,14 @@
     "#36 [SSL]RYLAN [S6]",
     "#3 TTV/GreMi_Gaming [S0]"
    ],
-   "call": "fault",
-   "type": "Weaving in front of a close car",
-   "why": "[SSL]RYLAN changed direction 3 times on a straight with TTV/GreMi_Gaming 6.5 m behind.",
-   "at_fault": [
-    {
-     "driver": "#36 [SSL]RYLAN [S6]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
+   "call": "none",
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 2.2, 1.7, 2.1 m), not weaving. Weaving means big direction changes.",
+   "at_fault": [],
    "confidence": "low",
    "steward_checked": true,
-   "sev": 4
+   "sev": 0,
+   "round2": true
   },
   {
    "id": "near_miss-7-6-58",
@@ -3515,17 +3557,12 @@
     "#8 ItzH1ddegam1ng [S11]",
     "#15 NickLx [S18]"
    ],
-   "call": "fault",
-   "type": "Weaving in front of a close car",
-   "why": "ItzH1ddegam1ng changed direction 3 times on a straight with NickLx 5.6 m behind.",
-   "at_fault": [
-    {
-     "driver": "#8 ItzH1ddegam1ng [S11]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
-   "sev": 4
+   "call": "none",
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 1.6, 2.8, 2.5 m), not weaving. Weaving means big direction changes.",
+   "at_fault": [],
+   "sev": 0,
+   "round2": true
   },
   {
    "id": "near_miss-11-18-262",
@@ -3722,5 +3759,6 @@
    "#5 PMR-Sab872 [S16]": -0.5,
    "#3 TTV/GreMi_Gaming [S0]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

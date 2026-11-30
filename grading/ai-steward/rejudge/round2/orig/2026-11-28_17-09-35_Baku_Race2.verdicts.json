@@ -1,0 +1,883 @@
+{
+ "recording": "2026-11-28_17-09-35_Baku_Race2",
+ "track": "Baku",
+ "judged_at": "2026-11-30T12:08:51Z",
+ "steward": "AI steward, November re-judge (batch 25-29 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.4",
+   "lap": 1,
+   "cars": [
+    "#1 Overfast-_ [S0]",
+    "#24 Najetacek19 [S11]",
+    "#3 jayferr1269 [S8]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#24 Najetacek19 [S11]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:07.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Braked too late into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Into T1 on lap 1 Najetacek19 braked 31% later than his own laps and tapped Overfast-_ from behind; Overfast lost 0.5 s and two places. Overfast's later tap on jayferr1269 cost jayferr nothing in places.",
+   "lines_at_fault": [
+    "#1 Overfast-_ [S0]",
+    "#24 Najetacek19 [S11]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#1 Overfast-_",
+    "#24 Najetacek19"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 2,
+   "time": "0:08.3",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#7 Prijo_1926 [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#23 niet_Lars123 [S1]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:08.3",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Moved across a car alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "At T1 on lap 1 niet_Lars123 had just passed Prijo_1926, who was still alongside (2.9 m) and steering away, and moved 4.8 m across (0.5 m beyond his line) into him; Prijo went off and lost 2.3 s and seven places.",
+   "lines_at_fault": [
+    "#23 niet_Lars123 [S1]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#23 niet_Lars123"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 3,
+   "time": "0:12.2",
+   "lap": 1,
+   "cars": [
+    "#4 ReekyStingray56 [S7]",
+    "#9 vanderdeured [S4]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#4 ReekyStingray56 [S7]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:12.2",
+       "sev": 4
+      }
+     ]
+    },
+    {
+     "driver": "#9 vanderdeured [S4]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:12.2",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Rejoined across + braked too late",
+   "sev": 4,
+   "confidence": "low",
+   "why": "On the T1 exit on lap 1 ReekyStingray56 came back from a 1.5 s off and moved 6.9 m across the track, while vanderdeured braked 33% later than his own laps and closed 43 km/h from 12.6 m back; they touched and Reeky lost a lot of time. Both could easily have avoided it.",
+   "lines_at_fault": [
+    "#9 vanderdeured [S4]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#4 ReekyStingray56",
+    "#9 vanderdeured"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 4,
+   "time": "0:17.7",
+   "lap": 1,
+   "cars": [
+    "#24 Najetacek19 [S11]",
+    "#3 jayferr1269 [S8]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#24 Najetacek19 [S11]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:17.7",
+       "sev": 4
+      }
+     ]
+    },
+    {
+     "driver": "#3 jayferr1269 [S8]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:17.7",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside + squeezed",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "At T2 on lap 1 Najetacek19 was barely alongside (0.6 m at the touch, behind half a second before) and should have backed out; jayferr1269 was 0.5 m off his line towards him. jayferr spun and lost 5.3 s and three places.",
+   "lines_at_fault": [
+    "#24 Najetacek19 [S11]",
+    "#3 jayferr1269 [S8]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#24 Najetacek19"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 5,
+   "time": "0:18.9",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#4 ReekyStingray56 [S7]",
+    "#9 vanderdeured [S4]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#9 vanderdeured [S4]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "0:18.9",
+       "sev": 3
+      }
+     ]
+    },
+    {
+     "driver": "#4 ReekyStingray56 [S7]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "0:20.2",
+       "sev": 3
+      }
+     ]
+    }
+   ],
+   "type": "Moved across + arrived too fast on a spinning car",
+   "sev": 3,
+   "confidence": "low",
+   "why": "At T2 on lap 1 vanderdeured, alongside niet_Lars123 (4.2 m) with almost no room, came 0.7 m off his line towards him and spun; 1.3 s later ReekyStingray56 arrived from 9.7 m back closing 43 km/h and hit the spinning car. Reeky lost 14 s, vanderdeured 2.2 s.",
+   "lines_at_fault": [
+    "#4 ReekyStingray56 [S7]",
+    "#9 vanderdeured [S4]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#4 ReekyStingray56",
+    "#9 vanderdeured"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 6,
+   "time": "0:31.4",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83 [S3]",
+    "#5 Kegis [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Spun himself",
+   "sev": 0,
+   "confidence": "high",
+   "why": "At T3 on lap 1 Outdoorflame83 was never more than 1.6 m alongside Kegis, who had no room left, and spun himself; Kegis lost nothing.",
+   "lines_at_fault": [
+    "#15 Outdoorflame83 [S3]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#15 Outdoorflame83"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 7,
+   "time": "0:44.1",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83 [S3]",
+    "#7 Prijo_1926 [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#7 Prijo_1926 [S5]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:44.1",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#7 Prijo_1926 lost 0.5 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.5 m, closing 14 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#7 Prijo_1926"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 8,
+   "time": "1:03.3",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83 [S3]",
+    "#9 vanderdeured [S4]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#9 vanderdeured [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:03.3",
+       "sev": 2
+      }
+     ]
+    },
+    {
+     "driver": "#15 Outdoorflame83 [S3]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:03.3",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Slow car moved across + closed fast",
+   "sev": 2,
+   "confidence": "low",
+   "why": "At T6 on lap 1 vanderdeured, slow after his spin, came 1.05 m towards Outdoorflame83, who closed 34 km/h from 7.5 m back; losses 2.2 / 1.25 s. Both could easily have avoided it.",
+   "lines_at_fault": [
+    "#15 Outdoorflame83 [S3]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#15 Outdoorflame83"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 9,
+   "time": "2:38.4",
+   "lap": 2,
+   "cars": [
+    "#2 TTV/GreMi_Gaming [S6]",
+    "#6 Stepino81 [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 TTV/GreMi_Gaming [S6]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "2:38.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.3 m, closing 14 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#2 TTV/GreMi_Gaming"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 10,
+   "time": "4:16.5",
+   "lap": 3,
+   "cars": [
+    "#1 Overfast-_ [S0]",
+    "#6 Stepino81 [S10]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side, both on line",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Into T3 Overfast-_ and Stepino81 were alongside (2.5 m) and both near their lines, with Stepino out of room; Overfast lost 0.9 s and the place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 11,
+   "time": "4:17.4",
+   "lap": 2,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#7 Prijo_1926 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Car already crashed",
+   "sev": 0,
+   "confidence": "high",
+   "why": "niet_Lars123 had already crashed on the T11 exit (sliding 85 deg); Prijo_1926 slowed from far back and touched him at 8 km/h.",
+   "lines_at_fault": [
+    "#23 niet_Lars123 [S1]",
+    "#7 Prijo_1926 [S5]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 12,
+   "time": "4:24.2",
+   "lap": 3,
+   "cars": [
+    "#15 Outdoorflame83 [S3]",
+    "#24 Najetacek19 [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#24 Najetacek19 [S11]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "4:24.2",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: inside car moved across into the car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M4 inside car moved across into the car alongside (1.4 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#24 Najetacek19"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 13,
+   "time": "4:42.2",
+   "lap": 3,
+   "cars": [
+    "#2 TTV/GreMi_Gaming [S6]",
+    "#6 Stepino81 [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#6 Stepino81 [S10]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "4:42.2",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.4 m, closing 9 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#6 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 14,
+   "time": "4:56.3",
+   "lap": 3,
+   "cars": [
+    "#1 Overfast-_ [S0]",
+    "#6 Stepino81 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 15,
+   "time": "10:11.8",
+   "lap": 5,
+   "cars": [
+    "#7 Prijo_1926 [S5]",
+    "#9 vanderdeured [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#7 Prijo_1926 [S5]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "10:11.8",
+       "sev": 3
+      }
+     ]
+    }
+   ],
+   "type": "Touch while passing on a straight",
+   "sev": 3,
+   "confidence": "low",
+   "why": "On the last lap Prijo_1926 came by 53 km/h faster and, fully alongside (4.1 m), touched vanderdeured, who had no room left (0.45 m); the lines put Prijo 0.5 m towards him. vanderdeured lost 1.1 s and the place.",
+   "lines_at_fault": [
+    "#7 Prijo_1926 [S5]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [],
+   "source": "ai"
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-11-4-8",
+   "kind": "near_miss",
+   "time": "0:08.1",
+   "lap": 1,
+   "cars": [
+    "#24 Najetacek19 [S11]",
+    "#9 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-8-7-8",
+   "kind": "near_miss",
+   "time": "0:08.6",
+   "lap": 1,
+   "cars": [
+    "#3 jayferr1269 [S8]",
+    "#4 ReekyStingray56 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-2-8",
+   "kind": "near_miss",
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#1 Overfast-_ [S0]",
+    "#20 Ayrton_Senna109 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lap 1 pack, ghosted",
+   "why": "Lap 1 T1 pack: Overfast-_ moved towards Ayrton_Senna109 and the cars overlapped while ghosted with no contact; part of the T1 chaos.",
+   "confidence": "low"
+  },
+  {
+   "id": "unsafe_rejoin-5-4-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.5",
+   "lap": 1,
+   "cars": [
+    "#7 Prijo_1926 [S5]",
+    "#9 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "Start, everybody braking for T1.",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-1-0-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.6",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#1 Overfast-_ [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The rejoin left room: the cars never got closer than 7.7 m.",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-1-2-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.6",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#20 Ayrton_Senna109 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The rejoin left room: the cars never got closer than 9.0 m.",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-1-8-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.6",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#3 jayferr1269 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The other car did not have to react (gap 2.3 m).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-1-11-9",
+   "kind": "unsafe_rejoin",
+   "time": "0:09.6",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#24 Najetacek19 [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "Start, everybody braking for T1.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-2-11",
+   "kind": "near_miss",
+   "time": "0:11.3",
+   "lap": 1,
+   "cars": [
+    "#4 ReekyStingray56 [S7]",
+    "#20 Ayrton_Senna109 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Part of a judged incident",
+   "why": "This is ReekyStingray56's rejoin across the track on lap 1, already judged in the touch with vanderdeured.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-1-11-11",
+   "kind": "near_miss",
+   "time": "0:11.9",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#24 Najetacek19 [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-11-1-12",
+   "kind": "near_miss",
+   "time": "0:12.2",
+   "lap": 1,
+   "cars": [
+    "#24 Najetacek19 [S11]",
+    "#23 niet_Lars123 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.0 m move with -0.2 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-2-16",
+   "kind": "near_miss",
+   "time": "0:16.7",
+   "lap": 1,
+   "cars": [
+    "#1 Overfast-_ [S0]",
+    "#20 Ayrton_Senna109 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lap 1 pack, ghosted",
+   "why": "Lap 1 into T2: Overfast-_ moved towards Ayrton_Senna109 while ghosted with no contact; Senna eased off a little.",
+   "confidence": "low"
+  },
+  {
+   "id": "near_miss-11-8-19",
+   "kind": "near_miss",
+   "time": "0:19.9",
+   "lap": 1,
+   "cars": [
+    "#24 Najetacek19 [S11]",
+    "#3 jayferr1269 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:16.7 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-1-8-20",
+   "kind": "near_miss",
+   "time": "0:20.3",
+   "lap": 1,
+   "cars": [
+    "#23 niet_Lars123 [S1]",
+    "#3 jayferr1269 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 4.4 m move with 0.3 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-5-35",
+   "kind": "near_miss",
+   "time": "0:35.9",
+   "lap": 1,
+   "cars": [
+    "#9 vanderdeured [S4]",
+    "#7 Prijo_1926 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.3 m move with 0.0 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-1-36",
+   "kind": "near_miss",
+   "time": "0:36.4",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83 [S3]",
+    "#23 niet_Lars123 [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.0 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-3-44",
+   "kind": "near_miss",
+   "time": "0:44.6",
+   "lap": 1,
+   "cars": [
+    "#9 vanderdeured [S4]",
+    "#15 Outdoorflame83 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.0 m move with 0.1 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-4-72",
+   "kind": "near_miss",
+   "time": "1:12.2",
+   "lap": 1,
+   "cars": [
+    "#15 Outdoorflame83 [S3]",
+    "#9 vanderdeured [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-6-10-146",
+   "kind": "near_miss",
+   "time": "2:26.6",
+   "lap": 2,
+   "cars": [
+    "#2 TTV/GreMi_Gaming [S6]",
+    "#6 Stepino81 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.8 m move with -0.6 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "wrong_way-7-308",
+   "kind": "wrong_way",
+   "time": "5:08.8",
+   "lap": 3,
+   "cars": [
+    "#4 ReekyStingray56 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Wrong way",
+   "why": "Turned around with no car near.",
+   "confidence": "high"
+  },
+  {
+   "id": "wrong_way-7-595",
+   "kind": "wrong_way",
+   "time": "9:55.8",
+   "lap": 5,
+   "cars": [
+    "#4 ReekyStingray56 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Wrong way",
+   "why": "Turned around with no car near.",
+   "confidence": "high"
+  },
+  {
+   "id": "wrong_way-7-704",
+   "kind": "wrong_way",
+   "time": "11:44.8",
+   "lap": 5,
+   "cars": [
+    "#4 ReekyStingray56 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Wrong way",
+   "why": "Turned around with no car near.",
+   "confidence": "high"
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 15,
+  "no_contact_candidates": 22,
+  "faults": 7,
+  "both": 4,
+  "ri": 1,
+  "none": 25,
+  "points": {
+   "#9 vanderdeured": -4.5,
+   "#4 ReekyStingray56": -4,
+   "#24 Najetacek19": -3.5,
+   "#23 niet_Lars123": -3,
+   "#7 Prijo_1926": -1.5,
+   "#3 jayferr1269": -0.5,
+   "#15 Outdoorflame83": -0.5,
+   "#2 TTV/GreMi_Gaming": -0.5
+  }
+ }
+}

@@ -50,10 +50,10 @@
      ]
     }
    ],
-   "type": "Three wide on the run to T2, nobody gave room",
+   "type": "Three wide on the run to T1, nobody gave room",
    "sev": 4,
    "confidence": "medium",
-   "why": "Lap 1, three wide on the run to T2: NEX was alongside both jayferr's Ferrari and Chushi (1.2-2.2 m overlap) and none of the three gave the others a car's width; jayferr spun, went off 5.5 s and lost 14 s and P3->P21.",
+   "why": "Lap 1, three wide on the run to T1: NEX was alongside both jayferr's Ferrari and Chushi (1.2-2.2 m overlap) and none of the three gave the others a car's width; jayferr spun, went off 5.5 s and lost 14 s and P3->P21.",
    "lines_at_fault": [],
    "lines_agree": false,
    "metric_draft": [],
@@ -86,7 +86,7 @@
    "type": "Rejoined into a car alongside",
    "sev": 6,
    "confidence": "medium",
-   "why": "Lap 1 T2-T3: ItzH's early brushes cost nobody time. On the T3 exit Ethan came back from 1.75 s off track and moved 3.2 m beyond his line into ItzH, who was alongside (4.4 m overlap); ItzH lost 11.8 s. Rejoining safely is the rejoiner's job.",
+   "why": "Lap 1 T1-T2: ItzH's early brushes cost nobody time. On the T2 exit Ethan came back from 1.75 s off track and moved 3.2 m beyond his line into ItzH, who was alongside (4.4 m overlap); ItzH lost 11.8 s. Rejoining safely is the rejoiner's job.",
    "lines_at_fault": [
     "#21 EthanMoonski [S4]",
     "#8 ItzH1ddegam1ng [S7]"
@@ -205,7 +205,7 @@
    "type": "Rejoined into a car alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "Lap 1 T3 exit: Stepino came back from 1.5 s off track into Fentzy, who was alongside (4.8 m). Only Stepino lost time (1.5 s), so a small severity.",
+   "why": "Lap 1 T2 exit: Stepino came back from 1.5 s off track into Fentzy, who was alongside (4.8 m). Only Stepino lost time (1.5 s), so a small severity.",
    "lines_at_fault": [],
    "lines_agree": false,
    "metric_draft": [
@@ -226,7 +226,7 @@
    "type": "Lap 1 brush at the apex",
    "sev": 0,
    "confidence": "high",
-   "why": "thomas touched Outdoorflame at the T3 apex on lap 1; only thomas lost 0.8 s, under the lap 1 limit.",
+   "why": "thomas touched Outdoorflame at the T2 apex on lap 1; only thomas lost 0.8 s, under the lap 1 limit.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#85 thomas_opjo"
@@ -522,10 +522,10 @@
    ],
    "call": "none",
    "at_fault": [],
-   "type": "Lap 1 brushes at T9",
+   "type": "Lap 1 brushes at T14",
    "sev": 0,
    "confidence": "high",
-   "why": "Brushes at the T9 apex on lap 1; nobody lost more than 0.35 s.",
+   "why": "Brushes at the T14 apex on lap 1; nobody lost more than 0.35 s.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#83 Outdoorflame83"
@@ -542,10 +542,10 @@
    ],
    "call": "none",
    "at_fault": [],
-   "type": "Lap 1 brush at T9",
+   "type": "Lap 1 brush at T14",
    "sev": 0,
    "confidence": "high",
-   "why": "Jakub moved across at the T9 apex with JrNeymar alongside; JrNeymar lost 0.15 s.",
+   "why": "Jakub moved across at the T14 apex with JrNeymar alongside; JrNeymar lost 0.15 s.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#13 Jakubm18_F1"
@@ -764,7 +764,7 @@
    "type": "Ran into the car ahead",
    "sev": 3,
    "confidence": "low",
-   "why": "At the T9 apex Jakub nudged JrNeymar (2 km/h) and JrNeymar then ran into Danie from behind (-0.6 m, closing 8 km/h); Danie lost 0.6 s and two places.",
+   "why": "At the T14 apex Jakub nudged JrNeymar (2 km/h) and JrNeymar then ran into Danie from behind (-0.6 m, closing 8 km/h); Danie lost 0.6 s and two places.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#13 Jakubm18_F1",
@@ -797,7 +797,7 @@
    "type": "Lost the car into a car alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "At the T9 apex thomas, braking far harder than on his own laps (1.0 vs 0.3), lost the car (34 deg) and slid 4.6 m beyond his line into Stepino; thomas spun, Stepino lost only 0.2 s.",
+   "why": "At the T14 apex thomas, braking far harder than on his own laps (1.0 vs 0.3), lost the car (34 deg) and slid 4.6 m beyond his line into Stepino; thomas spun, Stepino lost only 0.2 s.",
    "lines_at_fault": [
     "#85 thomas_opjo [S19]"
    ],
@@ -921,18 +921,20 @@
    "at_fault": [
     {
      "driver": "#85 thomas_opjo [S19]",
-     "sev": 6,
-     "points": -8,
      "touches": [
       {
        "time": "3:34.4",
-       "sev": 6
+       "sev": 5,
+       "type": "Squeezed a car alongside at the apex"
       }
-     ]
+     ],
+     "sev": 5,
+     "points": -5,
+     "type": "Squeezed a car alongside at the apex"
     }
    ],
    "type": "Squeezed a car alongside at the apex",
-   "sev": 6,
+   "sev": 5,
    "confidence": "high",
    "why": "At the T4 apex Stepino was alongside (2.2 m) and thomas moved 1.7 m beyond his line towards him with 2.9 m to spare on his other side; Stepino went off and lost 13.4 s.",
    "lines_at_fault": [
@@ -942,7 +944,8 @@
    "metric_draft": [
     "#85 thomas_opjo"
    ],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 31,
@@ -1109,7 +1112,7 @@
    "type": "Not alongside enough + turned in on him",
    "sev": 4,
    "confidence": "medium",
-   "why": "At the T3 apex thomas went for the inside with only 0.9 m overlap at turn-in and no room left (0.05 m), and Stepino came 1.0 m off his line towards him; both went off (2.3 / 1.5 s). Both were too eager for the place.",
+   "why": "At the T2 apex thomas went for the inside with only 0.9 m overlap at turn-in and no room left (0.05 m), and Stepino came 1.0 m off his line towards him; both went off (2.3 / 1.5 s). Both were too eager for the place.",
    "lines_at_fault": [
     "#8 Stepino81 [S0]"
    ],
@@ -1161,10 +1164,10 @@
    ],
    "call": "none",
    "at_fault": [],
-   "type": "Side by side through T9-T10",
+   "type": "Side by side through T14-T16",
    "sev": 0,
    "confidence": "medium",
-   "why": "Hamish and the hidden Ferrari ran side by side through T9-T10 with three brushes; only the Ferrari lost 1 s.",
+   "why": "Hamish and the hidden Ferrari ran side by side through T14-T16 with three brushes; only the Ferrari lost 1 s.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "Car #2 (Ferrari '26, Norwegian)"
@@ -1219,7 +1222,7 @@
    "type": "Brush side by side",
    "sev": 0,
    "confidence": "high",
-   "why": "khr and NEX brushed side by side into T2; 0.5-0.7 s lost.",
+   "why": "khr and NEX brushed side by side into T1; 0.5-0.7 s lost.",
    "lines_at_fault": "not run",
    "metric_draft": [],
    "source": "ai"
@@ -1538,8 +1541,8 @@
    "call": "none",
    "at_fault": [],
    "sev": 0,
-   "type": "Lap 1 T2 squeeze, no game contact",
-   "why": "GreMi and toni came together in the lap 1 T2 pack (both moved, toni slid 28 deg), but the game logged no contact and the car bodies overlapped (ghosting); nobody lost a place to it.",
+   "type": "Lap 1 T1 squeeze, no game contact",
+   "why": "GreMi and toni came together in the lap 1 T1 pack (both moved, toni slid 28 deg), but the game logged no contact and the car bodies overlapped (ghosting); nobody lost a place to it.",
    "confidence": "low"
   },
   {
@@ -1571,7 +1574,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Lap 1 squeeze, both moving",
-   "why": "Hamish and Fentzy squeezed each other through T2-T3 on lap 1 (both moved 5-7 m), no contact logged and no time lost: no incident.",
+   "why": "Hamish and Fentzy squeezed each other through T1-T2 on lap 1 (both moved 5-7 m), no contact logged and no time lost: no incident.",
    "confidence": "medium"
   },
   {
@@ -1635,7 +1638,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Rejoin",
-   "why": "Stepino's rejoin on lap 1 is part of his T3 rejoin into Fentzy (0:23), judged there.",
+   "why": "Stepino's rejoin on lap 1 is part of his T2 rejoin into Fentzy (0:23), judged there.",
    "confidence": "medium"
   },
   {
@@ -1778,7 +1781,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Spin after being hit",
-   "why": "ItzH was spinning backwards after being hit on the T3 exit (incident at 0:17), not driving against the field.",
+   "why": "ItzH was spinning backwards after being hit on the T2 exit (incident at 0:17), not driving against the field.",
    "confidence": "high"
   },
   {
@@ -2546,5 +2549,6 @@
    "#8 ItzH1ddegam1ng": -1.0,
    "#83 Outdoorflame83": -0.5
   }
- }
+ },
+ "turns": "official"
 }

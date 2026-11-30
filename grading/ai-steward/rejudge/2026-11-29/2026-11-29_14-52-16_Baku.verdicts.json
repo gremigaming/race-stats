@@ -216,7 +216,7 @@
    "type": "Not alongside + turned in early",
    "sev": 4,
    "confidence": "high",
-   "why": "Braking into T5 on lap 1 Stepino81 was only 1.2 m alongside and should have backed out, while EthanMoonski turned in early on him. Ethan spun and lost 3.0 s and seven places.",
+   "why": "Braking into T6 on lap 1 Stepino81 was only 1.2 m alongside and should have backed out, while EthanMoonski turned in early on him. Ethan spun and lost 3.0 s and seven places.",
    "lines_at_fault": [
     "#8 Stepino81 [S1]"
    ],
@@ -255,7 +255,7 @@
    "type": "Tap, only the car behind lost",
    "sev": 0,
    "confidence": "high",
-   "why": "EthanMoonski tapped Prijo_1926 braking into T6; only Ethan lost time (0.4 s).",
+   "why": "EthanMoonski tapped Prijo_1926 braking into T7; only Ethan lost time (0.4 s).",
    "lines_at_fault": [
     "#4 EthanMoonski [S8]"
    ],
@@ -448,20 +448,22 @@
    "at_fault": [
     {
      "driver": "#81 FPR_SAMUEL [S10]",
-     "sev": 6,
-     "points": -8,
      "touches": [
       {
        "time": "2:35.8",
-       "sev": 6
+       "sev": 5,
+       "type": "Rear-end"
       }
-     ]
+     ],
+     "sev": 5,
+     "points": -5,
+     "type": "Rear-end"
     }
    ],
-   "type": "Ran into the car ahead",
-   "sev": 6,
+   "type": "Rear-end",
+   "sev": 5,
    "confidence": "high",
-   "why": "At T6 FPR_SAMUEL came from 16 m back, never alongside (-1.6 m), and hit toni2608 under braking; toni spun and lost 7.8 s.",
+   "why": "At T7 FPR_SAMUEL came from 16 m back, never alongside (-1.6 m), and hit toni2608 under braking; toni spun and lost 7.8 s.",
    "lines_at_fault": [
     "#81 FPR_SAMUEL [S10]"
    ],
@@ -469,7 +471,8 @@
    "metric_draft": [
     "#81 FPR_SAMUEL"
    ],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 17,
@@ -574,7 +577,7 @@
    "type": "Both turned towards each other",
    "sev": 2,
    "confidence": "low",
-   "why": "Braking into T5 on the last lap Stepino81 got alongside EthanMoonski late (0.3 m 1 s before, 3.1 m at the touch) and came 1.4 m beyond his line, while the lines put Ethan 1.0 m off his line towards him. Both lost under 1 s; both could have given more room.",
+   "why": "Braking into T6 on the last lap Stepino81 got alongside EthanMoonski late (0.3 m 1 s before, 3.1 m at the touch) and came 1.4 m beyond his line, while the lines put Ethan 1.0 m off his line towards him. Both lost under 1 s; both could have given more room.",
    "lines_at_fault": [
     "#4 EthanMoonski [S8]"
    ],
@@ -620,7 +623,7 @@
    "type": "Both squeezed side by side",
    "sev": 2,
    "confidence": "low",
-   "why": "At T6 on the last lap Stepino81 and EthanMoonski were side by side for 2 s (3.2-5.9 m); Stepino on the inside moved 3 m towards Ethan and the lines put Ethan 0.5 m towards Stepino. Both lost time (2.1 / 1.6 s), no place.",
+   "why": "At T7 on the last lap Stepino81 and EthanMoonski were side by side for 2 s (3.2-5.9 m); Stepino on the inside moved 3 m towards Ethan and the lines put Ethan 0.5 m towards Stepino. Both lost time (2.1 / 1.6 s), no place.",
    "lines_at_fault": [
     "#4 EthanMoonski [S8]"
    ],
@@ -666,7 +669,7 @@
    "type": "Both too eager, both should back out",
    "sev": 4,
    "confidence": "high",
-   "why": "At T7 on the last lap Stepino81 and EthanMoonski were alongside (3.6 m) and both came towards each other (Ethan 1.8 m beyond his line, Stepino with only 1.1 m room left). Both were too eager for the position; Stepino lost 2.0 s and a place, Ethan 1.4 s.",
+   "why": "At T8 on the last lap Stepino81 and EthanMoonski were alongside (3.6 m) and both came towards each other (Ethan 1.8 m beyond his line, Stepino with only 1.1 m room left). Both were too eager for the position; Stepino lost 2.0 s and a place, Ethan 1.4 s.",
    "lines_at_fault": [
     "#4 EthanMoonski [S8]"
    ],
@@ -712,7 +715,7 @@
    "type": "Turned in early side by side + did not back out",
    "sev": 4,
    "confidence": "high",
-   "why": "On the last lap Stepino81 turned in too early while side by side with toni2608 into T10, and toni, alongside (3.5 m), came 2.9 m beyond his line instead of saving the situation; toni spun and lost 6.6 s and two places.",
+   "why": "On the last lap Stepino81 turned in too early while side by side with toni2608 into T15, and toni, alongside (3.5 m), came 2.9 m beyond his line instead of saving the situation; toni spun and lost 6.6 s and two places.",
    "lines_at_fault": [
     "#19 toni2608 [S5]",
     "#8 Stepino81 [S1]"
@@ -1287,5 +1290,6 @@
    "#86 Overfast-_": -5,
    "#19 toni2608": -1
   }
- }
+ },
+ "turns": "official"
 }

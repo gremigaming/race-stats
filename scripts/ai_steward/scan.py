@@ -204,7 +204,8 @@ class Scan:
                         elif (v - ext[-1]) * dirs[-1] > 0: ext[-1] = v
                         elif abs(v - ext[-1]) >= 1.5: dirs.append(-dirs[-1]); ext.append(v)
                     if len(dirs) >= 3 and tt[-1] - tt[0] < 8:
-                        self.add('weave', [f, b], tt[0], tt[-1], moves=len(dirs), gap_m=round(float(gap[g0:g1 + 1].min()), 1))
+                        self.add('weave', [f, b], tt[0], tt[-1], moves=len(dirs), gap_m=round(float(gap[g0:g1 + 1].min()), 1),
+                                 swing_m=[round(float(abs(ext[i + 1] - ext[i])), 1) for i in range(len(ext) - 1)])
 
     # ---------- rejoins ----------
     def rejoins(self):

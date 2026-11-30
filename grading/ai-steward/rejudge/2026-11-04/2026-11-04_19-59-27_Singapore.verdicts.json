@@ -47,14 +47,29 @@
    "expected_lines_notes": [
     "#50 DevilDriver2396 [S4] was not alongside enough and no line gets him by, so he eases off: expected 132 km/h at the touch, he did 151 km/h (still not enough on its own)"
    ],
-   "call": "ri",
-   "at_fault": [],
-   "type": "Lap-1 T1, car off line",
-   "sev": 0,
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 daris_2190 [S10]",
+     "touches": [
+      {
+       "time": "0:09.2",
+       "sev": 3,
+       "type": "Drifted into a car alongside"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "Drifted into a car alongside"
+    }
+   ],
+   "type": "Drifted into a car alongside",
+   "sev": 3,
    "confidence": "low",
-   "why": "T1 lap 1: daris_2190 was off the track edge at the apex and drifted 1.6 m towards Stepino, who was only partly alongside on the outside (1.3-1.9 m); daris lost 1.4 s and 3 places. Neither made a clear wrong move.",
+   "why": "Lap 1 T1: daris_2190 was off the track edge at the apex and drifted 3.1 m towards Stepino81 alongside; Stepino lost 1.4 s.",
    "lines_agree": false,
-   "lines_note": "Lines: #8 Stepino81 [S2]: 0.6 m off the expected line towards the other car; #50 DevilDriver2396 [S4]: not alongside enough, should back out. Kept: lap-1 t1, car off line (the lines have no harm gate, so a light touch stays light)."
+   "lines_note": "Lines: #8 Stepino81 [S2]: 0.6 m off the expected line towards the other car; #50 DevilDriver2396 [S4]: not alongside enough, should back out. Kept: lap-1 t1, car off line (the lines have no harm gate, so a light touch stays light).",
+   "round2": true
   },
   {
    "n": 3,
@@ -194,7 +209,7 @@
    "type": "Squeezed the car alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "T6 apex: Alexowitsh (inside) moved 1.9 m into EthanMoonski, who was alongside; Ethan lost 0.4 s and a place."
+   "why": "T9 apex: Alexowitsh (inside) moved 1.9 m into EthanMoonski, who was alongside; Ethan lost 0.4 s and a place."
   },
   {
    "n": 9,
@@ -221,7 +236,7 @@
    "type": "Squeezed the car alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "Into T6 DDRK (inside) moved 3 m into daris_2190, who was alongside with no room left; daris lost a place."
+   "why": "Into T9 DDRK (inside) moved 3 m into daris_2190, who was alongside with no room left; daris lost a place."
   },
   {
    "n": 10,
@@ -269,7 +284,7 @@
    "type": "Tap from behind",
    "sev": 2,
    "confidence": "high",
-   "why": "Into T7 EthanMoonski tapped Alexowitsh (closing 24 km/h); small losses."
+   "why": "Into T10 EthanMoonski tapped Alexowitsh (closing 24 km/h); small losses."
   },
   {
    "n": 12,
@@ -340,7 +355,7 @@
    "type": "Rejoined into a car",
    "sev": 2,
    "confidence": "medium",
-   "why": "T8 exit: Stepino came back from off track and moved 3.6 m into GreMi, who was alongside; he then hit the sliding DevilDriver. Small losses (under 0.9 s)."
+   "why": "T11 exit: Stepino came back from off track and moved 3.6 m into GreMi, who was alongside; he then hit the sliding DevilDriver. Small losses (under 0.9 s)."
   },
   {
    "n": 15,
@@ -370,7 +385,7 @@
    "type": "Not alongside enough",
    "sev": 2,
    "confidence": "medium",
-   "why": "T9: Alexowitsh had 1.4 m overlap at turn-in and moved 3 m into EthanMoonski; only Alexowitsh lost time (1.2 s).",
+   "why": "T14: Alexowitsh had 1.4 m overlap at turn-in and moved 3 m into EthanMoonski; only Alexowitsh lost time (1.2 s).",
    "lines_agree": false,
    "lines_note": "Lines: Both within 0.45 m of their expected lines: racing incident. Kept: not alongside enough (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -404,7 +419,7 @@
    "type": "Not alongside enough",
    "sev": 3,
    "confidence": "medium",
-   "why": "T10: trex-Leclerc dived from 2.9 m behind (never alongside) into Alexowitsh; Alexowitsh lost 1.2 s and a place.",
+   "why": "T15: trex-Leclerc dived from 2.9 m behind (never alongside) into Alexowitsh; Alexowitsh lost 1.2 s and a place.",
    "lines_agree": true
   },
   {
@@ -528,7 +543,7 @@
    "type": "Squeezed the car alongside",
    "sev": 2,
    "confidence": "medium",
-   "why": "T4 and T5: ItzH1ddegam1ng (inside) moved 1.2 m and 1.9 m into ONWEER-BT, who was alongside and went off; small loss.",
+   "why": "T7 and T8: ItzH1ddegam1ng (inside) moved 1.2 m and 1.9 m into ONWEER-BT, who was alongside and went off; small loss.",
    "lines_agree": false,
    "lines_note": "Lines: Both within 0.45 m of their expected lines: racing incident; Both within 0.45 m of their expected lines: racing incident; Both within 0.45 m of their expected lines: racing incident. Kept: squeezed the car alongside (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -774,7 +789,7 @@
    "type": "Divebomb",
    "sev": 5,
    "confidence": "high",
-   "why": "T11: EthanMoonski dived from 3.6 m behind (never alongside) into GreMi, who spun and lost 4.4 s and 4 places.",
+   "why": "T17: EthanMoonski dived from 3.6 m behind (never alongside) into GreMi, who spun and lost 4.4 s and 4 places.",
    "lines_agree": true
   },
   {
@@ -1232,5 +1247,6 @@
    "#50 DevilDriver2396 [S4]": -1,
    "#8 ItzH1ddegam1ng [S8]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

@@ -45,7 +45,7 @@
    "type": "Light tap",
    "sev": 0,
    "confidence": "high",
-   "why": "Turbodruif tapped Damian at the T2 apex (closing 3 km/h) while Damian was off his line; Damian lost 0.8 s on lap 1."
+   "why": "Turbodruif tapped Damian at the T1 apex (closing 3 km/h) while Damian was off his line; Damian lost 0.8 s on lap 1."
   },
   {
    "n": 3,
@@ -100,7 +100,7 @@
    "type": "Squeezed the car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "T3 apex: the Aston Martin #2 (inside) moved 4.2 m across into thunder, who was alongside; thunder lost 0.5 s and 2 places."
+   "why": "T2 apex: the Aston Martin #2 (inside) moved 4.2 m across into thunder, who was alongside; thunder lost 0.5 s and 2 places."
   },
   {
    "n": 5,
@@ -249,7 +249,7 @@
    "type": "Light brush",
    "sev": 0,
    "confidence": "high",
-   "why": "Kontroletti touched the Ferrari #21, which braked 38% earlier than normal into T5; nobody lost time.",
+   "why": "Kontroletti touched the Ferrari #21, which braked 38% earlier than normal into T7; nobody lost time.",
    "lines_agree": true
   },
   {
@@ -269,10 +269,10 @@
    "metric_flags": [],
    "call": "ri",
    "at_fault": [],
-   "type": "Lap-1 pack into T5",
+   "type": "Lap-1 pack into T7",
    "sev": 0,
    "confidence": "low",
-   "why": "Three cars side by side into T5 on lap 1; RYLAN braked 39% earlier than his own laps with GreMi alongside, no clear move by anyone. GreMi and RYLAN lost 1.4 s each.",
+   "why": "Three cars side by side into T7 on lap 1; RYLAN braked 39% earlier than his own laps with GreMi alongside, no clear move by anyone. GreMi and RYLAN lost 1.4 s each.",
    "lines_agree": true
   },
   {
@@ -317,7 +317,7 @@
    "type": "Light tap",
    "sev": 0,
    "confidence": "high",
-   "why": "Stepino, sliding, tapped GreMi on the T5 exit (closing 8 km/h); losses under 0.8 s on lap 1.",
+   "why": "Stepino, sliding, tapped GreMi on the T7 exit (closing 8 km/h); losses under 0.8 s on lap 1.",
    "lines_agree": false,
    "lines_note": "Lines: #57 Llamth3k11134 [S2]: 1.3 m off the expected line towards the other car; #8 Stepino81 [S7]: not alongside enough, should back out. Kept: light tap (the lines have no harm gate, so a light touch stays light)."
   },
@@ -371,7 +371,7 @@
    "type": "Dive, then chain of rear-ends",
    "sev": 4,
    "confidence": "low",
-   "why": "T7 lap 1: QDR dived on Turbodruif from 1 m behind (never alongside) and left him sliding; RYLAN could not avoid the sliding Turbodruif, then GreMi hit RYLAN (closing 44 km/h) and Llamth hit GreMi (closing 36 km/h). Each driver who ran into the car ahead owns his own hit; RYLAN hit a car out of control.",
+   "why": "T9 lap 1: QDR dived on Turbodruif from 1 m behind (never alongside) and left him sliding; RYLAN could not avoid the sliding Turbodruif, then GreMi hit RYLAN (closing 44 km/h) and Llamth hit GreMi (closing 36 km/h). Each driver who ran into the car ahead owns his own hit; RYLAN hit a car out of control.",
    "lines_agree": false,
    "lines_note": "Lines: #20 QDR_SHW1KS [S11]: not alongside enough, should back out; #36 [SSL]RYLAN [S1]: not alongside enough, should back out; #3 TTV/GreMi_Gaming [S6]: not alongside enough, should back out; #57 Llamth3k11134 [S2]: not alongside enough, should back out. Kept: dive, then chain of rear-ends (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -397,7 +397,7 @@
    "type": "Light brushes",
    "sev": 0,
    "confidence": "high",
-   "why": "Small touches in the T7 pack; nobody lost more than 0.6 s on lap 1."
+   "why": "Small touches in the T9 pack; nobody lost more than 0.6 s on lap 1."
   },
   {
    "n": 15,
@@ -485,14 +485,42 @@
    "metric_flags": [
     "M1 ran into the car ahead (best overlap 0.4 m, closing 31 km/h)"
    ],
-   "call": "ri",
-   "at_fault": [],
-   "type": "Hit a sliding car",
-   "sev": 0,
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#34 [LCR] Turbodruif [S0]",
+     "touches": [
+      {
+       "time": "1:03.8",
+       "sev": 3,
+       "type": "Lost control"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "Lost control"
+    },
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S6]",
+     "touches": [
+      {
+       "time": "1:03.8",
+       "sev": 3,
+       "type": "Hit a sliding car"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "Hit a sliding car"
+    }
+   ],
+   "type": "Lost control + hit a sliding car",
+   "sev": 3,
    "confidence": "medium",
-   "why": "Turbodruif was sliding (25 deg) on the T8 exit and GreMi, right behind, hit him (closing 31 km/h). GreMi lost 5.6 s and 6 places.",
+   "why": "Turbodruif lost control (sliding 25 deg) on the T15 exit, and GreMi, right behind and closing 31 km/h, hit him instead of avoiding him. GreMi lost 5.6 s.",
    "lines_agree": false,
-   "lines_note": "Lines: #3 TTV/GreMi_Gaming [S6]: not alongside enough, should back out. Kept: hit a sliding car (the lines have no harm gate, so a light touch stays light)."
+   "lines_note": "Lines: #3 TTV/GreMi_Gaming [S6]: not alongside enough, should back out. Kept: hit a sliding car (the lines have no harm gate, so a light touch stays light).",
+   "round2": true
   },
   {
    "n": 19,
@@ -633,7 +661,7 @@
    "type": "Rejoined into a car",
    "sev": 4,
    "confidence": "medium",
-   "why": "T9 exit: Ugzz came back from off track and moved 1.5 m into Llamth; Llamth lost 1.7 s and a place.",
+   "why": "T16 exit: Ugzz came back from off track and moved 1.5 m into Llamth; Llamth lost 1.7 s and a place.",
    "lines_agree": false,
    "lines_note": "Lines: #57 Llamth3k11134 [S2]: not alongside enough, should back out. Kept: rejoined into a car (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -664,7 +692,7 @@
    "type": "Squeezed the car alongside",
    "sev": 4,
    "confidence": "medium",
-   "why": "T2 apex: the Aston Martin #2 (inside) moved 1.8 m across into Ugzz, who was alongside; Ugzz lost 1.3 s and 2 places.",
+   "why": "T1 apex: the Aston Martin #2 (inside) moved 1.8 m across into Ugzz, who was alongside; Ugzz lost 1.3 s and 2 places.",
    "lines_agree": false,
    "lines_note": "Lines: Both within 0.45 m of their expected lines: racing incident; Both within 0.45 m of their expected lines: racing incident. Kept: squeezed the car alongside (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -776,7 +804,7 @@
    "type": "Light tap",
    "sev": 0,
    "confidence": "medium",
-   "why": "Llamth touched the Audi #2 on the T8 exit at 4 km/h; about 1 s each.",
+   "why": "Llamth touched the Audi #2 on the T15 exit at 4 km/h; about 1 s each.",
    "lines_agree": false,
    "lines_note": "Lines: #57 Llamth3k11134 [S2]: not alongside enough, should back out. Kept: light tap (the lines have no harm gate, so a light touch stays light)."
   },
@@ -832,7 +860,7 @@
    "type": "Two taps from behind",
    "sev": 2,
    "confidence": "medium",
-   "why": "Into T2 Alexowitsh tapped Stepino (closing 12 km/h) and Turbodruif tapped Alexowitsh (closing 25 km/h); small losses."
+   "why": "Into T1 Alexowitsh tapped Stepino (closing 12 km/h) and Turbodruif tapped Alexowitsh (closing 25 km/h); small losses."
   },
   {
    "n": 32,
@@ -933,7 +961,7 @@
    "type": "Tap from behind",
    "sev": 2,
    "confidence": "medium",
-   "why": "Run to T5: the Aston Martin #2 hit the back of Stepino (closing 30 km/h); small losses. The later T5/T7 touches with Alexowitsh cost nothing."
+   "why": "Run to T7: the Aston Martin #2 hit the back of Stepino (closing 30 km/h); small losses. The later T7/T9 touches with Alexowitsh cost nothing."
   },
   {
    "n": 36,
@@ -962,7 +990,7 @@
    "type": "Not alongside enough",
    "sev": 2,
    "confidence": "high",
-   "why": "T7: QDR dived on the leader Kontroletti with 1.1 m overlap at turn-in and spun himself; Kontroletti lost 0.3 s.",
+   "why": "T9: QDR dived on the leader Kontroletti with 1.1 m overlap at turn-in and spun himself; Kontroletti lost 0.3 s.",
    "lines_agree": false,
    "lines_note": "Lines: #20 [HLR] Kontroletti [S5]: 1.0 m off the expected line towards the other car. Kept: not alongside enough (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   },
@@ -1051,7 +1079,7 @@
    "type": "Tap from behind",
    "sev": 2,
    "confidence": "high",
-   "why": "T8 apex: Turbodruif braked 15% later than his own laps and hit Stepino (closing 18 km/h); only Turbodruif spun and lost time.",
+   "why": "T15 apex: Turbodruif braked 15% later than his own laps and hit Stepino (closing 18 km/h); only Turbodruif spun and lost time.",
    "lines_agree": true
   },
   {
@@ -1094,7 +1122,7 @@
    "type": "Light brushes",
    "sev": 0,
    "confidence": "high",
-   "why": "Small touches at T9; nobody lost real time."
+   "why": "Small touches at T16; nobody lost real time."
   },
   {
    "n": 42,
@@ -1145,7 +1173,7 @@
    "type": "Ran into the car ahead",
    "sev": 3,
    "confidence": "high",
-   "why": "Run to T5: Alexowitsh braked 29% later than his own laps and hit Stepino (closing 17 km/h); Stepino lost 1.2 s and a place.",
+   "why": "Run to T7: Alexowitsh braked 29% later than his own laps and hit Stepino (closing 17 km/h); Stepino lost 1.2 s and a place.",
    "lines_agree": true
   },
   {
@@ -1216,7 +1244,7 @@
    "type": "Squeezed the car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "T8 apex: Samy (inside) moved 1.4 m across into Damian, who was alongside; Damian lost 1.2 s and a place.",
+   "why": "T15 apex: Samy (inside) moved 1.4 m across into Damian, who was alongside; Damian lost 1.2 s and a place.",
    "lines_agree": true
   },
   {
@@ -1322,7 +1350,7 @@
    "type": "Ran into the car ahead",
    "sev": 4,
    "confidence": "medium",
-   "why": "T9 last lap: Turbodruif hit the back of Stepino (closing 9 km/h); Stepino lost 1.8 s and 2 places. GreMi and Llamth then touched the sliding cars: aftermath.",
+   "why": "T16 last lap: Turbodruif hit the back of Stepino (closing 9 km/h); Stepino lost 1.8 s and 2 places. GreMi and Llamth then touched the sliding cars: aftermath.",
    "lines_agree": false,
    "lines_note": "Lines: #34 [LCR] Turbodruif [S0]: not alongside enough, should back out; Both within 0.45 m of their expected lines: racing incident; #57 Llamth3k11134 [S2]: not alongside enough, should back out. Kept: ran into the car ahead (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
   }
@@ -1638,7 +1666,7 @@
    "type": "Unsafe rejoin",
    "sev": 3,
    "confidence": "low",
-   "why": "Lap 1 T5: RYLAN came back on track at 93 km/h with QDR 4 m behind, who had to steer away."
+   "why": "Lap 1 T7: RYLAN came back on track at 93 km/h with QDR 4 m behind, who had to steer away."
   },
   {
    "id": "unsafe_rejoin-1-15-39",
@@ -1746,7 +1774,7 @@
    "type": "Not alongside",
    "sev": 0,
    "confidence": "high",
-   "why": "Only 2.1 m overlap; part of the T5 pack."
+   "why": "Only 2.1 m overlap; part of the T7 pack."
   },
   {
    "id": "near_miss-15-9-44",
@@ -2424,5 +2452,6 @@
    "#36 [SSL]RYLAN [S1]": -1,
    "#3 TTV/GreMi_Gaming [S6]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

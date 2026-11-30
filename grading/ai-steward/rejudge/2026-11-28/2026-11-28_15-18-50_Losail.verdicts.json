@@ -351,7 +351,7 @@
    "type": "Brush on the exit",
    "sev": 0,
    "confidence": "low",
-   "why": "On the T3 exit Ethan brushed Prijo (barely measurable, closing 0 km/h, no room on his side); Prijo, just back from an off, lost 1.3 s and a place.",
+   "why": "On the T4 exit Ethan brushed Prijo (barely measurable, closing 0 km/h, no room on his side); Prijo, just back from an off, lost 1.3 s and a place.",
    "lines_at_fault": [
     "#21 EthanMoonski [S6]"
    ],
@@ -384,7 +384,7 @@
    "type": "Braked too softly into the car ahead",
    "sev": 5,
    "confidence": "high",
-   "why": "Into T5 Ethan was never alongside (-2.1 m just before), closed 27 km/h braking only 0.29 (field 0.5) and hit CryWoLi, who lost 1.5 s and two places.",
+   "why": "Into T7 Ethan was never alongside (-2.1 m just before), closed 27 km/h braking only 0.29 (field 0.5) and hit CryWoLi, who lost 1.5 s and two places.",
    "lines_at_fault": [
     "#21 EthanMoonski [S6]"
    ],
@@ -439,7 +439,7 @@
    "type": "Lap 1 brush at the apex",
    "sev": 0,
    "confidence": "high",
-   "why": "GodRichardfalamo and vanderdeured side by side at the T5 apex on lap 1; 0.3 s lost.",
+   "why": "GodRichardfalamo and vanderdeured side by side at the T7 apex on lap 1; 0.3 s lost.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#69 GodRichardfalamo"
@@ -459,35 +459,35 @@
    "at_fault": [
     {
      "driver": "#69 CryWoLi [S10]",
-     "sev": 5,
-     "points": -5,
      "touches": [
       {
        "time": "0:40.4",
-       "sev": 5
+       "sev": 4,
+       "type": "Rejoined without space"
       }
-     ]
+     ],
+     "sev": 4,
+     "points": -3,
+     "type": "Rejoined without space"
     },
     {
      "driver": "#2 Prijo_1926 [S15]",
-     "sev": 8,
-     "points": -18,
      "touches": [
       {
        "time": "0:40.4",
-       "sev": 5
-      },
-      {
-       "time": "0:43.4",
-       "sev": 6
+       "sev": 6,
+       "type": "Aggressive rejoin"
       }
-     ]
+     ],
+     "sev": 6,
+     "points": -8,
+     "type": "Aggressive rejoin"
     }
    ],
-   "type": "Rejoined without space + aggressive rejoin",
-   "sev": 8,
+   "type": "Rejoined without space",
+   "sev": 6,
    "confidence": "medium",
-   "why": "On the T5 exit CryWoLi came back from 0.75 s off without space and Prijo, on his line, hit him: both could have avoided it. Then Prijo rejoined from 1.25 s off so aggressively onto the racing line that jayferr had no time to avoid him (jayferr lost 3.1 s).",
+   "why": "On the T7 exit CryWoLi came back from 0.75 s off without space and Prijo, on his line, hit him: both could have avoided it. Then Prijo rejoined from 1.25 s off so aggressively onto the racing line that jayferr had no time to avoid him (jayferr lost 3.1 s).",
    "lines_at_fault": [
     "#2 jayferr1269 [S8]"
    ],
@@ -496,7 +496,8 @@
     "#2 Prijo_1926",
     "#69 CryWoLi"
    ],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 16,
@@ -510,10 +511,10 @@
    ],
    "call": "ri",
    "at_fault": [],
-   "type": "Lap 1 pack into T6",
+   "type": "Lap 1 pack into T8",
    "sev": 0,
    "confidence": "low",
-   "why": "Lap 1 T6: four touches in the pack at 6-25 km/h closing; the touches cost little (0.5-0.9 s). CryWoLi's 3 s loss came on the straight after, where he drifted towards GodRichardfalamo, who was fully alongside with no room left.",
+   "why": "Lap 1 T8: four touches in the pack at 6-25 km/h closing; the touches cost little (0.5-0.9 s). CryWoLi's 3 s loss came on the straight after, where he drifted towards GodRichardfalamo, who was fully alongside with no room left.",
    "lines_at_fault": [
     "#15 vanderdeured [S7]",
     "#2 ReekyStingray56 [S11]",
@@ -540,7 +541,7 @@
    "type": "Side by side onto the straight",
    "sev": 0,
    "confidence": "medium",
-   "why": "vanderdeured and GodRichardfalamo side by side from T7 onto the straight (1.3-3 m); vanderdeured, with no room on his side, drifted 0.9 m in. Both lost about 1 s; no clear wrong move.",
+   "why": "vanderdeured and GodRichardfalamo side by side from T10 onto the straight (1.3-3 m); vanderdeured, with no room on his side, drifted 0.9 m in. Both lost about 1 s; no clear wrong move.",
    "lines_at_fault": "not run",
    "metric_draft": [
     "#15 vanderdeured"
@@ -615,7 +616,7 @@
    "type": "Ran into a slow car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "On the T11 exit KLI_DAGOON closed 38 km/h on vanderdeured, who was slow after his own off and steering away, and spun himself (10 s); vanderdeured lost 0.5 s. A slow car well ahead must be avoided; only KLI was really hurt, so a small severity.",
+   "why": "On the T15 exit KLI_DAGOON closed 38 km/h on vanderdeured, who was slow after his own off and steering away, and spun himself (10 s); vanderdeured lost 0.5 s. A slow car well ahead must be avoided; only KLI was really hurt, so a small severity.",
    "lines_at_fault": [
     "#62 KLI_DAGOON [S3]"
    ],
@@ -800,7 +801,7 @@
    "type": "Tap from behind",
    "sev": 3,
    "confidence": "medium",
-   "why": "On the run to T12 Senpaioza closed 21 km/h on Overfast without overlap and tapped him; Overfast lost 0.3 s and a place.",
+   "why": "On the run to T16 Senpaioza closed 21 km/h on Overfast without overlap and tapped him; Overfast lost 0.3 s and a place.",
    "lines_at_fault": [
     "#38 NXS Senpaioza [S9]"
    ],
@@ -1371,18 +1372,13 @@
     "#50 DevilDriver2396 [S0]",
     "#83 Outdoorflame83 [S2]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#50 DevilDriver2396 [S0]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
-   "sev": 4,
-   "type": "Weaving in front of a close car",
-   "why": "Devil changed direction three times with Outdoorflame 6 m behind on lap 1: weaving in front of a close car is reckless even without contact.",
-   "confidence": "low"
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 2.2, 2.4, 1.7 m), not weaving. Weaving means big direction changes.",
+   "confidence": "low",
+   "round2": true
   },
   {
    "id": "near_miss-8-10-59",
@@ -1651,5 +1647,6 @@
    "#38 NXS Senpaioza": -1,
    "#2 ReekyStingray56": -0.5
   }
- }
+ },
+ "turns": "official"
 }

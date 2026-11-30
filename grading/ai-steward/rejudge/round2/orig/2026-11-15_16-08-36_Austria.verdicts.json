@@ -1,0 +1,780 @@
+{
+ "recording": "2026-11-15_16-08-36_Austria",
+ "track": "Austria",
+ "judged_at": "2026-11-30T12:08:12Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.4",
+   "lap": 1,
+   "cars": [
+    "#50 DevilDriver2396 [S11]",
+    "#21 ZenoK_22 [S13]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); DevilDriver2396 dropped P2 to P3.",
+   "touches": [
+    {
+     "time": "0:08.4",
+     "cars": [
+      "#50 DevilDriver2396 [S11]",
+      "#21 ZenoK_22 [S13]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 2,
+   "time": "0:10.4",
+   "lap": 1,
+   "cars": [
+    "#2 f7edd1e [S8]",
+    "#8 lars.mudde [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: f7edd1e lost 0.7 s.",
+   "touches": [
+    {
+     "time": "0:11.4",
+     "cars": [
+      "#2 f7edd1e [S8]",
+      "#8 lars.mudde [S10]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "0:16.5",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#91 [KEI PLUM [S15]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:17.5",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#91 [KEI PLUM [S15]"
+     ],
+     "at_fault": [],
+     "type": "Left the line into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:22.9",
+   "lap": 1,
+   "cars": [
+    "#50 DevilDriver2396 [S11]",
+    "#21 ZenoK_22 [S13]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#50 DevilDriver2396 [S11]",
+     "touches": [
+      {
+       "time": "0:23.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Dived in without being alongside enough",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:23.9 braking into T2: DevilDriver2396 (not alongside enough (1.2 m overlap at turn-in, needs 2.5)). Effect: ZenoK_22 dropped P2 to P3.",
+   "touches": [
+    {
+     "time": "0:23.9",
+     "cars": [
+      "#50 DevilDriver2396 [S11]",
+      "#21 ZenoK_22 [S13]"
+     ],
+     "at_fault": [
+      "#50 DevilDriver2396 [S11]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "0:27.6",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#91 [KEI PLUM [S15]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the mover lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Stepino81 moved 2.5 m into [KEI PLUM at the T2 apex and only lost a place himself.",
+   "touches": [
+    {
+     "time": "0:28.6",
+     "cars": [
+      "#8 Stepino81 [S0]",
+      "#91 [KEI PLUM [S15]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 6,
+   "time": "0:27.9",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S2]",
+    "#99 jasonri12 [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S2]",
+     "touches": [
+      {
+       "time": "0:28.9",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Dived in without being alongside enough",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "0:28.9 at the apex of T2: vanderdeured (not alongside enough (0.6 m overlap at turn-in, needs 2.5)). Effect: jasonri12 spun, lost 1.3 s.",
+   "touches": [
+    {
+     "time": "0:28.9",
+     "cars": [
+      "#15 vanderdeured [S2]",
+      "#99 jasonri12 [S12]"
+     ],
+     "at_fault": [
+      "#15 vanderdeured [S2]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 7,
+   "time": "0:37.7",
+   "lap": 1,
+   "cars": [
+    "#50 DevilDriver2396 [S11]",
+    "#21 ZenoK_22 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:38.7",
+     "cars": [
+      "#50 DevilDriver2396 [S11]",
+      "#21 ZenoK_22 [S13]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 8,
+   "time": "0:49.1",
+   "lap": 1,
+   "cars": [
+    "#2 f7edd1e [S8]",
+    "#99 jasonri12 [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 f7edd1e [S8]",
+     "touches": [
+      {
+       "time": "0:50.1",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Unsafe rejoin into a car",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:50.1 on the exit of T3: f7edd1e (front car rejoined into the other car; ran into the car ahead (best overlap 0.6 m, closing 25 km/h)). Effect: jasonri12 lost 1.8 s.",
+   "touches": [
+    {
+     "time": "0:50.1",
+     "cars": [
+      "#2 f7edd1e [S8]",
+      "#99 jasonri12 [S12]"
+     ],
+     "at_fault": [
+      "#2 f7edd1e [S8]"
+     ],
+     "type": "Unsafe rejoin into a car",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 9,
+   "time": "0:56.7",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#13 odeezy5033 [S9]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Car already sliding",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Wet lap 1: odeezy5033 was sliding (17 deg) on the run to T5 and Ayrton_Senna109 touched him at 3 km/h closing; odeezy5033 lost 3.1 s. A sliding car in the wet and a car right behind it: both had a hard time avoiding it.",
+   "touches": [
+    {
+     "time": "0:57.7",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#13 odeezy5033 [S9]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 10,
+   "time": "1:04.0",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S2]",
+    "#8 niet_Lars123 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:05.0",
+     "cars": [
+      "#15 vanderdeured [S2]",
+      "#8 niet_Lars123 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 11,
+   "time": "1:15.8",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S2]",
+    "#2 f7edd1e [S8]",
+    "#99 jasonri12 [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#99 jasonri12 [S12]",
+     "touches": [
+      {
+       "time": "1:17.7",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Dived in without being alongside enough",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "1:17.7 at the apex of T6: jasonri12 (not alongside enough (-1.7 m overlap at turn-in, needs 2.5)). Effect: vanderdeured lost 1.0 s; f7edd1e lost 0.8 s.",
+   "touches": [
+    {
+     "time": "1:16.8",
+     "cars": [
+      "#15 vanderdeured [S2]",
+      "#2 f7edd1e [S8]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    },
+    {
+     "time": "1:17.7",
+     "cars": [
+      "#15 vanderdeured [S2]",
+      "#99 jasonri12 [S12]"
+     ],
+     "at_fault": [
+      "#99 jasonri12 [S12]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 12,
+   "time": "1:36.1",
+   "lap": 2,
+   "cars": [
+    "#8 niet_Lars123 [S5]",
+    "#2 f7edd1e [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:37.1",
+     "cars": [
+      "#8 niet_Lars123 [S5]",
+      "#2 f7edd1e [S8]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 13,
+   "time": "1:43.2",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#8 lars.mudde [S10]",
+    "#21 [ET8] Hamish [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:44.2",
+     "cars": [
+      "#8 lars.mudde [S10]",
+      "#21 [ET8] Hamish [S14]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "1:45.0",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#21 [ET8] Hamish [S14]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 14,
+   "time": "2:10.6",
+   "lap": 2,
+   "cars": [
+    "#8 niet_Lars123 [S5]",
+    "#2 f7edd1e [S8]",
+    "#99 jasonri12 [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#99 jasonri12 [S12]",
+     "touches": [
+      {
+       "time": "2:11.6",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Left the line into the car alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "2:11.6 on the exit of T3: jasonri12 (left the line into the other car (hold-line check)). Effect: niet_Lars123 went off, lost 1.7 s.",
+   "touches": [
+    {
+     "time": "2:11.6",
+     "cars": [
+      "#8 niet_Lars123 [S5]",
+      "#99 jasonri12 [S12]"
+     ],
+     "at_fault": [
+      "#99 jasonri12 [S12]"
+     ],
+     "type": "Left the line into the car alongside",
+     "sev": 4
+    },
+    {
+     "time": "2:12.8",
+     "cars": [
+      "#2 f7edd1e [S8]",
+      "#99 jasonri12 [S12]"
+     ],
+     "at_fault": [],
+     "type": "Left no room on the exit",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 15,
+   "time": "2:38.1",
+   "lap": 3,
+   "cars": [
+    "#86 Overfast-_ [S4]",
+    "#21 ZenoK_22 [S13]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_ [S4]",
+     "touches": [
+      {
+       "time": "2:39.1",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "2:39.1 on the run to T1: Overfast-_ (ran into the car ahead (best overlap 0.1 m, closing 34 km/h)). Effect: ZenoK_22 lost 0.7 s, dropped P3 to P4.",
+   "touches": [
+    {
+     "time": "2:39.1",
+     "cars": [
+      "#86 Overfast-_ [S4]",
+      "#21 ZenoK_22 [S13]"
+     ],
+     "at_fault": [
+      "#86 Overfast-_ [S4]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 16,
+   "time": "3:53.8",
+   "lap": 3,
+   "cars": [
+    "#15 vanderdeured [S2]",
+    "#2 f7edd1e [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the car behind lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "f7edd1e tapped vanderdeured under braking for T6; only f7edd1e lost 0.8 s.",
+   "touches": [
+    {
+     "time": "3:54.8",
+     "cars": [
+      "#15 vanderdeured [S2]",
+      "#2 f7edd1e [S8]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 17,
+   "time": "4:16.3",
+   "lap": 4,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#8 lars.mudde [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "4:17.3",
+     "cars": [
+      "#69 Ayrton_Senna109 [S3]",
+      "#8 lars.mudde [S10]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 18,
+   "time": "5:59.8",
+   "lap": 5,
+   "cars": [
+    "#8 lars.mudde [S10]",
+    "#91 [KEI PLUM [S15]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "6:00.8",
+     "cars": [
+      "#8 lars.mudde [S10]",
+      "#91 [KEI PLUM [S15]"
+     ],
+     "at_fault": [],
+     "type": "Moved across on a straight",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-3-5-9",
+   "kind": "near_miss",
+   "time": "0:09.1",
+   "lap": 1,
+   "cars": [
+    "#69 Ayrton_Senna109 [S3]",
+    "#8 niet_Lars123 [S5]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Ayrton_Senna109 moved 3.2 m towards niet_Lars123 (overlap 1.0 m, gap 0.99 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-5-3-9",
+   "kind": "near_miss",
+   "time": "0:09.2",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S5]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "Wet lap 1: niet_Lars123 moved 3.6 m towards Ayrton_Senna109, who had 2.1 m overlap, and Ayrton_Senna109 had to brake hard (+0.89) to avoid him (0.5 m gap). Wet race: one step lower.",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S5]",
+     "touches": [],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "confidence": "low",
+   "sev": 3,
+   "steward_checked": true
+  },
+  {
+   "id": "unsafe_rejoin-8-2-45",
+   "kind": "unsafe_rejoin",
+   "time": "0:45.2",
+   "lap": 1,
+   "cars": [
+    "#2 f7edd1e [S8]",
+    "#15 vanderdeured [S2]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "f7edd1e rejoined with vanderdeured 41 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-12-5-59",
+   "kind": "near_miss",
+   "time": "0:59.1",
+   "lap": 1,
+   "cars": [
+    "#99 jasonri12 [S12]",
+    "#8 niet_Lars123 [S5]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "jasonri12 moved 2.1 m towards niet_Lars123 (overlap 3.6 m, gap 0.34 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-9-3-60",
+   "kind": "near_miss",
+   "time": "1:00.2",
+   "lap": 1,
+   "cars": [
+    "#13 odeezy5033 [S9]",
+    "#69 Ayrton_Senna109 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "odeezy5033 moved 7.9 m towards Ayrton_Senna109 (overlap -0.2 m, gap -0.04 m) but the other car did not have to react."
+  },
+  {
+   "id": "corner_cut-14-76",
+   "kind": "corner_cut",
+   "time": "1:16.2",
+   "lap": 1,
+   "cars": [
+    "#21 [ET8] Hamish [S14]"
+   ],
+   "call": "none",
+   "type": "Track limits, no car gained on",
+   "why": "[ET8] Hamish gained 1.3 s but passed nobody; the game handles track limits."
+  },
+  {
+   "id": "near_miss-2-8-95",
+   "kind": "near_miss",
+   "time": "1:35.5",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S2]",
+    "#2 f7edd1e [S8]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.17 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-15-10-289",
+   "kind": "near_miss",
+   "time": "4:49.0",
+   "lap": 4,
+   "cars": [
+    "#91 [KEI PLUM [S15]",
+    "#8 lars.mudde [S10]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "[KEI PLUM moved 2.2 m towards lars.mudde (overlap -0.9 m, gap 0.27 m) but the other car did not have to react."
+  }
+ ],
+ "summary": {
+  "incidents": 18,
+  "faults": 6,
+  "both": 0,
+  "ri": 2,
+  "none": 10,
+  "no_contact_faults": 1,
+  "points": {
+   "#99 jasonri12 [S12]": -3.5,
+   "#15 vanderdeured [S2]": -3,
+   "#2 f7edd1e [S8]": -1,
+   "#86 Overfast-_ [S4]": -1,
+   "#8 niet_Lars123 [S5]": -1,
+   "#50 DevilDriver2396 [S11]": -0.5
+  }
+ }
+}

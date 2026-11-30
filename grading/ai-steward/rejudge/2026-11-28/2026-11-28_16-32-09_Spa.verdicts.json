@@ -103,12 +103,26 @@
     "#15 vanderdeured [S6]",
     "#2 ReekyStingray56 [S5]"
    ],
-   "call": "none",
-   "at_fault": [],
-   "type": "Lost control before the touch",
-   "sev": 0,
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 ReekyStingray56 [S5]",
+     "touches": [
+      {
+       "time": "0:31.5",
+       "sev": 3,
+       "type": "Lost control"
+      }
+     ],
+     "sev": 3,
+     "points": -1,
+     "type": "Lost control"
+    }
+   ],
+   "type": "Lost control on the straight",
+   "sev": 3,
    "confidence": "medium",
-   "why": "On the Kemmel straight on lap 1 ReekyStingray56 was already sliding (42 deg) and 9 m across the track when vanderdeured, arriving fast from behind, touched him; Reeky spun on his own.",
+   "why": "On the Kemmel straight on lap 1 ReekyStingray56 lost control (42 deg) and slid 9 m across the track into vanderdeured's path; vanderdeured could not avoid him at that speed.",
    "lines_at_fault": [
     "#15 vanderdeured [S6]"
    ],
@@ -116,7 +130,8 @@
    "metric_draft": [
     "#15 vanderdeured"
    ],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 5,
@@ -143,7 +158,7 @@
    "type": "Moved across a car alongside",
    "sev": 3,
    "confidence": "low",
-   "why": "Into T6 on lap 1 Ayrton_Senna109 was alongside (2.1 m) with 0.9 m room left and Kegis came 1.4 m beyond his line towards him; Senna slid and lost 4.2 s and a place. The v12 lines had both on line, so low confidence.",
+   "why": "Into T4 on lap 1 Ayrton_Senna109 was alongside (2.1 m) with 0.9 m room left and Kegis came 1.4 m beyond his line towards him; Senna slid and lost 4.2 s and a place. The v12 lines had both on line, so low confidence.",
    "lines_at_fault": [],
    "lines_agree": false,
    "metric_draft": [
@@ -196,7 +211,7 @@
    "type": "Brushes, only the mover lost",
    "sev": 0,
    "confidence": "high",
-   "why": "At T8-T9 on lap 1 vanderdeured and Ayrton_Senna109 brushed twice; only vanderdeured lost time (3.2 s).",
+   "why": "At T7-T8 on lap 1 vanderdeured and Ayrton_Senna109 brushed twice; only vanderdeured lost time (3.2 s).",
    "lines_at_fault": [
     "#15 vanderdeured [S6]",
     "#69 Ayrton_Senna109 [S9]"
@@ -332,7 +347,7 @@
    "type": "Closed into the car ahead",
    "sev": 2,
    "confidence": "medium",
-   "why": "Braking into T15 on lap 1 Ayrton_Senna109, not alongside, closed 21 km/h on jayferr1269, who had 0.6 m room left; jayferr lost a place.",
+   "why": "Braking into T19 on lap 1 Ayrton_Senna109, not alongside, closed 21 km/h on jayferr1269, who had 0.6 m room left; jayferr lost a place.",
    "lines_at_fault": [
     "#69 Ayrton_Senna109 [S9]"
    ],
@@ -450,17 +465,19 @@
    "at_fault": [
     {
      "driver": "#69 Ayrton_Senna109 [S9]",
-     "sev": 5,
-     "points": -5,
      "touches": [
       {
        "time": "2:14.5",
-       "sev": 5
+       "sev": 5,
+       "type": "Rear-end"
       }
-     ]
+     ],
+     "sev": 5,
+     "points": -5,
+     "type": "Rear-end"
     }
    ],
-   "type": "Moved across a car alongside",
+   "type": "Rear-end",
    "sev": 5,
    "confidence": "low",
    "why": "On the straight Ayrton_Senna109 (0.7 m alongside) came 1.45 m beyond his line towards jayferr1269, who had no room left on his side; jayferr spun, went off for 4.75 s and lost 6.6 s and two places.",
@@ -469,7 +486,8 @@
    ],
    "lines_agree": true,
    "metric_draft": [],
-   "source": "ai"
+   "source": "ai",
+   "round2": true
   },
   {
    "n": 16,
@@ -596,7 +614,7 @@
    "type": "Moved across on a straight",
    "sev": 1,
    "confidence": "low",
-   "why": "On the run to T10 CryWoLi moved 2.4 m across towards Kegis, who was barely alongside; Kegis lost a place but only 0.2 s. Very light.",
+   "why": "On the run to T9 CryWoLi moved 2.4 m across towards Kegis, who was barely alongside; Kegis lost a place but only 0.2 s. Very light.",
    "lines_at_fault": [],
    "lines_agree": false,
    "metric_draft": [
@@ -653,7 +671,7 @@
    "type": "Brush, only the mover lost",
    "sev": 0,
    "confidence": "medium",
-   "why": "At T6 on the last lap CryWoLi on the inside drifted 0.7 m towards Kegis alongside; only CryWoLi lost out.",
+   "why": "At T4 on the last lap CryWoLi on the inside drifted 0.7 m towards Kegis alongside; only CryWoLi lost out.",
    "lines_at_fault": [
     "#69 CryWoLi [S3]"
    ],
@@ -686,7 +704,7 @@
    "type": "Late block on the straight",
    "sev": 3,
    "confidence": "low",
-   "why": "On the last lap CryWoLi pulled out to pass and Kegis moved 2.4 m (2.0 m beyond his line) towards him with CryWoLi closing 13 km/h; CryWoLi braked, lost 1.9 s and a place. Into T8 CryWoLi was still not far enough alongside.",
+   "why": "On the last lap CryWoLi pulled out to pass and Kegis moved 2.4 m (2.0 m beyond his line) towards him with CryWoLi closing 13 km/h; CryWoLi braked, lost 1.9 s and a place. Into T7 CryWoLi was still not far enough alongside.",
    "lines_at_fault": [
     "#69 CryWoLi [S3]"
    ],
@@ -732,7 +750,7 @@
    "type": "Both drifted together",
    "sev": 2,
    "confidence": "low",
-   "why": "On the run to T9 BestNoah2468 and CryWoLi were alongside (3.1 m); BestNoah came 1.4 m beyond his line and the lines put CryWoLi 0.5 m towards him. Both could have left more room; both lost 1-1.5 s.",
+   "why": "On the run to T8 BestNoah2468 and CryWoLi were alongside (3.1 m); BestNoah came 1.4 m beyond his line and the lines put CryWoLi 0.5 m towards him. Both could have left more room; both lost 1-1.5 s.",
    "lines_at_fault": [
     "#69 CryWoLi [S3]"
    ],
@@ -821,7 +839,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Rejoin after being pushed off",
-   "why": "Ayrton_Senna109 came back after the T6 touch with Kegis; GreMi_Gaming passed close but did not need to brake.",
+   "why": "Ayrton_Senna109 came back after the T4 touch with Kegis; GreMi_Gaming passed close but did not need to brake.",
    "confidence": "low"
   },
   {
@@ -853,7 +871,7 @@
    "at_fault": [],
    "sev": 0,
    "type": "Rejoin after being pushed off",
-   "why": "Ayrton_Senna109 came back after the T6 touch with Kegis; Prijo_1926 was 45 m back and did not need to brake.",
+   "why": "Ayrton_Senna109 came back after the T4 touch with Kegis; Prijo_1926 was 45 m back and did not need to brake.",
    "confidence": "medium"
   },
   {
@@ -1185,5 +1203,6 @@
    "#15 BestNoah2468": -0.5,
    "#8 niet_Lars123": -0.5
   }
- }
+ },
+ "turns": "official"
 }

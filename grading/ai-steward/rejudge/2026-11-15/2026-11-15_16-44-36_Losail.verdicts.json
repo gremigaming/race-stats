@@ -127,7 +127,7 @@
    "type": "Moved across into the car alongside",
    "sev": 3,
    "confidence": "medium",
-   "why": "At the T3 apex Tygo0811, on the inside, moved 2.9 m beyond his line into niet_Lars123, who was alongside (2.6-3.5 m overlap); niet_Lars123 lost 0.7 s and a place. niet_Lars123 only moved 0.6 m.",
+   "why": "At the T4 apex Tygo0811, on the inside, moved 2.9 m beyond his line into niet_Lars123, who was alongside (2.6-3.5 m overlap); niet_Lars123 lost 0.7 s and a place. niet_Lars123 only moved 0.6 m.",
    "touches": [
     {
      "time": "0:29.4",
@@ -371,7 +371,7 @@
    "type": "Contact, only the attacker lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "trex-Leclerc went for the inside of T6 with 0.5 m overlap at turn-in and only lost 0.6 s himself.",
+   "why": "trex-Leclerc went for the inside of T9 with 0.5 m overlap at turn-in and only lost 0.6 s himself.",
    "touches": [
     {
      "time": "2:11.3",
@@ -443,7 +443,7 @@
    "type": "Contact, only the mover lost time",
    "sev": 0,
    "confidence": "low",
-   "why": "Stepino81 moved 3.3 m into niet_Lars123 under braking for T6 and only lost 0.5 s himself.",
+   "why": "Stepino81 moved 3.3 m into niet_Lars123 under braking for T9 and only lost 0.5 s himself.",
    "touches": [
     {
      "time": "3:37.2",
@@ -590,19 +590,14 @@
     "#69 trex-Leclerc [S15]",
     "#21 [ET8] Hamish [S9]"
    ],
-   "call": "fault",
-   "type": "Weaving in front of a close car",
-   "why": "trex-Leclerc changed direction 4 times on a straight with [ET8] Hamish 5.2 m behind.",
-   "at_fault": [
-    {
-     "driver": "#69 trex-Leclerc [S15]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
+   "call": "none",
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 2.4, 2.9, 2.1, 2.1 m), not weaving. Weaving means big direction changes.",
+   "at_fault": [],
    "confidence": "low",
    "steward_checked": true,
-   "sev": 4
+   "sev": 0,
+   "round2": true
   },
   {
    "id": "corner_cut-6-84",
@@ -690,19 +685,14 @@
     "#8 Stepino81 [S0]",
     "#8 niet_Lars123 [S4]"
    ],
-   "call": "fault",
-   "type": "Weaving in front of a close car",
-   "why": "Stepino81 changed direction 3 times on a straight with niet_Lars123 6.1 m behind.",
-   "at_fault": [
-    {
-     "driver": "#8 Stepino81 [S0]",
-     "sev": 4,
-     "points": -3
-    }
-   ],
+   "call": "none",
+   "type": "Not weaving",
+   "why": "Small steering corrections (direction changes of 1.7, 1.9, 3.6 m), not weaving. Weaving means big direction changes.",
+   "at_fault": [],
    "confidence": "low",
    "steward_checked": true,
-   "sev": 4
+   "sev": 0,
+   "round2": true
   },
   {
    "id": "wrong_way-6-173",
@@ -784,5 +774,6 @@
    "#13 Tygo0811 [S14]": -1,
    "#99 jasonri12 [S8]": -0.5
   }
- }
+ },
+ "turns": "official"
 }

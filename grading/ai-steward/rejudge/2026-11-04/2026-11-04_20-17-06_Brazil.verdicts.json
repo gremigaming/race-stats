@@ -232,21 +232,38 @@
    "at_fault": [
     {
      "driver": "#3 TTV/GreMi_Gaming [S0]",
-     "sev": 6,
-     "points": -8
+     "touches": [
+      {
+       "time": "0:49.9",
+       "sev": 5,
+       "type": "Divebomb"
+      }
+     ],
+     "sev": 5,
+     "points": -5,
+     "type": "Divebomb"
     },
     {
      "driver": "#19 toni2608 [S11]",
+     "touches": [
+      {
+       "time": "0:49.9",
+       "sev": 3,
+       "type": "Moved back into the other car"
+      }
+     ],
      "sev": 3,
-     "points": -1
+     "points": -1,
+     "type": "Moved back into the other car"
     }
    ],
-   "type": "Dive, then a move back into the other car",
-   "sev": 6,
+   "type": "Divebomb",
+   "sev": 5,
    "confidence": "low",
-   "why": "Into T6 GreMi dived from 0.9 m behind (never alongside) on toni, who had 0.6 m left; on the exit toni moved 2.5 m into GreMi. GreMi spun and lost 9 places, toni lost 15 s and 7 places. GreMi started it; toni's move on the exit was avoidable.",
+   "why": "Into T11 GreMi dived from 0.9 m behind (never alongside) on toni, who had 0.6 m left; on the exit toni moved 2.5 m into GreMi. GreMi spun and lost 9 places, toni lost 15 s and 7 places. GreMi started it; toni's move on the exit was avoidable.",
    "lines_agree": false,
-   "lines_note": "Lines: #3 TTV/GreMi_Gaming [S0]: not alongside enough, should back out. Kept: dive, then a move back into the other car (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift)."
+   "lines_note": "Lines: #3 TTV/GreMi_Gaming [S0]: not alongside enough, should back out. Kept: dive, then a move back into the other car (see why; the lines do not know rejoins, slow or sliding cars, and blame moves of 0.45-0.6 m that are inside normal line drift).",
+   "round2": true
   },
   {
    "n": 11,
@@ -276,7 +293,7 @@
    "type": "Avoiding the crash ahead",
    "sev": 0,
    "confidence": "medium",
-   "why": "T6: Stepino swerved round the slow toni (60 deg slide) and slid into trex-Leclerc; both spun. ONWEER-BT's earlier brush with trex cost nothing. Stepino had no real chance.",
+   "why": "T11: Stepino swerved round the slow toni (60 deg slide) and slid into trex-Leclerc; both spun. ONWEER-BT's earlier brush with trex cost nothing. Stepino had no real chance.",
    "lines_agree": false,
    "lines_note": "Lines: #32 ONWEER-BT [S8]: not alongside enough, should back out; #69 trex-Leclerc [S6]: not alongside enough, should back out. Kept: avoiding the crash ahead (the lines have no harm gate, so a light touch stays light)."
   },
@@ -306,7 +323,7 @@
    "type": "Rejoined into a car",
    "sev": 2,
    "confidence": "medium",
-   "why": "Run to T7: Jakubm18 came back from off track and moved 3.3 m into ItzH1ddegam1ng, who was alongside; only Jakub lost real time."
+   "why": "Run to T14: Jakubm18 came back from off track and moved 3.3 m into ItzH1ddegam1ng, who was alongside; only Jakub lost real time."
   },
   {
    "n": 13,
@@ -1168,18 +1185,13 @@
    ],
    "measured": "3 moves, gap 6.7 m",
    "source": "ai",
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#3 TTV/GreMi_Gaming [S0]",
-     "sev": 3,
-     "points": -1
-    }
-   ],
-   "type": "Weaving in front of a close car",
-   "sev": 3,
+   "call": "none",
+   "at_fault": [],
+   "type": "Not weaving",
+   "sev": 0,
    "confidence": "low",
-   "why": "GreMi changed direction 3 times on the straight with fajeckaaa 7 m behind."
+   "why": "Small steering corrections (direction changes of 2.4, 6.5, 2.1 m), not weaving. Weaving means big direction changes.",
+   "round2": true
   },
   {
    "id": "corner_cut-3-304",
@@ -1295,5 +1307,6 @@
    "#15 stijntjegeffie [S14]": -0.5,
    "#50 DevilDriver2396 [S4]": 0
   }
- }
+ },
+ "turns": "official"
 }
