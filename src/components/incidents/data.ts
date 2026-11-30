@@ -109,6 +109,8 @@ export interface LeagueCall {
   watch?: string;
   /** Every contact of the incident in order: seconds after its first contact, the two drivers and the call on it. */
   steps?: IncidentStep[];
+  /** The incident on the game's clock: first contact (t) to the last (te), car slots. */
+  inc?: { t: number; te: number; pair?: number[]; names?: string[] };
 }
 
 export interface IncidentStep {
@@ -294,15 +296,96 @@ function finalCall(inc: RaceIncident, cars: number[], names: string[], calls: Le
     }
   }
   if (!best) return null;
-  const lines = Object.entries(best.lines);
+  return callInfo(best);
+}
+
+/** Who a league call blames, its severity and its explanation. */
+function callInfo(call: LeagueCall) {
+  const lines = Object.entries(call.lines);
   const sevOf = (t: string) => Number(/severity (\d+)\/10/.exec(t)?.[1] ?? 0);
   const fault = lines.filter(([, [p]]) => p < 0);
   const sev = Math.max(0, ...(fault.length ? fault : lines).map(([, [, t]]) => sevOf(t)));
   const why = lines.map(([, [, t]]) => t.split("; ").slice(1).join("; ")).find(Boolean) ?? "";
-  return { call: best, fault: fault.map(([n]) => n), sev, why };
+  return { call, fault: fault.map(([n]) => n), sev, why };
+}
+
+/** A race the AI steward judged (every November 2026 race after the re-judge, and live-judged races): its calls
+ * are the incidents. GreMi, 30 Nov 2026: no incident from the fault engine in the viewer for those races. */
+export const aiJudged = (calls: LeagueCall[]) => calls.some((c) => Object.values(c.lines).some(([, t]) => /\(AI steward\)/.test(t)));
+
+/** The viewer type of an AI steward call, from its type text. */
+export function aiKind(type: string | undefined, faulted: boolean): IncidentKind {
+  const t = (type ?? "").toLowerCase();
+  if (!faulted) return /not an incident|light|no incident|not weaving/.test(t) ? "tap" : "racing";
+  if (/payback|revenge|on purpose|retaliat|take .*out/.test(t)) return "retaliation";
+  if (/rejoin/.test(t)) return "rejoin";
+  if (/lost control|slid|sliding|spin/.test(t)) return "control";
+  if (/lunge|divebomb|dive|not alongside|from far back|braked too late|too quick|too fast/.test(t)) return "lunge";
+  if (/rear|ran into the|hit the car ahead|hit a |tap/.test(t)) return "rear";
+  if (/block|brake check|brake test|braked too early|weav|late move|defen|lift/.test(t)) return "block";
+  return "side";
+}
+
+/** Rows from the AI steward's calls: one per call, on the manifest's incident at that moment when there is one
+ * (its place on the track); a call without contact (brake test, weaving, ...) gets its own row. */
+function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row[] {
+  const name = (car: number) => m.cars[String(car)]?.name ?? `Car ${car}`;
+  const start = m.lap_starts?.[0] ?? chunkStart(m);
+  const at = raceTime(race);
+  const cs = chunkStart(m);
+  const found = incidentsOf(m);
+  const out: Row[] = [];
+  calls.forEach((c, k) => {
+    const t = watchTime(c.watch);
+    if (t == null) return;
+    const info = callInfo(c);
+    let cars = watchCars(c.watch);
+    const near = pickIncident(found, (x) => x, t, cs, (x) => carsOf(x).filter((y) => cars.includes(y)).length);
+    if (!cars.length && near) cars = carsOf(near);
+    const names = cars.length ? cars.map(name) : c.names;
+    const carOf = (n: string) => cars[names.findIndex((x) => driverKey(x) === driverKey(n))];
+    const faultCars = info.fault.map(carOf).filter((x): x is number => x !== undefined);
+    const dur = c.inc ? Math.max(0.5, c.inc.te - c.inc.t) : 1;
+    const base: RaceIncident = near
+      ? { ...near, t0: Math.min(near.t0, t), t1: Math.max(near.t1 ?? near.t0, t + dur) }
+      : { t0: t, t1: t + dur, lap: c.lap ?? 0, dist: 0, x: NaN, z: NaN, contacts: [], drivers: cars.map((car) => ({ car, role: "contact" })) };
+    const kind = aiKind(c.type, info.fault.length > 0);
+    const inc: RaceIncident = {
+      ...base,
+      verdict: {
+        severity: info.sev,
+        at_fault: faultCars[0] ?? null,
+        rule: faultCars.length > 1 ? "R8" : "AI",
+        verdict: info.fault.length ? `${info.fault.join(" + ")} at fault` : kind === "racing" ? "Racing incident" : "Nobody at fault",
+        why: info.why,
+      },
+    };
+    out.push({
+      id: `${race.uid}:ai${k}`,
+      uid: race.uid,
+      race,
+      k,
+      inc,
+      sev: kind === "tap" ? Math.min(info.sev, 1) : info.sev,
+      kind,
+      tap: kind === "tap",
+      cars,
+      names,
+      keys: names.map(driverKey),
+      fault: info.fault.map(driverKey),
+      start,
+      clock0: cs,
+      at,
+      file: c.file,
+      watchAt: t,
+      steps: c.steps,
+    });
+  });
+  return out;
 }
 
 export function rowsOf(race: RaceRef, m: RaceManifest, calls: LeagueCall[] = []): Row[] {
+  if (aiJudged(calls)) return rowsFromCalls(race, m, calls);
   const name = (car: number) => m.cars[String(car)]?.name ?? `Car ${car}`;
   const start = m.lap_starts?.[0] ?? chunkStart(m);
   const at = raceTime(race);
