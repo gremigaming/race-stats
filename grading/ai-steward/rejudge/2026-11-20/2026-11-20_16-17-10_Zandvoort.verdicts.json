@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-20_16-17-10_Zandvoort",
  "track": "Zandvoort",
- "judged_at": "2026-11-30T12:13:36Z",
+ "judged_at": "2026-11-30T12:32:35Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -2093,19 +2093,12 @@
     "#15 vanderdeured [S10]",
     "#21 egeatlas2012 [S12]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#15 vanderdeured [S10]",
-     "sev": 4,
-     "points": -3,
-     "type": "Squeezed a car alongside (no contact)"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Squeezed a car alongside (no contact)",
-   "sev": 4,
-   "confidence": "low",
-   "why": "Lap 1 at 235 km/h vanderdeured moved 2.2 m towards egeatlas, who was alongside (4.2 m overlap): egeatlas had to brake (0.4), closest 0.8 m. Two seconds later the same pair touched (n6).",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2240,13 +2233,13 @@
    "at_fault": [
     {
      "driver": "#20 ERC | Samy #13 [S20]",
-     "sev": 2,
-     "points": -0.5,
+     "sev": 3,
+     "points": -1,
      "type": "Rejoined in front of a close car"
     }
    ],
    "type": "Rejoined in front of a fast car",
-   "sev": 2,
+   "sev": 3,
    "confidence": "medium",
    "why": "Lap 1: Samy came back from a 1.4 s off at 150 km/h with jayferr1269 4 m behind at 261 km/h; jayferr had to go four wheels off to miss him (closest 0 m).",
    "source": "ai"
@@ -2395,19 +2388,12 @@
     "#19 toni2608 [S1]",
     "#3 TTV/GreMi_Gaming [S2]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#19 toni2608 [S1]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Rejoined in front of a close car"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Rejoined in front of a close car",
-   "sev": 2,
-   "confidence": "low",
-   "why": "Lap 1: toni came back from a 2.9 s off at 55 km/h with GreMi 26 m behind at 81 km/h; closest 0.4 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2554,19 +2540,12 @@
     "#8 ItzH1ddegam1ng [S15]",
     "#3 Tk ItzJJ8788 [S14]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#8 ItzH1ddegam1ng [S15]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Rejoined in front of a close car"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Rejoined in front of a close car",
-   "sev": 2,
-   "confidence": "low",
-   "why": "Lap 3: ItzH1ddegam1ng came back from a 13.6 s off at 43 km/h with Tk ItzJJ8788 26 m behind at 102 km/h; closest 0.1 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2611,19 +2590,12 @@
     "#8 ItzH1ddegam1ng [S15]",
     "#3 Tk ItzJJ8788 [S14]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#8 ItzH1ddegam1ng [S15]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Rejoined across the track in front of a car"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Cut back across the track in front of a car",
-   "sev": 2,
-   "confidence": "low",
-   "why": "Lap 3, after going the wrong way: ItzH1ddegam1ng drove back across the track at 40-100 km/h from 18 m off line right in front of Tk ItzJJ8788, who had to move 7 m over; closest 0.1 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2872,20 +2844,18 @@
   "ri": 10,
   "none": 22,
   "no_contact_candidates": 51,
-  "no_contact_faults": 5,
+  "no_contact_faults": 1,
   "points": {
    "#2 Lilleludde2012 [S17]": -8.0,
    "#99 jasonri12 [S19]": -8.0,
    "#86 Overfast-_ [S9]": -5.0,
-   "#15 vanderdeured [S10]": -4.0,
    "#23 K7HYRAX [S13]": -4.0,
    "#8 Stepino81 [S16]": -4.0,
    "#58 NEX [S4]": -3.0,
+   "#20 ERC | Samy #13 [S20]": -1.5,
    "#21 EthanMoonski [S6]": -1.0,
-   "#8 Mergibloxi05 [S3]": -1.0,
-   "#20 ERC | Samy #13 [S20]": -1.0,
-   "#8 ItzH1ddegam1ng [S15]": -1.0,
-   "#19 toni2608 [S1]": -0.5
+   "#15 vanderdeured [S10]": -1.0,
+   "#8 Mergibloxi05 [S3]": -1.0
   }
  }
 }

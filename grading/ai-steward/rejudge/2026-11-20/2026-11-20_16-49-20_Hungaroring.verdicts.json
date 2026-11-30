@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-20_16-49-20_Hungaroring",
  "track": "Hungaroring",
- "judged_at": "2026-11-30T12:17:18Z",
+ "judged_at": "2026-11-30T12:32:35Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -2434,19 +2434,12 @@
     "#8 ItzH1ddegam1ng [S15]",
     "#8 Stepino81 [S10]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#8 ItzH1ddegam1ng [S15]",
-     "sev": 4,
-     "points": -3,
-     "type": "Squeezed a car alongside (no contact)"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Squeezed a car alongside (no contact)",
-   "sev": 4,
-   "confidence": "low",
-   "why": "Lap 1 at 209 km/h ItzH1ddegam1ng moved 3.4 m towards Stepino, ending 2.6 m past the racing line, while Stepino was alongside: Stepino had to brake (0.5) and move 2 m over, closest 0.03 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2479,13 +2472,13 @@
    "at_fault": [
     {
      "driver": "#19 toni2608 [S1]",
-     "sev": 2,
-     "points": -0.5,
+     "sev": 3,
+     "points": -1,
      "type": "Rejoined in front of a close car"
     }
    ],
    "type": "Rejoined in front of a fast car",
-   "sev": 2,
+   "sev": 3,
    "confidence": "medium",
    "why": "Lap 1: toni came back from a 4 s off at 89 km/h with Jakub 8 m behind at 159 km/h; Jakub had to brake (0.75).",
    "source": "ai"
@@ -2820,19 +2813,12 @@
     "#15 vanderdeured [S8]",
     "#3 TTV/GreMi_Gaming [S2]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#15 vanderdeured [S8]",
-     "sev": 4,
-     "points": -3,
-     "type": "Squeezed a car alongside (no contact)"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Squeezed a car alongside (no contact)",
-   "sev": 4,
-   "confidence": "low",
-   "why": "Lap 2 at 134 km/h vanderdeured moved 3.4 m towards GreMi, ending 1.9 m past the racing line, while GreMi was alongside (4.2 m overlap); GreMi had to move 2 m over and lost 22 km/h, closest 0.2 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -3057,15 +3043,15 @@
   "ri": 8,
   "none": 25,
   "no_contact_candidates": 65,
-  "no_contact_faults": 3,
+  "no_contact_faults": 1,
   "points": {
    "#2 jayferr1269 [S6]": -11.0,
-   "#19 toni2608 [S1]": -5.5,
+   "#19 toni2608 [S1]": -6.0,
    "#3 Tk ItzJJ8788 [S11]": -5.0,
-   "#15 vanderdeured [S8]": -4.0,
-   "#8 ItzH1ddegam1ng [S15]": -3.5,
    "#3 TTV/GreMi_Gaming [S2]": -2.0,
-   "#21 EthanMoonski [S4]": -1.0
+   "#15 vanderdeured [S8]": -1.0,
+   "#21 EthanMoonski [S4]": -1.0,
+   "#8 ItzH1ddegam1ng [S15]": -0.5
   }
  }
 }

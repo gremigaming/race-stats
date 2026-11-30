@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-20_15-23-53_Imola",
  "track": "Imola",
- "judged_at": "2026-11-30T12:08:49Z",
+ "judged_at": "2026-11-30T12:32:35Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -1051,13 +1051,13 @@
    "at_fault": [
     {
      "driver": "#3 TTV/GreMi_Gaming [S4]",
-     "sev": 2,
-     "points": -0.5,
+     "sev": 3,
+     "points": -1,
      "type": "Rejoined in front of a close car"
     }
    ],
    "type": "Rejoined in front of a close car",
-   "sev": 2,
+   "sev": 3,
    "confidence": "low",
    "why": "Lap 1: GreMi came back from a 0.8 s off at 172 km/h with NEX 5 m behind at 196 km/h; NEX had to brake (+0.75), closest 0.4 m.",
    "source": "ai"
@@ -1105,19 +1105,12 @@
     "#3 Jessey_ll [S5]",
     "#8 niet_Lars123 [S1]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#3 Jessey_ll [S5]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Rejoined in front of a close car"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Rejoined in front of a fast car",
-   "sev": 2,
-   "confidence": "low",
-   "why": "Lap 1: Jessey came back from a 1.1 s off at 152 km/h with niet_Lars 24 m behind at 209 km/h; closest 0.5 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -1508,15 +1501,15 @@
   "ri": 2,
   "none": 9,
   "no_contact_candidates": 29,
-  "no_contact_faults": 3,
+  "no_contact_faults": 2,
   "points": {
    "#8 ItzH1ddegam1ng [S0]": -4.0,
    "#8 Mergibloxi05 [S6]": -3.0,
    "#19 toni2608 [S3]": -3.0,
-   "#3 Jessey_ll [S5]": -1.5,
+   "#3 Jessey_ll [S5]": -1.0,
+   "#3 TTV/GreMi_Gaming [S4]": -1.0,
    "#2 Florian_v_Rongen [S2]": -0.5,
-   "#58 NEX [S7]": -0.5,
-   "#3 TTV/GreMi_Gaming [S4]": -0.5
+   "#58 NEX [S7]": -0.5
   }
  }
 }

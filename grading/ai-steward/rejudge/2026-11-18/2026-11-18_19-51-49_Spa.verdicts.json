@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-18_19-51-49_Spa",
  "track": "Spa",
- "judged_at": "2026-11-30T12:08:49Z",
+ "judged_at": "2026-11-30T12:32:35Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -990,13 +990,13 @@
    "at_fault": [
     {
      "driver": "#2 Alexowitsh77 [S9]",
-     "sev": 2,
-     "points": -0.5,
+     "sev": 3,
+     "points": -1,
      "type": "Unsafe rejoin"
     }
    ],
    "type": "Unsafe rejoin in front of a car",
-   "sev": 2,
+   "sev": 3,
    "confidence": "medium",
    "why": "Lap 1: Alexowitsh came back from the run-off at 139 km/h with Stepino 7 m behind at 155 km/h; Stepino had to steer away (0.5), closest 0.45 m.",
    "source": "ai"
@@ -1078,19 +1078,12 @@
     "#8 ItzH1ddegam1ng [S10]",
     "#2 Alexowitsh77 [S9]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#8 ItzH1ddegam1ng [S10]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Unsafe rejoin"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Unsafe rejoin in front of a car",
-   "sev": 2,
+   "sev": 0,
    "confidence": "medium",
-   "why": "Lap 1: ItzH1ddegam1ng rejoined at 63 km/h with Alexowitsh 8 m behind; Alexowitsh had to steer away, closest 0.14 m.",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -1398,19 +1391,12 @@
     "#2 Alexowitsh77 [S9]",
     "#19 DDRK [S8]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#2 Alexowitsh77 [S9]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Unsafe rejoin"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Unsafe rejoin in front of a car",
-   "sev": 2,
-   "confidence": "low",
-   "why": "Alexowitsh came back on at 71 km/h with DDRK 12 m behind; closest 2.1 m, DDRK steered away a little.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -1575,19 +1561,12 @@
     "#20 QDR_SHW1KS [S6]",
     "#3 TTV/GreMi_Gaming [S0]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#20 QDR_SHW1KS [S6]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Unsafe rejoin"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Unsafe rejoin in front of a car",
-   "sev": 2,
-   "confidence": "low",
-   "why": "Last lap: QDR rejoined at 64 km/h with GreMi 21 m behind at 84 km/h; closest 0.8 m, GreMi steered away and lost 12 km/h.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   }
  ],
@@ -1598,16 +1577,14 @@
   "ri": 3,
   "none": 10,
   "no_contact_candidates": 40,
-  "no_contact_faults": 5,
+  "no_contact_faults": 2,
   "points": {
    "#19 toni2608 [S5]": -6.5,
    "#19 DDRK [S8]": -3.0,
    "#69 Ayrton_Senna109 [S4]": -2.0,
    "#8 Stepino81 [S1]": -1.0,
    "#2 Alexowitsh77 [S9]": -1.0,
-   "#86 Overfast-_ [S3]": -0.5,
-   "#8 ItzH1ddegam1ng [S10]": -0.5,
-   "#20 QDR_SHW1KS [S6]": -0.5
+   "#86 Overfast-_ [S3]": -0.5
   }
  }
 }

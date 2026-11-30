@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-20_17-07-11_Losail",
  "track": "Losail",
- "judged_at": "2026-11-30T12:18:25Z",
+ "judged_at": "2026-11-30T12:32:36Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -1956,19 +1956,12 @@
     "#23 K7HYRAX [S7]",
     "#15 stijntjegeffie [S14]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#23 K7HYRAX [S7]",
-     "sev": 4,
-     "points": -3,
-     "type": "Squeezed a car alongside (no contact)"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Squeezed a car alongside (no contact)",
-   "sev": 4,
-   "confidence": "low",
-   "why": "Lap 1 at 209 km/h K7HYRAX moved 4.6 m towards stijntjegeffi, who was alongside (3.6 m overlap): stijntje had to brake (0.45) and move 2 m over; they were wheel to wheel (closest 0 m).",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -1997,19 +1990,12 @@
     "#8 niet_Lars123 [S0]",
     "#13 Jakubm18_F1 [S9]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#8 niet_Lars123 [S0]",
-     "sev": 4,
-     "points": -3,
-     "type": "Squeezed a car alongside (no contact)"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Squeezed a car alongside (no contact)",
-   "sev": 4,
-   "confidence": "low",
-   "why": "Lap 1 at 195 km/h niet_Lars moved 5.5 m towards Jakub, who was alongside (1.6 m overlap): Jakub had to brake (0.7), closest 0.5 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2038,19 +2024,12 @@
     "#2 [QDR] PuckyFucky [S4]",
     "#8 niet_Lars123 [S0]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#2 [QDR] PuckyFucky [S4]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Rejoined in front of a close car"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Rejoined in front of a fast car",
-   "sev": 2,
+   "sev": 0,
    "confidence": "medium",
-   "why": "Lap 1: PuckyFucky came back from a 2 s off at 135 km/h with niet_Lars 9 m behind at 203 km/h; closest 0.1 m.",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2283,19 +2262,12 @@
     "#2 [QDR] PuckyFucky [S4]",
     "#8 ItzH1ddegam1ng [S13]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#2 [QDR] PuckyFucky [S4]",
-     "sev": 4,
-     "points": -3,
-     "type": "Squeezed a car alongside (no contact)"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Squeezed a car alongside (no contact)",
-   "sev": 4,
-   "confidence": "low",
-   "why": "Lap 2 into the corner at 118 km/h PuckyFucky moved 3.5 m towards ItzH1ddegam1ng, ending 1.5 m past the racing line, while ItzH was alongside: ItzH had to steer away (0.6) and brake, closest 0.1 m.",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -2577,13 +2549,10 @@
   "ri": 5,
   "none": 32,
   "no_contact_candidates": 36,
-  "no_contact_faults": 4,
+  "no_contact_faults": 0,
   "points": {
    "#21 SRT rbn [S12]": -8.0,
    "#8 Stepino81 [S8]": -8.0,
-   "#2 [QDR] PuckyFucky [S4]": -3.5,
-   "#23 K7HYRAX [S7]": -3.0,
-   "#8 niet_Lars123 [S0]": -3.0,
    "#2 jayferr1269 [S5]": -2.0
   }
  }

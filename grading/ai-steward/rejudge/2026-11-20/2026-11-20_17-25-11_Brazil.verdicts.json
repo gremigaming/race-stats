@@ -1,7 +1,7 @@
 {
  "recording": "2026-11-20_17-25-11_Brazil",
  "track": "Brazil",
- "judged_at": "2026-11-30T12:19:31Z",
+ "judged_at": "2026-11-30T12:32:36Z",
  "steward": "AI steward, November re-judge (batch 18-22 Nov)",
  "rules": "REJUDGE.md + rejudge/metrics.md (option D)",
  "wet": false,
@@ -2411,19 +2411,12 @@
     "#8 Stepino81 [S6]",
     "#21 SRT rbn [S8]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#8 Stepino81 [S6]",
-     "sev": 4,
-     "points": -3,
-     "type": "Squeezed a car alongside (no contact)"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Squeezed a car off the track (no contact)",
-   "sev": 4,
+   "sev": 0,
    "confidence": "medium",
-   "why": "Lap 3 at 256 km/h Stepino moved 4.8 m towards SRT rbn, who was alongside, and ran him off: SRT went four wheels off and lost 72 km/h, closest 0 m.",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -3353,19 +3346,12 @@
     "#2 jayferr1269 [S4]",
     "#58 NEX [S3]"
    ],
-   "call": "fault",
-   "at_fault": [
-    {
-     "driver": "#2 jayferr1269 [S4]",
-     "sev": 2,
-     "points": -0.5,
-     "type": "Rejoined in front of a close car"
-    }
-   ],
+   "call": "none",
+   "at_fault": [],
    "type": "Rejoined in front of a close car",
-   "sev": 2,
+   "sev": 0,
    "confidence": "medium",
-   "why": "Lap 18: jayferr1269 came back from a 2.5 s off at 197 km/h with NEX 8 m behind; closest 0 m.",
+   "why": "Close, but below the no-contact bar: a fault needs the cars clearly alongside (2.5 m or more) or close behind, and a hard brake, swerve or wheels off from the other car. That did not all happen here.",
    "source": "ai"
   },
   {
@@ -3393,14 +3379,13 @@
   "ri": 6,
   "none": 30,
   "no_contact_candidates": 74,
-  "no_contact_faults": 2,
+  "no_contact_faults": 0,
   "points": {
-   "#8 Stepino81 [S6]": -14.0,
+   "#8 Stepino81 [S6]": -11.0,
    "#8 niet_Lars123 [S0]": -8.0,
    "#15 vanderdeured [S5]": -5.0,
    "#21 SRT rbn [S8]": -5.0,
-   "#19 toni2608 [S1]": -4.5,
-   "#2 jayferr1269 [S4]": -0.5
+   "#19 toni2608 [S1]": -4.5
   }
  }
 }
