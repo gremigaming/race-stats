@@ -1,0 +1,1468 @@
+{
+ "recording": "2026-11-28_14-59-56_Las_Vegas",
+ "track": "Las Vegas",
+ "judged_at": "2026-11-30T12:02:55Z",
+ "steward": "AI steward, November re-judge (batch 25-29 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:08.0",
+   "lap": 1,
+   "cars": [
+    "#69 CryWoLi [S14]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S4]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:08.0",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Dive from too far back into T2",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Lap 1 into T2 Stepino came from 3 m behind at turn-in (closing 38 km/h, braking 33% later than his own laps) and moved 2.4-5 m beyond his line into CryWoLi, who lost a place. A dive like that counts the same whatever the outcome.",
+   "lines_at_fault": [
+    "#8 Stepino81 [S4]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 2,
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S9]",
+    "#21 EthanMoonski [S7]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S9]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "0:08.9",
+       "sev": 1
+      }
+     ]
+    },
+    {
+     "driver": "#21 EthanMoonski [S7]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:09.6",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: inside car moved across into the car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M4 inside car moved across into the car alongside (3.2 m); M1 ran into the car ahead (best overlap -0.2 m, closing 18 km/h); M1 ran into the car ahead (best overlap -0.3 m, closing 16 km/h). Small severity only.",
+   "lines_at_fault": [
+    "#13 SRSRawer [S9]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#13 SRSRawer",
+    "#21 EthanMoonski"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 3,
+   "time": "0:13.9",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S5]",
+    "#50 DevilDriver2396 [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#50 DevilDriver2396 [S0]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "0:13.9",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: inside car moved across into the car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M4 inside car moved across into the car alongside (1.9 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#50 DevilDriver2396"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 4,
+   "time": "0:14.3",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 GodRichardfalamo [S12]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:14.3",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#69 GodRichardfalamo lost 0.5 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.1 m, closing 16 km/h); M6b possible late block (front moved 3.0 m, closing 16 km/h): check. Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#69 GodRichardfalamo"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 5,
+   "time": "0:28.9",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S10]",
+    "#38 NXS Senpaioza [S13]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#38 NXS Senpaioza [S13]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:28.9",
+       "sev": 4
+      }
+     ]
+    },
+    {
+     "driver": "#15 vanderdeured [S10]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "0:29.8",
+       "sev": 5
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside enough + ran in from far back",
+   "sev": 5,
+   "confidence": "low",
+   "why": "Lap 1 into T4 Senpaioza was not quite alongside at turn-in (1.8 m, needs 2.5) and drifted 0.9 m beyond his line into GodRichardfalamo, who lost 4.7 s and seven places. At the apex vanderdeured came from 9 m back 1 s before, closing 30 km/h, and hit Senpaioza (1.3 s lost).",
+   "lines_at_fault": [
+    "#15 vanderdeured [S10]"
+   ],
+   "lines_agree": false,
+   "lines_note": "The lines see both on their lines for the first touch; the overlap at turn-in (1.8 m) is under the 2.5 m alongside line.",
+   "metric_draft": [
+    "#15 vanderdeured",
+    "#38 NXS Senpaioza"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 6,
+   "time": "0:30.1",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S9]",
+    "#3 TTV/GreMi_Gaming [S1]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S1]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:30.1",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: not alongside enough",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#3 TTV/GreMi_Gaming lost 0.5 s), but the numbers show a wrong move: M2 not alongside enough (-1.6 m overlap at turn-in, needs 2.5); M4 inside car moved across into the car alongside (3.1 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 7,
+   "time": "0:31.2",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S11]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 jayferr1269 [S11]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "0:31.2",
+       "sev": 3
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside, tapped the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 T4 apex: jayferr was not alongside (-0.2 m, -3.5 m just before), closed 19 km/h and tapped KLI_DAGOON, who was on his line; jayferr spun (11.4 s), KLI lost 0.75 s.",
+   "lines_at_fault": [
+    "#2 jayferr1269 [S11]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#2 jayferr1269"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 8,
+   "time": "0:38.5",
+   "lap": 1,
+   "cars": [
+    "#69 CryWoLi [S14]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S4]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "0:38.5",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: turned in too early on a car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#69 CryWoLi lost 0.4 s), but the numbers show a wrong move: M3 turned in too early on a car alongside (0.7 m beyond its line). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 9,
+   "time": "0:40.3",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S10]",
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Senpaioza and vanderdeured brushed into T5 on lap 1; 0.7 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 10,
+   "time": "0:44.4",
+   "lap": 1,
+   "cars": [
+    "#69 CryWoLi [S14]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino and CryWoLi touched at the T6 apex; 0.2 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#69 CryWoLi"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 11,
+   "time": "0:47.5",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S10]",
+    "#38 NXS Senpaioza [S13]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S10]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:47.8",
+       "sev": 2
+      }
+     ]
+    },
+    {
+     "driver": "#38 NXS Senpaioza [S13]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:47.5",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#15 vanderdeured lost 0.6 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.6 m, closing 12 km/h); M1 ran into the car ahead (best overlap -0.6 m, closing 19 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#15 vanderdeured",
+    "#38 NXS Senpaioza"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 12,
+   "time": "1:02.5",
+   "lap": 1,
+   "cars": [
+    "#38 NXS Senpaioza [S13]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#38 NXS Senpaioza [S13]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:02.5",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.9 m, closing 12 km/h). Small severity only.",
+   "lines_at_fault": [
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#38 NXS Senpaioza"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 13,
+   "time": "1:24.1",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S5]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 14,
+   "time": "1:31.6",
+   "lap": 1,
+   "cars": [
+    "#38 NXS Senpaioza [S13]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#38 NXS Senpaioza [S13]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:31.6",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.2 m, closing 10 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#38 NXS Senpaioza"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 15,
+   "time": "2:54.4",
+   "lap": 2,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S7]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "2:54.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap 0.2 m, closing 13 km/h); M6b possible late block (front moved 1.8 m, closing 13 km/h): check. Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#21 EthanMoonski"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 16,
+   "time": "2:59.4",
+   "lap": 2,
+   "cars": [
+    "#69 CryWoLi [S14]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "2:59.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.6 m, closing 11 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 17,
+   "time": "3:19.0",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S7]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "3:19.0",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.7 m, closing 14 km/h); M6 moved across on a straight into a car alongside (1.1 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#21 EthanMoonski"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 18,
+   "time": "3:38.6",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#69 CryWoLi [S14]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Small taps in a three-car fight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "CryWoLi, Stepino and Ethan fought through T4 with three small taps; nobody lost more than 0.6 s.",
+   "lines_at_fault": [
+    "#21 EthanMoonski [S7]",
+    "#8 Stepino81 [S4]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#21 EthanMoonski",
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 19,
+   "time": "3:49.9",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#69 CryWoLi [S14]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Small taps in a three-car fight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Low-speed taps through T5-T6 (6 km/h); losses about 0.6 s each.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#21 EthanMoonski",
+    "#69 CryWoLi"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 20,
+   "time": "3:52.9",
+   "lap": 3,
+   "cars": [
+    "#50 DevilDriver2396 [S0]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 21,
+   "time": "4:11.6",
+   "lap": 3,
+   "cars": [
+    "#69 CryWoLi [S14]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "4:11.6",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Moved across a car alongside, small",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "At the T7 apex Stepino, on the inside, came 1.7 m beyond his line into CryWoLi, who was alongside (3.8 m); both lost about 0.5 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 22,
+   "time": "4:15.3",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S9]",
+    "#3 TTV/GreMi_Gaming [S1]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S1]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "4:15.3",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#13 SRSRawer lost 0.4 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.4 m, closing 3 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 23,
+   "time": "4:19.3",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "4:19.3",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Moved across on the straight, small",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "On the straight Stepino moved 1.6 m beyond his line into Ethan, who was alongside (2.7 m); only Stepino lost out (two places).",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 24,
+   "time": "4:50.1",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Moving back to the racing line as a car closes",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "On the straight Ethan moved back to the racing line (2.9 m) as Senpaioza closed 17 km/h without being alongside (-0.1 m): Senpaioza should have backed out and Ethan could have left more space. Ethan lost 0.5 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#38 NXS Senpaioza"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 25,
+   "time": "5:01.4",
+   "lap": 4,
+   "cars": [
+    "#13 SRSRawer [S9]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 26,
+   "time": "5:30.3",
+   "lap": 4,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S7]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "5:30.3",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.8 m, closing 6 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#21 EthanMoonski"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 27,
+   "time": "5:32.4",
+   "lap": 4,
+   "cars": [
+    "#15 vanderdeured [S10]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 28,
+   "time": "6:05.1",
+   "lap": 4,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Senpaioza and Ethan brushed side by side; 0.3 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 29,
+   "time": "6:43.7",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396 [S0]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#50 DevilDriver2396 lost 0.5 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 30,
+   "time": "6:52.3",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396 [S0]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#50 DevilDriver2396 lost 0.3 s; #83 Outdoorflame83 off 0.5 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 31,
+   "time": "6:58.2",
+   "lap": 5,
+   "cars": [
+    "#38 NXS Senpaioza [S13]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side, neither left his line",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Senpaioza and CryWoLi were side by side from T5 to T6 (2.7-4 m); both stayed near their lines (-0.1 / -0.8 m) and neither line avoids the touch. Senpaioza lost 1.1 s and a place.",
+   "lines_at_fault": [
+    "#69 CryWoLi [S14]"
+   ],
+   "lines_agree": false,
+   "lines_note": "The lines put CryWoLi 0.6 m towards Senpaioza, but the fact sheet has him 0.8 m away from his line and no line avoids the touch.",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 32,
+   "time": "7:45.0",
+   "lap": 5,
+   "cars": [
+    "#38 NXS Senpaioza [S13]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-13-8-8",
+   "kind": "near_miss",
+   "time": "0:08.8",
+   "lap": 1,
+   "cars": [
+    "#38 NXS Senpaioza [S13]",
+    "#2 Prijo_1926 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lap 1 into T1",
+   "why": "Lap 1 into T1: Senpaioza moved towards Prijo while following the corner; the braking was for T1 and nobody lost anything.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-12-14-8",
+   "kind": "near_miss",
+   "time": "0:08.8",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lap 1 into T1",
+   "why": "Lap 1 into T1: GodRichardfalamo followed the corner towards CryWoLi, who braked for T1; they stayed 0.6 m apart.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-11-8-12",
+   "kind": "near_miss",
+   "time": "0:12.3",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S11]",
+    "#2 Prijo_1926 [S8]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 8.1 m move with 0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-10-13-12",
+   "kind": "near_miss",
+   "time": "0:12.3",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S10]",
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-10-13-15",
+   "kind": "near_miss",
+   "time": "0:15.9",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S10]",
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-9-17",
+   "kind": "near_miss",
+   "time": "0:17.5",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#13 SRSRawer [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-9-18",
+   "kind": "near_miss",
+   "time": "0:18.7",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#13 SRSRawer [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-12-27",
+   "kind": "near_miss",
+   "time": "0:27.3",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.0 m move with -0.6 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-14-28",
+   "kind": "near_miss",
+   "time": "0:28.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S4]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-12-28",
+   "kind": "near_miss",
+   "time": "0:28.7",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 1.9 m move with 0.2 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-10-12-30",
+   "kind": "near_miss",
+   "time": "0:30.1",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S10]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:27.9 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "wrong_way-11-32",
+   "kind": "wrong_way",
+   "time": "0:32.3",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Spin",
+   "why": "jayferr was spinning after his tap on KLI_DAGOON at T4 (0:31), not driving against the field.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-11-12-36",
+   "kind": "near_miss",
+   "time": "0:36.9",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S11]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.5 m move with 0.7 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-12-11-36",
+   "kind": "near_miss",
+   "time": "0:36.9",
+   "lap": 1,
+   "cars": [
+    "#69 GodRichardfalamo [S12]",
+    "#2 jayferr1269 [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.2 m move with 0.7 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-0-86",
+   "kind": "near_miss",
+   "time": "1:26.2",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S5]",
+    "#50 DevilDriver2396 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 4.4 m move with -0.6 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-8-12-95",
+   "kind": "near_miss",
+   "time": "1:35.0",
+   "lap": 1,
+   "cars": [
+    "#2 Prijo_1926 [S8]",
+    "#69 GodRichardfalamo [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.2 m move with -0.4 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-14-123",
+   "kind": "near_miss",
+   "time": "2:03.6",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S4]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.0 m move with -0.4 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-13-125",
+   "kind": "near_miss",
+   "time": "2:05.9",
+   "lap": 2,
+   "cars": [
+    "#13 SRSRawer [S9]",
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.11, steer away 0.18, 0 wheels off, +7 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-2-135",
+   "kind": "near_miss",
+   "time": "2:15.1",
+   "lap": 2,
+   "cars": [
+    "#50 DevilDriver2396 [S0]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.17, steer away 0.49, 0 wheels off, +9 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-0-138",
+   "kind": "near_miss",
+   "time": "2:18.8",
+   "lap": 2,
+   "cars": [
+    "#83 Outdoorflame83 [S2]",
+    "#50 DevilDriver2396 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.03, 0 wheels off, +0 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-1-9-185",
+   "kind": "near_miss",
+   "time": "3:05.0",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#13 SRSRawer [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.04, steer away 0.17, 0 wheels off, +1 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-2-195",
+   "kind": "near_miss",
+   "time": "3:15.5",
+   "lap": 3,
+   "cars": [
+    "#20 QDR_SHW1KS [S5]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#20 QDR_SHW1KS [S5]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4,
+   "type": "Failed take-out: moved into a car alongside",
+   "why": "QDR moved 2.5 m towards Outdoorflame, who was alongside (1.8 m) and had to steer away (0.62); no contact and no time lost. Judged as a light side hit.",
+   "confidence": "low"
+  },
+  {
+   "id": "near_miss-6-0-213",
+   "kind": "near_miss",
+   "time": "3:33.0",
+   "lap": 3,
+   "cars": [
+    "#86 Overfast-_ [S6]",
+    "#50 DevilDriver2396 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.5 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-1-214",
+   "kind": "near_miss",
+   "time": "3:34.4",
+   "lap": 3,
+   "cars": [
+    "#62 KLI_DAGOON [S3]",
+    "#3 TTV/GreMi_Gaming [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.0 m move with 0.2 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-9-233",
+   "kind": "near_miss",
+   "time": "3:53.5",
+   "lap": 3,
+   "cars": [
+    "#62 KLI_DAGOON [S3]",
+    "#13 SRSRawer [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.12, steer away 0.41, 0 wheels off, +15 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-14-234",
+   "kind": "near_miss",
+   "time": "3:54.5",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 3:48.9 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-3-234",
+   "kind": "near_miss",
+   "time": "3:54.9",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S9]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.38, 0 wheels off, +27 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-7-237",
+   "kind": "near_miss",
+   "time": "3:57.7",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S4]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.02, 0 wheels off, +4 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-4-238",
+   "kind": "near_miss",
+   "time": "3:58.6",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#8 Stepino81 [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.12, 0 wheels off, -2 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-14-247",
+   "kind": "near_miss",
+   "time": "4:07.4",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S4]",
+    "#69 CryWoLi [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 4:10.6 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-7-254",
+   "kind": "near_miss",
+   "time": "4:14.5",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S4]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 4:18.3 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-3-261",
+   "kind": "near_miss",
+   "time": "4:21.7",
+   "lap": 3,
+   "cars": [
+    "#13 SRSRawer [S9]",
+    "#62 KLI_DAGOON [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.0 m move with -0.9 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-13-387",
+   "kind": "near_miss",
+   "time": "6:27.8",
+   "lap": 5,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#38 NXS Senpaioza [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.0 m move with -0.4 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 32,
+  "no_contact_candidates": 33,
+  "faults": 16,
+  "both": 3,
+  "ri": 2,
+  "none": 44,
+  "points": {
+   "#15 vanderdeured": -5.5,
+   "#8 Stepino81": -4.5,
+   "#38 NXS Senpaioza": -4.5,
+   "#20 QDR_SHW1KS": -3,
+   "#21 EthanMoonski": -1.5,
+   "#2 jayferr1269": -1,
+   "#69 GodRichardfalamo": -0.5,
+   "#3 TTV/GreMi_Gaming": -0.5
+  }
+ }
+}

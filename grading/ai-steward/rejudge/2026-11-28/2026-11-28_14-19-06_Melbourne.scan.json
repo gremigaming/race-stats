@@ -1,0 +1,680 @@
+{
+"recording": "2026-11-28_14-19-06_Melbourne",
+"track": "Melbourne",
+"scanned_until": 463.4,
+"field_line_cover": 0.982,
+"laps_total": 5,
+"candidates": [
+{
+"id": "contact-0-3-8",
+"kind": "contact",
+"t": 8.2,
+"te": 8.4,
+"time": "0:08.2",
+"lap": 1,
+"cars": [
+"#21 EthanMoonski [S0]",
+"#2 jayferr1269 [S3]"
+],
+"car_ids": [
+0,
+3
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 1,
+"severity": 1
+},
+{
+"id": "near_miss-0-3-19",
+"kind": "near_miss",
+"t": 19.5,
+"te": 19.5,
+"time": "0:19.5",
+"lap": 1,
+"cars": [
+"#21 EthanMoonski [S0]",
+"#2 jayferr1269 [S3]"
+],
+"car_ids": [
+0,
+3
+],
+"host": false,
+"moved_toward_m": 1.9,
+"other_moved_away_m": 0.2,
+"min_gap_m": 0.19,
+"overlap_m": 2.3,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.21,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": null
+},
+"speed": 176
+},
+{
+"id": "near_miss-5-1-24",
+"kind": "near_miss",
+"t": 24.0,
+"te": 24.1,
+"time": "0:24.0",
+"lap": 1,
+"cars": [
+"#3 TTV/GreMi_Gaming [S5]",
+"#15 vanderdeured [S1]"
+],
+"car_ids": [
+5,
+1
+],
+"host": true,
+"moved_toward_m": 2.0,
+"other_moved_away_m": 0.4,
+"min_gap_m": 0.43,
+"overlap_m": -0.8,
+"other_reaction": {
+"extra_brake": 0.26,
+"steer_away": 0.31,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 143
+},
+{
+"id": "near_miss-5-1-25",
+"kind": "near_miss",
+"t": 25.2,
+"te": 26.1,
+"time": "0:25.2",
+"lap": 1,
+"cars": [
+"#3 TTV/GreMi_Gaming [S5]",
+"#15 vanderdeured [S1]"
+],
+"car_ids": [
+5,
+1
+],
+"host": true,
+"moved_toward_m": 3.7,
+"other_moved_away_m": 1.5,
+"min_gap_m": 0.16,
+"overlap_m": -0.9,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.31,
+"wheels_off": 0,
+"max_slip": 2,
+"slower_than_normal_kmh": null
+},
+"speed": 142
+},
+{
+"id": "unsafe_rejoin-5-4-36",
+"kind": "unsafe_rejoin",
+"t": 36.6,
+"te": 37.6,
+"time": "0:36.6",
+"lap": 1,
+"cars": [
+"#3 TTV/GreMi_Gaming [S5]",
+"#62 KLI_DAGOON [S4]"
+],
+"car_ids": [
+5,
+4
+],
+"host": true,
+"off_s": 0.9,
+"rejoin_speed": 196,
+"other_speed": 212,
+"other_behind_m": 30,
+"min_gap_m": 9.0,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.94,
+"wheels_off": 0,
+"max_slip": 3,
+"slower_than_normal_kmh": null
+}
+},
+{
+"id": "contact-1-3-5-63",
+"kind": "contact",
+"t": 63.7,
+"te": 66.1,
+"time": "1:03.7",
+"lap": 1,
+"cars": [
+"#15 vanderdeured [S1]",
+"#2 jayferr1269 [S3]",
+"#3 TTV/GreMi_Gaming [S5]"
+],
+"car_ids": [
+1,
+3,
+5
+],
+"host": true,
+"complete": 1.0,
+"touches": 2,
+"facts_n": 2,
+"severity": 2
+},
+{
+"id": "near_miss-3-5-94",
+"kind": "near_miss",
+"t": 94.5,
+"te": 95.2,
+"time": "1:34.5",
+"lap": 2,
+"cars": [
+"#2 jayferr1269 [S3]",
+"#3 TTV/GreMi_Gaming [S5]"
+],
+"car_ids": [
+3,
+5
+],
+"host": true,
+"moved_toward_m": 6.8,
+"other_moved_away_m": 3.3,
+"min_gap_m": 1.19,
+"overlap_m": 2.8,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.08,
+"wheels_off": 0,
+"max_slip": 1,
+"slower_than_normal_kmh": 35
+},
+"speed": 182
+},
+{
+"id": "near_miss-1-3-98",
+"kind": "near_miss",
+"t": 98.8,
+"te": 98.9,
+"time": "1:38.8",
+"lap": 2,
+"cars": [
+"#15 vanderdeured [S1]",
+"#2 jayferr1269 [S3]"
+],
+"car_ids": [
+1,
+3
+],
+"host": false,
+"moved_toward_m": 2.2,
+"other_moved_away_m": 0.8,
+"min_gap_m": 0.12,
+"overlap_m": -0.2,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.06,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": 26
+},
+"speed": 275
+},
+{
+"id": "contact-1-3-106",
+"kind": "contact",
+"t": 106.7,
+"te": 106.8,
+"time": "1:46.7",
+"lap": 2,
+"cars": [
+"#15 vanderdeured [S1]",
+"#2 jayferr1269 [S3]"
+],
+"car_ids": [
+1,
+3
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 3,
+"severity": 1
+},
+{
+"id": "unsafe_rejoin-1-4-118",
+"kind": "unsafe_rejoin",
+"t": 118.3,
+"te": 119.4,
+"time": "1:58.3",
+"lap": 2,
+"cars": [
+"#15 vanderdeured [S1]",
+"#62 KLI_DAGOON [S4]"
+],
+"car_ids": [
+1,
+4
+],
+"host": false,
+"off_s": 1.0,
+"rejoin_speed": 157,
+"other_speed": 193,
+"other_behind_m": 54,
+"min_gap_m": -1.32,
+"contact": false,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.96,
+"wheels_off": 0,
+"max_slip": 3,
+"slower_than_normal_kmh": 2
+}
+},
+{
+"id": "wrong_way-1-120",
+"kind": "wrong_way",
+"t": 120.3,
+"te": 121.4,
+"time": "2:00.3",
+"lap": 2,
+"cars": [
+"#15 vanderdeured [S1]"
+],
+"car_ids": [
+1
+],
+"host": false,
+"seconds": 1.1,
+"max_speed": 59,
+"cars_close": [
+"#62 KLI_DAGOON [S4]"
+]
+},
+{
+"id": "contact-2-6-293",
+"kind": "contact",
+"t": 293.7,
+"te": 293.9,
+"time": "4:53.7",
+"lap": 4,
+"cars": [
+"#8 Stepino81 [S2]",
+"#86 Overfast-_ [S6]"
+],
+"car_ids": [
+2,
+6
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 4,
+"severity": 2
+},
+{
+"id": "near_miss-2-6-300",
+"kind": "near_miss",
+"t": 300.1,
+"te": 300.1,
+"time": "5:00.1",
+"lap": 4,
+"cars": [
+"#8 Stepino81 [S2]",
+"#86 Overfast-_ [S6]"
+],
+"car_ids": [
+2,
+6
+],
+"host": false,
+"moved_toward_m": 6.0,
+"other_moved_away_m": 3.8,
+"min_gap_m": 1.13,
+"overlap_m": 0.6,
+"other_reaction": {
+"extra_brake": 0.0,
+"steer_away": 0.09,
+"wheels_off": 0,
+"max_slip": 0,
+"slower_than_normal_kmh": 105
+},
+"speed": 58
+},
+{
+"id": "contact-4-6-339",
+"kind": "contact",
+"t": 339.3,
+"te": 339.6,
+"time": "5:39.3",
+"lap": 5,
+"cars": [
+"#62 KLI_DAGOON [S4]",
+"#86 Overfast-_ [S6]"
+],
+"car_ids": [
+4,
+6
+],
+"host": false,
+"complete": 1.0,
+"touches": 1,
+"facts_n": 5,
+"severity": 2
+},
+{
+"id": "weave-0-5-364",
+"kind": "weave",
+"t": 364.4,
+"te": 370.6,
+"time": "6:04.4",
+"lap": 5,
+"cars": [
+"#21 EthanMoonski [S0]",
+"#3 TTV/GreMi_Gaming [S5]"
+],
+"car_ids": [
+0,
+5
+],
+"host": true,
+"moves": 5,
+"gap_m": 6.0
+}
+],
+"game_contacts": 6,
+"game_penalties": [
+{
+"t": 12.345,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 0,
+"other": 3,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#21 EthanMoonski [S0]"
+},
+{
+"t": 26.249,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#21 EthanMoonski [S0]"
+},
+{
+"t": 26.757,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+},
+{
+"t": 36.526,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#21 EthanMoonski [S0]"
+},
+{
+"t": 36.836,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+},
+{
+"t": 56.212,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 4,
+"other": 255,
+"time": 255,
+"lap": 1,
+"places": 0,
+"car_name": "#62 KLI_DAGOON [S4]"
+},
+{
+"t": 90.011,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#21 EthanMoonski [S0]"
+},
+{
+"t": 90.036,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 0,
+"other": 255,
+"time": 2,
+"lap": 2,
+"places": 0,
+"car_name": "#21 EthanMoonski [S0]"
+},
+{
+"t": 90.46,
+"code": "PENA",
+"penalty": 5,
+"infringement": 7,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#8 Stepino81 [S2]"
+},
+{
+"t": 93.678,
+"code": "PENA",
+"penalty": 5,
+"infringement": 7,
+"car": 4,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#62 KLI_DAGOON [S4]"
+},
+{
+"t": 105.775,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 2,
+"other": 255,
+"time": 255,
+"lap": 2,
+"places": 0,
+"car_name": "#8 Stepino81 [S2]"
+},
+{
+"t": 178.357,
+"code": "PENA",
+"penalty": 5,
+"infringement": 7,
+"car": 3,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#2 jayferr1269 [S3]"
+},
+{
+"t": 197.019,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 0,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#21 EthanMoonski [S0]"
+},
+{
+"t": 254.352,
+"code": "PENA",
+"penalty": 5,
+"infringement": 7,
+"car": 5,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#3 TTV/GreMi_Gaming [S5]"
+},
+{
+"t": 264.77,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 3,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+},
+{
+"t": 264.812,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 1,
+"other": 255,
+"time": 2,
+"lap": 3,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+},
+{
+"t": 297.77,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 2,
+"other": 6,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#8 Stepino81 [S2]"
+},
+{
+"t": 297.83,
+"code": "PENA",
+"penalty": 5,
+"infringement": 4,
+"car": 6,
+"other": 2,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#86 Overfast-_ [S6]"
+},
+{
+"t": 304.976,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+},
+{
+"t": 347.746,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 4,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+},
+{
+"t": 359.497,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 6,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#86 Overfast-_ [S6]"
+},
+{
+"t": 367.176,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 3,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#2 jayferr1269 [S3]"
+},
+{
+"t": 432.079,
+"code": "PENA",
+"penalty": 5,
+"infringement": 27,
+"car": 1,
+"other": 255,
+"time": 255,
+"lap": 5,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+},
+{
+"t": 432.11,
+"code": "PENA",
+"penalty": 4,
+"infringement": 21,
+"car": 1,
+"other": 255,
+"time": 2,
+"lap": 5,
+"places": 0,
+"car_name": "#15 vanderdeured [S1]"
+}
+]
+}

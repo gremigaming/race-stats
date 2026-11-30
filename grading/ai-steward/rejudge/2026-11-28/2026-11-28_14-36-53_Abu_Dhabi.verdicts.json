@@ -1,0 +1,897 @@
+{
+ "recording": "2026-11-28_14-36-53_Abu_Dhabi",
+ "track": "Abu Dhabi",
+ "judged_at": "2026-11-30T12:02:55Z",
+ "steward": "AI steward, November re-judge (batch 25-29 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:12.1",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#86 Overfast-_ [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 2,
+   "time": "0:17.9",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S8]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "vanderdeured drifted 1.2 m towards SRSRawer on the straight on lap 1; only vanderdeured lost 0.6 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#15 vanderdeured"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 3,
+   "time": "0:24.7",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S0]",
+    "#3 TTV/GreMi_Gaming [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S5]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:24.7",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside enough, only himself hurt",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Lap 1 T2: GreMi came up the inside without being alongside at turn-in (-1.6 m) and 1.6-2.5 m beyond his line towards Ethan; only GreMi lost out (0.5 s, off 1 s, a place), Ethan lost 0.1 s. Small severity.",
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming [S5]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 4,
+   "time": "0:25.0",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S8]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S8]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:25.0",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#15 vanderdeured lost 0.4 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap 0.6 m, closing 10 km/h). Small severity only.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "metric_draft": [
+    "#13 SRSRawer"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 5,
+   "time": "0:41.8",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Stepino and QDR brushed at the T3 apex on lap 1; nobody lost time.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 6,
+   "time": "0:46.8",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S8]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S8]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:46.8",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Ran wide on the exit into a car alongside",
+   "sev": 4,
+   "confidence": "high",
+   "why": "On the T3 exit SRSRawer, on the inside with vanderdeured fully alongside (4.0 m), ran 2.0 m beyond his line towards him instead of taking the wider line; vanderdeured went off and lost 0.8 s and a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 SRSRawer"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 7,
+   "time": "2:28.8",
+   "lap": 2,
+   "cars": [
+    "#13 SRSRawer [S8]",
+    "#2 jayferr1269 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap",
+   "sev": 0,
+   "confidence": "high",
+   "why": "SRSRawer tapped jayferr at the T4 apex at 7 km/h; jayferr lost no time.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 SRSRawer"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 8,
+   "time": "2:46.4",
+   "lap": 2,
+   "cars": [
+    "#13 SRSRawer [S8]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 SRSRawer [S8]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "2:46.4",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: not alongside enough",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M2 not alongside enough (0.7 m overlap at turn-in, needs 2.5). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 SRSRawer"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 9,
+   "time": "3:10.1",
+   "lap": 3,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#83 Outdoorflame83 [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#20 QDR_SHW1KS [S7]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "3:10.1",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Moved towards a car alongside",
+   "sev": 2,
+   "confidence": "low",
+   "why": "On the run to T2 QDR came 0.6 m off his line towards Outdoorflame, who was alongside (1.8 m); with QDR on his line there is no touch. Outdoorflame lost only 0.2 s but also the lead. Small severity.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 10,
+   "time": "3:40.7",
+   "lap": 3,
+   "cars": [
+    "#2 jayferr1269 [S3]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#62 KLI_DAGOON [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "3:40.7",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -1.9 m, closing 15 km/h). Small severity only.",
+   "lines_at_fault": [
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#62 KLI_DAGOON"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 11,
+   "time": "4:24.3",
+   "lap": 3,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush under braking",
+   "sev": 0,
+   "confidence": "high",
+   "why": "vanderdeured and KLI_DAGOON brushed into T8; 0.2 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 12,
+   "time": "4:57.6",
+   "lap": 4,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#62 KLI_DAGOON [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "4:57.6",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap 0.4 m, closing 27 km/h). Small severity only.",
+   "lines_at_fault": [
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#62 KLI_DAGOON"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 13,
+   "time": "4:59.4",
+   "lap": 4,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#83 Outdoorflame83 [S9]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Side by side on the exit",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "On the T3 exit Outdoorflame (on his normal line) came across as QDR dropped from alongside (3.3 -> 0.5 m); QDR lost 0.8 s, no place. Neither left his line.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 14,
+   "time": "5:03.6",
+   "lap": 4,
+   "cars": [
+    "#21 EthanMoonski [S0]",
+    "#3 TTV/GreMi_Gaming [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Ethan and GreMi side by side at the T3 apex; 0.2-0.3 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 15,
+   "time": "5:08.9",
+   "lap": 4,
+   "cars": [
+    "#2 ella5365 [S10]",
+    "#2 jayferr1269 [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 ella5365 [S10]",
+     "sev": 6,
+     "points": -8,
+     "touches": [
+      {
+       "time": "5:08.9",
+       "sev": 6
+      }
+     ]
+    }
+   ],
+   "type": "Ran into the car ahead at high speed",
+   "sev": 6,
+   "confidence": "high",
+   "why": "ella5365 closed 28 km/h from behind (-1.9 m, never alongside) into the T3 apex and hit jayferr, who spun and lost 3.4 s and P8->P11. High closing speed.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 ella5365"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 16,
+   "time": "5:31.0",
+   "lap": 4,
+   "cars": [
+    "#2 ella5365 [S10]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 ella5365 [S10]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "5:31.0",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.1 m, closing 17 km/h). Small severity only.",
+   "lines_at_fault": [
+    "#2 ella5365 [S10]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#2 ella5365"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 17,
+   "time": "5:34.9",
+   "lap": 4,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#83 Outdoorflame83 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#20 QDR_SHW1KS lost 0.5 s; #83 Outdoorflame83 lost 0.4 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 18,
+   "time": "5:43.1",
+   "lap": 4,
+   "cars": [
+    "#2 ella5365 [S10]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 ella5365 [S10]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "5:43.1",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.2 m, closing 18 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#2 ella5365"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 19,
+   "time": "6:19.7",
+   "lap": 5,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#2 ella5365 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#15 vanderdeured lost 0.4 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 20,
+   "time": "6:37.7",
+   "lap": 5,
+   "cars": [
+    "#2 ella5365 [S10]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#62 KLI_DAGOON [S4]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "6:37.7",
+       "sev": 5
+      }
+     ]
+    }
+   ],
+   "type": "Late move under braking",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Into T3 KLI_DAGOON moved 2.9 m beyond his line under full braking towards ella5365, who was alongside (0.7-1.9 m); ella lost 1 s and two places. A late move across under braking.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 21,
+   "time": "6:42.8",
+   "lap": 5,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Barely alongside on the exit",
+   "sev": 0,
+   "confidence": "low",
+   "why": "On the T3 exit KLI_DAGOON was barely alongside on the inside (0.8-1.2 m) and steered away, vanderdeured stayed on his line; both lost about 0.6 s.",
+   "lines_at_fault": [
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 22,
+   "time": "6:52.4",
+   "lap": 5,
+   "cars": [
+    "#2 ella5365 [S10]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#62 KLI_DAGOON [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "6:52.4",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap 0.5 m, closing 12 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#62 KLI_DAGOON"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 23,
+   "time": "6:59.8",
+   "lap": 5,
+   "cars": [
+    "#2 ella5365 [S10]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 ella5365 [S10]",
+     "sev": 6,
+     "points": -8,
+     "touches": [
+      {
+       "time": "6:59.8",
+       "sev": 6
+      }
+     ]
+    }
+   ],
+   "type": "Ran wide on the exit into a car alongside",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "On the T4 exit the two were fully alongside (4.0 m); ella5365 on the inside came 0.6-0.7 m off his line towards KLI_DAGOON (ella on his line: no touch, +0.8 m; KLI on his line: still a touch). Both lost about 10 s.",
+   "lines_at_fault": [
+    "#2 ella5365 [S10]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#2 ella5365"
+   ],
+   "source": "ai"
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-7-9-8",
+   "kind": "near_miss",
+   "time": "0:08.2",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#83 Outdoorflame83 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-7-9",
+   "kind": "near_miss",
+   "time": "0:09.1",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83 [S9]",
+    "#20 QDR_SHW1KS [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-8-1-13",
+   "kind": "near_miss",
+   "time": "0:13.1",
+   "lap": 1,
+   "cars": [
+    "#13 SRSRawer [S8]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:16.9 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-9-126",
+   "kind": "near_miss",
+   "time": "2:06.0",
+   "lap": 2,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#83 Outdoorflame83 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.21, 0 wheels off, +5 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-7-147",
+   "kind": "near_miss",
+   "time": "2:27.2",
+   "lap": 2,
+   "cars": [
+    "#83 Outdoorflame83 [S9]",
+    "#20 QDR_SHW1KS [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.06, 0 wheels off, -5 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-4-217",
+   "kind": "near_miss",
+   "time": "3:37.8",
+   "lap": 3,
+   "cars": [
+    "#2 jayferr1269 [S3]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 3:39.7 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-4-235",
+   "kind": "near_miss",
+   "time": "3:55.9",
+   "lap": 3,
+   "cars": [
+    "#2 jayferr1269 [S3]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.9 m move with 0.2 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-4-311",
+   "kind": "near_miss",
+   "time": "5:11.9",
+   "lap": 4,
+   "cars": [
+    "#2 jayferr1269 [S3]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.7 m move with -0.1 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-0-317",
+   "kind": "near_miss",
+   "time": "5:17.8",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S5]",
+    "#21 EthanMoonski [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.5 m move with 0.9 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-9-324",
+   "kind": "near_miss",
+   "time": "5:24.0",
+   "lap": 4,
+   "cars": [
+    "#20 QDR_SHW1KS [S7]",
+    "#83 Outdoorflame83 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.2 m move with -0.7 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-1-326",
+   "kind": "near_miss",
+   "time": "5:26.8",
+   "lap": 4,
+   "cars": [
+    "#62 KLI_DAGOON [S4]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.7 m move with -0.6 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-10-336",
+   "kind": "near_miss",
+   "time": "5:36.9",
+   "lap": 4,
+   "cars": [
+    "#62 KLI_DAGOON [S4]",
+    "#2 ella5365 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 5:42.1 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "corner_cut-0-391",
+   "kind": "corner_cut",
+   "time": "6:31.8",
+   "lap": 5,
+   "cars": [
+    "#21 EthanMoonski [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Corner cut, penalised by the game",
+   "why": "Ethan cut the corner and gained 1.2 s, passing GreMi, but the game gave him a time penalty for it; nothing to add.",
+   "confidence": "low"
+  },
+  {
+   "id": "near_miss-1-4-397",
+   "kind": "near_miss",
+   "time": "6:37.7",
+   "lap": 5,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 6:41.8 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-1-10-397",
+   "kind": "near_miss",
+   "time": "6:37.7",
+   "lap": 5,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#2 ella5365 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.0 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "wrong_way-4-425",
+   "kind": "wrong_way",
+   "time": "7:05.1",
+   "lap": 5,
+   "cars": [
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Turning after a crash",
+   "why": "KLI_DAGOON was turning around after the T4 crash (6:58), not driving against the field.",
+   "confidence": "high"
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 23,
+  "no_contact_candidates": 16,
+  "faults": 13,
+  "both": 0,
+  "ri": 2,
+  "none": 24,
+  "points": {
+   "#2 ella5365": -17.0,
+   "#62 KLI_DAGOON": -6.5,
+   "#13 SRSRawer": -3.5,
+   "#3 TTV/GreMi_Gaming": -0.5,
+   "#20 QDR_SHW1KS": -0.5
+  }
+ }
+}

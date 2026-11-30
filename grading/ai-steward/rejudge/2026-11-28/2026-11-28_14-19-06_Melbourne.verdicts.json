@@ -1,0 +1,382 @@
+{
+ "recording": "2026-11-28_14-19-06_Melbourne",
+ "track": "Melbourne",
+ "judged_at": "2026-11-30T12:02:55Z",
+ "steward": "AI steward, November re-judge (batch 25-29 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:08.2",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S3]",
+    "#21 EthanMoonski [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 2,
+   "time": "1:03.7",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#2 jayferr1269 [S3]",
+    "#3 TTV/GreMi_Gaming [S5]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S1]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:05.3",
+       "sev": 2
+      }
+     ]
+    },
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S5]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "1:03.7",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#15 vanderdeured lost 0.3 s; #3 TTV/GreMi_Gaming lost 0.3 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.5 m, closing 6 km/h); M1 ran into the car ahead (best overlap -0.6 m, closing 16 km/h). Small severity only.",
+   "lines_at_fault": [
+    "#15 vanderdeured [S1]",
+    "#3 TTV/GreMi_Gaming [S5]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#15 vanderdeured",
+    "#3 TTV/GreMi_Gaming"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 3,
+   "time": "1:46.7",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#2 jayferr1269 [S3]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#2 jayferr1269 [S3]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "1:46.7",
+       "sev": 5
+      }
+     ]
+    },
+    {
+     "driver": "#15 vanderdeured [S1]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "1:46.7",
+       "sev": 5
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside enough + braked where nobody brakes",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "On the run to T6 jayferr went for the pass closing 21 km/h without being alongside (0.1 m overlap, -1.0 m just before) and should have backed out, while vanderdeured braked (0.65) where nobody brakes; jayferr spun and lost 3 s.",
+   "lines_at_fault": [
+    "#2 jayferr1269 [S3]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 jayferr1269"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 4,
+   "time": "4:53.7",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#86 Overfast-_ [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_ [S6]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "4:53.7",
+       "sev": 5
+      }
+     ]
+    }
+   ],
+   "type": "Ran into the car ahead",
+   "sev": 5,
+   "confidence": "high",
+   "why": "Into T10 Overfast was never alongside (-0.4 m, -1.9 m just before), closed 10 km/h with no room on his side and hit the leader Stepino, who was on his line; both spun, Stepino lost 7.4 s and P1->P4.",
+   "lines_at_fault": [
+    "#86 Overfast-_ [S6]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#86 Overfast-_"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 5,
+   "time": "5:39.3",
+   "lap": 5,
+   "cars": [
+    "#62 KLI_DAGOON [S4]",
+    "#86 Overfast-_ [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#62 KLI_DAGOON [S4]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "5:39.3",
+       "sev": 5
+      }
+     ]
+    }
+   ],
+   "type": "Ran into the car ahead into T1",
+   "sev": 5,
+   "confidence": "high",
+   "why": "Into T1 KLI_DAGOON was not alongside (-0.25 m, -1.6 m just before), closed 17 km/h and came 0.9 m off his line towards Overfast; Overfast went off for 1.5 s and lost 2.9 s.",
+   "lines_at_fault": [
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#62 KLI_DAGOON"
+   ],
+   "source": "ai"
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-0-3-19",
+   "kind": "near_miss",
+   "time": "0:19.5",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S0]",
+    "#2 jayferr1269 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-1-24",
+   "kind": "near_miss",
+   "time": "0:24.0",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S5]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.0 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-1-25",
+   "kind": "near_miss",
+   "time": "0:25.2",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S5]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.7 m move with -0.9 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-5-4-36",
+   "kind": "unsafe_rejoin",
+   "time": "0:36.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S5]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The rejoin left room: the cars never got closer than 9.0 m.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-3-5-94",
+   "kind": "near_miss",
+   "time": "1:34.5",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S3]",
+    "#3 TTV/GreMi_Gaming [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.08, 0 wheels off, +35 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-1-3-98",
+   "kind": "near_miss",
+   "time": "1:38.8",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#2 jayferr1269 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.2 m move with -0.2 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-1-4-118",
+   "kind": "unsafe_rejoin",
+   "time": "1:58.3",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#62 KLI_DAGOON [S4]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#15 vanderdeured [S1]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "sev": 3,
+   "type": "Unsafe rejoin",
+   "why": "vanderdeured rejoined at 157 km/h with KLI_DAGOON arriving at 193 km/h, who had to steer away hard (0.96); no contact, no time lost, so a small severity.",
+   "confidence": "low"
+  },
+  {
+   "id": "wrong_way-1-120",
+   "kind": "wrong_way",
+   "time": "2:00.3",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Wrong way",
+   "why": "A spin or turn-around at 59 km/h, not driving against the field.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-6-300",
+   "kind": "near_miss",
+   "time": "5:00.1",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#86 Overfast-_ [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 6.0 m move with 0.6 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "weave-0-5-364",
+   "kind": "weave",
+   "time": "6:04.4",
+   "lap": 5,
+   "cars": [
+    "#21 EthanMoonski [S0]",
+    "#3 TTV/GreMi_Gaming [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S0]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4,
+   "type": "Weaving in front of a close car",
+   "why": "Ethan changed direction five times with GreMi 6 m behind: weaving in front of a close car is reckless even without contact.",
+   "confidence": "low"
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 5,
+  "no_contact_candidates": 10,
+  "faults": 4,
+  "both": 2,
+  "ri": 0,
+  "none": 9,
+  "points": {
+   "#15 vanderdeured": -6.5,
+   "#2 jayferr1269": -5,
+   "#86 Overfast-_": -5,
+   "#62 KLI_DAGOON": -5,
+   "#21 EthanMoonski": -3,
+   "#3 TTV/GreMi_Gaming": -0.5
+  }
+ }
+}

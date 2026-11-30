@@ -1,0 +1,2300 @@
+{
+ "recording": "2026-11-25_20-01-53_Monza",
+ "track": "Monza",
+ "judged_at": "2026-11-30T12:02:55Z",
+ "steward": "AI steward, November re-judge (batch 25-29 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:11.4",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Lap 1 side by side into T2",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Lap 1 into T2 alfredebbers was well alongside Outdoorflame (3.3 m overlap) and braked 20% later than on his own laps; the cars brushed twice. Only alfredebbers lost anything (0.3 s, places in the lap 1 shuffle).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 2,
+   "time": "0:11.9",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S10]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#9 zynwav [S6]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "0:11.9",
+       "sev": 3
+      }
+     ]
+    },
+    {
+     "driver": "#8 niet_Lars123 [S10]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:11.9",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside into T2 + not braking enough",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Into T2 zynwav went for the inside without being alongside (-3.8 m overlap at turn-in, needs 2.5) and tapped Lars; Lars then did not slow enough, slid 13 deg at the apex and ran wide across zynwav (2.6 m off his line), dropping P3->P6. Both could easily have avoided it.",
+   "lines_at_fault": [
+    "#9 zynwav [S6]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#9 zynwav"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 3,
+   "time": "0:12.5",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#21 Chushi [S8]",
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#50 DevilDriver2396 [S13]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S1]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "0:12.5",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Squeezed a car alongside on lap 1",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Lap 1 T2 pack: GreMi moved 2.8 m towards Chushi, who had been alongside, leaving him 0.3 m; light contact and nobody lost time (Chushi even gained), so a small severity. The other brushes in the pack cost nothing.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#2 jayferr1269",
+    "#50 DevilDriver2396"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 4,
+   "time": "0:12.6",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#95 Fentzy [S12]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 brushes into T2",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lap 1 T2 brushes (Ethan with the hidden Ferrari, Fentzy with Ethan): nobody lost more than 0.3 s, nobody went off.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#21 EthanMoonski",
+    "#95 Fentzy"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 5,
+   "time": "0:15.7",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#58 NEX [S3]",
+    "#8 ItzH1ddegam1ng [S9]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 nudges at the T2 apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Three small nudges in the T2 pack on lap 1 (ItzH-NEX, NEX-Jakub, Stepino-ItzH): nobody lost time or went off.",
+   "lines_at_fault": [
+    "#58 NEX [S3]",
+    "#8 ItzH1ddegam1ng [S9]",
+    "#8 Stepino81 [S0]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#58 NEX",
+    "#8 ItzH1ddegam1ng",
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 6,
+   "time": "0:19.2",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#8 niet_Lars123 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch on the exit",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Ethan and Lars brushed on the T2 exit; Lars lost 0.2 s, nothing else.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 7,
+   "time": "0:24.8",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 8,
+   "time": "0:26.7",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#50 DevilDriver2396 [S13]",
+    "#8 niet_Lars123 [S10]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S4]",
+     "sev": 6,
+     "points": -8,
+     "touches": [
+      {
+       "time": "0:26.7",
+       "sev": 6
+      }
+     ]
+    }
+   ],
+   "type": "Late block on the straight",
+   "sev": 6,
+   "confidence": "high",
+   "why": "On the straight Ethan moved 1.4 m beyond his line across Lars just as Lars pulled out to pass (overlap -2.7 -> 0.45 m, closing 13 km/h): a late block. Lars was pushed onto the grass for 5 s and fell P6->P15. The later touches (Ethan rejoining, the hidden Ferrari into Devil) are the aftermath.",
+   "lines_at_fault": [
+    "#50 DevilDriver2396 [S13]",
+    "#8 niet_Lars123 [S10]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#21 EthanMoonski",
+    "#8 niet_Lars123",
+    "Car #2 (Ferrari '26, Norwegian)"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 9,
+   "time": "0:29.6",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S9]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Slight touches side by side",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Stepino's touches on ItzH (straight and T3 apex) were very slight; ItzH's 1.1 s loss on lap 1 came from NEX at the T3 apex (incident at 0:31).",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 10,
+   "time": "0:32.3",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#25 alfredebbers [S5]",
+    "#58 NEX [S3]",
+    "#8 ItzH1ddegam1ng [S9]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#95 Fentzy [S12]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:32.3",
+       "sev": 4
+      }
+     ]
+    },
+    {
+     "driver": "#58 NEX [S3]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "0:34.1",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Moved across under braking / no room at the apex",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T3 Fentzy braked 31% earlier than on his own laps and moved 2.7 m beyond his line across Jakub, who was coming alongside at 35 km/h more; Jakub was pushed off for 3.5 s. At the apex NEX moved 1.9 m beyond his line and left ItzH no room (ItzH lost 1.2 s). Jakub's touch on alfredebbers is the aftermath.",
+   "lines_at_fault": [
+    "#13 Jakubm18_F1 [S7]",
+    "#58 NEX [S3]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#13 Jakubm18_F1",
+    "#58 NEX",
+    "#8 ItzH1ddegam1ng"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 11,
+   "time": "0:46.4",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "zynwav and jayferr brushed at the T5 apex on lap 1; nobody lost time.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#9 zynwav"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 12,
+   "time": "0:51.8",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S10]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap on lap 1",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Lars tapped Fentzy at the T5 apex on lap 1 (14 km/h); Fentzy lost 0.5 s, under the lap 1 limit.",
+   "lines_at_fault": [
+    "#8 niet_Lars123 [S10]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#8 niet_Lars123"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 13,
+   "time": "0:53.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#50 DevilDriver2396 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Devil tapped GreMi on the straight at 7 km/h; GreMi lost 0.2 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#50 DevilDriver2396"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 14,
+   "time": "1:00.7",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#50 DevilDriver2396 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Lap 1 brush into T6",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "alfredebbers moved 1.2 m towards Devil into T6 on lap 1; Devil lost 0.6 s, under the lap 1 limit, nobody off.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#25 alfredebbers"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 15,
+   "time": "1:14.3",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#25 alfredebbers [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 16,
+   "time": "1:16.2",
+   "lap": 1,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#3 TTV/GreMi_Gaming [S1]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S1]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "1:16.2",
+       "sev": 5
+      }
+     ]
+    },
+    {
+     "driver": "#2 jayferr1269 [S14]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "1:16.2",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Braked too early + not alongside enough",
+   "sev": 5,
+   "confidence": "low",
+   "why": "Into T7 jayferr came from 2.9 m behind (not alongside at turn-in) and moved 2.2 m beyond his line to the inside while GreMi braked earlier than needed; jayferr spun, lost 2.9 s and P2->P13. GreMi's early braking caused it, but jayferr's dive into a gap that was not there was also avoidable.",
+   "lines_at_fault": [],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 jayferr1269"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 17,
+   "time": "1:19.5",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place (#58 NEX lost 0.4 s).",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 18,
+   "time": "1:25.2",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#25 alfredebbers [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Ethan and alfredebbers brushed on the straight; nobody lost time.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 19,
+   "time": "1:36.7",
+   "lap": 2,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#58 NEX [S3]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S0]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "1:36.7",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Around the outside without being alongside",
+   "sev": 4,
+   "confidence": "high",
+   "why": "Into T2 Stepino tried the outside of alfredebbers without ever being alongside (-0.1 m, closing 24 km/h) and with no road left (-0.9 m); he ran off for 6.5 s. The later NEX/alfredebbers touch was a brush.",
+   "lines_at_fault": [
+    "#8 Stepino81 [S0]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 20,
+   "time": "1:38.2",
+   "lap": 2,
+   "cars": [
+    "#50 DevilDriver2396 [S13]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#50 DevilDriver2396 [S13]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "1:38.2",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Moved into a car alongside, no effect",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "At the T2 apex Outdoorflame left room (7 m spare) and Devil moved 2.9 m towards him; slight touch, nobody lost time.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 21,
+   "time": "1:43.1",
+   "lap": 2,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 22,
+   "time": "1:57.5",
+   "lap": 2,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#25 alfredebbers [S5]",
+    "#58 NEX [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#25 alfredebbers [S5]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "2:00.2",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Turned in a little early, slight touch",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "At the T3 apex alfredebbers, with Jakub alongside (4 m overlap), came 0.5 m off his line towards him: slight touch, Jakub lost 0.7 s. Jakub's earlier tap on NEX cost nothing.",
+   "lines_at_fault": [
+    "#13 Jakubm18_F1 [S7]",
+    "#25 alfredebbers [S5]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#13 Jakubm18_F1"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 23,
+   "time": "1:59.6",
+   "lap": 2,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S9]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S0]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "1:59.6",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Lost the car at the apex into a car alongside",
+   "sev": 4,
+   "confidence": "high",
+   "why": "Stepino, not quite alongside (1.8 m at turn-in) and with no road left (-0.07 m), slid 13 deg at the T3 apex into ItzH; ItzH lost 3.6 s and P11->P14.",
+   "lines_at_fault": [
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 24,
+   "time": "2:08.7",
+   "lap": 2,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S0]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "2:08.7",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Moved into a car, small touch",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "At the T4 apex Stepino, barely alongside (0.6 m), came 1.45 m off his line towards alfredebbers; small touch, only Stepino lost time.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#8 Stepino81"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 25,
+   "time": "2:14.1",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 niet_Lars123 [S10]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 jayferr1269 [S14]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "2:14.2",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Ran out of road into a car alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T5 jayferr braked much harder than normal (0.94 vs 0.45, 29% earlier), ran out of road (-2.35 m) and came 1.3 m off his line into Lars, who spun and lost 5 s. Lars's brush with Fentzy is part of the same moment.",
+   "lines_at_fault": [
+    "#8 niet_Lars123 [S10]",
+    "#95 Fentzy [S12]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 jayferr1269",
+    "#8 niet_Lars123"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 26,
+   "time": "2:26.3",
+   "lap": 2,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#83 Outdoorflame83 [S2]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "2:26.3",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.3 m, closing 3 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#83 Outdoorflame83"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 27,
+   "time": "2:52.5",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (Ferrari '26, Norwegian) [S11]",
+     "sev": 3,
+     "points": -1,
+     "touches": [
+      {
+       "time": "2:52.5",
+       "sev": 3
+      }
+     ]
+    }
+   ],
+   "type": "Moved across on the straight",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "On the straight the hidden Ferrari #2 moved 1.8 m beyond his line into GreMi, who was fully alongside (4.3 m overlap); GreMi lost 0.4 s and a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "Car #2 (Ferrari '26, Norwegian)"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 28,
+   "time": "2:53.3",
+   "lap": 2,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#25 alfredebbers [S5]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "2:53.3",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Moved across on the straight",
+   "sev": 4,
+   "confidence": "high",
+   "why": "On the straight alfredebbers moved 4.0 m beyond his line into Stepino, who was fully alongside (4.3 m) with 1.3 m left; with Stepino's line the touch would not have happened.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#25 alfredebbers"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 29,
+   "time": "2:54.3",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#50 DevilDriver2396 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Ethan and Devil brushed on the straight; only Ethan lost 0.2 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 30,
+   "time": "3:01.4",
+   "lap": 3,
+   "cars": [
+    "#9 zynwav [S6]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (Ferrari '26, Norwegian) [S11]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "3:01.4",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: not alongside enough",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (Car #2 (Ferrari '26, Norwegian) lost 0.4 s), but the numbers show a wrong move: M2 not alongside enough (-2.2 m overlap at turn-in, needs 2.5). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "Car #2 (Ferrari '26, Norwegian)"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 31,
+   "time": "3:02.6",
+   "lap": 3,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#50 DevilDriver2396 [S13]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S4]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "3:02.6",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M1 ran into the car ahead (best overlap -0.5 m, closing 13 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#21 EthanMoonski"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 32,
+   "time": "3:08.7",
+   "lap": 3,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 ItzH1ddegam1ng [S9]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "3:08.7",
+       "sev": 5
+      }
+     ]
+    }
+   ],
+   "type": "Cut across a car still alongside",
+   "sev": 5,
+   "confidence": "high",
+   "why": "jayferr made a small mistake but was still well alongside (3.7 m) and ItzH took the shortest line to the next apex, 0.7-0.9 m off his line towards him; jayferr spun and lost 1.7 s.",
+   "lines_at_fault": [
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#8 ItzH1ddegam1ng"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 33,
+   "time": "3:12.2",
+   "lap": 3,
+   "cars": [
+    "#9 zynwav [S6]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#9 zynwav [S6]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "3:12.2",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Late block on the straight",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "On the straight zynwav moved 1.5 m (1.1 m beyond his line) across the hidden Ferrari #2, who was closing at 21 km/h and pulling level: a late block with contact, though nobody lost much time.",
+   "lines_at_fault": [
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "Car #2 (Ferrari '26, Norwegian)"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 34,
+   "time": "3:50.1",
+   "lap": 3,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 niet_Lars123 [S10]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "jayferr and Lars brushed on the straight; nobody lost time.",
+   "lines_at_fault": [],
+   "lines_agree": true,
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 35,
+   "time": "4:04.8",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#50 DevilDriver2396 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Devil and GreMi side by side at the T7 apex, both slightly off their lines; GreMi lost 0.3 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#3 TTV/GreMi_Gaming",
+    "#50 DevilDriver2396"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 36,
+   "time": "4:20.6",
+   "lap": 4,
+   "cars": [
+    "#83 Outdoorflame83 [S2]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "Car #2 (Ferrari '26, Norwegian) [S11]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "4:20.6",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "No room under braking for a car alongside",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Into T2 Outdoorflame was alongside on his line (3.0 m overlap) and the hidden Ferrari #2 left him only 0.7 m while braking; Outdoorflame lost 0.4 s and a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#83 Outdoorflame83"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 37,
+   "time": "4:24.1",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "#58 NEX [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#58 NEX [S3]",
+     "sev": 2,
+     "points": -0.5,
+     "touches": [
+      {
+       "time": "4:24.1",
+       "sev": 2
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt (#58 NEX lost 0.4 s), but the numbers show a wrong move: M1 ran into the car ahead (best overlap -1.0 m, closing 11 km/h). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#58 NEX"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 38,
+   "time": "4:28.0",
+   "lap": 4,
+   "cars": [
+    "#50 DevilDriver2396 [S13]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#83 Outdoorflame83 [S2]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "4:28.0",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: ran wide on the exit into the car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M4 ran wide on the exit into the car alongside (0.9 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#83 Outdoorflame83"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 39,
+   "time": "4:44.6",
+   "lap": 4,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S4]",
+     "sev": 6,
+     "points": -8,
+     "touches": [
+      {
+       "time": "4:44.6",
+       "sev": 6
+      }
+     ]
+    }
+   ],
+   "type": "Not alongside enough at the apex",
+   "sev": 6,
+   "confidence": "high",
+   "why": "Ethan only had his front wing at zynwav's rear wheels at the T3 apex (0.45 m overlap, closing 10 km/h); zynwav spun, lost 2.1 s and P7->P11.",
+   "lines_at_fault": [
+    "#21 EthanMoonski [S4]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#21 EthanMoonski"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 40,
+   "time": "5:26.1",
+   "lap": 4,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S0]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "5:26.1",
+       "sev": 5
+      }
+     ]
+    },
+    {
+     "driver": "#9 zynwav [S6]",
+     "sev": 6,
+     "points": -8,
+     "touches": [
+      {
+       "time": "5:26.1",
+       "sev": 6
+      }
+     ]
+    }
+   ],
+   "type": "Drove into each other side by side",
+   "sev": 6,
+   "confidence": "medium",
+   "why": "zynwav slowed before the straight to sit in Stepino's slipstream and the two drove into each other three times (alongside on the straight at 5:26, then into T7 at 44 km/h closing); both could easily have left room.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 41,
+   "time": "5:45.6",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396 [S13]",
+    "#83 Outdoorflame83 [S2]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light tap at the apex",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Devil tapped the hidden Ferrari at the T2 apex at 7 km/h; 0.3 s lost.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#50 DevilDriver2396"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 42,
+   "time": "5:51.4",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#9 zynwav [S6]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "5:51.4",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Braked too late into the car ahead",
+   "sev": 4,
+   "confidence": "high",
+   "why": "zynwav came from behind into T2 (-4.1 -> 0.2 m, closing 35 km/h) braking 16% later than his own laps; Stepino lost 1.2 s and a place.",
+   "lines_at_fault": [
+    "#9 zynwav [S6]"
+   ],
+   "lines_agree": true,
+   "metric_draft": [
+    "#9 zynwav"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 43,
+   "time": "5:59.4",
+   "lap": 5,
+   "cars": [
+    "#83 Outdoorflame83 [S2]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Brush on the straight",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Brush on the straight; nobody lost real time.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 44,
+   "time": "6:04.4",
+   "lap": 5,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Tap on the straight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Jakub tapped Fentzy on the straight (closing 28 km/h) but Fentzy lost only 0.25 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 Jakubm18_F1"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 45,
+   "time": "6:26.9",
+   "lap": 5,
+   "cars": [
+    "#50 DevilDriver2396 [S13]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Defending on the straight",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Outdoorflame moved back across as Devil closed at 21 km/h, Devil not yet alongside (0.2 m); only Outdoorflame lost 0.4 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#50 DevilDriver2396"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 46,
+   "time": "6:34.4",
+   "lap": 5,
+   "cars": [
+    "#83 Outdoorflame83 [S2]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light contact: nobody lost real time, spun, went off or lost a place.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  },
+  {
+   "n": 47,
+   "time": "6:36.5",
+   "lap": 5,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1 [S7]",
+     "sev": 1,
+     "points": 0,
+     "touches": [
+      {
+       "time": "6:36.5",
+       "sev": 1
+      }
+     ]
+    }
+   ],
+   "type": "Light touch: inside car moved across into the car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light contact that nobody really felt, but the numbers show a wrong move: M4 inside car moved across into the car alongside (1.1 m). Small severity only.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#13 Jakubm18_F1"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 48,
+   "time": "6:38.3",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S0]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "6:38.3",
+       "sev": 4
+      }
+     ]
+    },
+    {
+     "driver": "#9 zynwav [S6]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "6:38.3",
+       "sev": 4
+      }
+     ]
+    }
+   ],
+   "type": "Both drifted together on the straight",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Side by side on the straight (1.2-1.7 m overlap) Stepino moved 2.4 m beyond his line into zynwav while he still had room, and zynwav barely left any space; Stepino lost 0.8 s.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#8 Stepino81",
+    "#9 zynwav"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 49,
+   "time": "6:51.3",
+   "lap": 5,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#2 jayferr1269 [S14]",
+     "sev": 4,
+     "points": -3,
+     "touches": [
+      {
+       "time": "6:51.3",
+       "sev": 4
+      }
+     ]
+    },
+    {
+     "driver": "#8 ItzH1ddegam1ng [S9]",
+     "sev": 5,
+     "points": -5,
+     "touches": [
+      {
+       "time": "6:51.3",
+       "sev": 5
+      }
+     ]
+    }
+   ],
+   "type": "Tap from behind + brake-release hit",
+   "sev": 5,
+   "confidence": "low",
+   "why": "On the run to T6 jayferr tapped ItzH from behind (11 km/h, 0.4 m overlap); seconds later ItzH braked early, released and hit the back of jayferr. Both lost 1.4-1.8 s.",
+   "lines_at_fault": [
+    "#2 jayferr1269 [S14]"
+   ],
+   "lines_agree": false,
+   "metric_draft": [
+    "#2 jayferr1269"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 50,
+   "time": "7:10.3",
+   "lap": 5,
+   "cars": [
+    "#9 zynwav [S6]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish",
+   "sev": 0,
+   "confidence": "high",
+   "why": "The touch came after the chequered flag.",
+   "lines_at_fault": "not run",
+   "metric_draft": [
+    "#9 zynwav"
+   ],
+   "source": "ai"
+  },
+  {
+   "n": 51,
+   "time": "7:27.7",
+   "lap": 5,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "After the finish",
+   "sev": 0,
+   "confidence": "high",
+   "why": "The touch came after the chequered flag.",
+   "lines_at_fault": "not run",
+   "metric_draft": [],
+   "source": "ai"
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "unsafe_rejoin-5-7-6",
+   "kind": "unsafe_rejoin",
+   "time": "0:06.6",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#13 Jakubm18_F1 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "Start, everybody braking for T1.",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-5-9-6",
+   "kind": "unsafe_rejoin",
+   "time": "0:06.6",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "The rejoin left room: the cars never got closer than 9.0 m.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-4-10",
+   "kind": "near_miss",
+   "time": "0:10.8",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83 [S2]",
+    "#21 EthanMoonski [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 1.9 m move with -0.1 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-4-13",
+   "kind": "near_miss",
+   "time": "0:13.6",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#21 EthanMoonski [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.9 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-4-13",
+   "kind": "near_miss",
+   "time": "0:13.7",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83 [S2]",
+    "#21 EthanMoonski [S4]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.3 m move with -0.7 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-11-6-14",
+   "kind": "near_miss",
+   "time": "0:14.0",
+   "lap": 1,
+   "cars": [
+    "Car #2 (Ferrari '26, Norwegian) [S11]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.3 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-6-14-15",
+   "kind": "near_miss",
+   "time": "0:15.2",
+   "lap": 1,
+   "cars": [
+    "#9 zynwav [S6]",
+    "#2 jayferr1269 [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:11.5 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-2-15",
+   "kind": "near_miss",
+   "time": "0:15.8",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 7.3 m move with -0.9 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-2-11-15",
+   "kind": "near_miss",
+   "time": "0:15.9",
+   "lap": 1,
+   "cars": [
+    "#83 Outdoorflame83 [S2]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 5.7 m move with -0.7 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-3-18",
+   "kind": "near_miss",
+   "time": "0:18.5",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S9]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:14.7 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-5-2-18",
+   "kind": "near_miss",
+   "time": "0:18.8",
+   "lap": 1,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.6 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-4-6-21",
+   "kind": "near_miss",
+   "time": "0:21.5",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.7 m move with -0.7 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-10-13-23",
+   "kind": "near_miss",
+   "time": "0:23.1",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S10]",
+    "#50 DevilDriver2396 [S13]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 0:25.7 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-7-0-35",
+   "kind": "unsafe_rejoin",
+   "time": "0:35.2",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#13 Jakubm18_F1 [S7]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "sev": 3,
+   "type": "Unsafe rejoin",
+   "why": "Jakub came back on track after being pushed off into T3 (3 s off) at 131 km/h with Stepino 12 m behind at 155 km/h; the cars came within centimetres. Rejoining safely is the rejoiner's job, even after being pushed off. Nobody lost time, so a small severity.",
+   "confidence": "low"
+  },
+  {
+   "id": "near_miss-7-0-39",
+   "kind": "near_miss",
+   "time": "0:39.0",
+   "lap": 1,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Lap 1 pack: the other car only braked for the corner (no steering away, no wheels off) and they stayed apart.",
+   "confidence": "high"
+  },
+  {
+   "id": "lift-13-5-58",
+   "kind": "lift",
+   "time": "0:58.6",
+   "lap": 1,
+   "cars": [
+    "#50 DevilDriver2396 [S13]",
+    "#25 alfredebbers [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lift in front",
+   "why": "Part of the contact incident at 0:59.7 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "lift-6-11-68",
+   "kind": "lift",
+   "time": "1:08.2",
+   "lap": 1,
+   "cars": [
+    "#9 zynwav [S6]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lift in front",
+   "why": "Lap 1 pack speed, not a lift or brake check.",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-1-11-73",
+   "kind": "near_miss",
+   "time": "1:13.7",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.9 m move with 0.1 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "lift-13-2-74",
+   "kind": "lift",
+   "time": "1:14.8",
+   "lap": 1,
+   "cars": [
+    "#50 DevilDriver2396 [S13]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lift in front",
+   "why": "Lap 1 pack speed, not a lift or brake check.",
+   "confidence": "high"
+  },
+  {
+   "id": "lift-3-0-75",
+   "kind": "lift",
+   "time": "1:15.3",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S3]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lift in front",
+   "why": "Part of the contact incident at 1:18.5 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-11-6-79",
+   "kind": "near_miss",
+   "time": "1:19.3",
+   "lap": 1,
+   "cars": [
+    "Car #2 (Ferrari '26, Norwegian) [S11]",
+    "#9 zynwav [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 4.0 m move with 0.0 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-0-9-99",
+   "kind": "unsafe_rejoin",
+   "time": "1:39.5",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S0]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "sev": 3,
+   "type": "Unsafe rejoin",
+   "why": "Stepino rejoined after his 6 s off at 151 km/h with ItzH only 5 m behind at 209 km/h; they passed 0.3 m apart. No contact and no time lost, so a small severity.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-0-9-106",
+   "kind": "near_miss",
+   "time": "1:46.0",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 4.8 m move with -0.5 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-0-106",
+   "kind": "near_miss",
+   "time": "1:46.0",
+   "lap": 2,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S9]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.06, 0 wheels off, +66 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-14-108",
+   "kind": "near_miss",
+   "time": "1:48.7",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#2 jayferr1269 [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Squeeze on the straight, no contact",
+   "why": "Stepino moved 1.9 m towards jayferr side by side on the straight and jayferr put two wheels off, but neither braked or lost time and jayferr came straight back: no incident.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-14-0-109",
+   "kind": "near_miss",
+   "time": "1:49.2",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.07, 0 wheels off, +16 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-14-0-116",
+   "kind": "near_miss",
+   "time": "1:56.5",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 2.5 m move with -0.2 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "corner_cut-6-117",
+   "kind": "corner_cut",
+   "time": "1:57.3",
+   "lap": 2,
+   "cars": [
+    "#9 zynwav [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Corner cut",
+   "why": "Gained 2.4 s but did not use it to get ahead of anybody (the game gave a penalty).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-5-120",
+   "kind": "near_miss",
+   "time": "2:00.7",
+   "lap": 2,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S9]",
+    "#25 alfredebbers [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.6 m move with 0.9 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-5-123",
+   "kind": "near_miss",
+   "time": "2:03.0",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#25 alfredebbers [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 2:07.7 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-14-12-132",
+   "kind": "near_miss",
+   "time": "2:12.1",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 2:13.1 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-14-12-134",
+   "kind": "near_miss",
+   "time": "2:14.4",
+   "lap": 2,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 2:13.1 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "lift-6-11-140",
+   "kind": "lift",
+   "time": "2:20.8",
+   "lap": 2,
+   "cars": [
+    "#9 zynwav [S6]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lift on the straight",
+   "why": "zynwav was 17 km/h under his usual speed on the straight with the hidden Ferrari 18 m behind, who braked lightly (+0.34) and lost nothing: not a brake check.",
+   "confidence": "low"
+  },
+  {
+   "id": "near_miss-5-7-147",
+   "kind": "near_miss",
+   "time": "2:27.7",
+   "lap": 2,
+   "cars": [
+    "#25 alfredebbers [S5]",
+    "#13 Jakubm18_F1 [S7]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#25 alfredebbers [S5]",
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "sev": 5,
+   "type": "Failed take-out: moved into a car alongside",
+   "why": "alfredebbers moved 3.2 m towards Jakub, who was alongside (2.1 m overlap); Jakub braked fully and put four wheels off, 47 km/h slower than normal. Judged as if it had hit: a car pushed off the track.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-7-5-148",
+   "kind": "near_miss",
+   "time": "2:28.9",
+   "lap": 2,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#25 alfredebbers [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 10.3 m move with -0.9 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-1-11-187",
+   "kind": "near_miss",
+   "time": "3:07.8",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S1]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.03, 0 wheels off, +26 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-0-231",
+   "kind": "near_miss",
+   "time": "3:51.3",
+   "lap": 3,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.28, 0 wheels off, +28 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-0-7-232",
+   "kind": "near_miss",
+   "time": "3:52.1",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S0]",
+    "#13 Jakubm18_F1 [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.00, steer away 0.09, 0 wheels off, +7 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-6-11-262",
+   "kind": "near_miss",
+   "time": "4:22.5",
+   "lap": 4,
+   "cars": [
+    "#9 zynwav [S6]",
+    "Car #2 (Ferrari '26, Norwegian) [S11]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 3.5 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-6-2-262",
+   "kind": "near_miss",
+   "time": "4:22.6",
+   "lap": 4,
+   "cars": [
+    "#9 zynwav [S6]",
+    "#83 Outdoorflame83 [S2]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 8.8 m move with -0.8 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-6-3-263",
+   "kind": "unsafe_rejoin",
+   "time": "4:23.3",
+   "lap": 4,
+   "cars": [
+    "#9 zynwav [S6]",
+    "#58 NEX [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#9 zynwav [S6]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "sev": 3,
+   "type": "Unsafe rejoin",
+   "why": "zynwav rejoined at 84 km/h after 6 s off with NEX arriving at 176 km/h; NEX passed 0.5 m away. No contact and no time lost, so a small severity.",
+   "confidence": "medium"
+  },
+  {
+   "id": "near_miss-4-3-265",
+   "kind": "near_miss",
+   "time": "4:25.8",
+   "lap": 4,
+   "cars": [
+    "#21 EthanMoonski [S4]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 6.8 m move with -0.3 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-6-3-283",
+   "kind": "near_miss",
+   "time": "4:43.6",
+   "lap": 4,
+   "cars": [
+    "#9 zynwav [S6]",
+    "#58 NEX [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "No take-out: 4.0 m move with 0.0 m overlap (needs 1.5 m towards a car at least 1 m alongside).",
+   "confidence": "high"
+  },
+  {
+   "id": "lift-6-0-327",
+   "kind": "lift",
+   "time": "5:27.7",
+   "lap": 4,
+   "cars": [
+    "#9 zynwav [S6]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Lift in front",
+   "why": "Part of the contact incident at 5:25.1 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-6-0-333",
+   "kind": "near_miss",
+   "time": "5:33.5",
+   "lap": 4,
+   "cars": [
+    "#9 zynwav [S6]",
+    "#8 Stepino81 [S0]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Close, but the other car did not have to react (brake +0.25, steer away 0.34, 0 wheels off, +43 km/h vs normal).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-7-12-400",
+   "kind": "near_miss",
+   "time": "6:40.2",
+   "lap": 5,
+   "cars": [
+    "#13 Jakubm18_F1 [S7]",
+    "#95 Fentzy [S12]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 6:35.5 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-9-14-405",
+   "kind": "near_miss",
+   "time": "6:45.9",
+   "lap": 5,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S9]",
+    "#2 jayferr1269 [S14]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 6:50.3 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "near_miss-14-9-414",
+   "kind": "near_miss",
+   "time": "6:54.1",
+   "lap": 5,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Close move, no contact",
+   "why": "Part of the contact incident at 6:50.3 between the same cars (judged there).",
+   "confidence": "high"
+  },
+  {
+   "id": "unsafe_rejoin-14-9-415",
+   "kind": "unsafe_rejoin",
+   "time": "6:55.4",
+   "lap": 5,
+   "cars": [
+    "#2 jayferr1269 [S14]",
+    "#8 ItzH1ddegam1ng [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "sev": 0,
+   "type": "Rejoin",
+   "why": "Part of the contact incident at 6:50.3 between the same cars (judged there).",
+   "confidence": "high"
+  }
+ ],
+ "reckless": [],
+ "summary": {
+  "incidents": 51,
+  "no_contact_candidates": 49,
+  "faults": 25,
+  "both": 6,
+  "ri": 1,
+  "none": 68,
+  "points": {
+   "#9 zynwav": -19,
+   "#21 EthanMoonski": -16.5,
+   "#8 Stepino81": -15.5,
+   "#8 ItzH1ddegam1ng": -10,
+   "#2 jayferr1269": -9,
+   "#25 alfredebbers": -8,
+   "#3 TTV/GreMi_Gaming": -5.5,
+   "Car #2 (Ferrari '26, Norwegian)": -4,
+   "#58 NEX": -3.5,
+   "#95 Fentzy": -3,
+   "#13 Jakubm18_F1": -1,
+   "#8 niet_Lars123": -0.5
+  }
+ }
+}

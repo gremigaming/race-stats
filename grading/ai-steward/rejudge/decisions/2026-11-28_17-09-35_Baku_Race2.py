@@ -1,0 +1,25 @@
+C = {
+ 1: dict(f=[('Najetacek', 2)], type='Braked too late into the car ahead', conf='medium',
+   why="Into T1 on lap 1 Najetacek19 braked 31% later than his own laps and tapped Overfast-_ from behind; Overfast lost 0.5 s and two places. Overfast's later tap on jayferr1269 cost jayferr nothing in places."),
+ 2: dict(f=[('Lars', 4)], type='Moved across a car alongside', conf='medium',
+   why="At T1 on lap 1 niet_Lars123 had just passed Prijo_1926, who was still alongside (2.9 m) and steering away, and moved 4.8 m across (0.5 m beyond his line) into him; Prijo went off and lost 2.3 s and seven places."),
+ 3: dict(f=[('Reeky', 4), ('vanderdeured', 4)], type='Rejoined across + braked too late', conf='low',
+   why="On the T1 exit on lap 1 ReekyStingray56 came back from a 1.5 s off and moved 6.9 m across the track, while vanderdeured braked 33% later than his own laps and closed 43 km/h from 12.6 m back; they touched and Reeky lost a lot of time. Both could easily have avoided it."),
+ 4: dict(f=[('Najetacek', 4), ('jayferr', 2)], type='Not alongside + squeezed', conf='medium',
+   why="At T2 on lap 1 Najetacek19 was barely alongside (0.6 m at the touch, behind half a second before) and should have backed out; jayferr1269 was 0.5 m off his line towards him. jayferr spun and lost 5.3 s and three places."),
+ 5: dict(f=[('vanderdeured', 3), ('Reeky', 3)], type='Moved across + arrived too fast on a spinning car', conf='low',
+   why="At T2 on lap 1 vanderdeured, alongside niet_Lars123 (4.2 m) with almost no room, came 0.7 m off his line towards him and spun; 1.3 s later ReekyStingray56 arrived from 9.7 m back closing 43 km/h and hit the spinning car. Reeky lost 14 s, vanderdeured 2.2 s."),
+ 6: dict(call='none', type='Spun himself', conf='high', why="At T3 on lap 1 Outdoorflame83 was never more than 1.6 m alongside Kegis, who had no room left, and spun himself; Kegis lost nothing."),
+ 8: dict(f=[('vanderdeured', 2), ('Outdoorflame', 2)], type='Slow car moved across + closed fast', conf='low',
+   why="At T6 on lap 1 vanderdeured, slow after his spin, came 1.05 m towards Outdoorflame83, who closed 34 km/h from 7.5 m back; losses 2.2 / 1.25 s. Both could easily have avoided it."),
+ 10: dict(call='ri', type='Side by side, both on line', conf='medium',
+   why="Into T3 Overfast-_ and Stepino81 were alongside (2.5 m) and both near their lines, with Stepino out of room; Overfast lost 0.9 s and the place."),
+ 11: dict(call='none', type='Car already crashed', conf='high', why="niet_Lars123 had already crashed on the T11 exit (sliding 85 deg); Prijo_1926 slowed from far back and touched him at 8 km/h."),
+ 15: dict(f=[('Prijo', 3)], type='Touch while passing on a straight', conf='low',
+   why="On the last lap Prijo_1926 came by 53 km/h faster and, fully alongside (4.1 m), touched vanderdeured, who had no room left (0.45 m); the lines put Prijo 0.5 m towards him. vanderdeured lost 1.1 s and the place."),
+}
+S = {
+ 'near_miss-0-2-8': dict(type='Lap 1 pack, ghosted', conf='low', why="Lap 1 T1 pack: Overfast-_ moved towards Ayrton_Senna109 and the cars overlapped while ghosted with no contact; part of the T1 chaos."),
+ 'near_miss-7-2-11': dict(type='Part of a judged incident', conf='medium', why="This is ReekyStingray56's rejoin across the track on lap 1, already judged in the touch with vanderdeured."),
+ 'near_miss-0-2-16': dict(type='Lap 1 pack, ghosted', conf='low', why="Lap 1 into T2: Overfast-_ moved towards Ayrton_Senna109 while ghosted with no contact; Senna eased off a little."),
+}

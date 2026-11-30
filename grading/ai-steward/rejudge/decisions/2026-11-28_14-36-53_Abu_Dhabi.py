@@ -1,0 +1,26 @@
+C = {
+ 2: dict(call='none', type='Brush on the straight', conf='high', why="vanderdeured drifted 1.2 m towards SRSRawer on the straight on lap 1; only vanderdeured lost 0.6 s."),
+ 3: dict(f=[('GreMi', 2)], type='Not alongside enough, only himself hurt', conf='medium',
+   why="Lap 1 T2: GreMi came up the inside without being alongside at turn-in (-1.6 m) and 1.6-2.5 m beyond his line towards Ethan; only GreMi lost out (0.5 s, off 1 s, a place), Ethan lost 0.1 s. Small severity."),
+ 5: dict(call='none', type='Brush at the apex', conf='high', why="Stepino and QDR brushed at the T3 apex on lap 1; nobody lost time."),
+ 6: dict(f=[('SRSRawer', 4)], type='Ran wide on the exit into a car alongside', conf='high',
+   why="On the T3 exit SRSRawer, on the inside with vanderdeured fully alongside (4.0 m), ran 2.0 m beyond his line towards him instead of taking the wider line; vanderdeured went off and lost 0.8 s and a place."),
+ 7: dict(call='none', type='Light tap', conf='high', why="SRSRawer tapped jayferr at the T4 apex at 7 km/h; jayferr lost no time."),
+ 9: dict(f=[('QDR', 2)], type='Moved towards a car alongside', conf='low',
+   why="On the run to T2 QDR came 0.6 m off his line towards Outdoorflame, who was alongside (1.8 m); with QDR on his line there is no touch. Outdoorflame lost only 0.2 s but also the lead. Small severity."),
+ 11: dict(call='none', type='Brush under braking', conf='high', why="vanderdeured and KLI_DAGOON brushed into T8; 0.2 s lost."),
+ 13: dict(call='ri', type='Side by side on the exit', conf='medium', why="On the T3 exit Outdoorflame (on his normal line) came across as QDR dropped from alongside (3.3 -> 0.5 m); QDR lost 0.8 s, no place. Neither left his line."),
+ 14: dict(call='none', type='Side by side at the apex', conf='high', why="Ethan and GreMi side by side at the T3 apex; 0.2-0.3 s lost."),
+ 15: dict(f=[('ella5365', 6)], type='Ran into the car ahead at high speed', conf='high',
+   why="ella5365 closed 28 km/h from behind (-1.9 m, never alongside) into the T3 apex and hit jayferr, who spun and lost 3.4 s and P8->P11. High closing speed."),
+ 20: dict(f=[('KLI_DAGOON', 5)], type='Late move under braking', conf='medium',
+   why="Into T3 KLI_DAGOON moved 2.9 m beyond his line under full braking towards ella5365, who was alongside (0.7-1.9 m); ella lost 1 s and two places. A late move across under braking."),
+ 21: dict(call='ri', type='Barely alongside on the exit', conf='low',
+   why="On the T3 exit KLI_DAGOON was barely alongside on the inside (0.8-1.2 m) and steered away, vanderdeured stayed on his line; both lost about 0.6 s."),
+ 23: dict(f=[('ella5365', 6)], type='Ran wide on the exit into a car alongside', conf='medium',
+   why="On the T4 exit the two were fully alongside (4.0 m); ella5365 on the inside came 0.6-0.7 m off his line towards KLI_DAGOON (ella on his line: no touch, +0.8 m; KLI on his line: still a touch). Both lost about 10 s."),
+}
+S = {
+ 'corner_cut-0-391': dict(type='Corner cut, penalised by the game', conf='low', why="Ethan cut the corner and gained 1.2 s, passing GreMi, but the game gave him a time penalty for it; nothing to add."),
+ 'wrong_way-4-425': dict(type='Turning after a crash', conf='high', why="KLI_DAGOON was turning around after the T4 crash (6:58), not driving against the field."),
+}
