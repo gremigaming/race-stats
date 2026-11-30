@@ -302,6 +302,7 @@ def simulate_window(data, **kw):
         raw = 50 + total(s); s["hidden"] = max(0.0, raw - 100)
         s["sr"] = max(0.0, min(100.0, raw))
 
+    stream_of = {f: si for si, st_ in enumerate(data["streams"]) for f in st_["files"]}
     for k in range(len(league)):
         for n, r in rows.items():
             s = st[n]
@@ -309,6 +310,9 @@ def simulate_window(data, **kw):
                 if s["nets"]: s["skips"] += 1
                 if P["STREAK_RESET_SKIPS"] is not None and s["skips"] >= P["STREAK_RESET_SKIPS"]: s["level"] = 0
                 continue
+            if P.get("STREAK_RESET_STREAM") and s.get("last_stream") is not None and stream_of[league[k]] - s["last_stream"] > 1:
+                s["level"] = 0   # a whole stream missed: the streak ends
+            s["last_stream"] = stream_of[league[k]]
             b, its = r[k]; s["skips"] = 0
             pos = tier(P["POS"], s["sr"], 1.0)
             cnt = dict(big=0, medium=0, small=0); dirty = False; pen = 0.0; lvl = s["level"]; ninc = 0; sm_max = 1.0
@@ -317,7 +321,6 @@ def simulate_window(data, **kw):
                 kind, c, p = row[1], row[2], row[3]
                 sm = 1.0 if lvl == 0 else P["STREAK_FIRST"] + P["STREAK_STEP"] * (lvl - 1)
                 if P["STREAK_MAX"]: sm = min(sm, P["STREAK_MAX"])
-                sm_max = max(sm_max, sm)
                 t_ = P["TABLE"] or {}
                 if kind == "inc":
                     if not isinstance(p, Final):
@@ -325,12 +328,14 @@ def simulate_window(data, **kw):
                     ninc += 1
                 else:
                     p *= P["OTHER_SCALE"]
-                pen += p * pos * sm; s["raw"] += p
                 trig = False
                 if kind == "inc":
                     cnt[c] += 1
                     if not dirty and any(cnt[x] >= P["DIRTY"][x] for x in cnt):
                         dirty = True; lvl = s["level"] + 1; trig = True
+                        if P.get("TRIGGER_NO_STREAK"): sm = 1.0   # the incident that makes the race dirty counts at its own value
+                sm_max = max(sm_max, sm)
+                pen += p * pos * sm; s["raw"] += p
                 if P["TRACE"] and len(row) > 4:
                     calc.append(dict(item=row[4], base=p, cls=c, pos=pos, streak=sm, cost=p * pos * sm, trigger=trig))
             if dirty: s["level"] += 1; s["dirty"] += 1; s["best"] = max(s["best"], s["level"])
@@ -408,6 +413,7 @@ WINDOW7_VARIANTS = [("Pick: gravity 4% joined / 2% skipped", WINDOW7_PICK), ("4%
 # ---- SR v2.5 = draft 7 pick, LIVE from 4 Nov 2026 (GreMi). Items keep their v2.2 points in safety.json
 # (the staff page edits on that scale); the site shows them on the v2.5 scale with this conversion.
 V25 = dict(WINDOW4, **WINDOW7_PICK)
+V25["TRIGGER_NO_STREAK"] = True   # GreMi 30 Nov: the incident that makes a race dirty never gets the streak
 
 
 def v25_pts(pts, cat, P=V25, item=None):

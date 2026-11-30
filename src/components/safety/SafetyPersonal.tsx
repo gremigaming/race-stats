@@ -908,7 +908,8 @@ function HowItAddsUp({ params }: { params?: SrSettings }) {
         {pct(p.bonus_cut)} for every 10 SR above 50{p.no_bonus_dirty ? ", and a dirty race gets none" : ""}. Each
         penalty is multiplied by your SR tier before the race ({tiers}) and, after a dirty race, by the dirty streak
         (x{f2(p.streak_first)}, then +{f2(p.streak_step)} for each dirty race in a row
-        {p.streak_max > 0 ? `, at most x${f2(p.streak_max)}` : ""}). A race is dirty after{" "}
+        {p.streak_max > 0 ? `, at most x${f2(p.streak_max)}` : ""}). The incident that makes a race dirty counts at its
+        normal value; only the penalties after it get the next step. A race is dirty after{" "}
         {p.dirty_big} big, {p.dirty_medium} medium or {p.dirty_small} small incidents. Gravity pulls you back towards
         50 after every league race: {pct(p.gravity_joined)} of the distance after a race you join, {pct(p.gravity_skipped)}{" "}
         after one you skip. Open a stream or a race to see every step.

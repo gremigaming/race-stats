@@ -22,6 +22,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "dirty-streak-trigger-fix",
+    date: "2026-11-30",
+    type: "fix",
+    title: "Dirty streak no longer hits the incident that starts it",
+    message:
+      "The incident that makes your race dirty now always costs its normal points. Only the penalties after it, and in your next races, get the dirty streak multiplier.",
+    destination: "safety",
+  },
+  {
     id: "ai-steward-severity-points",
     date: "2026-11-29",
     type: "feat",

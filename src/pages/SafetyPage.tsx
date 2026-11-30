@@ -162,7 +162,7 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
       tiers.length
         ? `The higher your SR, the more a penalty costs: ${tiers.join(", ")}.`
         : "Your SR doesn't change what a penalty costs.",
-      `Dirty race: ${s.dirty_big} big incident${s.dirty_big > 1 ? "s" : ""} (severity 6+), ${s.dirty_medium} medium (4-5) or ${s.dirty_small} small (1-3). Penalties after that point count x${n(s.streak_first)}. If your previous race was dirty too, every penalty already counts x${n(s.streak_first)} and after the trigger x${n(s.streak_max > 0 ? Math.min(step2, s.streak_max) : step2)}, and so on. A clean race resets the streak.${cap}`,
+      `Dirty race: ${s.dirty_big} big incident${s.dirty_big > 1 ? "s" : ""} (severity 6+), ${s.dirty_medium} medium (4-5) or ${s.dirty_small} small (1-3). The incident that makes the race dirty counts at its normal value; penalties after it count x${n(s.streak_first)}. If your previous race was dirty too, the other penalties already count x${n(s.streak_first)} and after the trigger x${n(s.streak_max > 0 ? Math.min(step2, s.streak_max) : step2)}, and so on. A clean race resets the streak.${cap}`,
       "Contacts with AI cars don't count. Staff can change or add a penalty.",
     ]),
     "How you gain points": li([
