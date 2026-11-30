@@ -23,6 +23,16 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "november-rejudge",
+    date: "2026-11-30",
+    type: "feat",
+    title: "Every November incident judged again",
+    message:
+      "All November races were judged again by the AI steward, touch by touch: contacts and moves without contact (failed take-outs, brake tests, weaving, unsafe rejoins). Each incident shows who was at fault, the type, the severity and why, with official turn numbers. The incident viewer and Safety Rating now use these calls for November.",
+    destination: "incidents",
+    milestone: true,
+  },
+  {
     id: "clean-driving-prizes",
     date: "2026-11-30",
     type: "feat",
