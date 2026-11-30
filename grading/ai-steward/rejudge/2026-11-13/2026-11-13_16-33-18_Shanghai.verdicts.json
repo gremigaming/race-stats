@@ -1,0 +1,960 @@
+{
+ "recording": "2026-11-13_16-33-18_Shanghai",
+ "track": "Shanghai",
+ "judged_at": "2026-11-30T12:05:33Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.2",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S0]",
+    "#3 TTV/GreMi_Gaming [S4]",
+    "#2 Williams '26 #2 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:08.2",
+     "cars": [
+      "#20 QDR_SHW1KS [S0]",
+      "#3 TTV/GreMi_Gaming [S4]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "0:13.1",
+     "cars": [
+      "#20 QDR_SHW1KS [S0]",
+      "#3 TTV/GreMi_Gaming [S4]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    },
+    {
+     "time": "0:13.7",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S4]",
+      "#2 Williams '26 #2 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 2,
+   "time": "0:08.2",
+   "lap": 1,
+   "cars": [
+    "#2 Mercedes '26 #2 [S8]",
+    "#88 sprintstar-1 [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Mercedes '26 #2 [S8]",
+     "touches": [
+      {
+       "time": "0:09.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:09.2 on a straight: Mercedes '26 #2 (moved across on a straight into a car alongside (4.4 m)). Effect: sprintstar-1 lost 1.2 s.",
+   "touches": [
+    {
+     "time": "0:09.2",
+     "cars": [
+      "#2 Mercedes '26 #2 [S8]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [
+      "#2 Mercedes '26 #2 [S8]"
+     ],
+     "type": "Moved across on a straight",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "0:09.2",
+   "lap": 1,
+   "cars": [
+    "#8 niet_Lars123 [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S2]",
+     "touches": [
+      {
+       "time": "0:10.2",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:10.2 braking into T2: niet_Lars123 (inside car moved across into the car alongside (2.2 m)). Effect: Overfast-_ dropped P7 to P8.",
+   "touches": [
+    {
+     "time": "0:10.2",
+     "cars": [
+      "#8 niet_Lars123 [S2]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S2]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:16.3",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#86 Overfast-_ [S3]",
+    "#8 Stepino81 [S7]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S7]",
+     "touches": [
+      {
+       "time": "0:17.3",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    },
+    {
+     "driver": "#58 NEX [S1]",
+     "touches": [
+      {
+       "time": "0:19.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    },
+    {
+     "driver": "#86 Overfast-_ [S3]",
+     "touches": [
+      {
+       "time": "0:19.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:17.3 on the run to T3: Stepino81 (moved across on a straight into a car alongside (3.2 m)). 0:19.4 at the apex of T3: NEX and Overfast-_ (not alongside enough (1.3 m overlap at turn-in, needs 2.5); turned in too early on a car alongside (1.2 m beyond its line)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:17.3",
+     "cars": [
+      "#58 NEX [S1]",
+      "#8 Stepino81 [S7]"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S7]"
+     ],
+     "type": "Moved across on a straight",
+     "sev": 3
+    },
+    {
+     "time": "0:19.4",
+     "cars": [
+      "#58 NEX [S1]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [
+      "#58 NEX [S1]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "0:17.9",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S0]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:18.9",
+     "cars": [
+      "#20 QDR_SHW1KS [S0]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [],
+     "type": "Turned in on a car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 6,
+   "time": "0:28.9",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S0]",
+    "#8 Stepino81 [S7]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Car already sliding",
+   "sev": 0,
+   "confidence": "low",
+   "why": "QDR_SHW1KS was sliding (9 deg) under braking for T4 when Stepino81, not alongside (-1.2 m), touched him and spun, losing 28.9 s. Neither moved off his line; a sliding car and a car close behind it.",
+   "touches": [
+    {
+     "time": "0:29.9",
+     "cars": [
+      "#20 QDR_SHW1KS [S0]",
+      "#8 Stepino81 [S7]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 7,
+   "time": "0:56.7",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the car behind lost time",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "toni2608 moved 1.1 m across in front of NEX on the run to T7; only NEX lost 0.6 s.",
+   "touches": [
+    {
+     "time": "0:57.7",
+     "cars": [
+      "#58 NEX [S1]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 8,
+   "time": "1:31.5",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#19 toni2608 [S6]",
+    "#88 sprintstar-1 [S9]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#88 sprintstar-1 [S9]",
+     "touches": [
+      {
+       "time": "1:32.9",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "low",
+   "why": "1:32.9 on the run to T10: sprintstar-1 (ran into the car ahead (best overlap 0.2 m, closing 6 km/h)). Effect: NEX dropped P4 to P5; toni2608 dropped P3 to P4.",
+   "touches": [
+    {
+     "time": "1:32.5",
+     "cars": [
+      "#58 NEX [S1]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "1:32.9",
+     "cars": [
+      "#19 toni2608 [S6]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [
+      "#88 sprintstar-1 [S9]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 9,
+   "time": "1:37.7",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#88 sprintstar-1 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Contact, only the rejoiner lost time",
+   "sev": 0,
+   "confidence": "low",
+   "why": "NEX came back from 1.8 s off track next to sprintstar-1; only NEX lost a place.",
+   "touches": [
+    {
+     "time": "1:38.7",
+     "cars": [
+      "#58 NEX [S1]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [],
+     "type": "Unsafe rejoin into a car",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 10,
+   "time": "1:39.2",
+   "lap": 2,
+   "cars": [
+    "#20 QDR_SHW1KS [S0]",
+    "#2 Williams '26 #2 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:40.2",
+     "cars": [
+      "#20 QDR_SHW1KS [S0]",
+      "#2 Williams '26 #2 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 11,
+   "time": "1:50.3",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S6]",
+    "#88 sprintstar-1 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "1:51.3",
+     "cars": [
+      "#19 toni2608 [S6]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "1:54.0",
+     "cars": [
+      "#19 toni2608 [S6]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 12,
+   "time": "2:04.5",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S6]",
+    "#88 sprintstar-1 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "sprintstar-1 moved 1.2 m across under braking for T4 with toni2608 right behind; a tap, nobody lost time.",
+   "touches": [
+    {
+     "time": "2:05.5",
+     "cars": [
+      "#19 toni2608 [S6]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 13,
+   "time": "2:52.2",
+   "lap": 2,
+   "cars": [
+    "#58 NEX [S1]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:53.2",
+     "cars": [
+      "#58 NEX [S1]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 14,
+   "time": "2:58.6",
+   "lap": 2,
+   "cars": [
+    "#58 NEX [S1]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:59.6",
+     "cars": [
+      "#58 NEX [S1]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "3:04.0",
+     "cars": [
+      "#58 NEX [S1]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [],
+     "type": "Turned in on a car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 15,
+   "time": "3:43.7",
+   "lap": 3,
+   "cars": [
+    "#58 NEX [S1]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S6]",
+     "touches": [
+      {
+       "time": "3:44.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "3:44.7 at the apex of T4: toni2608 (inside car moved across into the car alongside (2.2 m)). Effect: NEX dropped P5 to P6.",
+   "touches": [
+    {
+     "time": "3:44.7",
+     "cars": [
+      "#58 NEX [S1]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S6]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 16,
+   "time": "4:37.9",
+   "lap": 3,
+   "cars": [
+    "#8 niet_Lars123 [S2]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S2]",
+     "touches": [
+      {
+       "time": "4:38.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "4:38.9 at the apex of T9: niet_Lars123 (ran into the car ahead (best overlap -1.3 m, closing 13 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "4:38.9",
+     "cars": [
+      "#8 niet_Lars123 [S2]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S2]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 17,
+   "time": "4:53.1",
+   "lap": 4,
+   "cars": [
+    "#8 niet_Lars123 [S2]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 niet_Lars123 [S2]",
+     "touches": [
+      {
+       "time": "4:54.1",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "4:54.1 on a straight: niet_Lars123 (ran into the car ahead (best overlap -0.0 m, closing 26 km/h)). Effect: toni2608 dropped P5 to P6.",
+   "touches": [
+    {
+     "time": "4:54.1",
+     "cars": [
+      "#8 niet_Lars123 [S2]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [
+      "#8 niet_Lars123 [S2]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 18,
+   "time": "4:58.2",
+   "lap": 4,
+   "cars": [
+    "#2 Williams '26 #2 [S5]",
+    "#88 sprintstar-1 [S9]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "4:59.2",
+     "cars": [
+      "#2 Williams '26 #2 [S5]",
+      "#88 sprintstar-1 [S9]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 19,
+   "time": "6:22.4",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S4]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "6:23.4",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S4]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 20,
+   "time": "7:51.4",
+   "lap": 5,
+   "cars": [
+    "#8 niet_Lars123 [S2]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S6]",
+     "touches": [
+      {
+       "time": "7:52.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "7:52.4 at the apex of T9: toni2608 (inside car moved across into the car alongside (3.6 m)). Effect: niet_Lars123 dropped P5 to P6.",
+   "touches": [
+    {
+     "time": "7:52.4",
+     "cars": [
+      "#8 niet_Lars123 [S2]",
+      "#19 toni2608 [S6]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S6]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-8-2-9",
+   "kind": "near_miss",
+   "time": "0:09.0",
+   "lap": 1,
+   "cars": [
+    "#2 Mercedes '26 #2 [S8]",
+    "#8 niet_Lars123 [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Mercedes '26 #2 moved 4.6 m towards niet_Lars123 (overlap -0.6 m, gap 0.19 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-1-7-11",
+   "kind": "near_miss",
+   "time": "0:11.0",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#8 Stepino81 [S7]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "NEX moved 3.4 m towards Stepino81 with 1.6 m overlap; Stepino81 had to avoid (brake +0.43, steer 0.34, wheels off 0, gap 0.22 m).",
+   "at_fault": [
+    {
+     "driver": "#58 NEX [S1]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 4
+  },
+  {
+   "id": "near_miss-7-1-11",
+   "kind": "near_miss",
+   "time": "0:11.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S7]",
+    "#58 NEX [S1]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 3.7 m towards NEX (overlap 2.2 m, gap 0.22 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-4-17",
+   "kind": "near_miss",
+   "time": "0:17.4",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S0]",
+    "#3 TTV/GreMi_Gaming [S4]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "QDR_SHW1KS moved 3.7 m towards TTV/GreMi_Gaming (overlap -0.8 m, gap -0.02 m) but the other car did not have to react."
+  },
+  {
+   "id": "wrong_way-7-31",
+   "kind": "wrong_way",
+   "time": "0:31.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S7]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  },
+  {
+   "id": "near_miss-6-1-89",
+   "kind": "near_miss",
+   "time": "1:29.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S6]",
+    "#58 NEX [S1]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.46 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-1-3-89",
+   "kind": "near_miss",
+   "time": "1:29.9",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.96 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-1-6-89",
+   "kind": "near_miss",
+   "time": "1:29.9",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S1]",
+    "#19 toni2608 [S6]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.46 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-6-1-92",
+   "kind": "near_miss",
+   "time": "1:32.9",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S6]",
+    "#58 NEX [S1]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 2.9 m towards NEX (overlap -0.4 m, gap 0.39 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-6-9-129",
+   "kind": "near_miss",
+   "time": "2:09.3",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S6]",
+    "#88 sprintstar-1 [S9]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 5.1 m towards sprintstar-1 (overlap -0.8 m, gap 0.22 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-6-2-298",
+   "kind": "near_miss",
+   "time": "4:58.5",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608 [S6]",
+    "#8 niet_Lars123 [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "toni2608 moved 4.2 m towards niet_Lars123 (overlap -0.3 m, gap 0.28 m) but the other car did not have to react."
+  }
+ ],
+ "summary": {
+  "incidents": 20,
+  "faults": 7,
+  "both": 1,
+  "ri": 1,
+  "none": 11,
+  "no_contact_faults": 1,
+  "points": {
+   "#8 niet_Lars123 [S2]": -4.5,
+   "#58 NEX [S1]": -4,
+   "#19 toni2608 [S6]": -2,
+   "#2 Mercedes '26 #2 [S8]": -1,
+   "#8 Stepino81 [S7]": -1,
+   "#86 Overfast-_ [S3]": -1,
+   "#88 sprintstar-1 [S9]": -1
+  }
+ }
+}

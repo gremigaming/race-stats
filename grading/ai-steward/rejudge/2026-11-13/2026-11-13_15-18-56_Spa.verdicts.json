@@ -1,0 +1,360 @@
+{
+ "recording": "2026-11-13_15-18-56_Spa",
+ "track": "Spa",
+ "judged_at": "2026-11-30T12:05:33Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "2:31.4",
+   "lap": 2,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S2]",
+     "touches": [
+      {
+       "time": "2:32.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "2:32.4 on the run to T6: TTV/GreMi_Gaming (ran into the car ahead (best overlap 0.5 m, closing 16 km/h)). Effect: EthanMoonski dropped P3 to P4.",
+   "touches": [
+    {
+     "time": "2:32.4",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#21 EthanMoonski [S7]"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S2]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 2,
+   "time": "2:36.7",
+   "lap": 2,
+   "cars": [
+    "#8 niet_Lars123 [S1]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:37.7",
+     "cars": [
+      "#8 niet_Lars123 [S1]",
+      "#21 EthanMoonski [S7]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "3:54.5",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Overfast-_ moved 0.9 m across in front of TTV/GreMi_Gaming on the straight (his own line would have missed); nobody lost time.",
+   "touches": [
+    {
+     "time": "3:55.5",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 4,
+   "time": "4:12.9",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); Overfast-_ dropped P2 to P3.",
+   "touches": [
+    {
+     "time": "4:13.9",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "4:25.4",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_ [S3]",
+     "touches": [
+      {
+       "time": "4:26.4",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Left no room on the exit",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "4:26.4 on the exit of T6: Overfast-_ (ran wide on the exit into the car alongside (1.2 m)). Effect: TTV/GreMi_Gaming dropped P2 to P3.",
+   "touches": [
+    {
+     "time": "4:26.4",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [
+      "#86 Overfast-_ [S3]"
+     ],
+     "type": "Left no room on the exit",
+     "sev": 3
+    },
+    {
+     "time": "4:30.1",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 6,
+   "time": "5:58.4",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "5:59.4",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [],
+     "type": "Left the line into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 7,
+   "time": "6:24.3",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Overfast-_ moved 2.4 m across in front of TTV/GreMi_Gaming, who was closing at 23 km/h on the run to T8 (late move, his own line would have missed); a tap, nobody lost time.",
+   "touches": [
+    {
+     "time": "6:25.3",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S2]",
+      "#86 Overfast-_ [S3]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-3-2-311",
+   "kind": "near_miss",
+   "time": "5:11.2",
+   "lap": 3,
+   "cars": [
+    "#86 Overfast-_ [S3]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Overfast-_ moved 2.3 m towards TTV/GreMi_Gaming (overlap 1.2 m, gap 0.05 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-2-3-312",
+   "kind": "near_miss",
+   "time": "5:12.8",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 2.6 m towards Overfast-_ (overlap -0.1 m, gap 0.25 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-2-3-361",
+   "kind": "near_miss",
+   "time": "6:01.5",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 5.3 m towards Overfast-_ (overlap 0.5 m, gap 1.38 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-3-2-363",
+   "kind": "unsafe_rejoin",
+   "time": "6:03.4",
+   "lap": 4,
+   "cars": [
+    "#86 Overfast-_ [S3]",
+    "#3 TTV/GreMi_Gaming [S2]"
+   ],
+   "call": "fault",
+   "type": "Unsafe rejoin (no contact)",
+   "why": "Overfast-_ rejoined at 129 km/h with TTV/GreMi_Gaming 4 m behind at 146 km/h; TTV/GreMi_Gaming had to avoid (brake +0.00, steer 0.18, gap 0.2 m).",
+   "at_fault": [
+    {
+     "driver": "#86 Overfast-_ [S3]",
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "sev": 5
+  },
+  {
+   "id": "near_miss-2-3-366",
+   "kind": "near_miss",
+   "time": "6:06.7",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 4.4 m towards Overfast-_ (overlap -0.5 m, gap 0.17 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-2-3-441",
+   "kind": "near_miss",
+   "time": "7:21.0",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S2]",
+    "#86 Overfast-_ [S3]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "TTV/GreMi_Gaming moved 1.9 m towards Overfast-_ with 2.5 m overlap; Overfast-_ had to avoid (brake +0.55, steer 0.00, wheels off 0, gap 0.44 m).",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S2]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 4
+  }
+ ],
+ "summary": {
+  "incidents": 7,
+  "faults": 2,
+  "both": 0,
+  "ri": 1,
+  "none": 4,
+  "no_contact_faults": 2,
+  "points": {
+   "#86 Overfast-_ [S3]": -6,
+   "#3 TTV/GreMi_Gaming [S2]": -4
+  }
+ }
+}
