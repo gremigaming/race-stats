@@ -1,0 +1,674 @@
+{
+ "recording": "2026-11-11_19-19-10_Melbourne",
+ "track": "Melbourne",
+ "judged_at": "2026-11-30T12:04:14Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Alexowitsh77 [S3]",
+    "#58 NEX [S4]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#58 NEX [S4]",
+     "touches": [
+      {
+       "time": "0:08.7",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Moved across into a car alongside under braking (lap 1, T1)",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Into T1 NEX was level with Stepino81 (5.0 m overlap) on the inside and moved 1.2 m beyond his own line into him; Stepino81 was pushed off. The later taps in the T1 pack (Alexowitsh77 on NEX, EthanMoonski on Alexowitsh77) cost nobody real time.",
+   "touches": [
+    {
+     "time": "0:08.7",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#58 NEX [S4]"
+     ],
+     "at_fault": [
+      "#58 NEX [S4]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 5
+    },
+    {
+     "time": "0:09.9",
+     "cars": [
+      "#2 Alexowitsh77 [S3]",
+      "#58 NEX [S4]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    },
+    {
+     "time": "0:10.9",
+     "cars": [
+      "#2 Alexowitsh77 [S3]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [],
+     "type": "Left the line into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 2,
+   "time": "0:21.1",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "0:22.1",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:22.1 at the apex of T5: toni2608 (inside car moved across into the car alongside (2.8 m)). Effect: EthanMoonski lost 1.3 s, dropped P5 to P6.",
+   "touches": [
+    {
+     "time": "0:22.1",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 3
+    },
+    {
+     "time": "0:25.8",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    },
+    {
+     "time": "0:26.4",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "0:25.0",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:26.0",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#2 Alexowitsh77 [S3]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:30.1",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S6]",
+     "touches": [
+      {
+       "time": "0:31.1",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "0:31.1 on a straight: EthanMoonski (moved across on a straight into a car alongside (1.3 m)). Effect: vanderdeured lost 2.5 s.",
+   "touches": [
+    {
+     "time": "0:31.1",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [
+      "#21 EthanMoonski [S6]"
+     ],
+     "type": "Moved across on a straight",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "0:50.0",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Stepino81 and Alexowitsh77 side by side on the run to T9 (2.8-7.2 m overlap), neither moved towards the other beyond his line; Alexowitsh77 lost a place. Both had a hard time avoiding it.",
+   "touches": [
+    {
+     "time": "0:51.0",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#2 Alexowitsh77 [S3]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 6,
+   "time": "1:33.8",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "1:34.8",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Moved across into the car alongside",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "1:34.8 at the apex of T1: toni2608 (inside car moved across into the car alongside (1.2 m)). Effect: EthanMoonski went off, lost 0.8 s.",
+   "touches": [
+    {
+     "time": "1:34.8",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Moved across into the car alongside",
+     "sev": 5
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 7,
+   "time": "1:57.2",
+   "lap": 2,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "EthanMoonski moved across under braking with toni2608 right behind (1.7 m beyond his line), but nobody lost time.",
+   "touches": [
+    {
+     "time": "1:58.2",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [],
+     "type": "Late move across into the car behind",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 8,
+   "time": "2:23.8",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S3]",
+     "touches": [
+      {
+       "time": "2:24.8",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "2:24.8 braking into T11: Alexowitsh77 (ran into the car ahead (best overlap -0.5 m, closing 13 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "2:24.8",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#2 Alexowitsh77 [S3]"
+     ],
+     "at_fault": [
+      "#2 Alexowitsh77 [S3]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 9,
+   "time": "4:46.1",
+   "lap": 4,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "4:47.1",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "4:47.1 on a straight: toni2608 (ran into the car ahead (best overlap -0.1 m, closing 19 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "4:47.1",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 10,
+   "time": "5:36.6",
+   "lap": 5,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "5:37.6",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 11,
+   "time": "5:46.0",
+   "lap": 5,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "5:47.0",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Dived in without being alongside enough",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "5:47.0 at the apex of T4: toni2608 (not alongside enough (-1.7 m overlap at turn-in, needs 2.5)). Effect: EthanMoonski lost 0.9 s.",
+   "touches": [
+    {
+     "time": "5:47.0",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Dived in without being alongside enough",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 12,
+   "time": "6:01.4",
+   "lap": 5,
+   "cars": [
+    "#58 NEX [S4]",
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "6:02.4",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "6:02.4 on the run to T7: toni2608 (ran into the car ahead (best overlap 0.7 m, closing 25 km/h)). Effect: EthanMoonski spun, lost 6.3 s, dropped P3 to P5.",
+   "touches": [
+    {
+     "time": "6:02.4",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#21 EthanMoonski [S6]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 5
+    },
+    {
+     "time": "6:04.0",
+     "cars": [
+      "#58 NEX [S4]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-2-3-11",
+   "kind": "near_miss",
+   "time": "0:11.3",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.24 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-6-3-18",
+   "kind": "near_miss",
+   "time": "0:18.1",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S6]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "EthanMoonski moved 3.4 m towards Alexowitsh77 (overlap -0.8 m, gap 0.29 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-6-1-20",
+   "kind": "near_miss",
+   "time": "0:20.3",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S6]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.13 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-3-2-20",
+   "kind": "near_miss",
+   "time": "0:20.7",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "Alexowitsh77 moved 4.3 m towards Stepino81 with 3.3 m overlap; Stepino81 had to avoid (brake +0.36, steer 0.31, wheels off 0, gap 0.33 m).",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S3]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "near_miss-2-3-61",
+   "kind": "near_miss",
+   "time": "1:01.2",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 2.1 m towards Alexowitsh77 (overlap -0.3 m, gap 0.16 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-5-6-69",
+   "kind": "near_miss",
+   "time": "1:09.0",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.38 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-3-2-214",
+   "kind": "near_miss",
+   "time": "3:34.9",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Alexowitsh77 moved 2.1 m towards Stepino81 (overlap -0.0 m, gap 0.08 m) but the other car did not have to react."
+  },
+  {
+   "id": "wrong_way-2-239",
+   "kind": "wrong_way",
+   "time": "3:59.8",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  },
+  {
+   "id": "unsafe_rejoin-2-6-241",
+   "kind": "unsafe_rejoin",
+   "time": "4:01.4",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#21 EthanMoonski [S6]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.84 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "wrong_way-4-332",
+   "kind": "wrong_way",
+   "time": "5:32.9",
+   "lap": 5,
+   "cars": [
+    "#58 NEX [S4]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  }
+ ],
+ "summary": {
+  "incidents": 12,
+  "faults": 8,
+  "both": 0,
+  "ri": 1,
+  "none": 3,
+  "no_contact_faults": 1,
+  "points": {
+   "#19 toni2608 [S5]": -12.5,
+   "#58 NEX [S4]": -5,
+   "#2 Alexowitsh77 [S3]": -3.5,
+   "#21 EthanMoonski [S6]": -3
+  }
+ }
+}

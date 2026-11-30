@@ -1,0 +1,1101 @@
+{
+ "recording": "2026-11-11_19-35-29_Brazil",
+ "track": "Brazil",
+ "judged_at": "2026-11-30T12:04:14Z",
+ "steward": "AI steward, November re-judge (batch 11-15 Nov)",
+ "rules": "REJUDGE.md + rejudge/metrics.md (M0-M9), severity option D",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:07.3",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]",
+    "#58 NEX [S4]",
+    "#21 EthanMoonski [S7]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 EthanMoonski [S7]",
+     "touches": [
+      {
+       "time": "0:08.3",
+       "sev": 5
+      },
+      {
+       "time": "0:10.8",
+       "sev": 5
+      }
+     ],
+     "sev": 7,
+     "points": -12
+    }
+   ],
+   "type": "Turned in on a car alongside, then hit the car ahead (lap 1, T3)",
+   "sev": 7,
+   "confidence": "medium",
+   "why": "Into T3 EthanMoonski, on the outside and level with Stepino81 (4.8 m overlap), moved 1.8 m beyond his line into him (Stepino81 holding his line would have missed); Stepino81 was pushed off. At the apex EthanMoonski then ran into the back of NEX (15 km/h closing), who lost 8.2 s and 6 places. TTV/GreMi_Gaming's tap on Stepino81 and Stepino81's touch with NEX on the exit (rejoining after being pushed off) are aftermath.",
+   "touches": [
+    {
+     "time": "0:08.3",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#21 EthanMoonski [S7]"
+     ],
+     "at_fault": [
+      "#21 EthanMoonski [S7]"
+     ],
+     "type": "Turned in on a car alongside",
+     "sev": 5
+    },
+    {
+     "time": "0:08.6",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#8 Stepino81 [S2]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    },
+    {
+     "time": "0:08.7",
+     "cars": [
+      "#21 EthanMoonski [S7]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    },
+    {
+     "time": "0:10.8",
+     "cars": [
+      "#58 NEX [S4]",
+      "#21 EthanMoonski [S7]"
+     ],
+     "at_fault": [
+      "#21 EthanMoonski [S7]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 5
+    },
+    {
+     "time": "0:12.6",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#58 NEX [S4]"
+     ],
+     "at_fault": [],
+     "type": "Ran into the back of the car ahead",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 2,
+   "time": "0:07.9",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:08.9",
+     "cars": [
+      "#2 Alexowitsh77 [S3]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [],
+     "type": "Moved across into the car alongside",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 3,
+   "time": "0:19.6",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:20.6",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#15 vanderdeured [S1]"
+     ],
+     "at_fault": [],
+     "type": "Moved across on a straight",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 4,
+   "time": "0:26.2",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Light touch: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:27.2",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#99 niketys2 [S6]"
+     ],
+     "at_fault": [],
+     "type": "Dived in without being alongside enough",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 5,
+   "time": "0:30.7",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S2]",
+     "touches": [
+      {
+       "time": "0:31.7",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Late move across into the car behind",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "0:31.7 on a straight: Stepino81 (ran into the car ahead (best overlap -0.2 m, closing 7 km/h)). Effect: niketys2 lost 1.4 s.",
+   "touches": [
+    {
+     "time": "0:31.7",
+     "cars": [
+      "#8 Stepino81 [S2]",
+      "#99 niketys2 [S6]"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S2]"
+     ],
+     "type": "Late move across into the car behind",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 6,
+   "time": "0:38.8",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 ItzH1ddegam1ng [S10]",
+     "touches": [
+      {
+       "time": "0:39.8",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:39.8 braking into T6: ItzH1ddegam1ng (ran into the car ahead (best overlap -0.8 m, closing 23 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "0:39.8",
+     "cars": [
+      "#19 toni2608 [S5]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "at_fault": [
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 7,
+   "time": "0:45.5",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S0]",
+     "touches": [
+      {
+       "time": "0:46.5",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    },
+    {
+     "driver": "#15 vanderdeured [S1]",
+     "touches": [
+      {
+       "time": "0:46.5",
+       "sev": 3
+      }
+     ],
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Outside move without being alongside + braked early and moved over (lap 1, T7)",
+   "sev": 3,
+   "confidence": "low",
+   "why": "TTV/GreMi_Gaming went round the outside of T7 with only 0.7-1.0 m overlap, not far enough alongside to claim room; vanderdeured braked 30% earlier than on his own laps and moved 1.0 m beyond his line into him. Both lost about 1 s; each could have avoided it.",
+   "touches": [
+    {
+     "time": "0:46.5",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#15 vanderdeured [S1]"
+     ],
+     "at_fault": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#15 vanderdeured [S1]"
+     ],
+     "type": "Not alongside enough + braked early and moved over",
+     "sev": 3
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 8,
+   "time": "0:52.9",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#99 niketys2 [S6]",
+     "touches": [
+      {
+       "time": "0:53.9",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "0:53.9 at the apex of T8: niketys2 (ran into the car ahead (best overlap -1.5 m, closing 15 km/h)). Effect: vanderdeured lost 0.8 s.",
+   "touches": [
+    {
+     "time": "0:53.9",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#99 niketys2 [S6]"
+     ],
+     "at_fault": [
+      "#99 niketys2 [S6]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 9,
+   "time": "1:25.5",
+   "lap": 2,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#99 niketys2 [S6]",
+     "touches": [
+      {
+       "time": "1:26.5",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Squeezed the car alongside on the exit",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "1:26.5 on the exit of T3: niketys2 (left the line into the other car (hold-line check)). Effect: vanderdeured went off, dropped P9 to P10.",
+   "touches": [
+    {
+     "time": "1:26.5",
+     "cars": [
+      "#15 vanderdeured [S1]",
+      "#99 niketys2 [S6]"
+     ],
+     "at_fault": [
+      "#99 niketys2 [S6]"
+     ],
+     "type": "Left the line into the car alongside",
+     "sev": 5
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 10,
+   "time": "3:05.7",
+   "lap": 3,
+   "cars": [
+    "#58 NEX [S4]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#58 NEX [S4]",
+     "touches": [
+      {
+       "time": "3:06.7",
+       "sev": 4
+      }
+     ],
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "On the run to T5 NEX ran into the back of ItzH1ddegam1ng at 39 km/h closing (never alongside); ItzH1ddegam1ng lost 1.3 s and a place.",
+   "touches": [
+    {
+     "time": "3:06.7",
+     "cars": [
+      "#58 NEX [S4]",
+      "#8 ItzH1ddegam1ng [S10]"
+     ],
+     "at_fault": [
+      "#58 NEX [S4]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 4
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 11,
+   "time": "3:41.1",
+   "lap": 4,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#19 toni2608 [S5]",
+     "touches": [
+      {
+       "time": "3:42.1",
+       "sev": 2
+      }
+     ],
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran into the back of the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "3:42.1 at the apex of T3: toni2608 (ran into the car ahead (best overlap -1.1 m, closing 12 km/h)). Effect: nobody else lost real time.",
+   "touches": [
+    {
+     "time": "3:42.1",
+     "cars": [
+      "#2 Alexowitsh77 [S3]",
+      "#19 toni2608 [S5]"
+     ],
+     "at_fault": [
+      "#19 toni2608 [S5]"
+     ],
+     "type": "Ran into the back of the car ahead",
+     "sev": 2
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  },
+  {
+   "n": 12,
+   "time": "4:14.2",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S2]",
+     "touches": [
+      {
+       "time": "4:15.2",
+       "sev": 5
+      }
+     ],
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Late move across into the car behind",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "On the run to T6 Stepino81 moved 1.1 m beyond his own line across TTV/GreMi_Gaming, who was closing at 17 km/h right behind him (late move, his own line would have missed); TTV/GreMi_Gaming lost 4.0 s.",
+   "touches": [
+    {
+     "time": "4:15.2",
+     "cars": [
+      "#3 TTV/GreMi_Gaming [S0]",
+      "#8 Stepino81 [S2]"
+     ],
+     "at_fault": [
+      "#8 Stepino81 [S2]"
+     ],
+     "type": "Late move across into the car behind",
+     "sev": 5
+    }
+   ],
+   "source": "ai",
+   "steward_checked": true
+  },
+  {
+   "n": 13,
+   "time": "5:57.6",
+   "lap": 5,
+   "cars": [
+    "#99 niketys2 [S6]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Racing incident",
+   "sev": 0,
+   "confidence": "low",
+   "why": "Nobody left their line by a clear margin (no metric fires); EthanMoonski dropped P7 to P8.",
+   "touches": [
+    {
+     "time": "5:58.6",
+     "cars": [
+      "#99 niketys2 [S6]",
+      "#21 EthanMoonski [S7]"
+     ],
+     "at_fault": [],
+     "type": "Contact, nobody left their line",
+     "sev": 0
+    }
+   ],
+   "source": "ai",
+   "steward_checked": false
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-7-2-11",
+   "kind": "near_miss",
+   "time": "0:11.1",
+   "lap": 1,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.10 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-3-5-11",
+   "kind": "near_miss",
+   "time": "0:11.4",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S3]",
+    "#19 toni2608 [S5]"
+   ],
+   "call": "fault",
+   "type": "Failed take-out (moved into a car alongside, no contact)",
+   "why": "Alexowitsh77 moved 4.4 m towards toni2608 with 4.3 m overlap; toni2608 had to avoid (brake +0.50, steer 0.15, wheels off 0, gap 0.42 m).",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S3]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "confidence": "low",
+   "steward_checked": true,
+   "sev": 4
+  },
+  {
+   "id": "near_miss-10-7-12",
+   "kind": "near_miss",
+   "time": "0:12.1",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.15 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-10-4-12",
+   "kind": "near_miss",
+   "time": "0:12.3",
+   "lap": 1,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#58 NEX [S4]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "ItzH1ddegam1ng moved 3.9 m towards NEX (overlap 1.8 m, gap 1.34 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-4-0-12",
+   "kind": "unsafe_rejoin",
+   "time": "0:12.5",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S4]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.64 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-4-2-12",
+   "kind": "unsafe_rejoin",
+   "time": "0:12.5",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S4]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-1.05 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-4-7-12",
+   "kind": "unsafe_rejoin",
+   "time": "0:12.5",
+   "lap": 1,
+   "cars": [
+    "#58 NEX [S4]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "NEX rejoined with EthanMoonski 2 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-2-6-14",
+   "kind": "near_miss",
+   "time": "0:14.5",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 6.5 m towards niketys2 (overlap -0.7 m, gap 0.07 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-1-0-23",
+   "kind": "near_miss",
+   "time": "0:23.4",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.27 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "unsafe_rejoin-6-0-37",
+   "kind": "unsafe_rejoin",
+   "time": "0:37.5",
+   "lap": 1,
+   "cars": [
+    "#99 niketys2 [S6]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "niketys2 rejoined with TTV/GreMi_Gaming 7 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-5-1-40",
+   "kind": "unsafe_rejoin",
+   "time": "0:40.5",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "toni2608 rejoined with vanderdeured 55 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-5-2-40",
+   "kind": "unsafe_rejoin",
+   "time": "0:40.5",
+   "lap": 1,
+   "cars": [
+    "#19 toni2608 [S5]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "toni2608 rejoined with Stepino81 42 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-2-6-44",
+   "kind": "unsafe_rejoin",
+   "time": "0:44.8",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "Stepino81 rejoined with niketys2 50 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-0-1-51",
+   "kind": "near_miss",
+   "time": "0:51.0",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 3.0 m towards vanderdeured (overlap 3.4 m, gap 1.01 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-6-55",
+   "kind": "near_miss",
+   "time": "0:55.3",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 4.1 m towards niketys2 (overlap -0.9 m, gap 0.94 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-1-0-61",
+   "kind": "near_miss",
+   "time": "1:01.7",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.09 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-0-1-62",
+   "kind": "near_miss",
+   "time": "1:02.3",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.09 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-1-0-69",
+   "kind": "near_miss",
+   "time": "1:09.6",
+   "lap": 1,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "vanderdeured moved 2.9 m towards TTV/GreMi_Gaming (overlap -0.8 m, gap 0.31 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-6-0-78",
+   "kind": "near_miss",
+   "time": "1:18.2",
+   "lap": 1,
+   "cars": [
+    "#99 niketys2 [S6]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "niketys2 moved 2.8 m towards TTV/GreMi_Gaming (overlap -0.9 m, gap 0.99 m) but the other car did not have to react."
+  },
+  {
+   "id": "unsafe_rejoin-10-6-82",
+   "kind": "unsafe_rejoin",
+   "time": "1:22.3",
+   "lap": 2,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "ItzH1ddegam1ng rejoined with niketys2 52 m behind; it did not have to react enough."
+  },
+  {
+   "id": "unsafe_rejoin-10-2-154",
+   "kind": "unsafe_rejoin",
+   "time": "2:34.0",
+   "lap": 3,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Rejoin with room",
+   "why": "ItzH1ddegam1ng rejoined with Stepino81 5 m behind; it did not have to react enough."
+  },
+  {
+   "id": "near_miss-10-2-156",
+   "kind": "near_miss",
+   "time": "2:36.2",
+   "lap": 3,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "ItzH1ddegam1ng moved 6.1 m towards Stepino81 (overlap -0.8 m, gap 0.13 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-10-167",
+   "kind": "near_miss",
+   "time": "2:47.7",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 2.1 m towards ItzH1ddegam1ng (overlap -0.8 m, gap 0.19 m) but the other car did not have to react."
+  },
+  {
+   "id": "wrong_way-10-173",
+   "kind": "wrong_way",
+   "time": "2:53.9",
+   "lap": 3,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "none",
+   "type": "Turned around after a spin",
+   "why": "ItzH1ddegam1ng spun and pointed the wrong way for 1.1 s; the cars close by did not have to avoid him.",
+   "sev": 0,
+   "steward_checked": true
+  },
+  {
+   "id": "unsafe_rejoin-8-3-180",
+   "kind": "unsafe_rejoin",
+   "time": "3:00.6",
+   "lap": 3,
+   "cars": [
+    "#9 zynwav [S8]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "fault",
+   "type": "Unsafe rejoin (no contact)",
+   "why": "zynwav rejoined at 69 km/h with Alexowitsh77 6 m behind at 128 km/h; Alexowitsh77 had to avoid (brake +1.00, steer 0.25, gap 0.4 m).",
+   "at_fault": [
+    {
+     "driver": "#9 zynwav [S8]",
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "sev": 5
+  },
+  {
+   "id": "near_miss-8-3-182",
+   "kind": "near_miss",
+   "time": "3:02.7",
+   "lap": 3,
+   "cars": [
+    "#9 zynwav [S8]",
+    "#2 Alexowitsh77 [S3]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "zynwav moved 10.4 m towards Alexowitsh77 (overlap -0.7 m, gap 0.41 m) but the other car did not have to react."
+  },
+  {
+   "id": "wrong_way-10-209",
+   "kind": "wrong_way",
+   "time": "3:29.7",
+   "lap": 3,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  },
+  {
+   "id": "near_miss-0-1-264",
+   "kind": "near_miss",
+   "time": "4:24.8",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.67 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "near_miss-7-2-295",
+   "kind": "near_miss",
+   "time": "4:55.0",
+   "lap": 5,
+   "cars": [
+    "#21 EthanMoonski [S7]",
+    "#8 Stepino81 [S2]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "EthanMoonski moved 1.8 m towards Stepino81 (overlap 0.1 m, gap 0.13 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-2-7-295",
+   "kind": "near_miss",
+   "time": "4:55.3",
+   "lap": 5,
+   "cars": [
+    "#8 Stepino81 [S2]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "Stepino81 moved 2.0 m towards EthanMoonski (overlap -0.7 m, gap 0.13 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-1-0-321",
+   "kind": "near_miss",
+   "time": "5:21.1",
+   "lap": 5,
+   "cars": [
+    "#15 vanderdeured [S1]",
+    "#3 TTV/GreMi_Gaming [S0]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "vanderdeured moved 3.1 m towards TTV/GreMi_Gaming (overlap 1.7 m, gap 0.32 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-1-326",
+   "kind": "near_miss",
+   "time": "5:26.4",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#15 vanderdeured [S1]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 3.3 m towards vanderdeured (overlap -0.9 m, gap 0.56 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-6-327",
+   "kind": "near_miss",
+   "time": "5:27.8",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 3.5 m towards niketys2 (overlap -0.2 m, gap 0.13 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-0-6-345",
+   "kind": "near_miss",
+   "time": "5:45.5",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S0]",
+    "#99 niketys2 [S6]"
+   ],
+   "call": "none",
+   "type": "Close move, no effect",
+   "why": "TTV/GreMi_Gaming moved 4.0 m towards niketys2 (overlap -0.8 m, gap 0.32 m) but the other car did not have to react."
+  },
+  {
+   "id": "near_miss-6-7-361",
+   "kind": "near_miss",
+   "time": "6:01.7",
+   "lap": 5,
+   "cars": [
+    "#99 niketys2 [S6]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "none",
+   "type": "Cars passed through each other (ghosted), no contact",
+   "why": "The car bodies overlapped (-0.25 m) without a game contact: at least one car was ghosted."
+  },
+  {
+   "id": "weave-6-7-362",
+   "kind": "weave",
+   "time": "6:02.3",
+   "lap": 5,
+   "cars": [
+    "#99 niketys2 [S6]",
+    "#21 EthanMoonski [S7]"
+   ],
+   "call": "fault",
+   "type": "Weaving in front of a close car",
+   "why": "niketys2 changed direction 3 times on a straight with EthanMoonski 4.4 m behind.",
+   "at_fault": [
+    {
+     "driver": "#99 niketys2 [S6]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "sev": 4
+  },
+  {
+   "id": "wrong_way-10-369",
+   "kind": "wrong_way",
+   "time": "6:09.4",
+   "lap": 5,
+   "cars": [
+    "#8 ItzH1ddegam1ng [S10]"
+   ],
+   "call": "none",
+   "type": "Turned around, nobody near",
+   "why": "Spin / turn-around with nobody close."
+  }
+ ],
+ "summary": {
+  "incidents": 13,
+  "faults": 8,
+  "both": 1,
+  "ri": 1,
+  "none": 3,
+  "no_contact_faults": 3,
+  "points": {
+   "#21 EthanMoonski [S7]": -12,
+   "#99 niketys2 [S6]": -8.5,
+   "#8 Stepino81 [S2]": -6,
+   "#9 zynwav [S8]": -5,
+   "#58 NEX [S4]": -3,
+   "#2 Alexowitsh77 [S3]": -3,
+   "#3 TTV/GreMi_Gaming [S0]": -1,
+   "#15 vanderdeured [S1]": -1,
+   "#8 ItzH1ddegam1ng [S10]": -0.5,
+   "#19 toni2608 [S5]": -0.5
+  }
+ }
+}
