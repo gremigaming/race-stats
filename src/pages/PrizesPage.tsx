@@ -194,7 +194,7 @@ function LiveMonth({ data, month, me }: { data: PrizeData; month: PrizeMonth; me
               <span className={cn(mono, "w-5 text-[13px] text-zinc-500")}>{i + 1}</span>
               <span className="min-w-0 flex-1 truncate font-medium">{displayName(r.name)}</span>
               <span className={cn(mono, "text-right font-semibold")}>{fmtPerRace(r.perRace)} <span className="text-xs font-normal text-zinc-500">/race</span></span>
-              <span className={cn(mono, "w-12 text-right text-xs text-emerald-200")}>{"chance" in r && r.chance ? fmtChance(r.chance) : ""}</span>
+              <span className={cn(mono, "w-12 text-right text-xs text-emerald-200")}>{(r as { chance?: number }).chance ? fmtChance((r as { chance?: number }).chance ?? 0) : ""}</span>
             </Row>
           ))}
         </PrizeCard>
