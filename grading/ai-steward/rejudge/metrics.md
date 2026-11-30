@@ -42,11 +42,11 @@ already sliding, a car bounced off another).
 
 | kind | at fault when | otherwise |
 |---|---|---|
-| near_miss (failed take-out) | the mover moved >= 1.5 m towards a car with >= 1 m overlap AND the other car had to react (extra brake >= 0.3, steer away >= 0.5, wheels off, or gap < 0.3 m). Same severity as if it hit (M9 on the other car's loss, at least 4) | `none` |
-| unsafe_rejoin | other car < 2 s behind (behind_m < speed in m/s x 2) AND it had to react (brake >= 0.3, steer >= 0.5, wheels off) or min gap < 3 m | `none` |
+| near_miss (failed take-out) | flagged when the mover moved >= 1.5 m towards a car with >= 1 m overlap AND the other car had to react hard (extra brake >= 0.5, steer away >= 0.5 or wheels off). Fault only when the other car was really alongside (>= 2.5 m overlap, else the line is the mover's) and it is not part of a contact incident already judged. Same severity as if it hit (usually 3-4) | `none` |
+| unsafe_rejoin | flagged when the other car is < 1 s behind AND (min gap < 3 m, steer away >= 0.5 or wheels off). Fault when the other car really had to swerve / go off (sev 3-4); not when the rejoiner was put off by someone else | `none` |
 | brakecheck / lift | M5 numbers with a car < 1 s behind that had to brake | `none` |
-| weave | 3+ direction changes in front of a car < 10 m behind | reckless note, sev 4 (6 if the other had to back out) |
-| corner_cut | gained > 1 s AND used it to get ahead of a car (GreMi 30 Nov: game handles the small ones) | `none` |
+| weave | 3+ direction changes in front of a car < 10 m behind, not side by side | sev 3 (3 moves) / 4 (4+ moves) |
+| corner_cut | gained > 1 s AND passed a car with it (GreMi 30 Nov: game handles the small ones) | `none` |
 | wrong_way | > 60 km/h against the track with a car close that had to react | `none` (a spin / turn-around with nobody near) |
 
 ## Calibration (30 Nov, `calibrate`, 139 of GreMi's graded touches with a facts sheet, 15-22 Nov)
@@ -73,3 +73,12 @@ towards the inside car beyond its expected line while the inside car has >= 2.5 
 with its rear wheels), OR its whole line is >= 1 m inside the field's line at turn-in with a car alongside.**
 If the inside car never got 2.5 m alongside, it is the attacker's dive (M2), and if both happen it is `both`
 (BAK-07, BAK-21).
+
+## How a batch is built (`rejudge_build.py`)
+`grading/ai-steward/rejudge/decisions/<rec>.txt` holds one line per judged item
+(`n|call|Driver:sev,...|type|confidence|why|lines_note`, scan items by id). `rejudge_build.py <facts> <decisions> [lines dir]`
+writes `<rec>.verdicts.json`; it refuses to finish while a felt incident or a flagged scan candidate has no line.
+Not-felt contacts follow M0 automatically (none, or sev 1-2 when M1 at >= 10 km/h / M3-M8 fires and the car was not AI-driven).
+Felt for this step = the M0 gate counting any lost place; a place lost in an overtake with no time lost is judged `none` by hand.
+v12 expected lines run on every incident where a car lost >= 1 s, spun, went off or retired; when the call differs from them the
+verdict has a `lines_note`.

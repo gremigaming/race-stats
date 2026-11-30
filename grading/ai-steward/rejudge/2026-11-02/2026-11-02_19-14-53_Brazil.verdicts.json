@@ -1,0 +1,2348 @@
+{
+ "recording": "2026-11-02_19-14-53_Brazil",
+ "track": "Brazil",
+ "judged_at": "2026-11-30T11:55:54Z",
+ "steward": "AI steward, November re-judge",
+ "metrics": "grading/ai-steward/rejudge/metrics.md",
+ "incidents": [
+  {
+   "n": 1,
+   "time": "0:05.9",
+   "lap": 1,
+   "cars": [
+    "#2 Damian [S0]",
+    "#34 [LCR] Turbodruif [S2]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 2,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap 0.3 m, closing 27 km/h)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#34 [LCR] Turbodruif [S2]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Ran into the car ahead",
+   "sev": 4,
+   "confidence": "high",
+   "why": "Lap 1 into T1: Turbodruif ran into the back of Samy (0.3 m overlap, closing 27 km/h, braked 19% later than on his own laps). Samy dropped from P2 to P5. The later touch with Damian at the apex was side by side with nobody losing time."
+  },
+  {
+   "n": 2,
+   "time": "0:08.3",
+   "lap": 1,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (1.9 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#51 Bananensaus17 [S5]",
+     "sev": 1,
+     "points": 0
+    }
+   ],
+   "type": "Light touch: inside car moved across into the car alongside",
+   "sev": 1,
+   "confidence": "medium",
+   "why": "Light touch at 0:09.3, nobody lost real time or a place (inside car moved across into the car alongside (1.9 m)). Tiny fault, sev 1."
+  },
+  {
+   "n": 3,
+   "time": "0:08.7",
+   "lap": 1,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#8 Stepino81 [S11]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.2 m, closing 25 km/h)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 thunder-of_war21 [S6]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved across under braking",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "Lap 1 into T1: thunder moved 2.9 m beyond his own line across in front of Stepino, who was steering away (4.1 m) and could not avoid the touch. Stepino lost a place; small hit."
+  },
+  {
+   "n": 4,
+   "time": "0:12.1",
+   "lap": 1,
+   "cars": [
+    "#8 Stepino81 [S11]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 5,
+   "time": "0:19.4",
+   "lap": 1,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side, light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side on the straight on lap 1, both drifted about half a metre, nobody lost time (0.02 s); the place changes are the lap-1 fight."
+  },
+  {
+   "n": 6,
+   "time": "0:22.4",
+   "lap": 1,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush on the run to T2",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Side by side, Turbodruif within 0.3 m of his line; Samy lost 0.6 s on lap 1 but nobody made a clear move."
+  },
+  {
+   "n": 7,
+   "time": "0:25.7",
+   "lap": 1,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#36 [SSL]RYLAN [S1]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M2 not alongside enough (-0.2 m overlap at turn-in, needs 2.5)",
+    "M3 turned in too early on a car alongside (1.8 m beyond its line)",
+    "M4 inside car moved across into the car alongside (1.9 m)"
+   ],
+   "call": "both",
+   "at_fault": [
+    {
+     "driver": "#36 [SSL]RYLAN [S1]",
+     "sev": 4,
+     "points": -3
+    },
+    {
+     "driver": "#20 ERC | Samy #13 [S7]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Dive + turned in too early",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "T2 lap 1: RYLAN was not alongside at turn-in (-0.2 m overlap 1 s before) and dived up the inside; Samy turned in 1.8 m beyond his own line on him once he was there. Samy went off and lost 2 places. Both could easily have avoided it."
+  },
+  {
+   "n": 8,
+   "time": "0:30.7",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S3]",
+    "#8 Stepino81 [S11]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#8 Stepino81 [S11]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.0 m, closing 5 km/h)"
+   ],
+   "expected_lines_notes": [
+    "#8 Stepino81 [S11] was not alongside enough and no line gets him by, so he eases off: expected 244 km/h at the touch, he did 246 km/h"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Moved over in front, no overlap",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "GreMi moved over in front of Stepino, who was right behind (0 m overlap, closing 5 km/h): the car ahead owns the line. Both lost under 0.3 s."
+  },
+  {
+   "n": 9,
+   "time": "0:31.6",
+   "lap": 1,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side, light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Both were moving away from each other; nobody lost real time."
+  },
+  {
+   "n": 10,
+   "time": "0:36.5",
+   "lap": 1,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.3 m, closing 6 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 11,
+   "time": "0:47.1",
+   "lap": 1,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap 0.2 m, closing 4 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 12,
+   "time": "0:50.1",
+   "lap": 1,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S3]",
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 2,
+   "lines_at_fault": [
+    "#3 TTV/GreMi_Gaming [S3]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.5 m, closing 7 km/h)",
+    "M1 ran into the car ahead (best overlap -0.1 m, closing 33 km/h)"
+   ],
+   "expected_lines_notes": [
+    "#69 Ayrton_Senna109 [S12] was not alongside enough and no line gets him by, so he eases off: expected 144 km/h at the touch, he did 156 km/h"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S3]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Ran into the car ahead",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "T7 lap 1: GreMi ran into the back of Senna at the apex (closing 33 km/h, no overlap). Senna lost 0.3 s, GreMi 1.6 s. The earlier tap Senna-thunder (closing 7 km/h) was nothing."
+  },
+  {
+   "n": 13,
+   "time": "0:51.3",
+   "lap": 1,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M2 not alongside enough (-1.4 m overlap at turn-in, needs 2.5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 14,
+   "time": "0:55.3",
+   "lap": 1,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.4 m, closing 5 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 15,
+   "time": "1:04.4",
+   "lap": 1,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost time."
+  },
+  {
+   "n": 16,
+   "time": "1:08.8",
+   "lap": 1,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#45 zynwav [S10]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Side by side, light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost time."
+  },
+  {
+   "n": 17,
+   "time": "1:18.7",
+   "lap": 2,
+   "cars": [
+    "#2 Damian [S0]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (2.5 m)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch during an overtake",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Damian moved across completing the pass at T1; nobody lost time (0.07 s)."
+  },
+  {
+   "n": 18,
+   "time": "1:19.5",
+   "lap": 2,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.5 m, closing 10 km/h)"
+   ],
+   "expected_lines_notes": [
+    "#34 [LCR] Turbodruif [S2] was not alongside enough and no line gets him by, so he eases off: expected 109 km/h at the touch, he did 110 km/h"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#34 [LCR] Turbodruif [S2]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Tap from behind",
+   "sev": 2,
+   "confidence": "high",
+   "why": "Turbodruif tapped the back of QDR at the T1 apex (closing 10 km/h). Only Turbodruif lost time."
+  },
+  {
+   "n": 19,
+   "time": "1:23.9",
+   "lap": 2,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#45 zynwav [S10]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M7 front car rejoined into the other car",
+    "M7 car behind rejoined into the other car",
+    "M1 ran into the car ahead (best overlap -0.3 m, closing 9 km/h)"
+   ],
+   "expected_lines_notes": [
+    "#34 [LCR] Turbodruif [S2] was not alongside enough and no line gets him by, so he eases off: expected 162 km/h at the touch, he did 173 km/h"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#45 zynwav [S10]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Rejoined into a car",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "T1 exit: both were off track, zynwav rejoined 3 m across onto Turbodruif's line (1 s off track before). Turbodruif lost 2.6 s and a place."
+  },
+  {
+   "n": 20,
+   "time": "1:27.8",
+   "lap": 2,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M6 moved across on a straight into a car alongside (1.4 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#20 ERC | Samy #13 [S7]",
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 5,
+   "confidence": "medium",
+   "why": "Side by side on the straight (6 m overlap), Samy moved 1.4 m beyond his line into Turbodruif, who spun, lost 2.5 s and 5 places."
+  },
+  {
+   "n": 21,
+   "time": "1:36.4",
+   "lap": 2,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#51 Bananensaus17 [S5]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.5 m, closing 4 km/h)"
+   ],
+   "expected_lines_notes": [
+    "#51 Bananensaus17 [S5] was not alongside enough and no line gets him by, so he eases off: expected 142 km/h at the touch, he did 143 km/h"
+   ],
+   "call": "ri",
+   "at_fault": [],
+   "type": "Hit a sliding car",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Samy was already sliding (10 deg slip, wheels off) at the T2 apex and Bananensaus, 0.5 m behind and closing only 4 km/h, could not avoid him. Only Bananensaus lost time."
+  },
+  {
+   "n": 22,
+   "time": "1:40.1",
+   "lap": 2,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#51 Bananensaus17 [S5]",
+    "#21 thunder-of_war21 [S6]",
+    "#45 zynwav [S10]"
+   ],
+   "touches": 3,
+   "lines_at_fault": [
+    "#21 thunder-of_war21 [S6]",
+    "#36 [SSL]RYLAN [S1]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap 0.1 m, closing 22 km/h)",
+    "M1 ran into the car ahead (best overlap 0.1 m, closing 13 km/h)",
+    "M6b possible late block (front moved 2.4 m, closing 13 km/h): check",
+    "M1 ran into the car ahead (best overlap 0.2 m, closing 18 km/h)",
+    "M6b possible late block (front moved 1.5 m, closing 18 km/h): check"
+   ],
+   "expected_lines_notes": [
+    "#21 thunder-of_war21 [S6] was not alongside enough and no line gets him by, so he eases off: expected 217 km/h at the touch, he did 232 km/h",
+    "#51 Bananensaus17 [S5] was not alongside enough and no line gets him by, so he eases off: expected 216 km/h at the touch, he did 220 km/h"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#51 Bananensaus17 [S5]",
+     "sev": 5,
+     "points": -5
+    }
+   ],
+   "type": "Ran into the car ahead",
+   "sev": 5,
+   "confidence": "low",
+   "why": "Lap 2 straight: Bananensaus ran into the back of zynwav (closing 22 km/h, no overlap). RYLAN and thunder then touched Bananensaus as he swerved: aftermath of his hit. zynwav lost 1.5 s and 4 places. Low confidence: why zynwav was slow is not visible in the numbers."
+  },
+  {
+   "n": 23,
+   "time": "1:50.6",
+   "lap": 2,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 3,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M2 not alongside enough (-0.7 m overlap at turn-in, needs 2.5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 24,
+   "time": "1:56.4",
+   "lap": 2,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#8 Stepino81 [S11]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.2 m, closing 4 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 25,
+   "time": "2:02.3",
+   "lap": 2,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#45 zynwav [S10]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#45 zynwav [S10]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M2 not alongside enough (-2.9 m overlap at turn-in, needs 2.5)"
+   ],
+   "expected_lines_notes": [
+    "#45 zynwav [S10] was not alongside enough and no line gets him by, so he eases off: expected 122 km/h at the touch, he did 140 km/h"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#45 zynwav [S10]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Not alongside enough",
+   "sev": 3,
+   "confidence": "high",
+   "why": "T7: zynwav dived from 2.9 m behind (1.1 m overlap at the touch, never alongside at turn-in). thunder is allowed his line. zynwav spun and lost 5 s; thunder lost 0.3 s."
+  },
+  {
+   "n": 26,
+   "time": "2:11.4",
+   "lap": 2,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (2.3 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#20 QDR_SHW1KS [S9]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Squeezed the car alongside",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "T8 apex: QDR moved 2.3 m across into Alexowitsh, who was fully alongside and was pushed off (no room left). Small loss, but he forced the pass."
+  },
+  {
+   "n": 27,
+   "time": "2:22.4",
+   "lap": 2,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#8 Stepino81 [S11]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.6 m, closing 5 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 28,
+   "time": "2:38.8",
+   "lap": 3,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#8 Stepino81 [S11]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost time."
+  },
+  {
+   "n": 29,
+   "time": "2:44.9",
+   "lap": 3,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 30,
+   "time": "2:50.8",
+   "lap": 3,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S3]",
+    "#8 Stepino81 [S11]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 inside car moved across into the car alongside (4.2 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S11]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Squeezed the car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "T2: Stepino moved 4.2 m across into GreMi, who was alongside and pushed wide. GreMi lost nothing."
+  },
+  {
+   "n": 31,
+   "time": "2:54.1",
+   "lap": 3,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#8 Stepino81 [S11]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M4 ran wide on the exit into the car alongside (2.0 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S11]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Ran wide on the exit",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "T2 exit: Stepino ran 2 m wide into Turbodruif, who was alongside. Only Stepino lost time."
+  },
+  {
+   "n": 32,
+   "time": "2:55.9",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost real time."
+  },
+  {
+   "n": 33,
+   "time": "3:05.1",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 34,
+   "time": "3:11.9",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost real time."
+  },
+  {
+   "n": 35,
+   "time": "3:18.5",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.4 m, closing 6 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 36,
+   "time": "3:25.2",
+   "lap": 3,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.4 m, closing 5 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 37,
+   "time": "3:41.2",
+   "lap": 4,
+   "cars": [
+    "#2 Damian [S0]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 38,
+   "time": "3:45.5",
+   "lap": 4,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#3 TTV/GreMi_Gaming [S3]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.9 m, closing 13 km/h)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S3]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Tap from behind",
+   "sev": 2,
+   "confidence": "high",
+   "why": "GreMi tapped the back of Turbodruif at the T1 apex (closing 13 km/h). Only GreMi lost time (0.55 s)."
+  },
+  {
+   "n": 39,
+   "time": "3:46.4",
+   "lap": 4,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 40,
+   "time": "3:50.5",
+   "lap": 4,
+   "cars": [
+    "#2 Damian [S0]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M6 moved across on a straight into a car alongside (2.3 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#20 QDR_SHW1KS [S9]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Moved across on a straight",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "QDR moved 2.3 m across into Damian, who was alongside on the straight with 0.6 m left. Nobody lost time."
+  },
+  {
+   "n": 41,
+   "time": "3:55.7",
+   "lap": 4,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.1 m, closing 13 km/h)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#69 Ayrton_Senna109 [S12]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light touch at 3:56.7, nobody lost real time or a place (ran into the car ahead (best overlap -0.1 m, closing 13 km/h)). Tiny fault, sev 2."
+  },
+  {
+   "n": 42,
+   "time": "4:33.5",
+   "lap": 4,
+   "cars": [
+    "#2 Damian [S0]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap 0.2 m, closing 4 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 43,
+   "time": "4:52.1",
+   "lap": 5,
+   "cars": [
+    "#2 Damian [S0]",
+    "#36 [SSL]RYLAN [S1]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -1.1 m, closing 6 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 44,
+   "time": "5:09.4",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost time."
+  },
+  {
+   "n": 45,
+   "time": "5:11.1",
+   "lap": 5,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M2 not alongside enough (1.7 m overlap at turn-in, needs 2.5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 46,
+   "time": "5:11.6",
+   "lap": 5,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": [
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "thunder was sliding; nobody lost time."
+  },
+  {
+   "n": 47,
+   "time": "5:18.9",
+   "lap": 5,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#3 TTV/GreMi_Gaming [S3]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "touches": 2,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap 0.1 m, closing 12 km/h)",
+    "M6 moved across on a straight into a car alongside (1.2 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#34 [LCR] Turbodruif [S2]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Light touch: ran into the car ahead",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light touch at 5:19.9, nobody lost real time or a place (ran into the car ahead (best overlap 0.1 m, closing 12 km/h)). Tiny fault, sev 2."
+  },
+  {
+   "n": 48,
+   "time": "5:19.3",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M6 moved across on a straight into a car alongside (1.1 m)"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Alexowitsh77 [S8]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Light touch: moved across on a straight into a car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "Light touch at 5:20.3, nobody lost real time or a place (moved across on a straight into a car alongside (1.1 m)). Tiny fault, sev 2."
+  },
+  {
+   "n": 49,
+   "time": "5:21.5",
+   "lap": 5,
+   "cars": [
+    "#2 Damian [S0]",
+    "#36 [SSL]RYLAN [S1]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.3 m, closing 5 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 50,
+   "time": "5:25.3",
+   "lap": 5,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -1.0 m, closing 4 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 51,
+   "time": "5:25.5",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M2 not alongside enough (-1.2 m overlap at turn-in, needs 2.5)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 52,
+   "time": "5:30.0",
+   "lap": 5,
+   "cars": [
+    "#2 Damian [S0]",
+    "#36 [SSL]RYLAN [S1]"
+   ],
+   "touches": 2,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.2 m, closing 5 km/h)",
+    "M1 ran into the car ahead (best overlap -0.1 m, closing 4 km/h)"
+   ],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light touch, no effect",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Barely-felt touch: nobody lost real time, spun, went off or lost a place."
+  },
+  {
+   "n": 53,
+   "time": "5:35.3",
+   "lap": 5,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#3 TTV/GreMi_Gaming [S3]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost real time."
+  },
+  {
+   "n": 54,
+   "time": "5:36.3",
+   "lap": 5,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 2,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 thunder-of_war21 [S6]",
+     "sev": 2,
+     "points": -0.5
+    }
+   ],
+   "type": "Squeezed the car alongside",
+   "sev": 2,
+   "confidence": "medium",
+   "why": "T7 apex: thunder moved 0.6 m beyond his line into Senna alongside and pushed him wide; small loss (0.2 s)."
+  },
+  {
+   "n": 55,
+   "time": "5:48.1",
+   "lap": 5,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "touches": 1,
+   "lines_at_fault": "not run",
+   "source": "ai",
+   "metric_flags": [],
+   "call": "none",
+   "at_fault": [],
+   "type": "Light brush",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Nobody lost real time."
+  },
+  {
+   "n": 56,
+   "time": "5:59.0",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "touches": 2,
+   "lines_at_fault": [
+    "#21 RobinGames21 [S4]",
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "source": "ai",
+   "metric_flags": [
+    "M1 ran into the car ahead (best overlap -0.5 m, closing 15 km/h)",
+    "M6b possible late block (front moved 3.8 m, closing 15 km/h): check"
+   ],
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 thunder-of_war21 [S6]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Late move on the final straight",
+   "sev": 4,
+   "confidence": "low",
+   "why": "Last lap: thunder moved 3.8 m across in front of RobinGames, who was closing at 15 km/h right behind; thunder spun, Robin went off. The Senna touch before was side by side with nothing lost."
+  }
+ ],
+ "no_contact": [
+  {
+   "id": "near_miss-7-0-8",
+   "kind": "near_miss",
+   "time": "0:08.6",
+   "lap": 1,
+   "cars": [
+    "#20 ERC | Samy #13 [S7]",
+    "#2 Damian [S0]"
+   ],
+   "measured": "moved 2.6 m toward, overlap -0.3, gap -0.24, other brake 0.13 steer 0.19 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-2-7-8",
+   "kind": "near_miss",
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "measured": "moved 4.1 m toward, overlap 0.2, gap -0.47, other brake 0.06 steer 0.27 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-8-6-8",
+   "kind": "unsafe_rejoin",
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#21 thunder-of_war21 [S6]"
+   ],
+   "measured": "rejoin 100 km/h, other 121 km/h 49 m behind, gap 9.0, other brake 0.12 steer 0.38 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-8-9-8",
+   "kind": "unsafe_rejoin",
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "measured": "rejoin 100 km/h, other 121 km/h 42 m behind, gap 9.0, other brake 0.0 steer 0.35 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-8-12-8",
+   "kind": "unsafe_rejoin",
+   "time": "0:08.9",
+   "lap": 1,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "measured": "rejoin 100 km/h, other 139 km/h 57 m behind, gap 9.0, other brake 1.0 steer 0.28 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-9-3-9",
+   "kind": "near_miss",
+   "time": "0:09.5",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S9]",
+    "#3 TTV/GreMi_Gaming [S3]"
+   ],
+   "measured": "moved 3.3 m toward, overlap -0.4, gap -0.12, other brake 0.36 steer 0.2 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-6-12-11",
+   "kind": "near_miss",
+   "time": "0:11.4",
+   "lap": 1,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "measured": "moved 5.0 m toward, overlap -0.8, gap 0.39, other brake 0.0 steer 0.17 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-4-2-11",
+   "kind": "near_miss",
+   "time": "0:11.5",
+   "lap": 1,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "measured": "moved 4.8 m toward, overlap 4.2, gap 0.05, other brake 0.0 steer 0.12 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-4-7-11",
+   "kind": "near_miss",
+   "time": "0:11.6",
+   "lap": 1,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "measured": "moved 4.8 m toward, overlap -0.7, gap 0.15, other brake 0.0 steer 0.12 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-7-2-11",
+   "kind": "near_miss",
+   "time": "0:11.8",
+   "lap": 1,
+   "cars": [
+    "#20 ERC | Samy #13 [S7]",
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "measured": "moved 2.6 m toward, overlap 0.8, gap -0.03, other brake 0.0 steer 0.12 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-10-7-12",
+   "kind": "near_miss",
+   "time": "0:12.9",
+   "lap": 1,
+   "cars": [
+    "#45 zynwav [S10]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "measured": "moved 2.6 m toward, overlap 3.3, gap 0.15, other brake 0.0 steer 0.06 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-5-9-13",
+   "kind": "near_miss",
+   "time": "0:13.8",
+   "lap": 1,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#20 QDR_SHW1KS [S9]"
+   ],
+   "measured": "moved 4.3 m toward, overlap -0.7, gap 0.1, other brake 0.0 steer 0.05 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-4-2-16",
+   "kind": "near_miss",
+   "time": "0:16.9",
+   "lap": 1,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "measured": "moved 2.2 m toward, overlap -0.2, gap -0.03, other brake 0.0 steer 0.03 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-10-4-24",
+   "kind": "near_miss",
+   "time": "0:24.4",
+   "lap": 1,
+   "cars": [
+    "#45 zynwav [S10]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "measured": "moved 2.7 m toward, overlap -0.6, gap 1.01, other brake 0.42 steer 0.16 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-1-5-28",
+   "kind": "near_miss",
+   "time": "0:28.4",
+   "lap": 1,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "moved 1.8 m toward, overlap -0.3, gap 0.02, other brake 0.0 steer 0.03 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-9-4-37",
+   "kind": "near_miss",
+   "time": "0:37.6",
+   "lap": 1,
+   "cars": [
+    "#20 QDR_SHW1KS [S9]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "measured": "moved 2.2 m toward, overlap -0.7, gap 0.24, other brake 0.12 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-10-2-42",
+   "kind": "near_miss",
+   "time": "0:42.8",
+   "lap": 1,
+   "cars": [
+    "#45 zynwav [S10]",
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "measured": "moved 4.5 m toward, overlap 2.6, gap 0.0, other brake 0.06 steer 0.17 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-4-3-51",
+   "kind": "unsafe_rejoin",
+   "time": "0:51.3",
+   "lap": 1,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#3 TTV/GreMi_Gaming [S3]"
+   ],
+   "measured": "rejoin 100 km/h, other 115 km/h 52 m behind, gap 9.0, other brake 0.21 steer 0.58 off 1",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-2-10-59",
+   "kind": "near_miss",
+   "time": "0:59.5",
+   "lap": 1,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#45 zynwav [S10]"
+   ],
+   "measured": "moved 3.0 m toward, overlap 1.4, gap -0.02, other brake 1.0 steer 0.19 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Moved over on a car not alongside",
+   "sev": 0,
+   "confidence": "medium",
+   "why": "Turbodruif moved 3 m towards zynwav, but zynwav had only 1.4 m overlap (not alongside, 2.5 m needed), so the line was Turbodruif's."
+  },
+  {
+   "id": "near_miss-2-10-72",
+   "kind": "near_miss",
+   "time": "1:12.3",
+   "lap": 1,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#45 zynwav [S10]"
+   ],
+   "measured": "moved 2.3 m toward, overlap 4.9, gap 0.33, other brake 0.0 steer 0.03 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-5-7-76",
+   "kind": "near_miss",
+   "time": "1:16.0",
+   "lap": 1,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#20 ERC | Samy #13 [S7]"
+   ],
+   "measured": "moved 3.1 m toward, overlap 2.8, gap 0.08, other brake 0.0 steer 0.0 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-4-10-79",
+   "kind": "near_miss",
+   "time": "1:19.6",
+   "lap": 2,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#45 zynwav [S10]"
+   ],
+   "measured": "moved 7.6 m toward, overlap 0.6, gap -0.76, other brake 1.0 steer 0.34 off 3",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-0-4-79",
+   "kind": "unsafe_rejoin",
+   "time": "1:19.7",
+   "lap": 2,
+   "cars": [
+    "#2 Damian [S0]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "measured": "rejoin 97 km/h, other 113 km/h 17 m behind, gap 9.0, other brake 0.0 steer 1.06 off 3",
+   "source": "ai",
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#2 Damian [S0]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Unsafe rejoin",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "After the T1 move on Alexowitsh, Damian came back on track at 97 km/h with RobinGames 17 m (0.5 s) behind; Robin had to swerve and put 3 wheels off."
+  },
+  {
+   "id": "unsafe_rejoin-4-5-80",
+   "kind": "unsafe_rejoin",
+   "time": "1:20.2",
+   "lap": 2,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "rejoin 133 km/h, other 169 km/h 14 m behind, gap -1.55, other brake 0.0 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, no danger",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Bananensaus did not have to react (steer 0.09, no braking)."
+  },
+  {
+   "id": "near_miss-2-1-83",
+   "kind": "near_miss",
+   "time": "1:23.5",
+   "lap": 2,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#36 [SSL]RYLAN [S1]"
+   ],
+   "measured": "moved 3.1 m toward, overlap 2.6, gap -0.13, other brake 0.0 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-1-4-84",
+   "kind": "unsafe_rejoin",
+   "time": "1:24.4",
+   "lap": 2,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "measured": "rejoin 176 km/h, other 202 km/h 17 m behind, gap -1.19, other brake 0.0 steer 0.75 off 2",
+   "source": "ai",
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#36 [SSL]RYLAN [S1]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Unsafe rejoin",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "RYLAN rejoined at 176 km/h straight into the path of RobinGames (202 km/h, 17 m behind), who had to swerve and put 2 wheels off."
+  },
+  {
+   "id": "near_miss-7-4-85",
+   "kind": "near_miss",
+   "time": "1:25.1",
+   "lap": 2,
+   "cars": [
+    "#20 ERC | Samy #13 [S7]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "measured": "moved 2.0 m toward, overlap -0.8, gap 0.8, other brake 0.0 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-4-5-85",
+   "kind": "near_miss",
+   "time": "1:25.3",
+   "lap": 2,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "moved 6.0 m toward, overlap -0.6, gap -1.55, other brake 0.0 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-6-4-89",
+   "kind": "near_miss",
+   "time": "1:29.3",
+   "lap": 2,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "measured": "moved 2.2 m toward, overlap 2.9, gap -2.79, other brake 0.0 steer 0.79 off 0",
+   "source": "ai",
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#21 thunder-of_war21 [S6]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Moved at a car alongside",
+   "sev": 3,
+   "confidence": "low",
+   "why": "thunder moved 2.2 m towards RobinGames, who was alongside (2.9 m overlap) and had to steer away hard. No contact."
+  },
+  {
+   "id": "unsafe_rejoin-2-11-90",
+   "kind": "unsafe_rejoin",
+   "time": "1:30.8",
+   "lap": 2,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#8 Stepino81 [S11]"
+   ],
+   "measured": "rejoin 192 km/h, other 290 km/h 44 m behind, gap -1.92, other brake 0.0 steer 0.03 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin after a spin, no danger",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Turbodruif rejoined after being spun (incident 20); Stepino, 44 m back, did not have to react."
+  },
+  {
+   "id": "near_miss-12-10-105",
+   "kind": "near_miss",
+   "time": "1:45.1",
+   "lap": 2,
+   "cars": [
+    "#69 Ayrton_Senna109 [S12]",
+    "#45 zynwav [S10]"
+   ],
+   "measured": "moved 2.0 m toward, overlap 5.0, gap 0.82, other brake 0.69 steer 0.19 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Avoiding a crash",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Part of the incident 22 crash: Senna moved while the cars ahead were crashing; zynwav braked for the crash, not for Senna."
+  },
+  {
+   "id": "near_miss-4-3-111",
+   "kind": "near_miss",
+   "time": "1:51.7",
+   "lap": 2,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#3 TTV/GreMi_Gaming [S3]"
+   ],
+   "measured": "moved 1.8 m toward, overlap 2.1, gap 0.2, other brake 0.08 steer 0.06 off 1",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Close racing",
+   "sev": 0,
+   "confidence": "low",
+   "why": "RobinGames moved 1.8 m towards GreMi, who was only 2.1 m alongside (not fully alongside) and put a wheel off; no clear take-out."
+  },
+  {
+   "id": "weave-11-4-145",
+   "kind": "weave",
+   "time": "2:25.1",
+   "lap": 2,
+   "cars": [
+    "#8 Stepino81 [S11]",
+    "#21 RobinGames21 [S4]"
+   ],
+   "measured": "4 moves, gap 7.0 m",
+   "source": "ai",
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#8 Stepino81 [S11]",
+     "sev": 4,
+     "points": -3
+    }
+   ],
+   "type": "Weaving in front of a close car",
+   "sev": 4,
+   "confidence": "medium",
+   "why": "Stepino changed direction 4 times on the straight with RobinGames 7 m behind: blocking. GreMi counts weaving in front of a close car as reckless."
+  },
+  {
+   "id": "unsafe_rejoin-11-5-155",
+   "kind": "unsafe_rejoin",
+   "time": "2:35.3",
+   "lap": 3,
+   "cars": [
+    "#8 Stepino81 [S11]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "rejoin 107 km/h, other 152 km/h 53 m behind, gap 9.0, other brake 0.06 steer 0.47 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-12-8-179",
+   "kind": "near_miss",
+   "time": "2:59.6",
+   "lap": 3,
+   "cars": [
+    "#69 Ayrton_Senna109 [S12]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "measured": "moved 2.6 m toward, overlap -0.2, gap 0.1, other brake 0.0 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-1-6-182",
+   "kind": "unsafe_rejoin",
+   "time": "3:02.6",
+   "lap": 3,
+   "cars": [
+    "#36 [SSL]RYLAN [S1]",
+    "#21 thunder-of_war21 [S6]"
+   ],
+   "measured": "rejoin 95 km/h, other 123 km/h 51 m behind, gap 9.0, other brake 0.62 steer 0.19 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-8-12-204",
+   "kind": "near_miss",
+   "time": "3:24.5",
+   "lap": 3,
+   "cars": [
+    "#2 Alexowitsh77 [S8]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "measured": "moved 3.0 m toward, overlap 2.0, gap -0.0, other brake 0.0 steer 0.28 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-6-12-223",
+   "kind": "near_miss",
+   "time": "3:43.9",
+   "lap": 4,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "measured": "moved 4.0 m toward, overlap -0.2, gap 0.21, other brake 0.0 steer 0.28 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-4-5-226",
+   "kind": "unsafe_rejoin",
+   "time": "3:46.1",
+   "lap": 4,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "rejoin 107 km/h, other 123 km/h 23 m behind, gap 9.0, other brake 0.0 steer 0.56 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Rejoin, no danger",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Bananensaus was 23 m back and never closer than 9 m."
+  },
+  {
+   "id": "unsafe_rejoin-3-5-226",
+   "kind": "unsafe_rejoin",
+   "time": "3:46.5",
+   "lap": 4,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S3]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "rejoin 94 km/h, other 117 km/h 11 m behind, gap 0.84, other brake 0.0 steer 0.56 off 0",
+   "source": "ai",
+   "call": "fault",
+   "at_fault": [
+    {
+     "driver": "#3 TTV/GreMi_Gaming [S3]",
+     "sev": 3,
+     "points": -1
+    }
+   ],
+   "type": "Unsafe rejoin",
+   "sev": 3,
+   "confidence": "medium",
+   "why": "After the T1 touch (incident 38) GreMi rejoined at 94 km/h 11 m in front of Bananensaus, who had to steer away (0.8 m gap)."
+  },
+  {
+   "id": "near_miss-2-5-235",
+   "kind": "near_miss",
+   "time": "3:55.8",
+   "lap": 4,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "moved 2.3 m toward, overlap 3.0, gap 0.2, other brake 0.0 steer 0.03 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-2-10-268",
+   "kind": "unsafe_rejoin",
+   "time": "4:28.0",
+   "lap": 4,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#45 zynwav [S10]"
+   ],
+   "measured": "rejoin 86 km/h, other 120 km/h 51 m behind, gap 9.0, other brake 0.4 steer 0.36 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-5-10-297",
+   "kind": "unsafe_rejoin",
+   "time": "4:57.4",
+   "lap": 5,
+   "cars": [
+    "#51 Bananensaus17 [S5]",
+    "#45 zynwav [S10]"
+   ],
+   "measured": "rejoin 110 km/h, other 152 km/h 55 m behind, gap 9.0, other brake 0.56 steer 0.18 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-2-3-319",
+   "kind": "near_miss",
+   "time": "5:19.7",
+   "lap": 5,
+   "cars": [
+    "#34 [LCR] Turbodruif [S2]",
+    "#3 TTV/GreMi_Gaming [S3]"
+   ],
+   "measured": "moved 2.2 m toward, overlap 3.0, gap 1.05, other brake 0.45 steer 0.05 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-3-2-328",
+   "kind": "near_miss",
+   "time": "5:28.1",
+   "lap": 5,
+   "cars": [
+    "#3 TTV/GreMi_Gaming [S3]",
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "measured": "moved 2.8 m toward, overlap 0.8, gap 0.38, other brake 0.0 steer 0.12 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "near_miss-6-12-345",
+   "kind": "near_miss",
+   "time": "5:45.0",
+   "lap": 5,
+   "cars": [
+    "#21 thunder-of_war21 [S6]",
+    "#69 Ayrton_Senna109 [S12]"
+   ],
+   "measured": "moved 3.8 m toward, overlap 1.0, gap -0.07, other brake 0.36 steer 0.37 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-12-5-360",
+   "kind": "unsafe_rejoin",
+   "time": "6:00.7",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109 [S12]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "rejoin 298 km/h, other 328 km/h 30 m behind, gap 9.0, other brake 0.29 steer 0.06 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-12-8-360",
+   "kind": "unsafe_rejoin",
+   "time": "6:00.7",
+   "lap": 5,
+   "cars": [
+    "#69 Ayrton_Senna109 [S12]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "measured": "rejoin 298 km/h, other 322 km/h 46 m behind, gap 9.0, other brake 0.8 steer 0.08 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-4-2-360",
+   "kind": "unsafe_rejoin",
+   "time": "6:00.9",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#34 [LCR] Turbodruif [S2]"
+   ],
+   "measured": "rejoin 247 km/h, other 335 km/h 43 m behind, gap -1.7, other brake 1.0 steer 0.05 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Pushed off, rejoining",
+   "sev": 0,
+   "confidence": "high",
+   "why": "RobinGames was put off by thunder's late move (incident 56); not his fault."
+  },
+  {
+   "id": "unsafe_rejoin-4-3-360",
+   "kind": "unsafe_rejoin",
+   "time": "6:00.9",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#3 TTV/GreMi_Gaming [S3]"
+   ],
+   "measured": "rejoin 247 km/h, other 333 km/h 27 m behind, gap 3.86, other brake 1.0 steer 0.05 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-4-5-360",
+   "kind": "unsafe_rejoin",
+   "time": "6:00.9",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#51 Bananensaus17 [S5]"
+   ],
+   "measured": "rejoin 247 km/h, other 327 km/h 1 m behind, gap 6.6, other brake 1.0 steer 0.09 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "No incident",
+   "sev": 0,
+   "confidence": "high",
+   "why": "Below the metrics.md thresholds: the other car did not have to react / no real danger."
+  },
+  {
+   "id": "unsafe_rejoin-4-8-360",
+   "kind": "unsafe_rejoin",
+   "time": "6:00.9",
+   "lap": 5,
+   "cars": [
+    "#21 RobinGames21 [S4]",
+    "#2 Alexowitsh77 [S8]"
+   ],
+   "measured": "rejoin 247 km/h, other 323 km/h 18 m behind, gap 1.56, other brake 1.0 steer 0.08 off 0",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Pushed off, rejoining",
+   "sev": 0,
+   "confidence": "high",
+   "why": "RobinGames was put off by thunder's late move (incident 56); not his fault."
+  },
+  {
+   "id": "wrong_way-6-362",
+   "kind": "wrong_way",
+   "time": "6:02.6",
+   "lap": 5,
+   "cars": [
+    "#21 thunder-of_war21 [S6]"
+   ],
+   "measured": "1.3 s, max 103 km/h, close: 6",
+   "source": "ai",
+   "call": "none",
+   "at_fault": [],
+   "type": "Spun after a contact",
+   "sev": 0,
+   "confidence": "high",
+   "why": "thunder was facing the wrong way after his own spin in incident 56, after the line."
+  }
+ ],
+ "summary": {
+  "incidents": 56,
+  "faults": 19,
+  "both": 1,
+  "ri": 1,
+  "none": 35,
+  "no_contact_faults": 5,
+  "points": {
+   "#36 [SSL]RYLAN [S1]": -6,
+   "#20 ERC | Samy #13 [S7]": -6,
+   "#21 thunder-of_war21 [S6]": -5.5,
+   "#51 Bananensaus17 [S5]": -5,
+   "#34 [LCR] Turbodruif [S2]": -4.0,
+   "#45 zynwav [S10]": -4,
+   "#8 Stepino81 [S11]": -4.0,
+   "#2 Damian [S0]": -3,
+   "#3 TTV/GreMi_Gaming [S3]": -2.5,
+   "#20 QDR_SHW1KS [S9]": -1.5,
+   "#69 Ayrton_Senna109 [S12]": -0.5,
+   "#2 Alexowitsh77 [S8]": -0.5
+  }
+ }
+}
