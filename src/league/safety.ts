@@ -35,6 +35,8 @@ export interface SafetyItem {
   replay?: string;
   /** Race viewer link at this contact (?inc= on the recording's clock). */
   watch?: string;
+  /** Contacts: which incident this is. id = the incident's one fixed id (1128-SIL2-05), sid = its race's session uid. */
+  inc?: { t: number; pair?: number[]; id?: string; sid?: string };
   /** Contacts: the call's incident type ("Rear-end", "Moved across alongside", ...). */
   type?: string;
   /** Contacts: the weather of the race ("Clear", "Storm", ...). */

@@ -30,6 +30,10 @@ export interface Row {
   at: number;
   /** The race file of the league data (for links to the safety rating), when the league call was found. */
   file?: string;
+  /** The incident's one fixed id (league data), shown on the card and used by every link to it. */
+  code?: string;
+  /** The race's game session uid (league data). */
+  sid?: string;
   /** ?inc= of the league call's race viewer link: the one number the safety rating and staff links share with this incident. */
   watchAt?: number;
   /** Every contact of the incident with its own call (league data), so a tap before the crash is not taken for the incident. */
@@ -100,6 +104,10 @@ export function chunkStart(m: RaceManifest) {
 /** One collision of league/incidents.json (scripts/safety_rating.py): the FINAL call per driver,
  * with staff calls, grades and precedents applied ([points, "severity N/10, to blame (R..) ..; why"]). */
 export interface LeagueCall {
+  /** The incident's one fixed id (1128-SIL2-05, scripts/telemetry/incident_ids.py): the same on the SR page and staff page. */
+  id?: string;
+  /** The race's game session uid: the id the live server publishes the race under. */
+  sid?: string;
   file: string;
   lap: number | null;
   type?: string;
@@ -142,7 +150,7 @@ export function useBeingJudged() {
 }
 
 const norm = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, "");
-const FILE_RE = /^Race_(.+)_(\d{4})_(\d\d)_(\d\d)_(\d\d)_(\d\d)_(\d\d)\.json$/;
+const FILE_RE = /^Race_(?:\d+_)?(.+)_(\d{4})_(\d\d)_(\d\d)_(\d\d)_(\d\d)_(\d\d)\.json$/;
 
 /** The ?inc= time of a race viewer link (league data `watch` / grading `replay`), or null. */
 export function watchTime(link?: string | null): number | null {
@@ -232,7 +240,11 @@ export function raceOfFile<R extends RaceIndexEntry>(races: R[], file: string): 
 }
 
 /** The race a league call / SR item belongs to: its race viewer link's recording, else its race file. */
-export function raceOfCall<R extends RaceIndexEntry>(races: R[], file: string, watch?: string | null): R | null {
+export function raceOfCall<R extends RaceIndexEntry>(races: R[], file: string, watch?: string | null, sid?: string | null): R | null {
+  if (sid) {
+    const r = races.find((x) => raceIds(x).includes(sid));
+    if (r) return r;
+  }
   const rec = watchRec(watch);
   if (rec) {
     const r = races.find((x) => raceIds(x).includes(rec));
@@ -244,8 +256,17 @@ export function raceOfCall<R extends RaceIndexEntry>(races: R[], file: string, w
 /** The incident viewer's query for one incident (SR page, What I learned; the staff page builds the same in
  * race-control-stats staff/races.py viewer_url): the recording (which race), contact time and car slots
  * (which incident), race file, lap and drivers only as fallback for links without a race viewer link. */
-export function viewerQuery(file: string, lap: number | null | undefined, names: string[], watch?: string | null) {
+export function viewerQuery(
+  file: string,
+  lap: number | null | undefined,
+  names: string[],
+  watch?: string | null,
+  ref?: { id?: string; sid?: string } | null,
+) {
   const q = new URLSearchParams();
+  // GreMi, 1 Dec 2026: the incident's own id opens exactly that incident; the rest is only the fallback
+  if (ref?.id) q.set("id", ref.id);
+  if (ref?.sid) q.set("sid", ref.sid);
   const rec = watchRec(watch);
   if (rec) q.set("rec", rec);
   q.set("file", file.split("/").pop() ?? file);
@@ -263,8 +284,11 @@ export function callsOfRace(race: RaceRef, calls: LeagueCall[] | undefined): Lea
   if (!calls?.length) return [];
   const ids = raceIds(race);
   return calls.filter((c) => {
+    // the race's session uid first: the live server's races have no recording name (Race 2 of 28 Nov lost its calls)
+    if (c.sid && ids.includes(c.sid)) return true;
     const rec = watchRec(c.watch);
-    if (rec) return ids.includes(rec);
+    if (rec && ids.includes(rec)) return true;
+    if (c.sid || rec) return false;
     return raceOfFile([race], c.file) != null;
   });
 }
@@ -313,6 +337,11 @@ function callInfo(call: LeagueCall) {
  * are the incidents. GreMi, 30 Nov 2026: no incident from the fault engine in the viewer for those races. */
 export const aiJudged = (calls: LeagueCall[]) => calls.some((c) => Object.values(c.lines).some(([, t]) => /\(AI steward\)/.test(t)));
 
+/** GreMi, 30 Nov + 1 Dec 2026: from November on only the AI steward's calls are incidents, never the fault
+ * engine's (incident viewer, race viewer panel and pop-ups). A finished race without calls yet shows none. */
+export const AI_ONLY_FROM = Date.UTC(2026, 10, 1);
+export const aiOnly = (race: RaceIndexEntry, m?: RaceManifest) => raceTime(race) >= AI_ONLY_FROM && m?.finished !== false;
+
 /** The viewer type of an AI steward call, from its type text. */
 export function aiKind(type: string | undefined, faulted: boolean): IncidentKind {
   const t = (type ?? "").toLowerCase();
@@ -324,6 +353,14 @@ export function aiKind(type: string | undefined, faulted: boolean): IncidentKind
   if (/rear|ran into the|hit the car ahead|hit a |tap/.test(t)) return "rear";
   if (/block|brake check|brake test|braked too early|weav|late move|defen|lift/.test(t)) return "block";
   return "side";
+}
+
+/** A touch with a fault call shows that call only, never also a 'racing incident' row at the same moment
+ * (GreMi, 1 Dec 2026; scripts/safety_rating.py drops them too, this keeps older data right). */
+export function oneCallPerTouch(steps?: IncidentStep[]) {
+  if (!steps) return steps;
+  const pair = (s: IncidentStep) => [...s.cars].map(driverKey).sort().join("|");
+  return steps.filter((s) => s.fault || !steps.some((o) => o.fault && pair(o) === pair(s) && Math.abs(o.dt - s.dt) < 0.3));
 }
 
 /** Rows from the AI steward's calls: one per call, on the manifest's incident at that moment when there is one
@@ -350,8 +387,14 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
       ? { ...near, t0: Math.min(near.t0, t), t1: Math.max(near.t1 ?? near.t0, t + dur) }
       : { t0: t, t1: t + dur, lap: c.lap ?? 0, dist: 0, x: NaN, z: NaN, contacts: [], drivers: cars.map((car) => ({ car, role: "contact" })) };
     const kind = aiKind(c.type, info.fault.length > 0);
+    // the drivers and their part come from the call too, never from the engine's incident at that moment
+    const drivers = cars.map((car) => ({
+      ...(base.drivers.find((d) => d.car === car) ?? { car, role: "contact" }),
+      verdict: faultCars.includes(car) ? "At fault" : "Not at fault",
+    }));
     const inc: RaceIncident = {
       ...base,
+      drivers,
       verdict: {
         severity: info.sev,
         at_fault: faultCars[0] ?? null,
@@ -361,7 +404,9 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
       },
     };
     out.push({
-      id: `${race.uid}:ai${k}`,
+      id: c.id ?? `${race.uid}:ai${k}`,
+      code: c.id,
+      sid: c.sid,
       uid: race.uid,
       race,
       k,
@@ -378,14 +423,14 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
       at,
       file: c.file,
       watchAt: t,
-      steps: c.steps,
+      steps: oneCallPerTouch(c.steps),
     });
   });
   return out;
 }
 
 export function rowsOf(race: RaceRef, m: RaceManifest, calls: LeagueCall[] = []): Row[] {
-  if (aiJudged(calls)) return rowsFromCalls(race, m, calls);
+  if (aiJudged(calls) || aiOnly(race, m)) return rowsFromCalls(race, m, calls);
   const name = (car: number) => m.cars[String(car)]?.name ?? `Car ${car}`;
   const start = m.lap_starts?.[0] ?? chunkStart(m);
   const at = raceTime(race);
@@ -428,10 +473,21 @@ export function rowsOf(race: RaceRef, m: RaceManifest, calls: LeagueCall[] = [])
       clock0: chunkStart(m),
       at,
       file: fc?.call.file,
+      code: fc?.call.id,
+      sid: fc?.call.sid,
       watchAt: watchTime(fc?.call.watch) ?? undefined,
-      steps: fc?.call.steps,
+      steps: oneCallPerTouch(fc?.call.steps),
     };
   });
+}
+
+/** The race viewer's incidents (panel, pop-ups, broadcast camera): the AI steward's calls for races it judged
+ * and every finished race from November on; older races keep the bundle's incidents. */
+export function viewerIncidents(m: RaceManifest, calls: LeagueCall[] | undefined): RaceIncident[] {
+  const race = { uid: m.uid, session_uid: m.session_uid, started: m.started, track: m.track, session: m.session, laps: m.laps, cars: 0, base: "" } as RaceRef;
+  const mine = callsOfRace(race, calls);
+  if (aiJudged(mine) || aiOnly(race, m)) return rowsFromCalls(race, m, mine).map((r) => r.inc).sort((a, b) => a.t0 - b.t0);
+  return incidentsOf(m);
 }
 
 export const biggestFirst = (a: Row, b: Row) => b.sev - a.sev || b.cars.length - a.cars.length || a.at - b.at || a.inc.t0 - b.inc.t0;

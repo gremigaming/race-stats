@@ -190,6 +190,10 @@ jobs:
       - name: Check that every incident opens in the incident viewer
         # same matching as the site (pickIncident); writes league/link-check.json, warnings in the run summary
         run: python3 scripts/telemetry/check_incident_links.py || echo "incident link check failed to run"
+      - name: Check that every incident has one id and the same call everywhere
+        # GreMi, 1 Dec 2026: incident viewer, SR pages and staff page show one call per incident id;
+        # writes league/id-check.json, warnings in the run summary
+        run: python3 scripts/telemetry/check_incident_ids.py || echo "incident id check failed to run"
       - name: Build
         env:
           VITE_BASE_PATH: /race-stats/

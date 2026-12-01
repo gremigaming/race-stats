@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "incident-ids",
+    date: "2026-12-01",
+    type: "fix",
+    title: "One id per incident, the same call everywhere",
+    message:
+      "Every incident now has its own id (like 1128-SIL2-05), shown in the incident viewer and on the Safety Rating page. Both pages show the same call, severity and points for it, driver names in the viewer open their Safety Rating at that incident again, and the extra 'racing incident' row next to a fault call is gone. From November on, the incident viewer and the race viewer only show the AI steward's calls.",
+    destination: "incidents",
+  },
+  {
     id: "november-rejudge",
     date: "2026-11-30",
     type: "feat",

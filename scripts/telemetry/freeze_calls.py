@@ -24,20 +24,23 @@ Runs after `precedents.py apply` (site build and the live server's league rebuil
 """
 import datetime
 import glob
+import hashlib
 import json
 import os
 import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import incident_ids  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(HERE))
 FROZEN = os.path.join(ROOT, "grading", "frozen-calls.json")
 REVIEW = os.path.join(ROOT, "grading", "second-look.json")
 FREEZE_AFTER_H = 12   # time for the final upload and same-night staff checks before a race is frozen
-FREEZE_V = 1          # bump when restore() changes: every verdict file is redone
+FREEZE_V = 2          # bump when restore() changes: every verdict file is redone (2: incident ids, 1 Dec 2026)
 
 INC_KEYS = ("t0", "t1", "lap", "kind", "cars", "roles", "rule", "severity", "verdict", "why", "weather",
-            "at_fault", "calls", "precedent", "rulebook", "drivers", "ai")   # ai: the AI steward's call (scripts/ai_steward/to_live.py)
+            "at_fault", "calls", "precedent", "rulebook", "drivers", "ai", "id")   # id: incident_ids.py   # ai: the AI steward's call (scripts/ai_steward/to_live.py)
 CONTACT_KEYS = ("a", "b", "t", "rule", "severity", "verdict", "why", "at_fault", "precedent", "rulebook")
 
 
@@ -66,10 +69,46 @@ def blame(inc):
 
 
 def merge(frozen, fresh):
-    """The frozen incidents, with every staff-graded incident of now in place of the frozen ones it covers."""
+    """The frozen incidents, with every staff-graded incident of now in place of the frozen ones it covers.
+    A graded incident keeps the id of the frozen incident it replaces (one incident, one id, for good)."""
     graded = [i for i in fresh if own(i)]
     keep = [i for i in frozen if not any(overlaps(i, g) for g in graded)]
-    return sorted(keep + [slim(g) for g in graded], key=lambda i: i["t0"])
+    new = []
+    for g in graded:
+        x = slim(g)
+        was = next((i.get("id") for i in frozen if overlaps(i, g) and i.get("id")), None)
+        if was:
+            x["id"] = was
+        new.append(x)
+    return sorted(keep + new, key=lambda i: i["t0"])
+
+
+def entry_hash(entry):
+    """Changes whenever anything in a race's frozen calls changes, so the verdict files always follow the
+    file (1 Dec 2026: frozen calls fixed by hand kept the old copy in the build cache)."""
+    return hashlib.sha1(json.dumps(entry, sort_keys=True, separators=(",", ":")).encode()).hexdigest()[:12]
+
+
+def give_ids(races, cache):
+    """Race code, session uid and incident ids for every frozen race that misses one (saved with the file)."""
+    changed = False
+    taken = {e["code"] for e in races.values() if e.get("code")}
+    for file in sorted(races, key=lambda f: (stamp(f) or datetime.datetime.min, f)):
+        e = races[file]
+        if not e.get("code"):
+            code = incident_ids.race_code(file, taken)
+            if not code:
+                continue
+            e["code"] = code
+            taken.add(code)
+            changed = True
+        if not e.get("sid") and e.get("recording"):
+            sid = incident_ids.session_uid(os.path.join(cache, e["recording"]))
+            if sid:
+                e["sid"] = sid
+                changed = True
+        changed |= incident_ids.number(e["incidents"], e["code"])
+    return changed
 
 
 def main(cache, write=True):
@@ -79,8 +118,10 @@ def main(cache, write=True):
         store = {}
     store.setdefault("races", {})
     races = store["races"]
+    changed = give_ids(races, cache)
+    taken = {e["code"] for e in races.values() if e.get("code")}
     now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
-    review, frozen_now, kept, changed = [], 0, 0, False
+    review, frozen_now, kept = [], 0, 0
     for path in sorted(glob.glob(os.path.join(cache, "verdicts", "Race_*.json"))):
         file = os.path.basename(path)
         try:
@@ -96,14 +137,26 @@ def main(cache, write=True):
         else:
             fresh = data["incidents"]
         entry = races.get(file)
+        sid = data.get("session_uid") or incident_ids.session_uid(os.path.join(cache, data.get("recording") or "-"))
         if entry is None and data.get("held"):
             continue   # the live AI steward has not judged it yet (scripts/ai_steward/live_calls.py): nothing to freeze
         if entry is None:
             st = stamp(file)
             if not write or st is None or now - st < datetime.timedelta(hours=FREEZE_AFTER_H):
+                # not frozen yet: the same numbering as it will get when it is frozen (from the calls of now)
+                code = incident_ids.race_code(file, taken - {data.get("race_code")}) or data.get("race_code")
+                ids = [i.get("id") for i in data["incidents"]]
+                incident_ids.number(data["incidents"], code, keep=False)
+                if ids != [i.get("id") for i in data["incidents"]] or data.get("race_code") != code or (sid and data.get("session_uid") != sid):
+                    data.update(race_code=code, **({"session_uid": sid} if sid else {}))
+                    json.dump(data, open(path + ".tmp", "w"), separators=(",", ":"))
+                    os.replace(path + ".tmp", path)
                 continue
+            code = incident_ids.race_code(file, taken)
+            taken.add(code)
             entry = races[file] = {"v": 1, "frozen": now.strftime("%Y-%m-%d"), "recording": data.get("recording"),
-                                   "incidents": [slim(i) for i in fresh]}
+                                   "code": code, **({"sid": sid} if sid else {}), "incidents": [slim(i) for i in fresh]}
+            incident_ids.number(entry["incidents"], code, keep=False)
             frozen_now += 1
             changed = True
         else:
@@ -111,7 +164,11 @@ def main(cache, write=True):
             # older staff grades of the engine's calls do not come back in
             merged = entry["incidents"] if entry.get("rejudged") else merge(entry["incidents"], fresh)
             if merged != entry["incidents"] and write:   # a new staff grade on an old race: that is the call now
+                incident_ids.number(merged, entry["code"])
                 entry.update(incidents=merged, v=entry.get("v", 1) + 1)
+                changed = True
+            if sid and not entry.get("sid") and write:
+                entry["sid"] = sid
                 changed = True
             entry_incs = merged
             for f in entry_incs:
@@ -123,12 +180,15 @@ def main(cache, write=True):
                                    "frozen": f.get("verdict"), "frozen_fault": blame(f)[0],
                                    "now": now_inc.get("verdict"), "now_fault": blame(now_inc)[0], "rule_now": now_inc.get("rule")})
         # the entry's freeze day is in the mark: a race frozen again (v1.7 regrade, 25 Nov 2026) keeps "v": 1
-        mark = [FREEZE_V, data.get("precedents"), entry.get("v"), entry.get("frozen")]
+        mark = [FREEZE_V, data.get("precedents"), entry.get("v"), entry.get("frozen"), entry_hash(entry)]
         if data.get("frozen") == mark:
             kept += 1
             continue
         data["fresh_incidents"] = fresh
         data["incidents"] = json.loads(json.dumps(entry["incidents"]))
+        data["race_code"] = entry.get("code")
+        if entry.get("sid") or sid:
+            data["session_uid"] = entry.get("sid") or sid
         data["frozen"] = mark
         json.dump(data, open(path + ".tmp", "w"), separators=(",", ":"))
         os.replace(path + ".tmp", path)

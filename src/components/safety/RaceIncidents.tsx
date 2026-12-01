@@ -40,6 +40,10 @@ interface Side {
 
 export interface RaceIncident {
   key: string;
+  /** The incident's one fixed id (league data): the same id in the incident viewer and on the staff page. */
+  code?: string;
+  /** Its race's game session uid. */
+  sid?: string;
   file: string;
   lap: number | null;
   where: string;
@@ -64,6 +68,8 @@ interface AllIncidents {
     lines: Record<string, [number, string]>;
     replay?: string;
     watch?: string;
+    id?: string;
+    sid?: string;
   }[];
   /** SR v2.5: line points are on the v2.2 scale, shown converted. */
   scale?: SafetyScale;
@@ -129,10 +135,11 @@ export function raceIncidents(
       for (const it of s.items) {
         if (it.cat !== "contact") continue;
         const { where, vs } = splitText(it.text);
-        const k = it.replay ?? `${s.file}|${it.lap}|${[d.name, vs].sort().join("|")}|${where}`;
+        // GreMi, 1 Dec 2026: the incident's id is what makes two sides one incident
+        const k = it.inc?.id ?? it.replay ?? `${s.file}|${it.lap}|${[d.name, vs].sort().join("|")}|${where}`;
         let inc = byKey.get(k);
         if (!inc) {
-          inc = { key: k, file: s.file, lap: it.lap, where, sides: [], replay: it.replay };
+          inc = { key: k, code: it.inc?.id, sid: it.inc?.sid, file: s.file, lap: it.lap, where, sides: [], replay: it.replay };
           byKey.set(k, inc);
         }
         inc.at ??= watchTime(it.watch) ?? undefined;
@@ -147,10 +154,12 @@ export function raceIncidents(
   // every other collision (no points for anyone, or AI and hidden-name cars)
   for (const c of all?.incidents ?? []) {
     if (!want.has(base(c.file))) continue;
-    const k = c.replay ?? `${c.file}|${c.lap}|${[...c.names].sort().join("|")}|${c.where}`;
+    const k = c.id ?? c.replay ?? `${c.file}|${c.lap}|${[...c.names].sort().join("|")}|${c.where}`;
     const known = byKey.get(k);
     if (known) {
       known.sev = c.sev;
+      known.code ??= c.id;
+      known.sid ??= c.sid;
       known.at ??= watchTime(c.watch) ?? undefined;
       known.watch ??= c.watch;
       // a side without its own SR item (AI or hidden-name car) still shows its part of the call
@@ -165,6 +174,8 @@ export function raceIncidents(
     }
     byKey.set(k, {
       key: k,
+      code: c.id,
+      sid: c.sid,
       file: c.file,
       lap: c.lap,
       where: c.where,
@@ -229,8 +240,11 @@ export function RaceIncidentList({
 }
 
 /** A link from the incident viewer (?file=&lap=&with=) points at this incident: open it and scroll to it. */
-export function useFocusedIncident(file: string, lap: number | null | undefined, names: string[], at?: number) {
+export function useFocusedIncident(file: string, lap: number | null | undefined, names: string[], at?: number, code?: string) {
   const [params] = useSearchParams();
+  // the incident's own id (GreMi, 1 Dec 2026): exactly this incident
+  const id = params.get("id");
+  if (id && code) return id === code;
   const f = params.get("file");
   if (!f || base(f) !== base(file)) return false;
   // ?at= names the exact contact (same number as this incident's race viewer link): nothing else of that lap matches
@@ -243,7 +257,7 @@ export function useFocusedIncident(file: string, lap: number | null | undefined,
 }
 
 function IncidentCard({ inc, driver }: { inc: RaceIncident; driver: string }) {
-  const focused = useFocusedIncident(inc.file, inc.lap, inc.sides.map((s) => s.name), inc.at);
+  const focused = useFocusedIncident(inc.file, inc.lap, inc.sides.map((s) => s.name), inc.at, inc.code);
   const [open, setOpen] = useRememberedState(`inc:${driver}:${inc.file}:${inc.lap ?? ""}:${inc.sides.map((s) => s.name).join("|")}`, focused);
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -254,7 +268,7 @@ function IncidentCard({ inc, driver }: { inc: RaceIncident; driver: string }) {
   }, [focused]); // eslint-disable-line react-hooks/exhaustive-deps
   const { formulaKey } = useParams<{ formulaKey: string }>();
   const { scopeKey } = useTelemetry();
-  const viewer = `/${formulaKey ?? scopeKey ?? "all"}/incidents?${viewerQuery(inc.file, inc.lap, inc.sides.map((s) => s.name), inc.watch)}`;
+  const viewer = `/${formulaKey ?? scopeKey ?? "all"}/incidents?${viewerQuery(inc.file, inc.lap, inc.sides.map((s) => s.name), inc.watch, { id: inc.code, sid: inc.sid })}`;
   const mine = inc.sides.find((s) => driverKey(s.name) === driver)?.item?.pts ?? 0;
   const others = inc.sides.filter((s) => driverKey(s.name) !== driver).map((s) => s.name);
   const { league } = useTelemetry();
@@ -334,6 +348,14 @@ function IncidentCard({ inc, driver }: { inc: RaceIncident; driver: string }) {
           <Link to={viewer} className="inline-flex items-center gap-1.5 rounded-md bg-white/10 px-2.5 py-1.5 font-medium text-zinc-100 hover:bg-white/15">
             <TriangleAlert className="h-3.5 w-3.5 text-amber-300" /> Watch it in the incident viewer
           </Link>
+          {inc.code && (
+            <span
+              className="ml-2 font-mono text-[10px] text-zinc-500"
+              title="This incident's id: the same incident in the incident viewer and on the staff page"
+            >
+              #{inc.code}
+            </span>
+          )}
         </div>
       )}
     </div>

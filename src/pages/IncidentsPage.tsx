@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useBackNavigation } from "../hooks/useBackNavigation";
 import { useStewardSignal } from "../hooks/useStewardSignal";
-import { aiJudged, callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, useBeingJudged, useLeagueCalls, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
+import { aiJudged, aiOnly, callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, useBeingJudged, useLeagueCalls, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
 import { IncidentStrip } from "../components/incidents/IncidentStrip";
 import { CAR_COLORS, IncidentMap, type Clock, type IncidentSeries } from "../components/incidents/IncidentMap";
 import { KIND_META, KIND_ORDER, type IncidentKind } from "../viewer/incidentKinds";
@@ -124,7 +124,7 @@ export function IncidentsPage() {
     if (!leagueCalls?.length) return out;
     for (const r of races) {
       const cs = callsOfRace(r, leagueCalls);
-      if (aiJudged(cs)) out.set(r.uid, cs.length);
+      if (aiJudged(cs) || aiOnly(r)) out.set(r.uid, cs.length);
     }
     return out;
   }, [races, leagueCalls]);
@@ -271,29 +271,40 @@ export function IncidentsPage() {
   const fileParam = params.get("file");
   const recParam = params.get("rec");
   const withParam = params.get("with");
+  // GreMi, 1 Dec 2026: every incident has one id (?id=1128-SIL2-05) and its race the game's session uid (?sid=)
+  const idParam = params.get("id");
+  const sidParam = params.get("sid");
   const [lostLink, setLostLink] = useState<string | null>(null);
   useEffect(() => {
-    if ((!fileParam && !recParam) || !races.length) return;
-    const best = recParam ? raceOfCall(races, fileParam ?? "", `/race/${encodeURIComponent(recParam)}`) : raceOfFile(races, fileParam ?? "");
+    if ((!fileParam && !recParam && !sidParam && !idParam) || !races.length) return;
+    if (params.get("race") && !fileParam && !recParam && !sidParam) return;   // race already picked: only the incident is left
+    // an id alone: its league call names the race
+    const call = idParam ? leagueCalls?.find((c) => c.id === idParam) : undefined;
+    if (idParam && !fileParam && !recParam && !sidParam && !call && !leagueCalls) return;   // still loading
+    const sid = sidParam ?? call?.sid;
+    const file = fileParam ?? call?.file ?? "";
+    const watch = recParam ? `/race/${encodeURIComponent(recParam)}` : call?.watch;
+    const best = sid || watch ? raceOfCall(races, file, watch, sid) : raceOfFile(races, file);
     // GreMi, 16 Nov 2026: never show another race instead; say this one is not in the viewer
-    setLostLink(best ? null : `${(fileParam ?? recParam ?? "").replace(/\.json$/, "").replace(/_/g, " ")} has no replay in the incident viewer.`);
-    if (best) set({ race: best.uid, file: null, rec: null, inc: null });
-    else set({ file: null, rec: null, with: null, lap: null, at: null, car: null });
+    setLostLink(best ? null : `${(file || recParam || idParam || "").replace(/\.json$/, "").replace(/_/g, " ")} has no replay in the incident viewer.`);
+    if (best) set({ race: best.uid, file: null, rec: null, sid: null, inc: null });
+    else set({ file: null, rec: null, sid: null, id: null, with: null, lap: null, at: null, car: null });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [fileParam, recParam, races]);
+  }, [fileParam, recParam, sidParam, idParam, races, leagueCalls]);
   useEffect(() => {
-    if (fileParam || recParam || !withParam || !rowsByRace.has(raceUid)) return;
-    const want = withParam.split("|").map(driverKey);
+    if (fileParam || recParam || sidParam || !(withParam || idParam) || !rowsByRace.has(raceUid)) return;
+    const want = (withParam ?? "").split("|").filter(Boolean).map(driverKey);
     const slots = (params.get("car") ?? "").split(",").filter(Boolean).map(Number);
     const lap = Number(params.get("lap"));
     const atRaw = params.get("at");
     const at = atRaw == null || atRaw === "" ? NaN : Number(atRaw);
     const overlapOf = (r: Row) => (slots.length ? r.cars.filter((c) => slots.includes(c)).length : r.keys.filter((k) => want.includes(k)).length);
-    let best: Row | null = null;
+    // the incident's own id: exactly that incident, nothing else
+    let best: Row | null = idParam ? (raceRows.find((r) => r.code === idParam) ?? null) : null;
     // GreMi, 16 Nov 2026: a link with ?at= (the contact's time) opens exactly that incident, never another one
     // of the same lap with the same drivers (Stepino vs Shwiks, lap 1: turn 15 opened turn 1); the car slots
     // (?car=) tell two incidents at the same moment apart, also for hidden-name cars
-    if (Number.isFinite(at)) best = pickIncident(raceRows, (r) => r.inc, at, raceRows[0]?.clock0 ?? 0, overlapOf);
+    if (!best && Number.isFinite(at)) best = pickIncident(raceRows, (r) => r.inc, at, raceRows[0]?.clock0 ?? 0, overlapOf);
     if (!best) {
       let bestScore = 0;
       for (const r of raceRows) {
@@ -307,10 +318,10 @@ export function IncidentsPage() {
       }
     }
     clockRef.current.run++;
-    setLostLink(best || !Number.isFinite(at) ? null : "That incident is not in this race's replay, so it can't be played here.");
-    set({ with: null, lap: null, at: null, car: null, inc: best?.id ?? null, scope: null });
+    setLostLink(best || (!Number.isFinite(at) && !idParam) ? null : "That incident is not in this race's replay, so it can't be played here.");
+    set({ id: null, with: null, lap: null, at: null, car: null, inc: best?.id ?? null, scope: null });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [fileParam, recParam, withParam, rowsByRace, raceUid]);
+  }, [fileParam, recParam, sidParam, idParam, withParam, rowsByRace, raceUid]);
 
   const tracks = useMemo(() => [...new Set(races.map((r) => r.track))].sort(), [races]);
   const kindsHere = KIND_ORDER.filter((k) => k !== "tap" && (rangeRows.some((r) => r.kind === k) || raceRows.some((r) => r.kind === k)));
@@ -384,6 +395,7 @@ export function IncidentsPage() {
   /** A driver's safety rating page, opened at this incident (its stream and race open, the incident in view). */
   const srLink = (row: Row, name: string) => {
     const q = new URLSearchParams({ tab: "personal", driver: driverKey(name) });
+    if (row.code) q.set("id", row.code);
     if (row.file) {
       q.set("file", row.file);
       if (row.inc.lap) q.set("lap", String(row.inc.lap));
@@ -825,6 +837,14 @@ export function IncidentsPage() {
                       {short(open.race)}
                       {open.inc.lap ? ` · lap ${open.inc.lap}` : ""} · at {replayClock(open.inc.t0 - open.clock0)}
                     </span>
+                    {open.code && (
+                      <span
+                        className="font-mono text-[10px] text-zinc-500"
+                        title="This incident's id: the same incident on the drivers' safety rating pages and the staff page"
+                      >
+                        #{open.code}
+                      </span>
+                    )}
                   </div>
                   <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-sm font-semibold md:text-base">
                     {open.cars.slice(0, CAR_COLORS.length).map((c, i) => (

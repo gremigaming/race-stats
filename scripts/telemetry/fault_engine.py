@@ -20,6 +20,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import incident_ids  # noqa: E402
 import incident_replays as ir  # noqa: E402
 import verdicts  # noqa: E402
 
@@ -136,6 +137,7 @@ def judge(args):
         print(file, ": battles not counted:", ex)
         wheel = {}
     data = {"rules": verdicts.rules_for(rec[:10]), "recording": rec, "offset": round(off, 2), "matched": round(share, 2),
+            "session_uid": incident_ids.session_uid(path),   # the race's id on the live server and the site (incident_ids.py)
             "weather": [[round(t + off, 1), w] for t, w in j.weather], "track_temp": sess.info.get("track_temp"),
             "battles": wheel,
             "incidents": [{"t0": round(inc["t0"] + off, 2), "t1": round(inc["t1"] + off, 2), "lap": inc["lap"],
@@ -165,13 +167,13 @@ def main():
     # Live server (it sets LEAGUE_EXTRA_RACES_DIR): a frozen race keeps its frozen calls whatever the
     # rulebook says now (freeze_calls.py --read), so judging it again there only costs time. A rulebook
     # change (v1.7, 25 Nov 2026) rejudged every race on the 2-core server for hours and kept the new SR
-    # off the website. The Pages build still judges them again (fresh calls for grading/second-look.json).
-    frozen = {}
-    if os.environ.get("LEAGUE_EXTRA_RACES_DIR"):
-        try:
-            frozen = json.load(open(os.path.join(ROOT_DIR, "grading", "frozen-calls.json"), encoding="utf-8"))["races"]
-        except (OSError, ValueError, KeyError):
-            frozen = {}
+    # off the website.
+    # GreMi, 1 Dec 2026: the Pages build no longer judges frozen races again either: their calls are the
+    # stored ones (AI steward), and a fresh engine copy of them only risked showing up instead.
+    try:
+        frozen = json.load(open(os.path.join(ROOT_DIR, "grading", "frozen-calls.json"), encoding="utf-8"))["races"]
+    except (OSError, ValueError, KeyError):
+        frozen = {}
     for f in sorted(glob.glob(os.path.join(SESSIONS, "Race_*.json")), key=lambda f: stamp(f)):
         file = os.path.basename(f)
         if stamp(f).strftime("%Y_%m_%d") < FIRST_DAY:

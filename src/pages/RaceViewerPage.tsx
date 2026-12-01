@@ -34,7 +34,8 @@ import { liveryOf, loadLiveries, type Livery } from "../viewer/cars";
 import { IncidentPip, StartLights, TvStrip } from "../viewer/broadcast";
 import { DriverCard } from "../viewer/DriverCard";
 import { Director } from "../viewer/director";
-import { incidentsOf, isMajor, loadManifest, startedMs, type RaceIncident, type RaceManifest } from "../viewer/format";
+import { useLeagueCalls, viewerIncidents } from "../components/incidents/data";
+import { isMajor, loadManifest, startedMs, type RaceIncident, type RaceManifest } from "../viewer/format";
 import { HIGHLIGHT_META, raceHighlights, type Highlight } from "../viewer/highlights";
 import { HighlightsPanel } from "../viewer/HighlightsPanel";
 import type { SurfacePick, TimePick } from "../viewer/look";
@@ -192,7 +193,9 @@ function Viewer({
   const host = useRef<HTMLDivElement>(null);
   const scene = useRef<RaceScene | null>(null);
   const store = useMemo(() => new ChunkStore(initial, base), [initial, base]);
-  const incidents = useMemo(() => incidentsOf(manifest), [manifest]);
+  // GreMi, 1 Dec 2026: the AI steward's calls are the incidents (panel, pop-ups, camera), never the engine's
+  const { data: leagueCalls } = useLeagueCalls();
+  const incidents = useMemo(() => viewerIncidents(manifest, leagueCalls), [manifest, leagueCalls]);
   const highlights = useMemo(() => raceHighlights(manifest, incidents), [manifest, incidents]);
   const [start, spanEnd] = store.span();
   const end = manifest.duration ?? spanEnd;

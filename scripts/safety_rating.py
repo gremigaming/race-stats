@@ -157,7 +157,12 @@ def v1_rows(path, names, cols, game_incs):
                 continue
             steps.append({"dt": dt, "cars": [nm(c["a"]), nm(c["b"])], "call": call, "why": c.get("why") or "",
                           **({"fault": 1} if fault else {})})
+        # a touch with a fault call is that call only, never also a 'racing incident' row (GreMi, 1 Dec 2026)
+        steps = [st for st in steps if st.get("fault") or not any(
+            o.get("fault") and set(o["cars"]) == set(st["cars"]) and abs(o["dt"] - st["dt"]) < 0.3 for o in steps)]
         rows.append({"file": path.split("/")[-1].rsplit("_2026", 1)[0], "pair": pair, "steps": steps[:8], "t": inc["t0"], "t_end": inc["t1"], "sev": word,
+                     # the incident's one id and its race's session uid (scripts/telemetry/incident_ids.py, GreMi 1 Dec 2026)
+                     "id": inc.get("id"), "sid": data.get("session_uid"),
                      "weather": weather_name(inc.get("weather")), "type": kind_of(inc),
                      # the race viewer at this incident, for the staff page (protests, penalty changes)
                      "watch": f"{VIEWER}{data['recording'].replace('.gmtel.gz', '')}?inc={inc['t0'] - (data.get('offset') or 0):.1f}&car="
@@ -559,7 +564,8 @@ for c in CHANGES:
 
 def incref(r):
     """Where a contact happened, for scripts/telemetry/incident_replays.py (which swaps it for a replay id)."""
-    return {"t": r["t"], "te": r["t_end"], "pair": list(r["pair"]), "names": r["pn"]}
+    return {"t": r["t"], "te": r["t_end"], "pair": list(r["pair"]), "names": r["pn"],
+            **({"id": r["id"]} if r.get("id") else {}), **({"sid": r["sid"]} if r.get("sid") else {})}
 
 SEV_PART = re.compile(r"^severity \d+/10, [^;]*")
 
@@ -595,6 +601,30 @@ def staff_lines(name, entry, car):
             line[1] = SEV_PART.sub(part, line[1], count=1) if SEV_PART.match(line[1]) else f"{part}; {line[1]}"
         if (fx.get("call") or {}).get("kind"):
             entry["type"] = fx["call"]["kind"]
+
+def same_call(incs, items):
+    """GreMi, 1 Dec 2026: one incident, one call. A driver's SR item is the call on them; the incident list
+    (incident viewer, staff page) gets exactly that call, also after a staff change that only matched the SR
+    item (older changes keyed by item id), and a staff-added item gets the id of the incident it belongs to."""
+    by_id = {e["id"]: e for e in incs if e.get("id")}
+    for n, its in items.items():
+        for it in its:
+            if it.get("cat") != "contact" or not it.get("inc"):
+                continue
+            e = by_id.get(it["inc"].get("id"))
+            if e is None:
+                t = it["inc"].get("t")
+                near = [x for x in incs if x.get("inc") and t is not None and abs(x["inc"]["t"] - t) <= 1.0
+                        and (n in x["lines"] or n in x.get("names", []))]
+                if len(near) != 1:
+                    continue
+                e = near[0]
+                if e.get("id"):
+                    it["inc"] = dict(it["inc"], id=e["id"], **({"sid": e["sid"]} if e.get("sid") else {}))
+            text = it.get("text") or ""
+            call = text.split(": ", 1)[1] if ": " in text and not text.startswith("severity") else text
+            e["lines"][n] = [it["pts"], call]
+
 
 def apply_staff(name, items, car, is_race, would):
     """Gives every item its id and applies the staff corrections for this file."""
@@ -867,7 +897,8 @@ for si, stream in enumerate(streams):
         first_inc = len(all_incs)
         for r in rows:
             # every collision, also the ones that cost nobody points, for the Incidents tab
-            all_incs.append({"file": name, "lap": r["lap"], "where": r["where"], "sev": r["sev"], "names": r["pn"],
+            all_incs.append({**({"id": r["id"]} if r.get("id") else {}), **({"sid": r["sid"]} if r.get("sid") else {}),
+                             "file": name, "lap": r["lap"], "where": r["where"], "sev": r["sev"], "names": r["pn"],
                              **{k: r[k] for k in ("weather", "type", "watch", "steps") if r.get(k)},
                              "lines": {n: [-half(pts) or 0, "; ".join(parts)] for n, (pts, parts) in r["lines"].items()},
                              "inc": incref(r)})
@@ -908,6 +939,7 @@ for si, stream in enumerate(streams):
         for e in all_incs[first_inc:]:
             if e.get("inc"): staff_lines(name, e, car)
         apply_staff(name, items, car, is_race, would)
+        same_call(all_incs[first_inc:], items)
         for n in set(present) | set(items):
             loss = -sum((sr_v24.v25_pts(i["pts"], i["cat"], P25, i) if V25 else i["pts"]) for i in items[n] if i["pts"] < 0)
             stream_loss[n] += loss

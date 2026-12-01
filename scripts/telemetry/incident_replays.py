@@ -471,11 +471,11 @@ def main():
         for s in d["sessions"]:
             for it in s["items"]:
                 if it.get("inc"):
-                    it["inc"] = {k: it["inc"][k] for k in ("t", "pair") if k in it["inc"]}
+                    it["inc"] = {k: it["inc"][k] for k in ("t", "pair", "id", "sid") if k in it["inc"]}   # id: incident_ids.py
     save_json(data, path, separators=(",", ":"))
     for it in incs["incidents"]:   # same for the staff page's incident editor (staff/races.py incident_rows)
         if it.get("inc"):
-            it["inc"] = {k: it["inc"][k] for k in ("t", "te", "pair", "names") if k in it["inc"]}
+            it["inc"] = {k: it["inc"][k] for k in ("t", "te", "pair", "names", "id", "sid") if k in it["inc"]}
     save_json(incs, ipath, separators=(",", ":"))
     print("replays written:", made)
 

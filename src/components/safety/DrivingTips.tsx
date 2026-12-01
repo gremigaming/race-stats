@@ -186,7 +186,7 @@ function EventList({ events, driver }: { events: TipEvent[]; driver: string }) {
       {rows.map((e, i) => (
         <li key={i}>
           <Link
-            to={`/${scope}/incidents?${viewerQuery(e.file, e.lap, [driver, ...e.vs], e.item.watch)}`}
+            to={`/${scope}/incidents?${viewerQuery(e.file, e.lap, [driver, ...e.vs], e.item.watch, e.item.inc)}`}
             className="flex items-center gap-2 rounded-md bg-black/25 px-2.5 py-1.5 text-xs text-zinc-300 hover:bg-red-500/10 hover:text-red-100"
           >
             <span className="w-28 shrink-0 truncate text-zinc-200">{e.track}</span>
