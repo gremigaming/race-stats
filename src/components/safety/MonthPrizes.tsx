@@ -3,7 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { cardClass } from "../Card";
 import { useTelemetry } from "../../context/TelemetryContext";
 import { driverKey } from "../../league/league";
-import { fmtChance, fmtPerRace, liveMonth, ordinal, personOf, timeLeft } from "../../league/prizes";
+import { fmtChance, fmtPerRace, currentMonth, ordinal, personOf, timeLeft } from "../../league/prizes";
 import { cn } from "../../utils/cn";
 
 /** This month's prize standing for one driver, on their personal SR page (mockup "Driver prize card", 30 Nov 2026). */
@@ -11,8 +11,10 @@ export function MonthPrizes({ name }: { name: string }) {
   const { league } = useTelemetry();
   const { formulaKey } = useParams();
   const data = league?.prizesData ?? null;
-  const month = liveMonth(data);
-  if (!data || !month || month.status !== "live") return null;
+  // The month that just ended stays on the card until its prizes are drawn and published (GreMi, 1 Dec 2026)
+  const month = currentMonth(data);
+  if (!data || !month || month.status === "locked") return null;
+  const live = month.status === "live";
   if ((data.rules.exclude ?? []).some((x) => driverKey(x) === driverKey(name))) return null;
   const mine = personOf(month, driverKey(name));
   const min = data.rules.minRaces;
@@ -61,11 +63,11 @@ export function MonthPrizes({ name }: { name: string }) {
             {short} prizes{month.test ? " (test month)" : ""}
           </h2>
         </div>
-        <span className="text-xs text-amber-200">{timeLeft(month.end)}</span>
+        <span className="text-xs text-amber-200">{live ? timeLeft(month.end) : "month over · draw soon"}</span>
       </div>
       <div className="flex flex-col gap-1.5">
         <div className="flex justify-between text-[13px]">
-          <span className="text-zinc-300">Races this month</span>
+          <span className="text-zinc-300">{live ? "Races this month" : `Races in ${short}`}</span>
           <span className="font-mono font-semibold tabular-nums">
             {races} / {min}
           </span>
@@ -75,8 +77,12 @@ export function MonthPrizes({ name }: { name: string }) {
         </div>
         <span className="text-xs text-zinc-400">
           {races >= min
-            ? "You're in for all three prizes."
-            : `${min - races} more race${min - races === 1 ? "" : "s"} enter${min - races === 1 ? "s" : ""} you for all three prizes.`}
+            ? live
+              ? "You're in for all three prizes."
+              : "You're in the draw for all three prizes."
+            : live
+              ? `${min - races} more race${min - races === 1 ? "" : "s"} enter${min - races === 1 ? "s" : ""} you for all three prizes.`
+              : `Not enough races in ${short} for the draw. A new month means a fresh start.`}
         </span>
       </div>
       {rows.length > 0 && (

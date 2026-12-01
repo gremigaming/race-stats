@@ -137,7 +137,9 @@ def build_month(key, safety, incidents, rules, saved, now):
     min_races = int(rules.get("minRaces", 10))
     min_sr = float(rules.get("lotteryMinSr", 50))
     being = set(safety.get("being_judged") or []) | set(incidents.get("being_judged") or [])
-    unjudged = set(safety.get("unjudged") or [])
+    # Races without a recording can't be judged by the steward; their incidents are dropped on purpose
+    # (GreMi, 30 Nov 2026), so they don't hold up a draw. Shown as information only.
+    no_recording = set(safety.get("unjudged") or [])
     files, rows = set(), []
     for d in safety.get("drivers", []):
         name = d["name"]
@@ -218,8 +220,8 @@ def build_month(key, safety, incidents, rules, saved, now):
                        **({"chance": clean_chance[r["name"]]} if r["name"] in clean_chance else {})}
                       for r in clean_ranked[:top + 1]],
         "leaders": {"sr": sr_winner, "clean": clean_winner},
-        "checks": {"beingJudged": sorted(f for f in files if f in being),
-                   "unjudged": sorted(f for f in files if f in unjudged)},
+        "checks": {"beingJudged": sorted(f for f in files if f in being), "unjudged": [],
+                   "noRecording": sorted(f for f in files if f in no_recording)},
         "people": drivers,
     }
     if saved.get("result"):   # published on the staff page: locked, the numbers stay as drawn
@@ -260,10 +262,14 @@ def main():
         m.pop("people", None)
         for x in m["lottery"]["drivers"]:
             x.pop("files", None)
-    out = {"generated": iso(now), "rules": {k: rules[k] for k in ("start", "amount", "minRaces", "lotteryMinSr", "testMonths", "exclude", "drawTop")},
+    # The month the site shows first: the month that just ended stays current until its three prizes are
+    # drawn and published on the staff page; only then does the running month take over (GreMi, 1 Dec 2026).
+    current = next((m["key"] for m in months[1:2] if m["status"] == "ended"), months[0]["key"] if months else None)
+    out = {"generated": iso(now), "current": current, "rules": {k: rules[k] for k in ("start", "amount", "minRaces", "lotteryMinSr", "testMonths", "exclude", "drawTop")},
            "months": months}
     with open(os.path.join(OUT, "prizes.json"), "w") as fh:
         json.dump(out, fh, separators=(",", ":"))
+    print(f"prizes: current month {current}")
     for m in months[:2]:
         print(f"prizes {m['key']} ({m['status']}{', test' if m['test'] else ''}): {m['races']} races, {m['drivers']} drivers, "
               f"{m['qualified']} with {rules['minRaces']}+; SR {m['leaders']['sr']}, cleanest {m['leaders']['clean']}, "

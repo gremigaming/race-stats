@@ -9,6 +9,7 @@ import { SegmentedControl } from "../components/ui/SegmentedControl";
 import { useTelemetry } from "../context/TelemetryContext";
 import { displayName } from "../league/league";
 import {
+  currentMonth,
   fmtChance,
   fmtPerRace,
   ordinal,
@@ -444,8 +445,8 @@ export function PrizesPage() {
     );
   }
   const shown = data.months.slice(0, 4);
-  // A new month without races yet: show the month that just ended until the first race
-  const first = shown[0].races === 0 && shown[1] ? shown[1] : shown[0];
+  // The month that just ended stays first until its prizes are drawn and published
+  const first = currentMonth(data) ?? shown[0];
   const month = shown.find((m) => m.key === params.get("month")) ?? first;
   const [sy, sm] = data.rules.start.split("-").map(Number);
   const startLabel = new Date(Date.UTC(sy, sm - 1, 1)).toLocaleString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
@@ -462,7 +463,7 @@ export function PrizesPage() {
         eyebrow="Drivers"
         title="Clean driving prizes"
         description={`${month.label} · 3 prizes of €${data.rules.amount} · ${
-          month.status === "locked" ? `${month.races} races · ${month.drivers} drivers` : "live standings, updated after every race"
+          month.status === "live" ? "live standings, updated after every race" : `${month.races} races · ${month.drivers} drivers`
         }`}
         meta={status}
         action={

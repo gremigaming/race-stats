@@ -70,13 +70,15 @@ export interface PrizeMonth {
   srDraw?: { name: string; sr: number; races: number; weight: number; chance: number }[];
   cleanDraw?: { name: string; perRace: number; points: number; races: number; weight: number; chance?: number }[];
   leaders: { sr: string | null; clean: string | null };
-  checks: { beingJudged: string[]; unjudged: string[] };
+  checks: { beingJudged: string[]; unjudged: string[]; noRecording?: string[] };
   people?: Record<string, PrizePerson>;
   result?: PrizeResult;
 }
 
 export interface PrizeData {
   generated: string;
+  /** The month shown first: the month that just ended until its prizes are drawn and published, then the running one. */
+  current?: string;
   rules: { start: string; amount: number; minRaces: number; lotteryMinSr: number; testMonths: string[]; exclude?: string[]; drawTop?: number };
   months: PrizeMonth[];
 }
@@ -105,9 +107,17 @@ export function timeLeft(endIso: string, now = Date.now()): string {
   return `${Math.floor(h / 24)} days left`;
 }
 
-/** The month that is running now (or the newest one). */
-export function liveMonth(data: PrizeData | null): PrizeMonth | undefined {
-  return data?.months.find((m) => m.status === "live") ?? data?.months[0];
+/**
+ * The month the site shows first: the month that just ended stays current until its three prizes are drawn and
+ * published, then the running month takes over (GreMi, 1 Dec 2026).
+ */
+export function currentMonth(data: PrizeData | null): PrizeMonth | undefined {
+  if (!data) return undefined;
+  const set = data.current ? data.months.find((m) => m.key === data.current) : undefined;
+  if (set) return set;
+  const prev = data.months[1];
+  if (prev?.status === "ended") return prev;
+  return data.months.find((m) => m.status === "live") ?? data.months[0];
 }
 
 export const fmtPerRace = (n: number) => n.toFixed(2);
