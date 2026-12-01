@@ -32,6 +32,10 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import verdicts as V  # noqa: E402
+import steward_picks  # noqa: E402
+
+STEWARD_FROM = "2026_11_29"   # GreMi, 1 Dec 2026: from this stream on the picks are the 5 AI steward calls it is least sure about
+STEWARD_WAIT_H = 48           # no AI calls this long after the stream: the engine picks as before
 
 SEVERE = 7                   # every incident this severe goes into the severity batch
 SEVERE_PATH = os.path.join("grading", "severe.json")
@@ -358,12 +362,21 @@ def main():
         first = stamp(files[0])
         key = stream_key(first)
         path = os.path.join(OUT_DIR, f"stream-{first.strftime('%Y-%m-%d')}-{key[-1]}.json")
-        if os.path.exists(path):
+        steward = first.strftime("%Y_%m_%d") >= STEWARD_FROM
+        if os.path.exists(path) and (not steward or json.load(open(path, encoding="utf-8")).get("steward")):
             continue
         if now - stamp(files[-1]) < datetime.timedelta(hours=SETTLE_H):   # race files are local time: a margin
             print("grading: stream", key, "still going, later")
             continue
-        b = batch(key, files, cache)
+        b = None
+        if steward:
+            b = steward_picks.batch(key, files, first.strftime('%-d %b'))
+            if not b and now - stamp(files[-1]) < datetime.timedelta(hours=STEWARD_WAIT_H):
+                print("grading: stream", key, "has no AI steward calls yet, later")
+                continue
+            if not b and os.path.exists(path):
+                continue
+        b = b or batch(key, files, cache)
         if not b:
             print("grading: stream", key, "has no judged incidents")
             continue
