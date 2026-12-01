@@ -320,8 +320,9 @@ function screenNames(stream, known) {
         const v = likeness(key, ocrKey(k));
         if (v > score) [best, score] = [k, v];
       }
-      const name = score >= 0.85 ? best
-        : e.votes >= 2 && e.votes / e.seen >= 0.5 && key.length >= 3 ? e.ocr : null;
+      // races/aliases.json applies to screen names too (GreMi 1 Dec 2026: "Jessey_ll" / "Jessey__11")
+      const name = renameDrivers(score >= 0.85 ? best
+        : e.votes >= 2 && e.votes / e.seen >= 0.5 && key.length >= 3 ? e.ocr : null);
       if (!name || present.has(name.toLowerCase())) continue;
       found.push({ i, file: s.name, index: c.index, name, read: e.ocr, votes: `${e.votes}/${e.seen}`, combo: c.shared ? null : c.combo });
     }
@@ -517,7 +518,7 @@ function mergeHidden(name, data, merged) {
   const count = new Map();
   for (const d of data["classification-data"]) count.set(d["driver-name"], (count.get(d["driver-name"]) ?? 0) + 1);
   for (const d of data["classification-data"]) {
-    const to = cars.get(d.index);
+    const to = renameDrivers(cars.get(d.index));
     if (!to) continue;
     if (linkV2 && count.get(d["driver-name"]) > 1) {
       d["driver-name"] = to;
