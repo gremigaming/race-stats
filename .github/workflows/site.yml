@@ -215,6 +215,10 @@ jobs:
           mkdir -p /tmp/shots && cd /tmp/shots && npm init -y >/dev/null && npm i --silent playwright@1
           # a slow page here (e.g. the live server mid-rebuild) must not stop the site from publishing
           cd /tmp/shots && PW_CHANNEL=chrome node "$GITHUB_WORKSPACE/scripts/discord-card.mjs" "$GITHUB_WORKSPACE/dist" || echo "leaderboard picture failed in this build"
+      # Every driver's driving tips as a picture for Race Control's /dt command (dist/discord/tips.json)
+      - name: Discord driving tips pictures
+        run: |
+          cd /tmp/shots && PW_CHANNEL=chrome node "$GITHUB_WORKSPACE/scripts/discord-tips.mjs" "$GITHUB_WORKSPACE/dist" || echo "driving tips pictures failed in this build"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
