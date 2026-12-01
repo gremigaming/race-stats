@@ -73,12 +73,16 @@ def merge(frozen, fresh):
     A graded incident keeps the id of the frozen incident it replaces (one incident, one id, for good)."""
     graded = [i for i in fresh if own(i)]
     keep = [i for i in frozen if not any(overlaps(i, g) for g in graded)]
-    new = []
-    for g in graded:
+    new, used = [], set()
+    for g in sorted(graded, key=lambda i: i["t0"]):
         x = slim(g)
-        was = next((i.get("id") for i in frozen if overlaps(i, g) and i.get("id")), None)
+        # the frozen incident it replaces: the closest start among the ones it covers, each id only once
+        # (1 Dec 2026: two graded incidents next to each other both took the first one's id)
+        was = min((i for i in frozen if overlaps(i, g) and i.get("id") and i["id"] not in used),
+                  key=lambda i: abs(i["t0"] - g["t0"]), default=None)
         if was:
-            x["id"] = was
+            x["id"] = was["id"]
+            used.add(was["id"])
         new.append(x)
     return sorted(keep + new, key=lambda i: i["t0"])
 
