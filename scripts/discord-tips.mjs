@@ -67,7 +67,14 @@ const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: proces
 const page = await browser.newPage({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: 2, timezoneId: "Europe/Amsterdam" });
 await page.addInitScript(() => localStorage.setItem("league-driver-onboarding-dismissed", "true"));
 
-const TITLE = "h2:text-is('Driving tips'), h3:text-is('Driving tips')";
+// The personal SR page shows tips in a tab since 1 Dec 2026 (option C): open it, then wait for the tips
+const TAB = "button[role=tab]:has-text('Driving tips')";
+const TIPS = "[data-driving-tips]";
+const openTips = async (timeout) => {
+  await page.waitForSelector(TAB, { timeout });
+  await page.click(TAB);
+  await page.waitForSelector(TIPS, { timeout: 15_000 });
+};
 const keyOf = (name) => name.replace(/\s+/g, " ").trim().toLowerCase();
 const index = {};
 let first = true;
@@ -76,7 +83,7 @@ for (const d of drivers) {
   try {
     if (first) {
       await page.goto(`${base}all/safety${query}`);
-      await page.waitForSelector(TITLE, { timeout: 90_000 });
+      await openTips(90_000);
       first = false;
     } else {
       // In-app navigation: the league data stays loaded, so each driver takes about a second
@@ -84,14 +91,13 @@ for (const d of drivers) {
         history.pushState({}, "", location.pathname + q);
         dispatchEvent(new PopStateEvent("popstate"));
       }, query);
-      await page.waitForSelector(TITLE, { timeout: 15_000 });
+      await openTips(15_000);
     }
     await page.waitForTimeout(700);
     const [rank, , colour] = rankOf(d.sr ?? 0);
     const text = await page.evaluate(({ name, sr, rank, colour, races, provisional, banned }) => {
       document.getElementById("dt-card")?.remove();
-      const title = [...document.querySelectorAll("h2, h3")].find((h) => h.textContent === "Driving tips");
-      const section = title?.closest("section");
+      const section = document.querySelector("[data-driving-tips]");
       if (!section) throw new Error("no tips section");
       const card = document.createElement("div");
       card.id = "dt-card";

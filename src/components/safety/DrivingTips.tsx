@@ -63,12 +63,12 @@ export function DrivingTips({ driver, data, result }: { driver: SafetyDriver; da
   const more = result.tips.slice(OPEN_TIPS);
   if (!result.enough)
     return (
-      <p className="p-2 text-sm text-zinc-400">
+      <p data-driving-tips className="p-2 text-sm text-zinc-400">
         Tips show after {MIN_RACES} races. {driver.name} has {result.races} so far.
       </p>
     );
   return (
-    <div className="space-y-3.5">
+    <div data-driving-tips className="space-y-3.5">
       <p className="max-w-[90ch] px-1 text-sm leading-relaxed text-zinc-300">
         {open.length === 0 ? (
           "Nothing stands out: no habit costs you more SR than it does the rest of the league. Keep it up."
