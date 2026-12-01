@@ -17,6 +17,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile || pnpm install --no-frozen-lockfile
       - run: node scripts/build-league-data.mjs
+      - name: Type check (same as the site build)
+        run: pnpm typecheck:node && pnpm exec tsc
       - name: One race bundle
         env:
           GITHUB_TOKEN: ${{ github.token }}
