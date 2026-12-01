@@ -28,7 +28,7 @@ const changelog: ChangelogEntry[] = [
     type: "fix",
     title: "Incidents open at the right moment",
     message:
-      "Calls without contact (failed take-outs, unsafe rejoins) now open where the cars came closest and say 'no contact' instead of 'from the contact'. The gap under the replay is now the space between the car bodies, not their centres. Touches in the first five seconds of a race are no longer missed, so every car in a lap-1 pile-up is part of the incident.",
+      "Every incident now opens on the touch that got the call, not on an earlier brush, and calls without contact (failed take-outs, unsafe rejoins) open where the cars came closest and say 'no contact'. The gap under the replay is now the space between the car bodies, not their centres. Touches in the first five seconds of a race are no longer missed, so every car in a lap-1 pile-up is part of the incident.",
     destination: "incidents",
   },
   {

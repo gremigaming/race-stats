@@ -31,6 +31,10 @@ export interface RaceIncident {
   z: number;
   /** "tap": a contact after which nobody slowed, slid or went off (bundle v5+). */
   kind?: "incident" | "tap";
+  /** The moment the call is about (the at-fault touch, or the closest moment of a no-contact call), when it is
+   * not the first touch: the incident viewer opens there (GreMi, 1 Dec 2026: #1125-MEX-02 opened on a brush
+   * 8.6 s before the rejoin that got the call). */
+  focus?: number;
   contacts: { t: number; a: number; b: number; severity: number }[];
   /** surfaces: what each wheel (rl, rr, fl, fr) touched off the tarmac around the incident. */
   drivers: {

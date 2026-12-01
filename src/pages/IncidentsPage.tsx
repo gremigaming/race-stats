@@ -836,7 +836,7 @@ export function IncidentsPage() {
                     <KindPill kind={open.kind} nocontact={open.nocontact} />
                     <span className="text-[11px] text-zinc-500">
                       {short(open.race)}
-                      {open.inc.lap ? ` · lap ${open.inc.lap}` : ""} · at {replayClock(open.inc.t0 - open.clock0)}
+                      {open.inc.lap ? ` · lap ${open.inc.lap}` : ""} · at {replayClock((open.inc.focus ?? open.inc.t0) - open.clock0)}
                     </span>
                     {open.code && (
                       <span
@@ -953,14 +953,14 @@ export function IncidentsPage() {
                       className="rounded-md bg-white/10 px-2 py-0.5 font-mono text-sm font-semibold tabular-nums text-white"
                       title="Race timer: the replay clock, the same time as in the race viewer and the grading form (minutes:seconds)"
                     >
-                      {replayClock((tick.phase === "loading" || tick.phase === "preview" ? open.inc.t0 : tick.t) - open.clock0)}
+                      {replayClock((tick.phase === "loading" || tick.phase === "preview" ? (open.inc.focus ?? open.inc.t0) : tick.t) - open.clock0)}
                     </span>
                     <span className="font-mono text-xs tabular-nums text-zinc-400">
                       {tick.phase === "loading"
                         ? "Loading the cars…"
                         : tick.phase === "preview"
                           ? "Click the marker again (or Play) to watch it"
-                          : `${tick.t - open.inc.t0 >= 0 ? "+" : ""}${(tick.t - open.inc.t0).toFixed(1)} s from the ${open.nocontact ? "closest moment" : "contact"}`}
+                          : `${tick.t - (open.inc.focus ?? open.inc.t0) >= 0 ? "+" : ""}${(tick.t - (open.inc.focus ?? open.inc.t0)).toFixed(1)} s from the ${open.nocontact ? "closest moment" : open.inc.focus != null ? "touch that got the call" : "contact"}`}
                     </span>
                     <Link to={viewerLink} className="ml-auto flex items-center gap-1.5 rounded-md px-2 py-1 text-xs text-zinc-300 hover:bg-white/10 hover:text-white">
                       <Clapperboard className="h-4 w-4" /> <span className="hidden sm:inline">Open in the race viewer</span>

@@ -393,6 +393,10 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
       ? { ...near, t0: t, t1: t + dur }   // the call's own time: an engine incident around it can start much earlier
       : { t0: t, t1: t + dur, lap: c.lap ?? 0, dist: 0, x: NaN, z: NaN, contacts: [], drivers: cars.map((car) => ({ car, role: "contact" })) };
     const kind = aiKind(c.type, info.fault.length > 0);
+    // the touch the call is about: the worst at-fault touch (earliest on a tie), else the first touch
+    const fs = (c.steps ?? []).filter((s) => s.fault);
+    const worst = fs.reduce<IncidentStep | null>((b, s) => (!b || (s.sev ?? 0) > (b.sev ?? 0) ? s : b), null);
+    const focus = worst && worst.dt > 0.2 ? t + worst.dt : undefined;
     // the drivers and their part come from the call too, never from the engine's incident at that moment
     const drivers = cars.map((car) => ({
       ...(base.drivers.find((d) => d.car === car) ?? { car, role: "contact" }),
@@ -400,6 +404,7 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
     }));
     const inc: RaceIncident = {
       ...base,
+      focus,
       drivers,
       verdict: {
         severity: info.sev,

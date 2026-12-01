@@ -174,8 +174,8 @@ export function IncidentMap(props: {
             live.current.onSeries(null);
           }
           if (fresh) {
-            // first click: show where it happened, the cars at the first contact
-            c.t = inc.t0;
+            // first click: show where it happened, the cars at the touch the call is about
+            c.t = inc.focus ?? inc.t0;
             c.playing = false;
             phase = "preview";
             s.follow(cars, 110);
