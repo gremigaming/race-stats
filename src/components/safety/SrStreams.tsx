@@ -174,7 +174,8 @@ function rowInfo(row: Row, me: string) {
       sev,
       plain: "Very light touch. It's on your record but costs no SR.",
     };
-  const shared = v.label === "Shared blame";
+  // both cars got a to-blame call: shared, even when each call says "to blame"
+  const shared = v.label === "Shared blame" || others.some((s) => (s.item?.pts ?? 0) < 0);
   return {
     tone: (shared ? "amber" : "red") as Tone,
     label: shared ? "Shared blame" : "You're to blame",
@@ -692,7 +693,9 @@ function Drawer({
       ? `/${scope}/incidents?${viewerQuery(row.inc.file, row.inc.lap, row.inc.sides.map((s) => s.name), row.inc.watch, { id: row.inc.code, sid: row.inc.sid })}`
       : null;
   const c = row.calc;
-  const why = mine ? (row.kind === "contact" ? splitText(mine.text).why : mine.text) : "";
+  // the call's own words, without the "severity 4/10, to blame (AI steward) 3;" prefix the chips already show
+  const plainWhy = (t: string) => t.replace(/^severity \d+\/10,[^;]*;\s*/i, "");
+  const why = mine ? (row.kind === "contact" ? plainWhy(splitText(mine.text).why) : mine.text) : "";
   return (
     <>
       <div className="fixed inset-0 z-[60] bg-black/55" onClick={onClose} aria-hidden />
@@ -797,7 +800,7 @@ function Drawer({
                           {isMe ? (info.cost > 0 ? `−${f1(info.cost)}` : "±0.0") : signedHalf(s.item?.pts ?? 0)}
                         </span>
                       </div>
-                      {!isMe && s.item && <p className="mt-0.5 text-xs text-zinc-500">{cap(splitText(s.item.text).why)}</p>}
+                      {!isMe && s.item && <p className="mt-0.5 text-xs text-zinc-500">{cap(plainWhy(splitText(s.item.text).why))}</p>}
                       {!isMe && s.item?.staff != null && (
                         <p className="mt-0.5 text-xs text-sky-300/90">
                           {s.item.orig != null ? `Changed by staff (was ${signedHalf(s.item.orig)})` : "Added by staff"}
