@@ -69,10 +69,12 @@ await page.addInitScript(() => localStorage.setItem("league-driver-onboarding-di
 
 // The personal SR page shows tips in a tab since 1 Dec 2026 (option C): open it, then wait for the tips
 const TAB = "button[role=tab]:has-text('Driving tips')";
-const TIPS = "[data-driving-tips]";
+const TIPS = process.env.TIPS_SELECTOR ?? "[data-driving-tips]";
 const openTips = async (timeout) => {
+  // the last driver's picture card sits on top of the page: take it away first, or it catches the click
+  await page.evaluate(() => document.getElementById("dt-card")?.remove());
   await page.waitForSelector(TAB, { timeout });
-  await page.click(TAB);
+  await page.click(TAB, { timeout: 10_000 });
   await page.waitForSelector(TIPS, { timeout: 15_000 });
 };
 const keyOf = (name) => name.replace(/\s+/g, " ").trim().toLowerCase();
@@ -97,7 +99,7 @@ for (const d of drivers) {
     const [rank, , colour] = rankOf(d.sr ?? 0);
     const text = await page.evaluate(({ name, sr, rank, colour, races, provisional, banned }) => {
       document.getElementById("dt-card")?.remove();
-      const section = document.querySelector("[data-driving-tips]");
+      const section = document.querySelector("[data-driving-tips]") ?? document.querySelector("[role=tabpanel]");
       if (!section) throw new Error("no tips section");
       const card = document.createElement("div");
       card.id = "dt-card";
