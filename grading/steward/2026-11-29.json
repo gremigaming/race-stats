@@ -5,7 +5,8 @@
  "races": [
   "29 Nov Imola",
   "29 Nov Austria",
-  "29 Nov Brazil"
+  "29 Nov Brazil",
+  "29 Nov Baku"
  ],
  "items": [
   {
@@ -278,6 +279,144 @@
    "group": "Lap 1 in the pack",
    "ask": "Run to T1 on lap 1, three cars: Senna moved 1.3 m towards kintune and brushed him (no blame given), then kintune came from behind 17 km/h faster and touched Outdoorflame at 2.7 m overlap; Outdoorflame slid and lost four places. kintune at fault (sev 3), was Senna's squeeze the cause, or a lap-1 racing incident?",
    "context": "Why I am not sure: Low confidence. Neither car moved towards the other. 2.7 m overlap is just past the line where I stop calling a car 'not alongside enough', so it could easily go either way."
+  },
+  {
+   "id": "1129-BRA-15",
+   "race": "29 Nov Brazil",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "#2 jayferr1269"
+   ],
+   "drivers": [
+    "#15 vanderdeured",
+    "#2 jayferr1269"
+   ],
+   "start": "2:38.6",
+   "end": "2:40.1",
+   "ntouch": 1,
+   "type": "Inside car ran wide",
+   "conf": "low confidence",
+   "reason": "Into T1 jayferr1269 passed vanderdeured on the inside and came 2.1 m beyond his line towards him, running vanderdeured out of road; vanderdeured lost 2.4 s and two places. The v12 lines had both on line.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "#2 jayferr1269"
+     ],
+     "sev": 3,
+     "persev": {
+      "#2 jayferr1269": 3
+     },
+     "pertype": {
+      "#2 jayferr1269": "Inside car ran wide"
+     },
+     "label": "At fault: #2 jayferr1269 sev 3",
+     "type": "Inside car ran wide",
+     "txt": "2:39.6: #15 vanderdeured and #2 jayferr1269 touch at the apex of T1. #15 vanderdeured behind #2 jayferr1269 (overlap 2.23 m of 5.1, side gap 1.95 m, closing 10 km/h). Moved towards the other car vs expected line (last 1 s): #2 jayferr1269 +2.1 m, #15 vanderdeured -0.4 m.",
+     "pair": [
+      "#15 vanderdeured",
+      "#2 jayferr1269"
+     ]
+    }
+   ],
+   "results": [
+    "#15 vanderdeured: lost 2.37 s, P8 → P10",
+    "#2 jayferr1269: lost 2.8 s, P9 → P8"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1129-BRA-15&sid=7188dbabc093f7be",
+   "drv": [
+    {
+     "name": "#2 jayferr1269",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 3,
+   "ipts": -1,
+   "group": "Who moved",
+   "ask": "Into T1 jayferr passed vanderdeured on the inside and ran wide towards him, and vanderdeured went off and lost 2.4 s and two places. jayferr at fault (sev 3), or a fair inside pass where vanderdeured had to give room?",
+   "context": "Why I am not sure: Low confidence. My fact sheet has jayferr 2.1 m beyond his line on the inside, but the expected-line check has both cars on their line. If the line through T1 simply runs there, this is a racing incident."
+  },
+  {
+   "id": "1129-BAK-13",
+   "race": "29 Nov Baku",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "#8 Stepino81",
+    "#4 EthanMoonski"
+   ],
+   "drivers": [
+    "#4 EthanMoonski",
+    "#8 Stepino81"
+   ],
+   "start": "7:38.9",
+   "end": "7:41.2",
+   "ntouch": 1,
+   "type": "Both turned towards each other",
+   "conf": "low confidence",
+   "reason": "Braking into T6 on the last lap Stepino81 got alongside EthanMoonski late (0.3 m 1 s before, 3.1 m at the touch) and came 1.4 m beyond his line, while the lines put Ethan 1.0 m off his line towards him. Both lost under 1 s; both could have given more room.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "#8 Stepino81",
+      "#4 EthanMoonski"
+     ],
+     "sev": 2,
+     "persev": {
+      "#8 Stepino81": 2,
+      "#4 EthanMoonski": 2
+     },
+     "pertype": {
+      "#8 Stepino81": "Both turned towards each other",
+      "#4 EthanMoonski": "Both turned towards each other"
+     },
+     "label": "At fault: #8 Stepino81 sev 2, #4 EthanMoonski sev 2",
+     "type": "Both turned towards each other",
+     "txt": "7:39.9: #8 Stepino81 and #4 EthanMoonski touch braking into T6. #8 Stepino81 behind #4 EthanMoonski (overlap 3.09 m of 5.1, side gap 1.98 m, closing 7 km/h). Moved towards the other car vs expected line (last 1 s): #4 EthanMoonski -1.4 m, #8 Stepino81 +1.4 m.",
+     "pair": [
+      "#8 Stepino81",
+      "#4 EthanMoonski"
+     ]
+    }
+   ],
+   "results": [
+    "#8 Stepino81: lost 0.95 s, P8 → P8, slid (20°)",
+    "#4 EthanMoonski: lost 0.66 s, P7 → P7"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1129-BAK-13&sid=a029426885009b1b",
+   "drv": [
+    {
+     "name": "#8 Stepino81",
+     "sevs": [
+      2
+     ],
+     "total": 2,
+     "pts": -0.5
+    },
+    {
+     "name": "#4 EthanMoonski",
+     "sevs": [
+      2
+     ],
+     "total": 2,
+     "pts": -0.5
+    }
+   ],
+   "isev": 2,
+   "ipts": -1.0,
+   "group": "Last-lap fight",
+   "ask": "Braking into T6 on the last lap, Stepino got alongside Ethan late and they touched; I gave both sev 2 (Stepino late and 1.4 m off his line, Ethan not leaving room). Both at fault, or only one of them?",
+   "context": "Why I am not sure: Low confidence. Stepino was only 0.3 m alongside a second before the touch, which usually puts it on the car arriving late, but the lines also put Ethan moving towards him. Splitting it is a judgement call."
   }
  ]
 }
