@@ -156,7 +156,7 @@ def v1_rows(path, names, cols, game_incs):
             if last and set(last["cars"]) == {nm(c["a"]), nm(c["b"])} and last["call"] == call and dt - last["dt"] < 2:
                 continue
             steps.append({"dt": dt, "cars": [nm(c["a"]), nm(c["b"])], "call": call, "why": c.get("why") or "",
-                          **({"fault": 1} if fault else {})})
+                          **({"fault": 1, "sev": c.get("severity")} if fault and c.get("severity") else {"fault": 1} if fault else {})})
         # a touch with a fault call is that call only, never also a 'racing incident' row (GreMi, 1 Dec 2026)
         steps = [st for st in steps if st.get("fault") or not any(
             o.get("fault") and set(o["cars"]) == set(st["cars"]) and abs(o["dt"] - st["dt"]) < 0.3 for o in steps)]

@@ -900,8 +900,12 @@ export function IncidentsPage() {
                       <span className="w-12 shrink-0 font-mono tabular-nums text-zinc-400">{replayClock(open.inc.t0 + st.dt - open.clock0)}</span>
                       <span className="min-w-0 flex-1">
                         <span className={st.fault ? "font-semibold text-red-200" : "text-zinc-200"}>{st.call.charAt(0).toUpperCase() + st.call.slice(1)}</span>
+                        {/* GreMi, 1 Dec 2026: every touch shows its own severity for the driver at fault in it */}
+                        {st.fault && st.sev != null && (
+                          <span className="ml-1.5 rounded bg-red-500/15 px-1 py-px font-mono text-[10px] text-red-200">{st.sev}/10</span>
+                        )}
                         <span className="text-zinc-500"> · {st.cars.join(" & ")}</span>
-                        {st.why && <span className="block truncate text-[11px] text-zinc-500">{st.why}</span>}
+                        {st.why && <span className="block text-[11px] text-zinc-500">{st.why}</span>}
                       </span>
                     </button>
                   ))}

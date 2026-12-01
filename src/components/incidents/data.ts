@@ -128,6 +128,8 @@ export interface IncidentStep {
   why: string;
   /** Set when this contact blames someone: the one the incident's call comes from. */
   fault?: 1;
+  /** The severity of this touch for the driver at fault in it (1-10). */
+  sev?: number;
 }
 
 /** league/incidents.json: the calls the safety rating uses, so the viewer shows the same severity and blame. */
@@ -384,7 +386,7 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
     const faultCars = info.fault.map(carOf).filter((x): x is number => x !== undefined);
     const dur = c.inc ? Math.max(0.5, c.inc.te - c.inc.t) : 1;
     const base: RaceIncident = near
-      ? { ...near, t0: Math.min(near.t0, t), t1: Math.max(near.t1 ?? near.t0, t + dur) }
+      ? { ...near, t0: t, t1: t + dur }   // the call's own time: an engine incident around it can start much earlier
       : { t0: t, t1: t + dur, lap: c.lap ?? 0, dist: 0, x: NaN, z: NaN, contacts: [], drivers: cars.map((car) => ({ car, role: "contact" })) };
     const kind = aiKind(c.type, info.fault.length > 0);
     // the drivers and their part come from the call too, never from the engine's incident at that moment
