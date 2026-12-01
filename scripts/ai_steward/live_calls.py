@@ -111,6 +111,8 @@ def convert(calls, off, names):
                 verdict=f"{names(car)} at fault", why=typ)]
         if not contacts:
             contacts = [dict(a=cars[0], b=cars[1], t=round(t0 + off, 2), rule='AI', severity=0, at_fault=[], verdict='racing incident', why='')]
+        blamed = {k['t'] for k in contacts if k['at_fault']}  # no 'racing incident' row beside a fault call (GreMi, 1 Dec 2026)
+        contacts = [k for k in contacts if k['at_fault'] or k['t'] not in blamed]
         contacts.sort(key=lambda k: k['t'])
         fl = [f[0] for f in faults]
         out.append(dict(t0=round(t0 + off, 2), t1=round(t1 + off, 2), lap=c.get('lap'), kind='incident', cars=cars,

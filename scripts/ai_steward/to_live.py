@@ -82,6 +82,9 @@ def convert(file, m, V, F, roster=None):
             faults.append(car)
             contacts.append(dict(a=car, b=other, t=t_live, rule='AI', severity=sev, at_fault=[car],
                                  verdict='{S%d} at fault' % car if roster else f"{af['driver']} at fault", why=af.get('type') or v.get('type') or ''))
+        # a touch with a fault call shows that call only, not also a 'no blame' row at the same moment (GreMi, 1 Dec 2026)
+        blamed = {c['t'] for c in contacts if c['at_fault']}
+        contacts = [c for c in contacts if c['at_fault'] or c['t'] not in blamed]
         contacts.sort(key=lambda c: c['t'])
         names = {c: ('{S%d}' % c if roster else n) for n, c in D.items()}
         fault_names = [names[c] for c in faults]
