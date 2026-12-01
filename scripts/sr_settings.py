@@ -64,6 +64,18 @@ FIELDS = [
     # the window: races per step and each step's weight (newest first; older races count 0)
     ("window_step", 6, 1, 50, "int"),
     ("window_weights", [1.0, 0.8, 0.6, 0.4, 0.2], 0, 1, "list"),
+    # repeat habit (GreMi, 1 Dec 2026): an incident one of your top 3 driving tips warned about costs extra
+    ("habit_on", True, None, None, "bool"),
+    ("habit_past", False, None, None, "bool"),  # also races before the tips went live (30 Nov 2026), as if they always were
+    ("habit_hours", 24.0, 0, 720, "num"),       # the tip must have been on the SR page this long before the race
+    ("habit_races", 40, 1, 200, "int"),         # counted in your last this-many races (this one included)
+    ("habit_step1", 3, 1, 100, "int"),          # races with the habit for habit_x1 ...
+    ("habit_x1", 1.25, 1, 10, "num"),
+    ("habit_step2", 6, 1, 100, "int"),          # ... and for habit_x2
+    ("habit_x2", 1.5, 1, 10, "num"),
+    ("habit_fixed_races", 10, 1, 100, "int"),   # habit fixed: this many races in a row without it ...
+    ("habit_fixed_streams", 2, 1, 20, "int"),   # ... over at least this many streams, no dirty race in between
+    ("habit_fixed_bonus", 2.0, 0, 50, "num"),   # SR bonus once (and its habit extras in counted races go back)
     # staff alerts
     ("kick_race", 30.0, 1, 1000, "num"),        # points lost in one race
     ("kick_stream", 60.0, 1, 1000, "num"),      # points lost in one stream
@@ -137,4 +149,6 @@ def params(vals):
         POS=[(100, vals["tier_100"]), (90, vals["tier_90"]), (80, vals["tier_80"]), (70, vals["tier_70"]), (60, vals["tier_60"])],
         GRAV_PCT=vals["gravity_joined"], GRAV_PCT_SKIP=vals["gravity_skipped"],
         STEP_LEN=vals["window_step"], STEPS=list(vals["window_weights"]),
+        HABIT_ON=vals["habit_on"], HABIT_STEP1=vals["habit_step1"], HABIT_STEP2=vals["habit_step2"],
+        HABIT_X1=vals["habit_x1"], HABIT_X2=vals["habit_x2"], HABIT_FIXED_BONUS=vals["habit_fixed_bonus"],
     )

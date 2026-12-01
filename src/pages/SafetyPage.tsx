@@ -163,6 +163,11 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
         ? `The higher your SR, the more a penalty costs: ${tiers.join(", ")}.`
         : "Your SR doesn't change what a penalty costs.",
       `Dirty race: ${s.dirty_big} big incident${s.dirty_big > 1 ? "s" : ""} (severity 6+), ${s.dirty_medium} medium (4-5) or ${s.dirty_small} small (1-3). The incident that makes the race dirty counts at its normal value; penalties after it count x${n(s.streak_first)}. If your previous race was dirty too, the other penalties already count x${n(s.streak_first)} and after the trigger x${n(s.streak_max > 0 ? Math.min(step2, s.streak_max) : step2)}, and so on. A clean race resets the streak.${cap}`,
+      ...(s.habit_on
+        ? [
+            `Repeat habits: if one of your top 3 driving tips (on your personal SR page, for at least ${n(s.habit_hours ?? 24)} hours) warned about the kind of incident you cause, it costs x${n(s.habit_x1 ?? 1.25)} once the habit showed up in ${s.habit_step1} of your last ${s.habit_races} races, and x${n(s.habit_x2 ?? 1.5)} from ${s.habit_step2}. This comes on top of the SR tier and the dirty streak. The incident viewer still shows the normal penalty.`,
+          ]
+        : []),
       "Contacts with AI cars don't count. Staff can change or add a penalty.",
     ]),
     "How you gain points": li([
@@ -177,6 +182,11 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
           ]
         : []),
       ...(s.no_bonus_dirty ? ["A dirty race gets no bonus at all."] : []),
+      ...(s.habit_on
+        ? [
+            `Habit fixed: stay clear of a repeat habit for ${s.habit_fixed_races} races in a row (over at least ${s.habit_fixed_streams} streams, no dirty race) and you get +${n(s.habit_fixed_bonus ?? 2)}, and its repeat-habit extras in your counted races are given back.`,
+          ]
+        : []),
     ]),
     "From points to SR": (
       <>

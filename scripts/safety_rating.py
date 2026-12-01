@@ -176,9 +176,13 @@ def v1_rows(path, names, cols, game_incs):
                      "vs": {names[x]: ", ".join(names[y] for y in cars if y != x) for x in cars}})
     return rows
 
+LAPS = {}   # race file -> total laps (driving tips, scripts/sr_habit.py)
+
+
 def analyse(path):
     quali = "Qualifying" in path
     d = json.load(open(path))
+    LAPS[os.path.basename(path)] = (d.get("session-info") or {}).get("total-laps")
     ev = sorted(d.get("race-control") or [], key=lambda m: m["timestamp"])
     cls = {c["index"]: c for c in d["classification-data"]}
     names = {i: nm_(c["driver-name"]) for i, c in cls.items()}
@@ -975,6 +979,23 @@ out = {"generated": __import__("datetime").datetime.now(__import__("datetime").t
        "streams": [{"date": when(s[0]).strftime("%Y-%m-%d"), "files": [os.path.basename(f) for f in s]} for s in streams],
        "drivers": drivers}
 SR_START_V25 = 50.0
+if V25 and P25.get("HABIT_ON"):   # repeat-habit multiplier (GreMi, 1 Dec 2026; scripts/sr_habit.py)
+    try:
+        import sr_habit
+        try:
+            perf = json.load(open(os.path.join(os.environ.get("PR_OUT", OUT), "performance.json")))
+        except (OSError, ValueError):
+            perf = None
+            print("  repeat habit: no performance.json yet, tips without the telemetry ones")
+        _dirty = {(n_, t_["k"]) for n_, r_ in sr_v24.simulate_window(out, **dict(P25, TRACE=True, HABIT_ON=False)).items()
+                  for t_ in r_["trace"] if t_["dirty"]}
+        out["habitPlan"] = sr_habit.plan(out, SR_SET, when, LAPS, perf, _dirty)
+        print(f"  repeat habit: {len(out['habitPlan']['items'])} incidents match a shown tip, "
+              f"{len(out['habitPlan']['fixed'])} habits fixed")
+    except Exception as ex:   # never stop the SR over this: it is then worked out without the habit rule
+        import traceback; traceback.print_exc()
+        print(f"  repeat habit failed, SR without it: {ex}")
+        out.pop("habitPlan", None)
 if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.py, V25)
     res = sr_v24.simulate_window(out, **dict(P25, TRACE=True))
     league_files = [f for st in out["streams"] for f in st["files"] if f.startswith("Race_")]
@@ -1006,12 +1027,15 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
             gs = sum(g for k_, g, raced in glog if lo < k_ <= last_k[si] and not raced)
             nb, na = nets_at(si - 1), nets_at(si)
             tb, ta = sr_v24.window_total(nb, P_), sr_v24.window_total(na, P_)
-            races = sum(t["bonus"] - t["pen"] for t in ts)
+            races = sum(t["bonus"] - t["pen"] + t.get("fixed", 0.0) for t in ts)   # habit fixed: +bonus in its race
+            # habit fixed in this stream: the habit extras of the races that still count go back
+            refund = sum(t.get("refund_w", 0.0) for t in ts)   # as it counted in the window when it went back
             clamp = lambda v: max(0.0, min(100.0, 50.0 + v))
-            # the stream's SR change, exactly: races + gravity + window shift + the 0..100 limits
+            # the stream's SR change, exactly: races + habit fixed + gravity + window shift + the 0..100 limits
             h["parts"] = dict(before=round(clamp(tb), 2), after=round(clamp(ta), 2), bonus=round(sum(t["bonus"] for t in ts), 2),
                               penalty=round(sum(t["pen"] for t in ts), 2), races=round(races, 2), gravJoined=round(gj, 2),
-                              gravSkipped=round(gs, 2), window=round((ta - tb) - (races - gj - gs), 2),
+                              gravSkipped=round(gs, 2), habit=round(refund, 2), fixed=round(sum(t.get("fixed", 0.0) for t in ts), 2),
+                              window=round((ta - tb) - (races + refund - gj - gs), 2),
                               limit=round((clamp(ta) - clamp(tb)) - (ta - tb), 2), count=len(na), raw=round(50 + ta, 2),
                               joined=len(ts), skipped=(last_k[si] - lo) - len(ts))
             if ts:
@@ -1029,16 +1053,28 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
             if not s_["race"]:
                 s_.update(carry=True, bonus=round(b, 1), penalty=round(p, 1), net=round(b - p, 1)); pend.append(s_); continue
             if t is None: continue
+            pen_now = t["pen"]   # as it counted then; habit extras that went back later: habitBack
+            net_now = t["bonus"] - pen_now + t.get("fixed", 0.0)
+            fixed_here = [dict(tip=f[4], bonus=round(P25["HABIT_FIXED_BONUS"], 1))
+                          for f in (out.get("habitPlan") or {}).get("fixed", []) if f[0] == d["name"] and f[1] == t["k"]]
+            if fixed_here: fixed_here[0]["refund"] = round(t.get("refund", 0.0), 2)
+            hab = [c["habit"] for c in t.get("calc", []) if c.get("habit", 1.0) > 1 and not c.get("refunded")]
             s_.update(bonus=round(t["bonus_raw"], 1), bonusCounted=round(t["bonus"], 1), bonusCut=round(t["cut"], 2),
-                      penalty=round(t["pen"], 1), penaltyBase=round(p + sum(q["penalty"] for q in pend), 1),
+                      penalty=round(pen_now, 1), penaltyBase=round(p + sum(q["penalty"] for q in pend), 1),
                       posMult=t["pos"], streakMult=t["streak"], dirty=t["dirty"],
-                      net=round(t["bonus"] - t["pen"], 1), weight=wt.get(s_["file"], 0.0),
-                      netGrav=round(t["bonus"] - t["pen"] - t["grav_own"], 1), gravity=round(t["grav_own"], 2),
+                      net=round(net_now, 1), weight=wt.get(s_["file"], 0.0),
+                      netGrav=round(net_now - t["grav_own"], 1), gravity=round(t["grav_own"], 2),
                       gravityLater=round(t["grav_skip"], 2),
                       calc=[dict(text=c["item"]["text"], lap=c["item"].get("lap"), cat=c["item"]["cat"],
                                  quali=c["item"] not in s_["items"], base=round(c["base"], 2), pos=c["pos"],
-                                 streak=c["streak"], cost=round(c["cost"], 2), cls=c["cls"], trigger=c["trigger"])
+                                 streak=c["streak"], cost=round(c["cost"], 2), cls=c["cls"], trigger=c["trigger"],
+                                 **({"habit": c["habit"], "habitTip": c["habit_tip"], "habitRaces": c["habit_count"]}
+                                    if c.get("habit", 1.0) > 1 else {}),
+                                 **({"habitRefunded": True} if c.get("refunded") else {}))
                             for c in t.get("calc", [])],
+                      **({"habitMult": max(hab)} if hab else {}),
+                      **({"habitBack": round(t["refunded"], 2)} if t.get("refunded") else {}),
+                      **({"habitFixed": fixed_here} if fixed_here else {}),
                       **({"withQuali": True} if pend else {}))
             for q in pend: q["weight"] = s_["weight"]
             pend = []

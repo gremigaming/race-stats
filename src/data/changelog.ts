@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "sr-repeat-habits",
+    date: "2026-12-01",
+    type: "feat",
+    title: "Repeat habits cost more, fixing them pays",
+    message:
+      "When you cause an incident that one of your top 3 driving tips already warned about, it now costs x1.25 in your Safety Rating once the habit showed up in 3 of your last 40 races, and x1.5 from 6. It stacks with the SR tier and the dirty streak; the incident itself still shows the normal penalty. Stay clear of the habit for 10 races and it's fixed: +2 SR and the extras of that habit are given back. Your race cards show every repeat-habit extra.",
+    destination: "personal-safety",
+  },
+  {
     id: "incident-timing-no-contact",
     date: "2026-12-01",
     type: "fix",

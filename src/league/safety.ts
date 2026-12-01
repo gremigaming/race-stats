@@ -82,6 +82,12 @@ export interface SafetySession {
   netGrav?: number;
   /** SR v2.5: how every penalty of this race (and its qualifying) was worked out, in order. */
   calc?: SafetyCalc[];
+  /** Repeat habit: highest habit multiplier still counting in this race. */
+  habitMult?: number;
+  /** Habit extras of this race that went back later, when the habit was fixed (they no longer count). */
+  habitBack?: number;
+  /** Habit fixed in this race: +bonus once, and that habit's extras in your counted races went back. */
+  habitFixed?: { tip: string; bonus: number; refund?: number }[];
   /** Qualifying: its points join the next race. */
   carry?: boolean;
   withQuali?: boolean;
@@ -103,6 +109,13 @@ export interface SafetyCalc {
   cls: string | null;
   /** This incident made the race dirty. */
   trigger: boolean;
+  /** Repeat habit: x1.25 / x1.5 because a driving tip on your page warned about it (cost includes it). */
+  habit?: number;
+  habitTip?: string;
+  /** Races with this habit in your last habit_races (this one included). */
+  habitRaces?: number;
+  /** The habit was fixed later: the habit extra went back (see the session's habitBack). */
+  habitRefunded?: boolean;
 }
 
 /** SR v2.5: a stream's SR change, split so the parts add up exactly (after = before + all the rest). */
@@ -115,6 +128,10 @@ export interface StreamParts {
   races: number;
   gravJoined: number;
   gravSkipped: number;
+  /** habit-fixed bonus of the races joined (part of races) */
+  fixed?: number;
+  /** habit fixed in this stream: the habit extras of your counted races that went back (its bonus is in races) */
+  habit?: number;
   /** older races moving back in the window (and dropping out of it) */
   window: number;
   /** cut off by the 0..100 limits */
@@ -219,6 +236,18 @@ export interface SrSettings {
   window_weights: number[];
   kick_race: number;
   kick_stream: number;
+  /** Repeat habit (GreMi, 1 Dec 2026): an incident a top-3 driving tip warned about costs extra. */
+  habit_on?: boolean;
+  habit_past?: boolean;
+  habit_hours?: number;
+  habit_races?: number;
+  habit_step1?: number;
+  habit_x1?: number;
+  habit_step2?: number;
+  habit_x2?: number;
+  habit_fixed_races?: number;
+  habit_fixed_streams?: number;
+  habit_fixed_bonus?: number;
 }
 
 /** SR v2.5 as GreMi picked it (same as scripts/sr_settings.py DEFAULTS), for data from before the settings. */
@@ -232,6 +261,8 @@ export const SR_SETTINGS_DEFAULT: SrSettings = {
   gravity_joined: 0.04, gravity_skipped: 0.02,
   window_step: 6, window_weights: [1, 0.8, 0.6, 0.4, 0.2],
   kick_race: 30, kick_stream: 60,
+  habit_on: false, habit_past: false, habit_hours: 24, habit_races: 40, habit_step1: 3, habit_x1: 1.25, habit_step2: 6, habit_x2: 1.5,
+  habit_fixed_races: 10, habit_fixed_streams: 2, habit_fixed_bonus: 2,
 };
 
 export const srSettings = (data?: SafetyData | null): SrSettings => ({ ...SR_SETTINGS_DEFAULT, ...(data?.settings ?? {}) });

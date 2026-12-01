@@ -275,7 +275,27 @@ def table_linear(data, variants, sim=None):
 WINDOW4 = dict(DEFAULT, BONUS_DIM=0.10, GRAV_PCT=0.04, GRAV_PCT_SKIP=0.02, STEPS=[1.0, 0.8, 0.6, 0.4, 0.2],
                BONUS_SCALE=1.0, OTHER_SCALE=1.0, CLEAN_ONLY_BONUS=False, STREAK_RESET_SKIPS=None,
                GRAV_ON_SKIP_ONLY=False, BONUS_SKIP_CATS=(), NO_BONUS_DIRTY=False, STEP_LEN=10, TRACE=False,
-               BONUS_CAT=None, OTHER_CAT=None)   # SR settings: x per bonus type / other penalty type
+               BONUS_CAT=None, OTHER_CAT=None,   # SR settings: x per bonus type / other penalty type
+               HABIT_ON=False, HABIT_PLAN=None,   # repeat-habit multiplier: sr_habit.plan (else the data's "habitPlan")
+               HABIT_STEP1=3, HABIT_STEP2=6, HABIT_X1=1.25, HABIT_X2=1.5, HABIT_FIXED_BONUS=2.0)
+
+
+def habit_inputs(data, P):
+    """Repeat-habit multiplier (scripts/sr_habit.py, GreMi 1 Dec 2026): {item id: (x, habit, tip id, tip title, races)},
+    {(name, league race): habit-fixed bonus}, {(name, league race): [habits whose extras go back]}. The plan (which
+    incident matches which visible tip, how often, which habits got fixed) is made once per build and published as
+    safety.json "habitPlan"; the step and multiplier numbers come from the SR settings, so a preview can change them."""
+    plan = (P.get("HABIT_PLAN") or data.get("habitPlan")) if P.get("HABIT_ON") else None
+    if not plan: return {}, {}, {}
+    hab = {}
+    for iid, (key, cnt, tip, title) in plan["items"].items():
+        x = P["HABIT_X2"] if cnt >= P["HABIT_STEP2"] else P["HABIT_X1"] if cnt >= P["HABIT_STEP1"] else 1.0
+        if x > 1.0: hab[iid] = (x, key, tip, title, cnt)
+    extra, refund = {}, {}
+    for name, k, key, _tip, _title in plan["fixed"]:
+        extra[(name, k)] = extra.get((name, k), 0.0) + P["HABIT_FIXED_BONUS"]
+        refund.setdefault((name, k), []).append(key)
+    return hab, extra, refund
 
 
 def window_total(nets, P):
@@ -288,7 +308,8 @@ def simulate_window(data, **kw):
     P = dict(WINDOW4, **kw)
     league = [f for st in data["streams"] for f in st["files"] if f.startswith("Race_")]
     pos_of = {f: k for k, f in enumerate(league)}
-    rows = {d["name"]: {pos_of[f]: (b, its) for f, b, its in race_rows(d, P["BONUS_SKIP_CATS"], P["BONUS_CAT"], P["OTHER_CAT"], P["TRACE"], P.get("SEV_PTS")) if f in pos_of} for d in data["drivers"]}
+    HAB, EXTRA, REFUND = habit_inputs(data, P)
+    rows = {d["name"]: {pos_of[f]: (b, its) for f, b, its in race_rows(d, P["BONUS_SKIP_CATS"], P["BONUS_CAT"], P["OTHER_CAT"], P["TRACE"] or bool(HAB), P.get("SEV_PTS")) if f in pos_of} for d in data["drivers"]}
     st = {n: dict(nets=[], sr=50.0, level=0, skips=0, dirty=0, best=0, grav=0.0, bonus=0.0, raw=0.0, adj=0.0, worst=0.0,
                   hidden=0.0) for n in rows}
     W = P["STEPS"]
@@ -335,9 +356,13 @@ def simulate_window(data, **kw):
                         dirty = True; lvl = s["level"] + 1; trig = True
                         if P.get("TRIGGER_NO_STREAK"): sm = 1.0   # the incident that makes the race dirty counts at its own value
                 sm_max = max(sm_max, sm)
-                pen += p * pos * sm; s["raw"] += p
+                hb = HAB.get(row[4].get("id")) if len(row) > 4 else None
+                hx = hb[0] if hb else 1.0   # repeat habit: stacks with the tier and the streak, no cap
+                pen += p * pos * sm * hx; s["raw"] += p
+                if hb: s.setdefault("hx", {}).setdefault((len(s["nets"]), hb[1]), []).append([p * pos * sm * (hx - 1), len(calc)])
                 if P["TRACE"] and len(row) > 4:
-                    calc.append(dict(item=row[4], base=p, cls=c, pos=pos, streak=sm, cost=p * pos * sm, trigger=trig))
+                    calc.append(dict(item=row[4], base=p, cls=c, pos=pos, streak=sm, habit=hx, habit_tip=hb[3] if hb else None,
+                                     habit_count=hb[4] if hb else None, cost=p * pos * sm * hx, trigger=trig))
             if dirty: s["level"] += 1; s["dirty"] += 1; s["best"] = max(s["best"], s["level"])
             else: s["level"] = 0
             bm = 1.0 - max(0.0, (s["sr"] - 50.0) / 10.0) * P["BONUS_DIM"]
@@ -345,10 +370,27 @@ def simulate_window(data, **kw):
             if P["CLEAN_ONLY_BONUS"] and ninc: bb = 0.0
             if P["NO_BONUS_DIRTY"] and dirty: bb = 0.0
             s["bonus"] += bb; s["adj"] += pen; s["worst"] = max(s["worst"], pen - bb); s["worst_pen"] = max(s.get("worst_pen", 0.0), pen)
-            s["nets"].append(bb - pen); rescore(s)
+            fixed = EXTRA.get((n, k), 0.0)   # habit fixed: +2 once
+            s["nets"].append(bb - pen + fixed)
             if P["TRACE"]:   # per race, for the live SR's race cards (v2.5)
                 s.setdefault("trace", []).append(dict(k=k, bonus_raw=b * P["BONUS_SCALE"], bonus=bb, cut=1.0 - bm, pen=pen,
-                                                      dirty=dirty, pos=pos, streak=sm_max, grav=0.0, grav_own=0.0, grav_skip=0.0, calc=calc))
+                                                      dirty=dirty, pos=pos, streak=sm_max, grav=0.0, grav_own=0.0, grav_skip=0.0, calc=calc,
+                                                      fixed=fixed, refund=0.0, refunded=0.0))
+            back = back_w = 0.0
+            for key in REFUND.get((n, k), ()):   # habit fixed: its extras in the races that still count go back
+                for (j, kk), parts in s.get("hx", {}).items():
+                    if kk != key: continue
+                    for part in parts:
+                        v, ci = part
+                        if not v: continue
+                        s["nets"][j] += v; back += v; part[0] = 0.0
+                        L_ = len(s["nets"]); st_ = (L_ - 1 - j) // P["STEP_LEN"]
+                        back_w += v * (W[st_] if st_ < len(W) else 0.0)
+                        if P["TRACE"]:
+                            s["trace"][j]["refunded"] += v
+                            cc = s["trace"][j]["calc"][ci]; cc["refunded"] = True
+            if P["TRACE"]: s["trace"][-1]["refund"] = back; s["trace"][-1]["refund_w"] = back_w
+            rescore(s)
         for n, s in st.items():
             if not s["nets"]: continue
             raced = k in rows[n]

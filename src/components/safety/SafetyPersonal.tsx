@@ -878,6 +878,7 @@ function partsValues(parts: StreamParts): number[] {
   return [
     ...(parts.joined > 0 ? [parts.races - parts.gravJoined] : []),
     ...(parts.gravSkipped > 0.04 ? [-parts.gravSkipped] : []),
+    ...(Math.abs(parts.habit ?? 0) >= 0.05 ? [parts.habit ?? 0] : []),
     ...(Math.abs(parts.window) >= 0.05 ? [parts.window] : []),
     ...(Math.abs(parts.limit) >= 0.05 ? [parts.limit] : []),
   ];
@@ -889,7 +890,7 @@ function partsHaveRoundingGap(parts: StreamParts): boolean {
 }
 
 function joinedRaceHasRoundingGap(parts: StreamParts): boolean {
-  const shownBreakdown = round1(parts.bonus) - round1(parts.penalty) - round1(parts.gravJoined);
+  const shownBreakdown = round1(parts.bonus) + round1(parts.fixed ?? 0) - round1(parts.penalty) - round1(parts.gravJoined);
   return Math.abs(round1(shownBreakdown) - round1(parts.races - parts.gravJoined)) >= 0.05;
 }
 
@@ -918,6 +919,17 @@ function HowItAddsUp({ params }: { params?: SrSettings }) {
         50 after every league race: {pct(p.gravity_joined)} of the distance after a race you join, {pct(p.gravity_skipped)}{" "}
         after one you skip. Open a stream or a race to see every step.
       </p>
+      {p.habit_on && (
+        <p>
+          Repeat habits: an incident that one of your top 3 driving tips already warned about (the tip was on your page
+          for at least {f2(p.habit_hours ?? 24)} hours) costs x{f2(p.habit_x1 ?? 1.25)} once the habit happened in{" "}
+          {p.habit_step1} of your last {p.habit_races} races, and x{f2(p.habit_x2 ?? 1.5)} from {p.habit_step2}. It comes on
+          top of the SR tier and the dirty streak. The incident itself still shows the normal penalty. Stay clear of the
+          habit for {p.habit_fixed_races} races in a row (over at least {p.habit_fixed_streams} streams, no dirty race) and
+          it's fixed: +{f2(p.habit_fixed_bonus ?? 2)} SR, every repeat-habit extra of it in the races that still count is
+          given back, and the count starts again.
+        </p>
+      )}
     </div>
   );
 }
@@ -928,6 +940,7 @@ function PartsLine({ parts }: { parts: StreamParts }) {
   if (parts.joined > 0) bits.push({ t: "races joined (gravity in)", n: parts.races - parts.gravJoined });
   if (parts.gravSkipped > 0.04)
     bits.push({ t: `${parts.skipped === 1 ? "skipped race" : "skipped races"} gravity`, n: -parts.gravSkipped });
+  if (Math.abs(parts.habit ?? 0) >= 0.05) bits.push({ t: "habit fixed: extras back", n: parts.habit ?? 0 });
   if (Math.abs(parts.window) >= 0.05) bits.push({ t: "older races count less", n: parts.window });
   if (Math.abs(parts.limit) >= 0.05) bits.push({ t: "over the limit", n: parts.limit });
   return (
@@ -994,7 +1007,9 @@ function PartsBox({
           tone={changeClass(parts.races - parts.gravJoined)}
           hint={
             <>
-              bonus +{f1(parts.bonus)} − penalties {f1(parts.penalty)} − gravity {f1(parts.gravJoined)} (
+              bonus +{f1(parts.bonus)}
+              {(parts.fixed ?? 0) > 0 ? ` + habit fixed +${f1(parts.fixed ?? 0)}` : ""} − penalties {f1(parts.penalty)} − gravity{" "}
+              {f1(parts.gravJoined)} (
               {pct(p.gravity_joined)} of your SR above 50, after each race)
               {(joinedRaceHasRoundingGap(parts) || Math.abs(sumRows - (parts.races - parts.gravJoined)) >= 0.15) &&
                 " · component values are rounded individually"}
@@ -1008,6 +1023,14 @@ function PartsBox({
           value={`−${f1(parts.gravSkipped)}`}
           tone="text-red-300"
           hint={`${pct(p.gravity_skipped)} of your SR above 50 after each one`}
+        />
+      )}
+      {Math.abs(parts.habit ?? 0) >= 0.05 && (
+        <MathRow
+          label="Habit fixed: repeat-habit extras given back"
+          value={signed1(parts.habit ?? 0)}
+          tone={changeClass(parts.habit ?? 0)}
+          hint="You stopped a driving-tip habit, so its repeat-habit extras in the races that still count no longer count."
         />
       )}
       {Math.abs(parts.window) >= 0.05 && (
@@ -1075,6 +1098,7 @@ function RaceMath({ session, params }: { session: SafetySession; params?: SrSett
         const mult = [`${f2(c.base)}`];
         if (c.pos !== 1) mult.push(`${f2(c.pos)} SR tier`);
         if (c.streak !== 1) mult.push(`${f2(c.streak)} dirty streak`);
+        if (c.habit) mult.push(`${f2(c.habit)} repeat habit`);
         return (
           <MathRow
             key={i}
@@ -1085,23 +1109,51 @@ function RaceMath({ session, params }: { session: SafetySession; params?: SrSett
                 {c.lap != null && <span className="text-zinc-300">Lap {c.lap} · </span>}
                 {c.cls ? `${c.cls} incident` : c.text}
                 {c.trigger && <span className="text-amber-300"> · made the race dirty</span>}
+                {c.habit && (
+                  <span className={c.habitRefunded ? "text-emerald-300" : "text-orange-300"}>
+                    {" "}
+                    · x{f2(c.habit)} repeat habit: {c.habitTip}
+                    {c.habitRefunded ? " (fixed later, extra given back)" : ""}
+                  </span>
+                )}
               </>
             }
             value={`−${f2(c.cost)}`}
             tone="text-red-300"
-            hint={`${mult.join(" × ")}${mult.length > 1 ? ` = ${f2(c.cost)}` : ""}${c.cls ? ` · ${c.text}` : ""}`}
+            hint={`${mult.join(" × ")}${mult.length > 1 ? ` = ${f2(c.cost)}` : ""}${
+              c.habit ? ` · ${c.habitRaces} of your last ${p.habit_races} races had this habit` : ""
+            }${c.cls ? ` · ${c.text}` : ""}`}
           />
         );
       })}
       {calc.length > 0 && (
         <MathRow label="Penalties" value={`−${f1(session.penalty ?? 0)}`} tone="text-red-300" />
       )}
+      {(session.habitFixed ?? []).map((h, i) => (
+        <MathRow
+          key={`hf${i}`}
+          label={`Habit fixed: ${h.tip}`}
+          value={`+${f1(h.bonus)}`}
+          tone="text-emerald-300"
+          hint={`${p.habit_fixed_races} races in a row without it. Its repeat-habit extras in your counted races were given back too${
+            h.refund ? ` (+${f1(h.refund)})` : ""
+          }.`}
+        />
+      ))}
       <MathRow
         label={session.dirty ? "Net score (dirty race)" : "Net score"}
         value={signedHalf(session.net ?? 0)}
         tone={changeClass(session.net ?? 0)}
         strong
       />
+      {(session.habitBack ?? 0) > 0 && (
+        <MathRow
+          label="Repeat-habit extras given back later (habit fixed)"
+          value={`+${f1(session.habitBack ?? 0)}`}
+          tone="text-emerald-300"
+          hint="Shown in the stream where you fixed the habit; from then on this race counts without them."
+        />
+      )}
       {grav > 0 && (
         <MathRow
           label="Gravity after this race"

@@ -50,12 +50,34 @@
     "contact_sev7": 12,
     "contact_sev8": 18,
     "contact_sev9": 25,
-    "contact_sev10": 35
+    "contact_sev10": 35,
+    "habit_on": true,
+    "habit_past": false,
+    "habit_hours": 24.0,
+    "habit_races": 40,
+    "habit_step1": 3,
+    "habit_x1": 1.25,
+    "habit_step2": 6,
+    "habit_x2": 1.5,
+    "habit_fixed_races": 10,
+    "habit_fixed_streams": 2,
+    "habit_fixed_bonus": 2.0
   },
-  "updated": "2026-11-29T17:10:00Z",
+  "updated": "2026-12-01T14:36:37Z",
   "by": "GreMi",
-  "reason": "Harsher penalties per severity (option D)",
+  "reason": "Repeat-habit multiplier on (x1.25 / x1.5, no cap, habit fixed +2 and extras back)",
   "history": [
+    {
+      "at": "2026-12-01T14:36:37Z",
+      "by": "GreMi",
+      "reason": "Repeat-habit multiplier on (x1.25 / x1.5, no cap, habit fixed +2 and extras back)",
+      "changed": {
+        "habit_on": [
+          false,
+          true
+        ]
+      }
+    },
     {
       "at": "2026-11-29T17:10:00Z",
       "by": "GreMi",

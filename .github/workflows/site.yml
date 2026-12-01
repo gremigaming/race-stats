@@ -120,6 +120,11 @@ jobs:
         run: |
           python3 scripts/telemetry/driver_profiles.py /tmp/telemetry-cache || echo "driver summaries failed, the staff page shows none"
           python3 scripts/telemetry/learned.py /tmp/telemetry-cache || echo "learned page data failed"
+      # Performance Rating (GreMi, 25 Nov 2026): pace and racecraft 1.0-10.0, league/performance.json.
+      # Mirrored in race-control-stats live/league.py so the live data has it too.
+      # Before the SR: the repeat-habit multiplier (scripts/sr_habit.py) works out the driving tips, some use it.
+      - name: Work out the performance rating
+        run: python3 scripts/performance_rating.py /tmp/telemetry-cache || echo "performance rating failed, no performance page in this build"
       - name: Work out the safety rating
         env:
           SR_RULES: v2.5   # GreMi, 4 Nov 2026: SR v2.5 live (v2.2 = fallback: set v2.2 here)
@@ -151,10 +156,6 @@ jobs:
       # drawn results (races/prizes.json) in league/prizes.json. Mirrored in race-control-stats live/league.py.
       - name: Monthly clean driving prizes
         run: python3 scripts/prizes.py || echo "prizes failed, the Prizes page shows no standings in this build"
-      # Performance Rating (GreMi, 25 Nov 2026): pace and racecraft 1.0-10.0, league/performance.json.
-      # Mirrored in race-control-stats live/league.py so the live data has it too.
-      - name: Work out the performance rating
-        run: python3 scripts/performance_rating.py /tmp/telemetry-cache || echo "performance rating failed, no performance page in this build"
       - name: Rank the Discord award roles
         env:
           GITHUB_TOKEN: ${{ github.token }}
