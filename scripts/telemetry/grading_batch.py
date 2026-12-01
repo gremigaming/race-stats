@@ -34,7 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import verdicts as V  # noqa: E402
 import steward_picks  # noqa: E402
 
-STEWARD_FROM = "2026_11_29"   # GreMi, 1 Dec 2026: from this stream on the picks are the 5 AI steward calls it is least sure about
+STEWARD_FROM = "9999_99_99"   # off: the steward picks get their own staff page (scripts/ai_steward/staff_page.py, GreMi 1 Dec 2026)
 STEWARD_WAIT_H = 48           # no AI calls this long after the stream: the engine picks as before
 
 SEVERE = 7                   # every incident this severe goes into the severity batch
