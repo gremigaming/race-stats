@@ -106,8 +106,13 @@ def convert(calls, off, names):
         # every at-fault driver carries his own total severity on one contact (to_live.py, sr_v24 sev_points)
         for car, sev, typ, why in faults:
             other = next((x for x in cars if x != car), car)
+            # on this driver's own worst fault touch, not the incident's first touch (a harmless brush can come
+            # first: #1125-MEX-02); the incident start only when the routine gave no touch for him
+            own = [k for k in contacts if k['at_fault'] and car in k['at_fault']]
+            at = max(own, key=lambda k: (k['severity'], -k['t']))['t'] if own else round(t0 + off, 2)
+            other = next((x for k in own if k['t'] == at for x in (k['a'], k['b']) if x != car), other)
             contacts = [k for k in contacts if not (k['at_fault'] == [car])] + [dict(
-                a=car, b=other, t=round(t0 + off, 2), rule='AI', severity=sev, at_fault=[car],
+                a=car, b=other, t=at, rule='AI', severity=sev, at_fault=[car],
                 verdict=f"{names(car)} at fault", why=typ)]
         if not contacts:
             contacts = [dict(a=cars[0], b=cars[1], t=round(t0 + off, 2), rule='AI', severity=0, at_fault=[], verdict='racing incident', why='')]

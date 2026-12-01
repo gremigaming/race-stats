@@ -43,6 +43,24 @@ def own(inc):
     return bool((inc.get('precedent') or {}).get('own'))
 
 
+def _harm(t, drv):
+    """How much a touch cost the other car(s): slip/3, speed lost (km/h), 20 per second off track."""
+    o = [w for k, w in (t.get('after') or {}).items() if k != drv]
+    return max([max((w.get('max_slip_deg') or 0) / 3, w.get('speed_drop_kmh') or 0, (w.get('off_track_s') or 0) * 20) for w in o] or [0])
+
+
+def harmful_touch(near, mine, drv, v):
+    """The steward sometimes writes the time of a harmless brush while its reasoning is about this driver's
+    later touch that spun the other car (#1125-MEX-02: Ethan's call sat on a 0:22.7 brush, the rejoin that spun
+    ItzH was at 0:27.2). Then the call goes on the harmful touch, unless another fault call already covers it."""
+    if near is None or _harm(near, drv) >= 10:
+        return near
+    blamed = [clock(q.get('time')) for a in v.get('at_fault') or [] for q in a.get('touches') or []]
+    cand = [t for t in mine if t is not near and 0.8 < abs(t['t'] - near['t']) <= 8 and _harm(t, drv) >= 30
+            and not any(b is not None and abs(b - t['t']) < 0.8 for b in blamed)]
+    return max(cand, key=lambda t: _harm(t, drv)) if cand else near
+
+
 def convert(file, m, V, F, roster=None):
     D = F['drivers']; off = m['offset']
     left = {int(k): v['ai_from'] for k, v in ((roster or {}).get('slots') or {}).items() if v.get('ai_from') is not None}
@@ -75,6 +93,7 @@ def convert(file, m, V, F, roster=None):
             # the touch of this driver closest to his first fault touch: the other car there
             mine = [t for t in tch if af['driver'] in t['cars']]
             near = min(mine or tch, key=lambda t: abs(t['t'] - tt)) if (mine or tch) else None
+            near = harmful_touch(near, mine, af['driver'], v)
             other = D.get(next((n for n in (near or {}).get('cars', []) if n != af['driver']), ''), next((c for c in cars if c != car), car))
             t_live = round((near or {}).get('t', tt) + off, 2)
             if car in left and t_live >= left[car]:
