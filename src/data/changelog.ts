@@ -23,6 +23,16 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "sr-page-option-c",
+    date: "2026-12-01",
+    type: "feat",
+    title: "A clearer personal Safety Rating page",
+    message:
+      "Your SR page is rebuilt around three tabs: Streams, Driving tips and Prizes, each with a teaser number. Step through your streams with the big back and next arrows or click any point on the SR graph. Each stream tells you in one paragraph what happened, then you pick a race and click an incident: a side panel shows the call, the drivers, the penalty maths and big Protest and Watch buttons. Driving tips now show the live repeat-habit multiplier, and Prizes shows your progress and the standings with you highlighted.",
+    milestone: true,
+    destination: "personal-safety",
+  },
+  {
     id: "sr-repeat-habits",
     date: "2026-12-01",
     type: "feat",

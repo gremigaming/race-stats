@@ -338,6 +338,7 @@ export function SafetyPage() {
         <>
           {personal ? (
             <SafetyPersonal
+              key={personal.name}
               driver={personal}
               data={league.safetyData}
               position={personalIdx >= 0 ? personalIdx + 1 : allRows.indexOf(personal) + 1}

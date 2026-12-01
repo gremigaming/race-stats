@@ -1,12 +1,10 @@
 import { Check, ChevronDown, Clapperboard, TrendingUp } from "lucide-react";
 import { useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { cardClass } from "../Card";
-import { SectionHeader } from "../ui/SectionHeader";
 import { useTelemetry } from "../../context/TelemetryContext";
 import { driverKey } from "../../league/league";
-import type { SafetyData, SafetyDriver } from "../../league/safety";
-import { driverTips, leagueRates, MIN_RACES, type Tip, type TipEvent } from "../../league/tips";
+import { srSettings, type SafetyData, type SafetyDriver, type SrSettings } from "../../league/safety";
+import { driverTips, leagueRates, MIN_RACES, type DriverTips, type Tip, type TipEvent } from "../../league/tips";
 import { cn } from "../../utils/cn";
 import { viewerQuery } from "../incidents/data";
 
@@ -25,12 +23,13 @@ function ratesOf(data: SafetyData) {
   return r;
 }
 
-export function DrivingTips({ driver, data }: { driver: SafetyDriver; data: SafetyData }) {
+/** The driver's tips (shared by the tab and its teaser number). */
+export function useDriverTips(driver: SafetyDriver, data: SafetyData): DriverTips {
   const { league } = useTelemetry();
   const perf = league?.performance.get(driverKey(driver.name));
   const perfData = league?.performanceData ?? null;
   const allRaces = league?.allRaces;
-  const result = useMemo(() => {
+  return useMemo(() => {
     const laps = new Map<string, number>();
     for (const r of allRaces ?? []) {
       const tot = r.session?.["session-info"]?.["total-laps"];
@@ -38,58 +37,84 @@ export function DrivingTips({ driver, data }: { driver: SafetyDriver; data: Safe
     }
     return driverTips(driver, ratesOf(data), perf, perfData, laps);
   }, [driver, data, perf, perfData, allRaces]);
+}
 
+/** Tips that never get the repeat-habit extra: they cover every incident (scripts/sr_habit.py GENERAL). */
+const GENERAL = new Set(["A1", "A2"]);
+
+/**
+ * The live repeat-habit multiplier of one of the first three tips: how many of the driver's last `habit_races`
+ * counted races had this habit, and what the next incident of it would cost (that race counts too).
+ */
+function habitOf(tip: Tip, index: number, races: number, s: SrSettings) {
+  if (!s.habit_on || index >= OPEN_TIPS || GENERAL.has(tip.id) || !tip.events.length) return null;
+  const window = s.habit_races ?? 40;
+  const seen = new Set(tip.events.filter((e) => e.race >= races - window).map((e) => e.race)).size;
+  const next = seen + 1;
+  const x = next >= (s.habit_step2 ?? 6) ? (s.habit_x2 ?? 1.5) : next >= (s.habit_step1 ?? 3) ? (s.habit_x1 ?? 1.25) : null;
+  return { seen, window, x };
+}
+
+const WORDS = ["", "one", "two", "three"];
+
+export function DrivingTips({ driver, data, result }: { driver: SafetyDriver; data: SafetyData; result: DriverTips }) {
+  const settings = srSettings(data);
   const open = result.tips.slice(0, OPEN_TIPS);
   const more = result.tips.slice(OPEN_TIPS);
+  if (!result.enough)
+    return (
+      <p className="p-2 text-sm text-zinc-400">
+        Tips show after {MIN_RACES} races. {driver.name} has {result.races} so far.
+      </p>
+    );
   return (
-    <section className={cardClass}>
-      <SectionHeader title="Driving tips" hint={`From your last ${result.races} races · updated after every stream`} />
-      {!result.enough ? (
-        <p className="text-sm text-zinc-400">
-          Tips show after {MIN_RACES} races. {driver.name} has {result.races} so far.
-        </p>
-      ) : (
-        <>
-          <p className="mb-4 max-w-[70ch] text-sm text-zinc-300">
-            {open.length === 0
-              ? "Nothing stands out: no habit costs you more SR than it does the rest of the league. Keep it up."
-              : open.length === 1
-                ? "One habit costs you more SR than it does most drivers. Fix this first."
-                : <>Most of your lost SR comes from <b className="text-zinc-100">{open.length === 2 ? "two" : "three"} habits</b>. Fix these first.</>}{" "}
-            {open.length > 0 && "Each tip is based on the incidents where you were (partly) at fault, compared with the rest of the league."}
-          </p>
-          {open.length > 0 && (
-            <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
-              {open.map((t, i) => (
-                <TipCard key={t.id} tip={t} first={i === 0} driver={driver.name} />
-              ))}
-            </div>
-          )}
-          {more.length > 0 && <MoreTips tips={more} driver={driver.name} />}
-          {result.good.length > 0 && (
-            <div className="mt-3.5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {result.good.map((g) => (
-                <div key={g.id} className="flex items-start gap-2.5 rounded-xl bg-emerald-400/10 px-3.5 py-3">
-                  {g.kind === "better" ? (
-                    <TrendingUp className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
-                  ) : (
-                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
-                  )}
-                  <div>
-                    <p className="text-[13.5px] font-semibold text-emerald-300">{g.title}</p>
-                    <p className="text-[12.5px] text-zinc-300">{g.text}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          )}
-          <p className="mt-3.5 text-[11.5px] text-zinc-500">
-            Tips use only incidents where you were (partly) at fault, penalties from the game and your telemetry.
-            Racing incidents never count against you here, and light taps are left out.
-          </p>
-        </>
+    <div className="space-y-3.5">
+      <p className="max-w-[90ch] px-1 text-sm leading-relaxed text-zinc-300">
+        {open.length === 0 ? (
+          "Nothing stands out: no habit costs you more SR than it does the rest of the league. Keep it up."
+        ) : (
+          <>
+            Most of your lost SR comes from{" "}
+            <b className="text-zinc-100">
+              {open.length === 1 ? "one habit" : `${WORDS[open.length]} habits`}
+            </b>
+            . Start with number 1. Each tip compares your at-fault incidents from the last {result.races} races with the
+            rest of the league.
+          </>
+        )}
+      </p>
+      {open.length > 0 && (
+        <div className="grid grid-cols-1 gap-3 lg:grid-cols-3">
+          {open.map((t, i) => (
+            <TipCard key={t.id} tip={t} n={i + 1} first={i === 0} driver={driver.name} habit={habitOf(t, i, result.races, settings)} settings={settings} />
+          ))}
+        </div>
       )}
-    </section>
+      {more.length > 0 && <MoreTips tips={more} driver={driver.name} settings={settings} />}
+      {result.good.length > 0 && (
+        <div className="grid grid-cols-1 gap-2">
+          {result.good.map((g) => (
+            <div key={g.id} className="flex items-start gap-2.5 rounded-xl bg-emerald-400/10 px-3.5 py-3">
+              {g.kind === "better" ? (
+                <TrendingUp className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
+              ) : (
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" />
+              )}
+              <div>
+                <p className="text-[13.5px] font-semibold text-emerald-300">{g.title}</p>
+                <p className="text-[12.5px] text-zinc-300">{g.text}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+      <p className="px-1 text-[11.5px] leading-relaxed text-zinc-500">
+        Tips use only incidents where you were (partly) at fault, penalties from the game and your telemetry. Racing
+        incidents never count against you here, and light taps are left out. Updated after every stream.
+        {settings.habit_on &&
+          ` A habit from your top 3 tips that shows up in ${settings.habit_step1} to ${(settings.habit_step2 ?? 6) - 1} of your last ${settings.habit_races} races makes its incidents cost x${settings.habit_x1} in your SR, ${settings.habit_step2}+ races x${settings.habit_x2}. Go ${settings.habit_fixed_races} races without it and you get +${settings.habit_fixed_bonus} SR and those extras back.`}
+      </p>
+    </div>
   );
 }
 
@@ -101,35 +126,75 @@ function label(t: Tip, first: boolean) {
   return { text: "Worth a look", cls: "bg-amber-500/10 text-amber-300" };
 }
 
-function TipCard({ tip, first, driver }: { tip: Tip; first: boolean; driver: string }) {
+function TipCard({
+  tip,
+  n,
+  first,
+  driver,
+  habit,
+  settings,
+}: {
+  tip: Tip;
+  n?: number;
+  first: boolean;
+  driver: string;
+  habit?: ReturnType<typeof habitOf>;
+  settings: SrSettings;
+}) {
   const [showList, setShowList] = useState(false);
   const pill = label(tip, first);
   const max = Math.max(1, ...tip.spark);
   const recent = tip.spark.slice(-3).some((x) => x > 0);
   return (
-    <article className="flex min-w-0 flex-col gap-2.5 rounded-xl bg-white/[0.04] p-4">
-      <div className="flex items-center justify-between gap-2">
+    <article className="flex min-w-0 flex-col gap-2.5 rounded-xl bg-zinc-950/50 p-4 ring-1 ring-inset ring-white/[0.05]">
+      <div className="flex flex-wrap items-center gap-2">
+        {n != null && (
+          <span className="grid size-7 shrink-0 place-items-center rounded-full bg-red-500/10 font-mono text-xs font-semibold text-red-200 ring-1 ring-inset ring-red-400/25">
+            {n}
+          </span>
+        )}
         <span className={cn("whitespace-nowrap rounded-full px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wider", pill.cls)}>
           {pill.text}
         </span>
-        {tip.cost > 0 && <span className="whitespace-nowrap font-mono text-xs text-red-300">−{pts(tip.cost)} SR</span>}
       </div>
+      {habit?.x != null ? (
+        <span
+          className="w-fit rounded-md bg-orange-500/15 px-2 py-0.5 text-[11px] font-semibold text-orange-300"
+          title={`Seen in ${habit.seen} of your last ${habit.window} races. Your next incident of this habit costs x${habit.x} in your SR. Go ${settings.habit_fixed_races} races without it to get +${settings.habit_fixed_bonus} SR.`}
+        >
+          x{habit.x} repeat habit
+        </span>
+      ) : habit ? (
+        <span
+          className="w-fit rounded-md bg-white/[0.05] px-2 py-0.5 text-[11px] text-zinc-400"
+          title={`From ${settings.habit_step1} races with this habit its incidents cost x${settings.habit_x1}.`}
+        >
+          Seen in {habit.seen} of {habit.window} races · no extra yet
+        </span>
+      ) : null}
+      {tip.cost > 0 && (
+        <div className="font-mono text-3xl leading-none text-red-300">
+          −{pts(tip.cost)}
+          <small className="ml-1 text-xs text-zinc-500">SR</small>
+        </div>
+      )}
       <h4 className="text-base font-semibold leading-snug text-zinc-100">{tip.title}</h4>
-      <p className="text-[13px] text-zinc-400">{tip.why}</p>
+      <p className="text-[13.5px] leading-relaxed text-zinc-300">{tip.why}</p>
+      <div className="text-[10.5px] font-semibold uppercase tracking-wider text-zinc-500">How to fix it</div>
       <ul className="list-disc space-y-0.5 pl-[18px] text-[13px] text-zinc-300">
         {tip.fix.map((f) => (
           <li key={f}>{f}</li>
         ))}
       </ul>
       {tip.facts.length > 0 && (
-        <dl className="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-1 rounded-lg bg-black/25 px-3 py-2.5 text-xs">
+        <div className="grid grid-cols-2 gap-2">
           {tip.facts.map((f) => (
-            <div key={f.label} className="contents">
-              <dt className="text-zinc-500">{f.label}</dt>
-              <dd className="text-right tabular-nums text-zinc-300">{f.value}</dd>
+            <div key={f.label} className="min-w-0 rounded-lg bg-black/30 px-3 py-2">
+              <div className="truncate font-mono text-base tabular-nums text-zinc-100">{f.value}</div>
+              <div className="text-[11px] text-zinc-500">{f.label}</div>
             </div>
           ))}
-        </dl>
+        </div>
       )}
       {tip.events.length > 0 && tip.spark.length >= 3 && (
         <div>
@@ -159,12 +224,12 @@ function TipCard({ tip, first, driver }: { tip: Tip; first: boolean; driver: str
         </div>
       )}
       {tip.events.length > 0 && (
-        <div className="mt-auto">
+        <div className="mt-auto pt-1">
           <button
             type="button"
             onClick={() => setShowList((s) => !s)}
             aria-expanded={showList}
-            className="inline-flex h-[30px] w-full items-center justify-center gap-1.5 rounded-lg bg-white/[0.06] text-xs font-medium text-zinc-200 transition-colors hover:bg-red-500/15 hover:text-red-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red/70"
+            className="inline-flex h-9 w-full items-center justify-center gap-1.5 rounded-lg bg-white/[0.07] text-[13px] font-medium text-zinc-200 transition-colors hover:bg-red-500/15 hover:text-red-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red/70"
           >
             <Clapperboard className="h-3.5 w-3.5 text-red-300" />
             {showList ? "Hide incidents" : `Watch ${tip.events.length} ${tip.events.length === 1 ? "incident" : "incidents"}`}
@@ -203,7 +268,7 @@ function EventList({ events, driver }: { events: TipEvent[]; driver: string }) {
   );
 }
 
-function MoreTips({ tips, driver }: { tips: Tip[]; driver: string }) {
+function MoreTips({ tips, driver, settings }: { tips: Tip[]; driver: string; settings: SrSettings }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="mt-3.5 rounded-xl bg-black/20">
@@ -224,7 +289,7 @@ function MoreTips({ tips, driver }: { tips: Tip[]; driver: string }) {
       {open && (
         <div className="grid grid-cols-1 gap-3 border-t border-white/[0.06] p-3 lg:grid-cols-3">
           {tips.map((t) => (
-            <TipCard key={t.id} tip={t} first={false} driver={driver} />
+            <TipCard key={t.id} tip={t} first={false} driver={driver} settings={settings} />
           ))}
         </div>
       )}

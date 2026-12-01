@@ -61,12 +61,36 @@ await page.locator("#safety-highlights").screenshot({ path: `${outDir}/safety-hi
 await page.click('th:has-text("Races")');
 await page.waitForTimeout(500);
 await page.screenshot({ path: `${outDir}/safety-sorted.jpg`, type: "jpeg", quality: 75 });
-// SR page of one driver, newest race opened (race card with bonus, penalties, gravity)
-await page.goto(`${base}${scope}/safety?tab=personal&driver=ddrk`);
-await page.waitForTimeout(2500);
-const raceRow = page.locator("section", { hasText: "How it adds up" }).locator("button:has(span:text-is('R'))").first();
-if (await raceRow.count()) { await raceRow.click(); await page.waitForTimeout(800); }
-await page.screenshot({ path: `${outDir}/safety-personal.jpg`, type: "jpeg", quality: 75, fullPage: true });
+// SR page of one driver (option C, 1 Dec 2026): Streams tab, an incident's side panel, Driving tips, Prizes
+for (const [who, tag] of [["ddrk", ""], ["stepino81", "-stepino"]]) {
+  await page.goto(`${base}${scope}/safety?tab=personal&driver=${who}`);
+  await page.waitForTimeout(3500);
+  await page.screenshot({ path: `${outDir}/safety-personal${tag}.jpg`, type: "jpeg", quality: 75, fullPage: true });
+  const row = page.locator("[data-incident-row]").first();
+  if (await row.count()) {
+    await row.click();
+    await page.waitForTimeout(700);
+    await page.screenshot({ path: `${outDir}/safety-personal-incident${tag}.jpg`, type: "jpeg", quality: 75 });
+    await page.keyboard.press("Escape");
+  }
+  for (const [name, file] of [["Driving tips", "tips"], ["Prizes", "prizes"]]) {
+    const t = page.getByRole("tab", { name: new RegExp(name) });
+    if (await t.count()) {
+      await t.first().click();
+      await page.waitForTimeout(700);
+      await page.screenshot({ path: `${outDir}/safety-personal-${file}${tag}.jpg`, type: "jpeg", quality: 75, fullPage: true });
+    }
+  }
+  const st = page.getByRole("tab", { name: /Streams/ });
+  if (await st.count()) await st.first().click();
+}
+{
+  const phone = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+  await phone.goto(`${base}${scope}/safety?tab=personal&driver=stepino81`);
+  await phone.waitForTimeout(3500);
+  await phone.screenshot({ path: `${outDir}/safety-personal-phone.jpg`, type: "jpeg", quality: 70, fullPage: true });
+  await phone.close();
+}
 // Performance Rating: ranking, one driver, battle preview
 await shoot("performance", "performance", true);
 await page.goto(`${base}${scope}/performance?tab=driver&driver=ddrk`);

@@ -105,12 +105,12 @@ const SEV: Record<string, { label: string; cls: string }> = {
 };
 
 /** "Turn 3, with Bob: heavy contact, to blame (...) 4; ..." -> where, other driver, reasons. */
-function splitText(text: string) {
+export function splitText(text: string) {
   const m = text.match(/^(.*?), with (.*?): (.*)$/);
   return m ? { where: m[1], vs: m[2], why: m[3] } : { where: "", vs: "", why: text };
 }
 
-function verdict(item?: SafetyItem): { label: string; cls: string } {
+export function verdict(item?: SafetyItem): { label: string; cls: string } {
   const t = item?.text.toLowerCase() ?? "";
   if (!item || t.includes("not to blame")) return { label: "Not to blame", cls: "bg-emerald-500/15 text-emerald-300" };
   if (t.includes("shared blame")) return { label: "Shared blame", cls: "bg-amber-500/15 text-amber-300" };
@@ -118,7 +118,7 @@ function verdict(item?: SafetyItem): { label: string; cls: string } {
   return { label: "Points lost", cls: "bg-zinc-500/15 text-zinc-300" };
 }
 
-const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+export const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 
 /** Every collision in these race files that involves this driver (by driverKey), in race order. */
 export function raceIncidents(
@@ -239,9 +239,15 @@ export function RaceIncidentList({
   );
 }
 
-/** A link from the incident viewer (?file=&lap=&with=) points at this incident: open it and scroll to it. */
-export function useFocusedIncident(file: string, lap: number | null | undefined, names: string[], at?: number, code?: string) {
-  const [params] = useSearchParams();
+/** A link from the incident viewer (?file=&lap=&with=, or ?id=) points at this incident. */
+export function focusMatch(
+  params: URLSearchParams,
+  file: string,
+  lap: number | null | undefined,
+  names: string[],
+  at?: number,
+  code?: string,
+): boolean {
   // the incident's own id (GreMi, 1 Dec 2026): exactly this incident
   const id = params.get("id");
   if (id && code) return id === code;
@@ -254,6 +260,12 @@ export function useFocusedIncident(file: string, lap: number | null | undefined,
   if (l && lap != null && Number(l) !== lap) return false;
   const want = (params.get("with") ?? "").split("|").filter(Boolean).map(driverKey);
   return !want.length || names.some((n) => want.includes(driverKey(n)));
+}
+
+/** A link from the incident viewer points at this incident: open it and scroll to it. */
+export function useFocusedIncident(file: string, lap: number | null | undefined, names: string[], at?: number, code?: string) {
+  const [params] = useSearchParams();
+  return focusMatch(params, file, lap, names, at, code);
 }
 
 function IncidentCard({ inc, driver }: { inc: RaceIncident; driver: string }) {
