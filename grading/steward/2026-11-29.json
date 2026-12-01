@@ -201,66 +201,6 @@
    "context": "Why I am not sure: Low confidence. Three cars and four touches. Yeetmendab moved 1.9 m just before FPR hit him, which could be a late block. The expected-line check blames all three cars."
   },
   {
-   "id": "1129-AUT-18",
-   "race": "29 Nov Austria",
-   "kind": "noncontact",
-   "call": "fault",
-   "atfault": [
-    "#2 Prijo_1926"
-   ],
-   "drivers": [
-    "#2 Prijo_1926",
-    "#2 jayferr1269"
-   ],
-   "start": "6:22.7",
-   "end": "6:22.7",
-   "ntouch": 0,
-   "type": "Moved across a car alongside",
-   "conf": "low confidence",
-   "reason": "At 177 km/h Prijo_1926 moved 3.5 m towards jayferr1269, who was alongside (1.7 m), until they nearly touched; jayferr had to brake (0.62) and lost 21 km/h.",
-   "touches": [
-    {
-     "v": "fault",
-     "who": [
-      "#2 Prijo_1926"
-     ],
-     "sev": 3,
-     "persev": {
-      "#2 Prijo_1926": 3
-     },
-     "pertype": {
-      "#2 Prijo_1926": "Moved across a car alongside"
-     },
-     "label": "At fault: #2 Prijo_1926 sev 3",
-     "type": "Moved across a car alongside",
-     "txt": "6:22.7: no contact. At 177 km/h Prijo_1926 moved 3.5 m towards jayferr1269, who was alongside (1.7 m), until they nearly touched; jayferr had to brake (0.62) and lost 21 km/h.",
-     "pair": [
-      "#2 Prijo_1926",
-      "#2 jayferr1269"
-     ]
-    }
-   ],
-   "results": [],
-   "engine": "",
-   "engdiff": false,
-   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1129-AUT-18&sid=8f4b699dd201d75e",
-   "drv": [
-    {
-     "name": "#2 Prijo_1926",
-     "sevs": [
-      3
-     ],
-     "total": 3,
-     "pts": -1
-    }
-   ],
-   "isev": 3,
-   "ipts": -1,
-   "group": "No-contact squeezes",
-   "ask": "No contact: Prijo moved 3.5 m towards jayferr, who was alongside, and jayferr had to brake and lost 21 km/h. A squeeze at sev 3, or hard but fair racing?",
-   "context": "Why I am not sure: Low confidence. There was no contact, so the call rests only on how much jayferr had to avoid. Only 1.7 m alongside, so Prijo may not have had to leave a full car's width."
-  },
-  {
    "id": "1129-BRA-01",
    "race": "29 Nov Brazil",
    "kind": "fault",
@@ -269,16 +209,31 @@
     "#70 kintune zenko"
    ],
    "drivers": [
+    "#69 Ayrton_Senna109",
     "#70 kintune zenko",
     "#83 Outdoorflame83"
    ],
-   "start": "0:04.0",
+   "start": "0:03.3",
    "end": "0:07.7",
-   "ntouch": 1,
+   "ntouch": 2,
    "type": "Not alongside enough",
    "conf": "low confidence",
-   "reason": "On the run to T1 on lap 1 kintune zenko came from behind (-0.5 m half a second before) 17 km/h faster and touched Outdoorflame83 at 2.7 m overlap; Outdoorflame slid and lost four places, kintune three. Neither moved towards the other, so low confidence.",
+   "reason": "On the run to T1 on lap 1 Ayrton_Senna109 moved 1.3 m towards kintune and they touched (no blame, Senna slid 25 deg). 0.7 s later kintune came from behind 17 km/h faster and touched Outdoorflame at 2.7 m overlap; Outdoorflame slid and lost four places, kintune three. Neither moved towards the other in that touch, so low confidence.",
    "touches": [
+    {
+     "v": "after",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "No blame",
+     "type": "",
+     "txt": "0:04.3: #69 Ayrton_Senna109 and #70 kintune zenko touch on the run to T1. #70 kintune zenko behind #69 Ayrton_Senna109 (overlap 1.74 m of 5.1, side gap 2.11 m, closing 7 km/h). Moved towards the other car vs expected line (last 1 s): #69 Ayrton_Senna109 +0.6 m.",
+     "pair": [
+      "#69 Ayrton_Senna109",
+      "#70 kintune zenko"
+     ]
+    },
     {
      "v": "fault",
      "who": [
@@ -293,7 +248,7 @@
      },
      "label": "At fault: #70 kintune zenko sev 3",
      "type": "Not alongside enough",
-     "txt": "0:05.0: #83 Outdoorflame83 and #70 kintune zenko touch on the run to T1. #70 kintune zenko behind #83 Outdoorflame83 (overlap 2.7 m of 5.1, side gap 1.97 m, closing 17 km/h). Moved towards the other car vs expected line (last 1 s): #70 kintune zenko -0.1 m.",
+     "txt": "0:05.0: #83 Outdoorflame83 and #70 kintune zenko touch on the run to T1. #70 kintune zenko behind #83 Outdoorflame83 (overlap 2.6 m of 5.1, side gap 2.02 m, closing 19 km/h). Moved towards the other car vs expected line (last 1 s): #70 kintune zenko -0.2 m.",
      "pair": [
       "#83 Outdoorflame83",
       "#70 kintune zenko"
@@ -301,8 +256,9 @@
     }
    ],
    "results": [
-    "#83 Outdoorflame83: lost 0.76 s, P2 → P6, slid (17°)",
-    "#70 kintune zenko: lost 0.74 s, P4 → P7"
+    "#69 Ayrton_Senna109: lost 1.86 s, P3 → P3, slid (25°)",
+    "#83 Outdoorflame83: lost 1.01 s, P2 → P6, slid (17°)",
+    "#70 kintune zenko: lost 0.9 s, P4 → P7"
    ],
    "engine": "",
    "engdiff": false,
@@ -320,68 +276,8 @@
    "isev": 3,
    "ipts": -1,
    "group": "Lap 1 in the pack",
-   "ask": "Run to T1 on lap 1: kintune came from behind 17 km/h faster and touched Outdoorflame at 2.7 m overlap; Outdoorflame slid and lost four places. kintune at fault (sev 3), or a lap-1 racing incident?",
+   "ask": "Run to T1 on lap 1, three cars: Senna moved 1.3 m towards kintune and brushed him (no blame given), then kintune came from behind 17 km/h faster and touched Outdoorflame at 2.7 m overlap; Outdoorflame slid and lost four places. kintune at fault (sev 3), was Senna's squeeze the cause, or a lap-1 racing incident?",
    "context": "Why I am not sure: Low confidence. Neither car moved towards the other. 2.7 m overlap is just past the line where I stop calling a car 'not alongside enough', so it could easily go either way."
-  },
-  {
-   "id": "1129-BRA-05",
-   "race": "29 Nov Brazil",
-   "kind": "noncontact",
-   "call": "fault",
-   "atfault": [
-    "#2 jayferr1269"
-   ],
-   "drivers": [
-    "#2 jayferr1269",
-    "#69 CryWoLi"
-   ],
-   "start": "0:23.7",
-   "end": "0:23.7",
-   "ntouch": 0,
-   "type": "Moved across a car alongside",
-   "conf": "low confidence",
-   "reason": "At 320 km/h on lap 1 jayferr1269 moved 3.3 m towards CryWoLi, who was alongside (3.5 m), to 0.2 m apart; CryWoLi had to brake (0.88) and steer away.",
-   "touches": [
-    {
-     "v": "fault",
-     "who": [
-      "#2 jayferr1269"
-     ],
-     "sev": 3,
-     "persev": {
-      "#2 jayferr1269": 3
-     },
-     "pertype": {
-      "#2 jayferr1269": "Moved across a car alongside"
-     },
-     "label": "At fault: #2 jayferr1269 sev 3",
-     "type": "Moved across a car alongside",
-     "txt": "0:23.7: no contact. At 320 km/h on lap 1 jayferr1269 moved 3.3 m towards CryWoLi, who was alongside (3.5 m), to 0.2 m apart; CryWoLi had to brake (0.88) and steer away.",
-     "pair": [
-      "#2 jayferr1269",
-      "#69 CryWoLi"
-     ]
-    }
-   ],
-   "results": [],
-   "engine": "",
-   "engdiff": false,
-   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1129-BRA-05&sid=7188dbabc093f7be",
-   "drv": [
-    {
-     "name": "#2 jayferr1269",
-     "sevs": [
-      3
-     ],
-     "total": 3,
-     "pts": -1
-    }
-   ],
-   "isev": 3,
-   "ipts": -1,
-   "group": "No-contact squeezes",
-   "ask": "No contact, 320 km/h on lap 1: jayferr moved 3.3 m towards CryWoLi, who was alongside, and CryWoLi had to brake hard and steer away. A squeeze at sev 3, or normal lap-1 positioning?",
-   "context": "Why I am not sure: Low confidence. No contact and nobody lost a place; it is judged only on how hard CryWoLi had to avoid. On a lap-1 straight cars move around a lot."
   }
  ]
 }
