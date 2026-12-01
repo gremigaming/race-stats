@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "incident-timing-no-contact",
+    date: "2026-12-01",
+    type: "fix",
+    title: "Incidents open at the right moment",
+    message:
+      "Calls without contact (failed take-outs, unsafe rejoins) now open where the cars came closest and say 'no contact' instead of 'from the contact'. The gap under the replay is now the space between the car bodies, not their centres. Touches in the first five seconds of a race are no longer missed, so every car in a lap-1 pile-up is part of the incident.",
+    destination: "incidents",
+  },
+  {
     id: "incident-ids",
     date: "2026-12-01",
     type: "fix",

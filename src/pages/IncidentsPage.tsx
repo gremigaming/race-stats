@@ -50,12 +50,13 @@ function SevBadge({ sev, big }: { sev: number; big?: boolean }) {
   );
 }
 
-function KindPill({ kind }: { kind: IncidentKind }) {
+function KindPill({ kind, nocontact }: { kind: IncidentKind; nocontact?: boolean }) {
   const m = KIND_META[kind];
   return (
-    <span className="inline-flex items-center gap-1 text-[11px] font-semibold" style={{ color: m.color }} title={m.hint}>
+    <span className="inline-flex items-center gap-1 text-[11px] font-semibold" style={{ color: m.color }} title={nocontact ? "The cars never touched: judged on the move itself" : m.hint}>
       <span className="h-2 w-2 rounded-full" style={{ background: m.color }} />
       {m.label}
+      {nocontact && <span className="font-normal text-zinc-400">· no contact</span>}
     </span>
   );
 }
@@ -495,7 +496,7 @@ export function IncidentsPage() {
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-semibold">{r.names.slice(0, 3).join(" & ")}</span>
                   <span className="flex flex-wrap items-center gap-x-2 text-[11px] text-zinc-500">
-                    <KindPill kind={r.kind} />
+                    <KindPill kind={r.kind} nocontact={r.nocontact} />
                     <span>
                       {scope === "range" ? `${short(r.race)} · ` : ""}
                       {r.inc.lap ? `Lap ${r.inc.lap} · ` : ""}
@@ -562,7 +563,7 @@ export function IncidentsPage() {
                 <span className="min-w-0">
                   <span className="block truncate text-sm font-semibold">{r.names.slice(0, 2).join(" & ")}</span>
                   <span className="block truncate text-[11px] text-zinc-500">
-                    <span style={{ color: KIND_META[r.kind].color }}>{KIND_META[r.kind].label}</span> · {r.race.track}
+                    <span style={{ color: KIND_META[r.kind].color }}>{KIND_META[r.kind].label}{r.nocontact ? " (no contact)" : ""}</span> · {r.race.track}
                     {r.inc.lap ? ` · lap ${r.inc.lap}` : ""}
                   </span>
                 </span>
@@ -832,7 +833,7 @@ export function IncidentsPage() {
                 <SevBadge sev={open.sev} big />
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-x-2">
-                    <KindPill kind={open.kind} />
+                    <KindPill kind={open.kind} nocontact={open.nocontact} />
                     <span className="text-[11px] text-zinc-500">
                       {short(open.race)}
                       {open.inc.lap ? ` · lap ${open.inc.lap}` : ""} · at {replayClock(open.inc.t0 - open.clock0)}
@@ -959,7 +960,7 @@ export function IncidentsPage() {
                         ? "Loading the cars…"
                         : tick.phase === "preview"
                           ? "Click the marker again (or Play) to watch it"
-                          : `${tick.t - open.inc.t0 >= 0 ? "+" : ""}${(tick.t - open.inc.t0).toFixed(1)} s from the contact`}
+                          : `${tick.t - open.inc.t0 >= 0 ? "+" : ""}${(tick.t - open.inc.t0).toFixed(1)} s from the ${open.nocontact ? "closest moment" : "contact"}`}
                     </span>
                     <Link to={viewerLink} className="ml-auto flex items-center gap-1.5 rounded-md px-2 py-1 text-xs text-zinc-300 hover:bg-white/10 hover:text-white">
                       <Clapperboard className="h-4 w-4" /> <span className="hidden sm:inline">Open in the race viewer</span>

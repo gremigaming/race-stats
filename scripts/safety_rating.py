@@ -164,6 +164,9 @@ def v1_rows(path, names, cols, game_incs):
                      # the incident's one id and its race's session uid (scripts/telemetry/incident_ids.py, GreMi 1 Dec 2026)
                      "id": inc.get("id"), "sid": data.get("session_uid"),
                      "weather": weather_name(inc.get("weather")), "type": kind_of(inc),
+                     # a call without any touch (failed take-out, unsafe rejoin, brake test, weaving): the viewer says
+                     # "no contact" and times it from the closest moment, not "from the contact" (GreMi, 1 Dec 2026)
+                     "nocontact": 1 if (inc.get("ai") or {}).get("kind") not in (None, "contact", "contact_other") else None,
                      # the race viewer at this incident, for the staff page (protests, penalty changes)
                      "watch": f"{VIEWER}{data['recording'].replace('.gmtel.gz', '')}?inc={inc['t0'] - (data.get('offset') or 0):.1f}&car="
                               + ",".join(map(str, cars)) if data.get("recording") else None,
@@ -899,7 +902,7 @@ for si, stream in enumerate(streams):
             # every collision, also the ones that cost nobody points, for the Incidents tab
             all_incs.append({**({"id": r["id"]} if r.get("id") else {}), **({"sid": r["sid"]} if r.get("sid") else {}),
                              "file": name, "lap": r["lap"], "where": r["where"], "sev": r["sev"], "names": r["pn"],
-                             **{k: r[k] for k in ("weather", "type", "watch", "steps") if r.get(k)},
+                             **{k: r[k] for k in ("weather", "type", "watch", "steps", "nocontact") if r.get(k)},
                              "lines": {n: [-half(pts) or 0, "; ".join(parts)] for n, (pts, parts) in r["lines"].items()},
                              "inc": incref(r)})
             for n, (pts, parts) in r["lines"].items():

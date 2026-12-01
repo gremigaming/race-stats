@@ -136,7 +136,7 @@ export function IncidentStrip(props: {
           <span>
             Speed{two.length >= 2 ? " and the gap between them" : ""} · click or drag to scrub
           </span>
-          {two.length >= 2 && Number.isFinite(gapNow) && <span className="font-mono text-zinc-300">{gapNow.toFixed(1)} m apart</span>}
+          {two.length >= 2 && Number.isFinite(gapNow) && <span className="font-mono text-zinc-300" title="Between the car bodies, not their centres">{gapNow < 0.05 ? "touching" : `${gapNow.toFixed(1)} m apart`}</span>}
         </div>
         <svg
           viewBox={`0 0 100 ${H}`}

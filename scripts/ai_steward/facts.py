@@ -71,6 +71,13 @@ def in_race(R, c, t):
     return True
 
 
+def moving(R, e, kmh=30.0):
+    """A game contact that counts: not a grid bump before the start. This used to be 'later than 5 s', which
+    dropped real lap-1 touches at 170+ km/h (Senna into kintune at 4.9 s, Brazil 29 Nov, #1129-BRA-01).
+    Now: either car is already racing (>= 30 km/h) at that moment."""
+    return any(float(np.interp(e['t'], R.cars[c]['t'], R.cars[c]['v'])) >= kmh for c in (e['a'], e['b']) if c in R.cars)
+
+
 def group(colls):
     groups = []
     for e in sorted(colls, key=lambda e: e['t']):
@@ -160,7 +167,7 @@ def run(rec):
     R = scene.race(rec)
     N = names(R)
     nm = lambda c: N.get(c, f'car {c}')
-    colls = [dict(e) for e in R.m['coll'] if e['a'] in R.cars and e['b'] in R.cars and e['t'] > 5
+    colls = [dict(e) for e in R.m['coll'] if e['a'] in R.cars and e['b'] in R.cars and moving(R, e)
              and in_race(R, e['a'], e['t']) and in_race(R, e['b'], e['t'])]
     # skip pit-lane contacts
     colls = [e for e in colls if not any(np.interp(e['t'], R.cars[c]['t'], R.raw[c][:, scene.I['pit_status']]) >= 1 for c in (e['a'], e['b']))]

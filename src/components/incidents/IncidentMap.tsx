@@ -39,8 +39,37 @@ export interface IncidentSeries {
   brake: number[][];
   steer: number[][];
   gear: number[][];
-  /** Metres between the first two cars. */
+  /** Metres between the bodies of the first two cars (0 = touching), not between their centres. */
   gap: number[];
+}
+
+/** Car body for the gap (half width, half length, m): the box the AI steward uses (scripts/ai_steward/scene.py),
+ * calibrated from the game's contacts. GreMi, 1 Dec 2026: "3.4 m apart" was centre to centre, which reads as
+ * far apart for two cars side by side that are only half a metre from touching. */
+const HALF_W = 0.97;
+const HALF_L = 2.55;
+
+function bodyCorners(x: number, z: number, h: number): [number, number][] {
+  const fx = Math.cos(h), fz = Math.sin(h);
+  const rx = -fz, rz = fx;
+  return [[1, 1], [1, -1], [-1, -1], [-1, 1]].map(([a, b]): [number, number] => [x + fx * a * HALF_L + rx * b * HALF_W, z + fz * a * HALF_L + rz * b * HALF_W]);
+}
+
+/** Separating-axis gap between two car bodies (m, 0 when they overlap). */
+export function bodyGap(ax: number, az: number, ah: number, bx: number, bz: number, bh: number): number {
+  if (![ax, az, ah, bx, bz, bh].every(Number.isFinite)) return NaN;
+  const A = bodyCorners(ax, az, ah), B = bodyCorners(bx, bz, bh);
+  let best = -Infinity;
+  for (const [P, Q] of [[A, B], [B, A]]) {
+    for (let k = 0; k < 2; k++) {
+      const ex = P[k + 1][0] - P[k][0], ez = P[k + 1][1] - P[k][1];
+      const n = Math.hypot(ex, ez) || 1;
+      const nx = -ez / n, nz = ex / n;
+      const p = P.map(([x, z]) => x * nx + z * nz), q = Q.map(([x, z]) => x * nx + z * nz);
+      best = Math.max(best, Math.min(...q) - Math.max(...p), Math.min(...p) - Math.max(...q));
+    }
+  }
+  return Math.max(0, best);
 }
 
 export function IncidentMap(props: {
@@ -90,6 +119,7 @@ export function IncidentMap(props: {
       const n = Math.round((to - from) / STEP) + 1;
       const series: IncidentSeries = { from, to, cars, speed: [], throttle: [], brake: [], steer: [], gear: [], gap: [] };
       const pos: number[][] = [];
+      const heads: number[][] = [];
       trails = cars.map((car, k) => {
         const pts: number[] = [];
         const sp: number[] = [];
@@ -97,6 +127,7 @@ export function IncidentMap(props: {
         const br: number[] = [];
         const st: number[] = [];
         const gr: number[] = [];
+        const hd: number[] = [];
         for (let i = 0; i < n; i++) {
           const x = store.sampleCar(from + i * STEP, car, one);
           pts.push(x ? x.x : NaN, x ? x.z : NaN);
@@ -105,6 +136,7 @@ export function IncidentMap(props: {
           br.push(x ? x.brake : NaN);
           st.push(x ? x.steer : NaN);
           gr.push(x ? x.gear : NaN);
+          hd.push(x ? x.heading : NaN);
         }
         series.speed.push(sp);
         series.throttle.push(th);
@@ -112,10 +144,12 @@ export function IncidentMap(props: {
         series.steer.push(st);
         series.gear.push(gr);
         pos.push(pts);
+        heads.push(hd);
         return { color: CAR_COLORS[k % CAR_COLORS.length], pts, done: 0 };
       });
       if (pos.length >= 2)
-        for (let i = 0; i < n; i++) series.gap.push(Math.hypot(pos[0][i * 2] - pos[1][i * 2], pos[0][i * 2 + 1] - pos[1][i * 2 + 1]));
+        for (let i = 0; i < n; i++)
+          series.gap.push(bodyGap(pos[0][i * 2], pos[0][i * 2 + 1], heads[0][i], pos[1][i * 2], pos[1][i * 2 + 1], heads[1][i]));
       trailsFor = keyOf(inc);
       live.current.onSeries(series);
       return true;

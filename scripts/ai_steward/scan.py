@@ -51,6 +51,8 @@ class Scan:
         self.t_end = min(t1, upto) if upto else t1
         t0 = max(min(R.cars[c]['t'][0] for c in self.cars), 0)
         self.ts = ts = np.arange(t0, self.t_end, DT)
+        # the left white line smoothed over ~28 m: map edges jump a metre between 4 m bins in wide run-off areas
+        self.eLs = np.convolve(np.concatenate([R.eL[-3:], R.eL, R.eL[:3]]), np.ones(7) / 7, 'valid')
         self.P = {}
         for c in self.cars:
             C = R.cars[c]
@@ -65,6 +67,15 @@ class Scan:
             P['offw'] = ((surf >= 3) & (surf <= 8)).sum(1)            # wheels on grass/gravel/sand...
             el, er = R.eL[P['j']], R.eR[P['j']]
             P['beyond'] = np.maximum(P['d'] - el, er - P['d'])          # car centre past the white line (m)
+            # where the car is ACROSS THE TRACK: metres from the left white line. 'd' is measured from the field's
+            # racing line, which sweeps from one side to the other through corners, so a car holding its place on
+            # the track 'moves' several metres in d (Prijo at Austria 29 Nov, #1129-AUT-18). Moves are judged on this.
+            P['w'] = P['d'] - self.eLs[P['j']] if R.has_map else P['d']
+            # sideways acceleration (g) from the game's velocity: a car can't swerve harder than ~6 g, so a bigger
+            # jump is the online position correction (lag), not a move the driver made (#1129-BRA-05)
+            vx, vz = g('vx'), g('vz')
+            ang = np.unwrap(np.arctan2(vz, vx))
+            P['alat'] = np.abs(np.gradient(ang, ts) * np.hypot(vx, vz)) / 9.81
             P['ok'] = live & (P['pit'] < 0.5) & (P['v'] > 20)
             self.P[c] = P
         self.coll = [e for e in R.m['coll'] if e['t'] <= self.t_end]
@@ -75,9 +86,15 @@ class Scan:
     def nm(self, c):
         return self.N.get(c, f'car {c}')
 
-    def add(self, kind, cars, t, te, **kw):
+    def add(self, kind, cars, t, te, at=None, **kw):
+        """t = when it starts (keeps the id stable), at = the moment to show and judge (closest approach); the
+        candidate's 't' is that moment, so the incident viewer, staff page and SR rows open where the cars are
+        closest, not where the move began (#1129-AUT-18 opened 0.9 s early, 5 m apart)."""
         cars = [int(c) for c in cars]
         cid = f"{kind}-{'-'.join(map(str, sorted(cars) if kind in ('contact',) else cars))}-{int(t)}"
+        if at is not None:
+            kw['from_t'] = round(float(t), 1)
+            t = at; te = max(te, at)
         self.out.append(dict(id=cid, kind=kind, t=round(float(t), 1), te=round(float(te), 1), time=facts.mmss(t),
                              lap=int(np.interp(t, self.R.cars[cars[0]]['t'], self.R.cars[cars[0]]['lap'])),
                              cars=[self.nm(c) for c in cars], car_ids=cars, host=bool(set(cars) & self.host), **kw))
@@ -126,7 +143,7 @@ class Scan:
         # leaves out (pit lane, first 5 s, a car not in the race) come as 'contact_other', usually 'none'
         spans = [(e['t'] - 2, e['te'] + 2, set(e['car_ids'])) for e in self.out if e['kind'] == 'contact']
         for e in self.coll:
-            if e['t'] < 5 or any(a <= e['t'] <= b and {e['a'], e['b']} <= cs for a, b, cs in spans):
+            if not facts.moving(self.R, e) or any(a <= e['t'] <= b and {e['a'], e['b']} <= cs for a, b, cs in spans):
                 continue
             cars = [c for c in (e['a'], e['b']) if c in self.R.cars] or [e['a']]
             if len(cars) < 2 or cars[0] not in self.R.cars:
@@ -139,33 +156,47 @@ class Scan:
     # ---------- failed take-outs ----------
     def near_misses(self):
         ts = self.ts; cars = self.cars
+        self.dropped = getattr(self, 'dropped', [])
         for i, a in enumerate(cars):
             for b in cars[i + 1:]:
                 A, B = self.P[a], self.P[b]
                 ok = A['ok'] & B['ok'] & (ts > 8)
                 dS = A['S'] - B['S']
-                along = ok & (np.abs(dS) < 6.0) & (np.abs(A['d'] - B['d']) < 4.5)
+                along = ok & (np.abs(dS) < 6.0) & (np.abs(A['w'] - B['w']) < 4.5)
                 if not along.any(): continue
                 for mover, other in ((a, b), (b, a)):
                     M, O = self.P[mover], self.P[other]
-                    side = np.sign(O['d'] - M['d'])
+                    side = np.sign(O['w'] - M['w'])
                     k = 10   # 1 s
-                    mv = np.zeros(len(ts)); mv[k:] = (M['d'][k:] - M['d'][:-k]) * side[k:]   # toward the other car
-                    omv = np.zeros(len(ts)); omv[k:] = (O['d'][k:] - O['d'][:-k]) * side[k:]   # other moving away (+)
-                    # the move must be a lunge: >=1.8 m toward the other car in 1 s, faster than the other moves away
-                    cand = along & (mv >= 1.8) & (mv - omv >= 1.2) & (np.abs(M['slip']) < 12)
+                    # a move must be toward the other car both ACROSS THE TRACK (from the white line) and against the
+                    # field's racing line: the line alone made Prijo 'move' 3.5 m while he held the edge (#1129-AUT-18),
+                    # the track alone would flag every normal track-out on a corner exit
+                    mv = np.zeros(len(ts)); mv[k:] = np.minimum((M['w'][k:] - M['w'][:-k]) * side[k:],
+                                                                (M['d'][k:] - M['d'][:-k]) * side[k:])   # toward the other car
+                    omv = np.zeros(len(ts)); omv[k:] = (O['w'][k:] - O['w'][:-k]) * side[k:]   # other moving away (+)
+                    # the gap closing in 1 s (the same in either frame)
+                    close = np.zeros(len(ts)); close[k:] = -((O['w'][k:] - M['w'][k:]) - (O['w'][:-k] - M['w'][:-k])) * side[k:]
+                    # the move must be a lunge: >=1.8 m toward the other car in 1 s, and the gap closing >=1.2 m
+                    cand = along & (mv >= 1.8) & (close >= 1.2) & (np.abs(M['slip']) < 12)
                     for g0, g1 in groups(ts, cand, 1.0):
                         q = g1; t = ts[q]
                         if self.touched(a, b, t - 2.0, t + 2.0): continue
-                        w = range(max(0, g0 - 5), min(len(ts), g1 + 12))
-                        mingap = min(self.gapbox(mover, other, x) for x in w if abs(dS[x]) < 7)
+                        w = [x for x in range(max(0, g0 - 5), min(len(ts), g1 + 12)) if abs(dS[x]) < 7]
+                        if not w: continue
+                        gaps = [self.gapbox(mover, other, x) for x in w]
+                        qc = w[int(np.argmin(gaps))]; mingap = min(gaps)     # the closest moment
                         rc = self.reaction(other, g0, g1 + 20)
                         if not (self.forced(rc) or mingap < 0.4): continue
                         if mingap > 1.5: continue
-                        self.add('near_miss', [mover, other], ts[g0], t, moved_toward_m=round(float(mv[g0:g1 + 1].max()), 1),
+                        jump = float(M['alat'][max(0, g0 - k):g1 + 1].max())
+                        if jump > 6.5:
+                            self.dropped.append(dict(kind='near_miss', cars=[self.nm(mover), self.nm(other)], t=round(float(ts[qc]), 1),
+                                                     why=f'lag jump: {jump:.1f} g sideways'))
+                            continue
+                        self.add('near_miss', [mover, other], ts[g0], t, at=ts[qc], moved_toward_m=round(float(mv[g0:g1 + 1].max()), 1),
                                  other_moved_away_m=round(float(omv[g0:g1 + 1].max()), 1), min_gap_m=round(float(mingap), 2),
-                                 overlap_m=round(float(5.1 - abs(dS[q])), 1), other_reaction=rc,
-                                 speed=int(M['v'][q]))
+                                 overlap_m=round(float(5.1 - abs(dS[qc])), 1), other_reaction=rc,
+                                 speed=int(M['v'][qc]), max_sideways_g=round(jump, 1))
 
     # ---------- driving in front of a close car ----------
     def front_games(self):
@@ -223,12 +254,15 @@ class Scan:
                     lag = P['S'][qr] - O['S'][qr]           # + = other car behind
                     if not (0 < lag < 60) or O['v'][qr] - P['v'][qr] < 15: continue
                     w = range(qr, min(len(ts), qr + 30))
-                    mingap = min(self.gapbox(c, o, x) for x in w if abs(P['S'][x] - O['S'][x]) < 12) if any(abs(P['S'][x] - O['S'][x]) < 12 for x in w) else 9
+                    near = [x for x in w if abs(P['S'][x] - O['S'][x]) < 12]
+                    gl = [self.gapbox(c, o, x) for x in near]
+                    mingap = min(gl) if gl else 9
+                    qc = near[int(np.argmin(gl))] if gl else qr
                     rc = self.reaction(o, qr, qr + 30)
                     hit = self.touched(c, o, ts[qr] - 0.5, ts[qr] + 3.5)
                     if hit: continue          # the contact is its own candidate; the steward sees the rejoin in its facts
                     if mingap < 0.6 or self.forced(rc):
-                        self.add('unsafe_rejoin', [c, o], ts[g0], ts[qr], off_s=round(float(ts[g1] - ts[g0]), 1),
+                        self.add('unsafe_rejoin', [c, o], ts[g0], ts[qr], at=ts[qc], off_s=round(float(ts[g1] - ts[g0]), 1),
                                  rejoin_speed=int(P['v'][qr]), other_speed=int(O['v'][qr]), other_behind_m=round(float(lag)),
                                  min_gap_m=round(float(mingap), 2), contact=hit, other_reaction=rc)
 
@@ -285,6 +319,7 @@ class Scan:
             seen.add(e['id']); out.append(e)
         self.out = out
         return dict(recording=self.rec, track=self.R.track, scanned_until=round(float(self.t_end), 1),
+                    dropped=getattr(self, 'dropped', []),
                     field_line_cover=round(self.R.ref_cover, 3),
                     laps_total=self.R.m['info'].get('total_laps'), candidates=out,
                     game_contacts=len(self.coll), game_penalties=[dict(e, car_name=self.nm(e['car'])) for e in self.pena if e['car'] in self.R.cars])

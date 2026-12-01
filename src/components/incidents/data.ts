@@ -38,6 +38,8 @@ export interface Row {
   watchAt?: number;
   /** Every contact of the incident with its own call (league data), so a tap before the crash is not taken for the incident. */
   steps?: IncidentStep[];
+  /** No touch at all (league data): shown as "no contact", timed from the closest moment. */
+  nocontact?: boolean;
 }
 
 export const raceTime = (r: RaceIndexEntry) => startedMs(r.started);
@@ -117,6 +119,8 @@ export interface LeagueCall {
   watch?: string;
   /** Every contact of the incident in order: seconds after its first contact, the two drivers and the call on it. */
   steps?: IncidentStep[];
+  /** Set for a call without any touch (failed take-out, unsafe rejoin, brake test, weaving): its time is the closest moment. */
+  nocontact?: 1;
   /** The incident on the game's clock: first contact (t) to the last (te), car slots. */
   inc?: { t: number; te: number; pair?: number[]; names?: string[] };
 }
@@ -379,7 +383,7 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
     if (t == null) return;
     const info = callInfo(c);
     let cars = watchCars(c.watch);
-    const near = pickIncident(found, (x) => x, t, cs, (x) => carsOf(x).filter((y) => cars.includes(y)).length);
+    const near = c.nocontact ? null : pickIncident(found, (x) => x, t, cs, (x) => carsOf(x).filter((y) => cars.includes(y)).length);
     if (!cars.length && near) cars = carsOf(near);
     const names = cars.length ? cars.map(name) : c.names;
     const carOf = (n: string) => cars[names.findIndex((x) => driverKey(x) === driverKey(n))];
@@ -426,6 +430,7 @@ function rowsFromCalls(race: RaceRef, m: RaceManifest, calls: LeagueCall[]): Row
       file: c.file,
       watchAt: t,
       steps: oneCallPerTouch(c.steps),
+      nocontact: !!c.nocontact,
     });
   });
   return out;
