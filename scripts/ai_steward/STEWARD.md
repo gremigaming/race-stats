@@ -103,6 +103,13 @@ Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settin
 |---|---|---|---|---|---|---|---|---|---|---|
 | points | 0 | -0.5 | -1 | -3 | -5 | -8 | -12 | -18 | -25 | -35 |
 
+### GreMi's 1 Dec rulings (newest, these win)
+- Reaction time: drivers need time to react. A car that suddenly snaps, slides or swerves into another car less
+  than ~0.5-1 s before the touch leaves the other driver no time; "did nothing to avoid it" is then no fault
+  (1128-SIL2-09: Prijo snapped 35 deg at the start, touch 0.4 s later -> `ri`, not the car alongside).
+- Always check whether each driver was in control before blaming: the car's angle to the track (heading/slip)
+  and the steering (opposite lock = catching a slide). A car out of control caused the situation.
+
 ### GreMi's 29 Nov rulings (newest, these win)
 - Attacker not alongside enough (front wheels not level with the other's rear wheels) must back out: attacker at
   fault even when the car ahead also did something wrong; a car braking for no reason in front is ALSO at fault
