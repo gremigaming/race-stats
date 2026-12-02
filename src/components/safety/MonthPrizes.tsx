@@ -56,7 +56,7 @@ export function MonthPrizes({ name }: { name: string }) {
   const left = Math.max(0, min - races);
   const isLive = live.status === "live";
   return (
-    <div className="space-y-3.5">
+    <div className="space-y-4">
       <section className="rounded-xl bg-gradient-to-br from-amber-500/10 via-zinc-950/50 to-zinc-950/50 p-4 ring-1 ring-inset ring-white/[0.05]">
         <div className="flex items-start gap-3">
           <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-amber-500/15 text-amber-300">
@@ -89,7 +89,7 @@ export function MonthPrizes({ name }: { name: string }) {
         <div className="mt-1 text-[11px] text-zinc-500">{left > 0 ? `${left} ${left === 1 ? "race" : "races"} to go` : "minimum reached"}</div>
       </section>
 
-      <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
         {[
           { icon: Trophy, tone: "text-purple-300", title: "Highest SR", text: `The top ${top} at month end go into a draw. A higher SR gives a bigger chance.` },
           { icon: ShieldCheck, tone: "text-emerald-300", title: "Cleanest month", text: `Fewest penalty points per race. The top ${top} go into a draw.` },
@@ -100,7 +100,7 @@ export function MonthPrizes({ name }: { name: string }) {
             text: `One ticket per clean race, if your SR is ${data.rules.lotteryMinSr}+ at the draw.`,
           },
         ].map((c) => (
-          <div key={c.title} className="rounded-xl bg-zinc-950/50 p-3.5 ring-1 ring-inset ring-white/[0.05]">
+          <div key={c.title} className="rounded-xl bg-zinc-950/50 p-4 ring-1 ring-inset ring-white/[0.05]">
             <c.icon className={cn("mb-2 size-5", c.tone)} />
             <b className="block text-sm text-zinc-100">{c.title}</b>
             <p className="text-[12.5px] leading-relaxed text-zinc-400">{c.text}</p>
@@ -109,7 +109,7 @@ export function MonthPrizes({ name }: { name: string }) {
       </div>
 
       {board && <Standings month={board} isLive={board === live && isLive} me={key} top={top} />}
-      <Link to={`/${formulaKey ?? "all"}/prizes`} className="inline-block px-1 text-[13px] font-medium text-rose-300 hover:text-rose-200">
+      <Link to={`/${formulaKey ?? "all"}/prizes`} className="inline-block text-[13px] font-medium text-rose-300 hover:text-rose-200">
         Full prize page →
       </Link>
     </div>
@@ -140,8 +140,8 @@ function Standings({ month, isLive, me, top }: { month: PrizeMonth; isLive: bool
   ];
   const empty = !month.sr.length && !month.clean.length && !lottery.length;
   return (
-    <div className="space-y-2">
-      <div className="flex flex-wrap items-baseline gap-x-2 px-1">
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-baseline gap-x-2">
         <h4 className="text-base font-semibold text-zinc-100">
           {isLive ? `${month.label} standings` : `How you did in ${month.label.split(" ")[0]}`}
         </h4>
@@ -150,14 +150,14 @@ function Standings({ month, isLive, me, top }: { month: PrizeMonth; isLive: bool
         </span>
       </div>
       {empty ? (
-        <p className="px-1 text-sm text-zinc-500">No standings yet: they start after the first race of the month.</p>
+        <p className="text-sm text-zinc-500">No standings yet: they start after the first race of the month.</p>
       ) : (
-        <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
           {boards.map((b) => {
             const inTop = b.rows.some((r) => driverKey(r.name) === me);
             return (
-              <div key={b.title} className="rounded-xl bg-zinc-950/50 p-3 ring-1 ring-inset ring-white/[0.05]">
-                <div className="mb-1.5 px-1 text-[10.5px] font-semibold uppercase tracking-wider text-zinc-500">{b.title}</div>
+              <div key={b.title} className="rounded-xl bg-zinc-950/50 p-2 ring-1 ring-inset ring-white/[0.05]">
+                <div className="mb-1 px-2 pt-2 text-[10.5px] font-semibold uppercase tracking-wider text-zinc-500">{b.title}</div>
                 {b.rows.map((r) => (
                   <Row key={r.name} pos={r.pos} name={r.name} value={r.value} hot={driverKey(r.name) === me} />
                 ))}
@@ -168,7 +168,7 @@ function Standings({ month, isLive, me, top }: { month: PrizeMonth; isLive: bool
         </div>
       )}
       {p && (p.srChance || p.cleanChance) ? (
-        <p className="px-1 text-xs text-amber-200">
+        <p className="text-xs text-amber-200">
           Your chance in the draw:
           {p.srChance ? ` highest SR ${fmtChance(p.srChance)}` : ""}
           {p.srChance && p.cleanChance ? "," : ""}

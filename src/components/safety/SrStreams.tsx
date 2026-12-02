@@ -382,8 +382,8 @@ function StreamBody({
     <>
       <Story driver={driver} date={date} before={before} after={after} parts={parts} groups={groups} rowsByGroup={rowsByGroup} />
       <div>
-        <div className="mb-1.5 px-1 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Pick a race</div>
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Pick a race</div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {groups.map((g) => {
             const on = g.key === group.key;
             return (
@@ -393,7 +393,7 @@ function StreamBody({
                 onClick={() => setPicked(g.key)}
                 aria-pressed={on}
                 className={cn(
-                  "grid min-w-0 gap-1 rounded-xl px-3 py-2.5 text-left ring-1 ring-inset transition-colors",
+                  "grid min-w-0 gap-1 rounded-xl px-4 py-3 text-left ring-1 ring-inset transition-colors",
                   on
                     ? "bg-gradient-to-b from-red-950/40 to-zinc-900 ring-red-300/70"
                     : "bg-zinc-950/50 ring-white/[0.06] hover:bg-zinc-800/60",
@@ -419,12 +419,12 @@ function StreamBody({
       <RacePanel group={group} rows={rows} driver={driver.name} me={me} settings={settings} loading={!incidents} onOpen={setOpen} />
       {parts && (
         <details className="group rounded-xl bg-zinc-950/40 ring-1 ring-inset ring-white/[0.05]">
-          <summary className="flex min-h-10 cursor-pointer list-none items-center gap-2.5 px-3 py-2 text-xs text-zinc-300 hover:bg-white/[0.03] [&::-webkit-details-marker]:hidden">
+          <summary className="flex min-h-10 cursor-pointer list-none items-center gap-2.5 px-4 py-2.5 text-xs text-zinc-300 hover:bg-white/[0.03] [&::-webkit-details-marker]:hidden">
             <ChevronRight className="size-4 shrink-0 text-zinc-500 transition-transform group-open:rotate-90" />
             <span className="font-medium">How this stream adds up</span>
             <span className="ml-auto hidden text-[11px] text-zinc-500 sm:inline">Every step and the rules</span>
           </summary>
-          <div className="space-y-3 border-t border-white/[0.06] px-3 py-3">
+          <div className="space-y-3 border-t border-white/[0.06] p-4">
             <PartsBox parts={parts} params={settings} sessions={groups.flatMap((g) => g.sessions)} />
             {data.rules === "v2.5" && <HowItAddsUp params={settings} />}
           </div>
@@ -468,7 +468,7 @@ function Story({
   const dirty = groups.filter((g) => g.race?.dirty).map((g) => g.track);
   const change = after - before;
   return (
-    <div className="rounded-xl bg-zinc-950/50 px-4 py-3.5 text-sm leading-relaxed text-zinc-300">
+    <div className="rounded-xl bg-zinc-950/50 px-4 py-3 text-sm leading-relaxed text-zinc-300">
       On {fmtDate(date, false)} your SR went from <b className="text-zinc-100">{f1(before)}</b> to{" "}
       <b className="text-zinc-100">{f1(after)}</b> (<span className={changeClass(change)}>{sg(change)}</span>). Clean
       driving earned you <b className="text-emerald-300">+{f1(earned)}</b>
@@ -539,7 +539,7 @@ function RacePanel({
     },
   ];
   return (
-    <section className="space-y-3 rounded-xl bg-zinc-950/40 p-3 ring-1 ring-inset ring-white/[0.05] sm:p-4">
+    <section className="space-y-3 rounded-xl bg-zinc-950/40 p-4 ring-1 ring-inset ring-white/[0.05]">
       <div className="flex flex-wrap items-center gap-2">
         <span
           className={cn(
@@ -571,9 +571,9 @@ function RacePanel({
           </Link>
         </span>
       </div>
-      <div className="grid grid-cols-3 gap-2">
+      <div className="grid grid-cols-3 gap-3">
         {cells.map((c) => (
-          <div key={c.label} className="min-w-0 rounded-lg bg-zinc-900/80 px-3 py-2.5">
+          <div key={c.label} className="min-w-0 rounded-lg bg-zinc-900/80 px-3 py-2">
             <div className="text-[10.5px] font-semibold uppercase tracking-wider text-zinc-500">{c.label}</div>
             <div className={cn("font-mono text-lg leading-tight sm:text-xl", c.tone)}>{c.value}</div>
             <div className="truncate text-[11px] text-zinc-500">{c.hint}</div>
@@ -581,7 +581,7 @@ function RacePanel({
         ))}
       </div>
       {bonusItems.length > 0 && (
-        <div className="flex flex-wrap gap-x-4 gap-y-1 px-1 text-xs text-zinc-400">
+        <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-zinc-400">
           {bonusItems.map((it, i) => (
             <span key={i} className="inline-flex items-center gap-1.5" title={it.text}>
               <i className="size-1.5 rounded-full bg-emerald-400" />
@@ -591,12 +591,12 @@ function RacePanel({
           ))}
         </div>
       )}
-      <div className="px-1 text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+      <div className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
         Incidents · click one for everything
       </div>
       <div className="space-y-1.5">
-        {loading && rows.length === 0 && <p className="px-1 text-xs text-zinc-500">Loading incidents…</p>}
-        {!loading && rows.length === 0 && <p className="px-1 text-sm text-zinc-500">No incidents. Clean race.</p>}
+        {loading && rows.length === 0 && <p className="text-xs text-zinc-500">Loading incidents…</p>}
+        {!loading && rows.length === 0 && <p className="text-sm text-zinc-500">No incidents. Clean race.</p>}
         {rows.map((row) => {
           const info = rowInfo(row, me);
           return (
@@ -605,7 +605,7 @@ function RacePanel({
               type="button"
               data-incident-row
               onClick={() => onOpen(row.key)}
-              className="grid w-full grid-cols-[4px_minmax(0,1fr)_auto] items-center gap-2.5 rounded-lg bg-zinc-900/70 px-2.5 py-2 text-left text-[13.5px] transition-colors hover:bg-zinc-800/80 sm:grid-cols-[4px_3.5rem_minmax(0,1fr)_auto_4.5rem_auto]"
+              className="grid w-full grid-cols-[4px_minmax(0,1fr)_auto] items-center gap-2.5 rounded-lg bg-zinc-900/70 px-3 py-2 text-left text-[13.5px] transition-colors hover:bg-zinc-800/80 sm:grid-cols-[4px_3.5rem_minmax(0,1fr)_auto_4.5rem_auto]"
             >
               <span className={cn("h-7 w-1 rounded-sm", TONE[info.tone].bar)} />
               <span className="hidden font-mono text-xs text-zinc-500 sm:block">

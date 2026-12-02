@@ -153,7 +153,7 @@ export function SafetyPersonal({
                 className={cn(
                   "flex min-w-0 items-center gap-3 px-2.5 text-left transition-colors sm:px-3.5",
                   on
-                    ? "-mb-px rounded-t-2xl bg-zinc-900 pb-4 pt-3 shadow-[inset_1px_0_0_rgba(252,165,165,.3),inset_-1px_0_0_rgba(252,165,165,.3),inset_0_1px_0_rgba(252,165,165,.3)] sm:pb-5 sm:pt-3.5"
+                    ? "-mb-px rounded-t-2xl bg-zinc-900 pb-[21px] pt-3 shadow-[inset_1px_0_0_rgba(252,165,165,.3),inset_-1px_0_0_rgba(252,165,165,.3),inset_0_1px_0_rgba(252,165,165,.3)] sm:pb-[23px] sm:pt-3.5"
                     : "mb-2 rounded-2xl bg-zinc-900/60 py-3 ring-1 ring-inset ring-white/[0.06] hover:bg-zinc-900 sm:py-3.5",
                 )}
               >
