@@ -1314,6 +1314,65 @@
     }
    ]
   },
+  "1129a-2a": {
+   "key": "7e0230cfa398",
+   "race_file": "Race_Baku_2026_11_29_15_02_52.json",
+   "parent": "1129a-2",
+   "part": 1,
+   "of": 1,
+   "by": "staff",
+   "track": "Baku",
+   "date": "2026-11-29",
+   "verdict": "#81 FPR_SAMUEL at fault",
+   "severity": 6,
+   "note": "",
+   "tags": [],
+   "kind": "Rear-end",
+   "source": "grade",
+   "calls": {
+    "5": {
+     "name": "#19 toni2608",
+     "call": "clear"
+    },
+    "10": {
+     "name": "#81 FPR_SAMUEL",
+     "call": "fault",
+     "severity": 6
+    }
+   },
+   "recording": "2026-11-29_14-52-16_Baku_Race.gmtel.gz",
+   "t": 155.8,
+   "t1": 156.0,
+   "cars": [
+    5,
+    10
+   ],
+   "contacts": [
+    {
+     "a": 5,
+     "b": 10,
+     "t": 155.8,
+     "x": {
+      "gap": 11.5,
+      "closing": 60.0,
+      "moved_front": 0.9,
+      "moved_back": -1.53,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 66,
+      "lost": 6,
+      "off": 0,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "front",
+     "rulebook": "front",
+     "rule": "V17",
+     "front": 10
+    }
+   ]
+  },
   "b1-01": {
    "key": "663789894ba2",
    "by": "GreMi",
@@ -6352,6 +6411,17 @@
    "with_precedents": 60,
    "overrides": 6,
    "date": "2026-11-30",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 94,
+   "inc_rulebook": 34,
+   "inc_with_precedents": 33,
+   "contacts": 134,
+   "rulebook": 59,
+   "with_precedents": 61,
+   "overrides": 6,
+   "date": "2026-12-02",
    "rules": "v1.6"
   }
  ]
