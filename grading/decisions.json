@@ -65,6 +65,79 @@
         "gray_score": -0.25
       }
     },
+    "1129a-3": {
+      "verdict": "#86 Overfast-_ at fault",
+      "by": "staff",
+      "real": true,
+      "at_fault": [
+        "#86 Overfast-_"
+      ],
+      "severity": 5.0,
+      "note": "",
+      "votes": 1,
+      "agree": 100,
+      "parts": [
+        {
+          "t0": 13.4,
+          "t1": 14.0,
+          "real": true,
+          "verdict": "#86 Overfast-_ at fault",
+          "tags": [],
+          "kind": "Rear-end under braking on lap 1",
+          "note": "",
+          "drivers": [
+            {
+              "car": 2,
+              "name": "#69 Ayrton_Senna109",
+              "call": "clear"
+            },
+            {
+              "car": 4,
+              "name": "#86 Overfast-_",
+              "call": "fault",
+              "severity": 5
+            },
+            {
+              "car": 13,
+              "name": "#70 kintune zenko",
+              "call": "clear"
+            }
+          ]
+        }
+      ],
+      "kind": "Rear-end under braking on lap 1",
+      "drivers": [
+        {
+          "car": 2,
+          "name": "#69 Ayrton_Senna109"
+        },
+        {
+          "car": 4,
+          "name": "#86 Overfast-_"
+        },
+        {
+          "car": 13,
+          "name": "#70 kintune zenko"
+        }
+      ],
+      "track": "Baku",
+      "date": "2026-11-29",
+      "race_file": "Race_Baku_2026_11_29_15_02_52.json",
+      "recording": "2026-11-29_14-52-16_Baku_Race.gmtel.gz",
+      "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-29_14-52-16_Baku_Race?inc=13.4&car=2,4,13",
+      "engine": {
+        "rules": "v1.6",
+        "verdict": "#86 Overfast-_ at fault",
+        "rule": "AI",
+        "severity": 5,
+        "why": "Into T2 on lap 1 Overfast, never alongside (-1.05 m), closed 22 km/h onto Senna under braking (194 vs 172 km/h) and hit him; 0.5 s later Senna was pushed into Car #70 and spun, losing 3.2 s and nine places (P3->P12). Car behind owns a rear-end (rule 1); Senna was braking as on his own laps (100%). Expected lines: Lines also blame Senna for the second touch, but it came 0.5 s after he was hit from behind: aftermath of the first touch (GreMi G7).",
+        "at_fault": [
+          "#86 Overfast-_"
+        ],
+        "contacts": 3,
+        "gray_score": -0.1
+      }
+    },
     "1115a-1": {
       "verdict": "#19 toni2608 at fault",
       "by": "GreMi",
