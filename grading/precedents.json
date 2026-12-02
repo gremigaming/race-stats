@@ -1373,6 +1373,93 @@
     }
    ]
   },
+  "1129a-3a": {
+   "key": "2c2f2d49faaf",
+   "race_file": "Race_Baku_2026_11_29_15_02_52.json",
+   "parent": "1129a-3",
+   "part": 1,
+   "of": 1,
+   "by": "staff",
+   "track": "Baku",
+   "date": "2026-11-29",
+   "verdict": "#86 Overfast-_ at fault",
+   "severity": 5,
+   "note": "",
+   "tags": [],
+   "kind": "Rear-end under braking on lap 1",
+   "source": "grade",
+   "calls": {
+    "2": {
+     "name": "#69 Ayrton_Senna109",
+     "call": "clear"
+    },
+    "4": {
+     "name": "#86 Overfast-_",
+     "call": "fault",
+     "severity": 5
+    },
+    "13": {
+     "name": "#70 kintune zenko",
+     "call": "clear"
+    }
+   },
+   "recording": "2026-11-29_14-52-16_Baku_Race.gmtel.gz",
+   "t": 13.4,
+   "t1": 14.0,
+   "cars": [
+    2,
+    4,
+    13
+   ],
+   "contacts": [
+    {
+     "a": 2,
+     "b": 4,
+     "t": 13.3,
+     "x": {
+      "gap": 8.3,
+      "closing": 49,
+      "moved_front": 1.03,
+      "moved_back": 0.76,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 35,
+      "lost": 6,
+      "off": 0,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "back",
+     "rulebook": "back",
+     "rule": "V17",
+     "front": 2
+    },
+    {
+     "a": 2,
+     "b": 13,
+     "t": 13.9,
+     "x": {
+      "gap": 8.3,
+      "closing": 56,
+      "moved_front": -0.27,
+      "moved_back": 2.22,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 35,
+      "lost": 6,
+      "off": 0,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 13
+    }
+   ]
+  },
   "b1-01": {
    "key": "663789894ba2",
    "by": "GreMi",
@@ -6421,6 +6508,17 @@
    "rulebook": 59,
    "with_precedents": 61,
    "overrides": 6,
+   "date": "2026-12-02",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 95,
+   "inc_rulebook": 35,
+   "inc_with_precedents": 35,
+   "contacts": 136,
+   "rulebook": 61,
+   "with_precedents": 63,
+   "overrides": 4,
    "date": "2026-12-02",
    "rules": "v1.6"
   }
