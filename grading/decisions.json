@@ -1,6 +1,70 @@
 {
   "about": "Final calls on graded incidents (GreMi's grade, else the staff majority). Written by the staff page; the fault engine uses them as precedents.",
   "decisions": {
+    "1129a-2": {
+      "verdict": "#81 FPR_SAMUEL at fault",
+      "by": "staff",
+      "real": true,
+      "at_fault": [
+        "#81 FPR_SAMUEL"
+      ],
+      "severity": 6.0,
+      "note": "",
+      "votes": 1,
+      "agree": 100,
+      "parts": [
+        {
+          "t0": 155.8,
+          "t1": 156.0,
+          "real": true,
+          "verdict": "#81 FPR_SAMUEL at fault",
+          "tags": [],
+          "kind": "Rear-end",
+          "note": "",
+          "drivers": [
+            {
+              "car": 5,
+              "name": "#19 toni2608",
+              "call": "clear"
+            },
+            {
+              "car": 10,
+              "name": "#81 FPR_SAMUEL",
+              "call": "fault",
+              "severity": 6
+            }
+          ]
+        }
+      ],
+      "kind": "Rear-end",
+      "drivers": [
+        {
+          "car": 5,
+          "name": "#19 toni2608"
+        },
+        {
+          "car": 10,
+          "name": "#81 FPR_SAMUEL"
+        }
+      ],
+      "track": "Baku",
+      "date": "2026-11-29",
+      "race_file": "Race_Baku_2026_11_29_15_02_52.json",
+      "recording": "2026-11-29_14-52-16_Baku_Race.gmtel.gz",
+      "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-29_14-52-16_Baku_Race?inc=155.8&car=5,10",
+      "engine": {
+        "rules": "v1.6",
+        "verdict": "#81 FPR_SAMUEL at fault",
+        "rule": "AG",
+        "severity": 6,
+        "why": "GreMi's call (29 Nov grading page):",
+        "at_fault": [
+          "#81 FPR_SAMUEL"
+        ],
+        "contacts": 2,
+        "gray_score": -0.25
+      }
+    },
     "1115a-1": {
       "verdict": "#19 toni2608 at fault",
       "by": "GreMi",
