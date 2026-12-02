@@ -1460,6 +1460,93 @@
     }
    ]
   },
+  "1129a-5a": {
+   "key": "b7126d67afb7",
+   "race_file": "Race_Austria_2026_11_29_15_21_51.json",
+   "parent": "1129a-5",
+   "part": 1,
+   "of": 1,
+   "by": "staff",
+   "track": "Austria",
+   "date": "2026-11-29",
+   "verdict": "#81 FPR_SAMUEL at fault",
+   "severity": 4,
+   "note": "",
+   "tags": [],
+   "kind": "Rear-end under braking into T1 on lap 1",
+   "source": "grade",
+   "calls": {
+    "3": {
+     "name": "#2 Prijo_1926",
+     "call": "clear"
+    },
+    "6": {
+     "name": "#69 CryWoLi",
+     "call": "clear"
+    },
+    "10": {
+     "name": "#81 FPR_SAMUEL",
+     "call": "fault",
+     "severity": 4
+    }
+   },
+   "recording": "2026-11-29_15-12-31_Austria_Race.gmtel.gz",
+   "t": 10.5,
+   "t1": 11.0,
+   "cars": [
+    3,
+    6,
+    10
+   ],
+   "contacts": [
+    {
+     "a": 6,
+     "b": 10,
+     "t": 10.4,
+     "x": {
+      "gap": 12.0,
+      "closing": 39,
+      "moved_front": 0.0,
+      "moved_back": 0.0,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 13,
+      "lost": 0,
+      "off": 1,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "front",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 10
+    },
+    {
+     "a": 3,
+     "b": 6,
+     "t": 10.6,
+     "x": {
+      "gap": 2.5,
+      "closing": 25,
+      "moved_front": 1.23,
+      "moved_back": 0.35,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 16,
+      "lost": 0,
+      "off": 0,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 6
+    }
+   ]
+  },
   "b1-01": {
    "key": "663789894ba2",
    "by": "GreMi",
@@ -6518,6 +6605,17 @@
    "contacts": 136,
    "rulebook": 61,
    "with_precedents": 63,
+   "overrides": 4,
+   "date": "2026-12-02",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 96,
+   "inc_rulebook": 35,
+   "inc_with_precedents": 35,
+   "contacts": 138,
+   "rulebook": 62,
+   "with_precedents": 64,
    "overrides": 4,
    "date": "2026-12-02",
    "rules": "v1.6"
