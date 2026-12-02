@@ -138,6 +138,79 @@
         "gray_score": -0.1
       }
     },
+    "1129a-5": {
+      "verdict": "#81 FPR_SAMUEL at fault",
+      "by": "staff",
+      "real": true,
+      "at_fault": [
+        "#81 FPR_SAMUEL"
+      ],
+      "severity": 4.0,
+      "note": "",
+      "votes": 1,
+      "agree": 100,
+      "parts": [
+        {
+          "t0": 10.5,
+          "t1": 11.0,
+          "real": true,
+          "verdict": "#81 FPR_SAMUEL at fault",
+          "tags": [],
+          "kind": "Rear-end under braking into T1 on lap 1",
+          "note": "",
+          "drivers": [
+            {
+              "car": 3,
+              "name": "#2 Prijo_1926",
+              "call": "clear"
+            },
+            {
+              "car": 6,
+              "name": "#69 CryWoLi",
+              "call": "clear"
+            },
+            {
+              "car": 10,
+              "name": "#81 FPR_SAMUEL",
+              "call": "fault",
+              "severity": 4
+            }
+          ]
+        }
+      ],
+      "kind": "Rear-end under braking into T1 on lap 1",
+      "drivers": [
+        {
+          "car": 3,
+          "name": "#2 Prijo_1926"
+        },
+        {
+          "car": 6,
+          "name": "#69 CryWoLi"
+        },
+        {
+          "car": 10,
+          "name": "#81 FPR_SAMUEL"
+        }
+      ],
+      "track": "Austria",
+      "date": "2026-11-29",
+      "race_file": "Race_Austria_2026_11_29_15_21_51.json",
+      "recording": "2026-11-29_15-12-31_Austria_Race.gmtel.gz",
+      "replay": "https://gremigaming.github.io/race-stats/all/race/2026-11-29_15-12-31_Austria_Race?inc=10.5&car=3,6,10",
+      "engine": {
+        "rules": "v1.6",
+        "verdict": "#69 CryWoLi at fault",
+        "rule": "AI",
+        "severity": 5,
+        "why": "Into T1 on lap 1 CryWoLi, never alongside (-0.8 m), arrived 32 km/h faster than FPR_SAMUEL (184 km/h where the lines expect 161) and hit him, then bounced into Prijo 0.2 s later (aftermath). Losses 1.1-1.4 s each, Prijo also went off and lost a place. Rear-end at 30+ km/h is a 5 (ABU-15), one lower in the wet. Wet race (storm).",
+        "at_fault": [
+          "#69 CryWoLi"
+        ],
+        "contacts": 3,
+        "gray_score": -0.1
+      }
+    },
     "1115a-1": {
       "verdict": "#19 toni2608 at fault",
       "by": "GreMi",
