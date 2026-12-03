@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 6,
+ "pending": 7,
  "tracks": [
   {
    "track": "Melbourne",
@@ -5114,12 +5114,68 @@
        },
        "text": "Rear wing 36 → 38",
        "why": "More rear wing for a calmer rear in fast corners.",
+       "sessions": [
+        {
+         "file": "2026-12-03_20-19-05_Hungaroring_Race.gmtel.gz",
+         "date": "2026-12-03",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 79718,
+         "best": 78934,
+         "mean": 79718,
+         "run": 5,
+         "laps": 3,
+         "bb": 57
+        }
+       ],
+       "verdict": {
+        "result": "same",
+        "delta": -0.02,
+        "text": "No clear difference: average lap 1:19.718 against 1:19.734 on V2."
+       },
+       "slot": 37
+      },
+      {
+       "v": 4,
+       "base": 2,
+       "created": "2026-12-03",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 36,
+        "don": 100,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 28,
+        "farb": 2,
+        "rarb": 9,
+        "frh": 21,
+        "rrh": 42,
+        "bb": 57,
+        "bp": 95,
+        "fr": 28.2,
+        "fl": 28.2,
+        "rr": 21.0,
+        "rl": 21.0
+       },
+       "change": {
+        "bp": [
+         100,
+         95
+        ]
+       },
+       "text": "Brake pressure 100% → 95%",
+       "why": "Frequent lock-ups without ABS. A little less pressure gives more feel in the pedal. V3's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 37
+       }
       }
      ]
     },
