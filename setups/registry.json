@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 2,
+ "pending": 3,
  "tracks": [
   {
    "track": "Melbourne",
@@ -4532,12 +4532,68 @@
        },
        "text": "Rear wing 0 → 2",
        "why": "More rear grip against oversteer and wheelspin. Costs a little top speed. V2's change is undone (it didn't make the car faster).",
+       "sessions": [
+        {
+         "file": "2026-12-03_19-27-28_Spa_Race.gmtel.gz",
+         "date": "2026-12-03",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 108480,
+         "best": 107520,
+         "mean": 108480,
+         "run": 5,
+         "laps": 4,
+         "bb": 58
+        }
+       ],
+       "verdict": {
+        "result": "worse",
+        "delta": 0.57,
+        "text": "Worse: average lap 1:48.480 against 1:47.862 on V1 (0.618 s slower)."
+       },
+       "slot": 34
+      },
+      {
+       "v": 4,
+       "base": 1,
+       "created": "2026-12-03",
+       "saved": null,
+       "values": {
+        "fw": 24,
+        "rw": 0,
+        "don": 100,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 3,
+        "rarb": 8,
+        "frh": 21,
+        "rrh": 42,
+        "bb": 56,
+        "bp": 100,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 25.5,
+        "rl": 25.5
+       },
+       "change": {
+        "rrh": [
+         41,
+         42
+        ]
+       },
+       "text": "Rear ride height 41 → 42",
+       "why": "The rear floor still scrapes; a little higher. V3's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 34
+       }
       }
      ]
     },
