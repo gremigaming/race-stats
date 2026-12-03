@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 0,
+ "pending": 2,
  "tracks": [
   {
    "track": "Melbourne",
@@ -257,12 +257,68 @@
        },
        "text": "On-throttle diff 100% → 90%",
        "why": "A more open on-throttle diff for less wheelspin out of slow corners.",
+       "sessions": [
+        {
+         "file": "2026-12-03_19-09-43_Melbourne_Race.gmtel.gz",
+         "date": "2026-12-03",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 80101,
+         "best": 80101,
+         "mean": 81688,
+         "run": 5,
+         "laps": 4,
+         "bb": 57
+        }
+       ],
+       "verdict": {
+        "result": "worse",
+        "delta": 1.75,
+        "text": "Worse: quali lap 1:20.101 against 1:18.723 on V2 (1.378 s slower)."
+       },
+       "slot": 0
+      },
+      {
+       "v": 4,
+       "base": 2,
+       "created": "2026-12-03",
+       "saved": null,
+       "values": {
+        "fw": 47,
+        "rw": 17,
+        "don": 100,
+        "doff": 25,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 1,
+        "rarb": 14,
+        "frh": 21,
+        "rrh": 45,
+        "bb": 56,
+        "bp": 100,
+        "fr": 27.0,
+        "fl": 27.0,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "fw": [
+         45,
+         47
+        ]
+       },
+       "text": "Front wing 45 → 47",
+       "why": "More front wing for a sharper turn-in. V3's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 0
+       }
       }
      ]
     },
@@ -463,12 +519,68 @@
        },
        "text": "On-throttle diff 100% → 90%",
        "why": "A more open on-throttle diff for less wheelspin out of slow corners.",
+       "sessions": [
+        {
+         "file": "2026-12-03_19-09-43_Melbourne_Race.gmtel.gz",
+         "date": "2026-12-03",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 81688,
+         "best": 80101,
+         "mean": 81688,
+         "run": 5,
+         "laps": 4,
+         "bb": 57
+        }
+       ],
+       "verdict": {
+        "result": "worse",
+        "delta": 2.6,
+        "text": "Worse: average lap 1:21.688 against 1:19.621 on V2 (2.067 s slower)."
+       },
+       "slot": 1
+      },
+      {
+       "v": 4,
+       "base": 2,
+       "created": "2026-12-03",
+       "saved": null,
+       "values": {
+        "fw": 47,
+        "rw": 17,
+        "don": 100,
+        "doff": 25,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 1,
+        "rarb": 14,
+        "frh": 21,
+        "rrh": 45,
+        "bb": 57,
+        "bp": 100,
+        "fr": 27.0,
+        "fl": 27.0,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "fw": [
+         45,
+         47
+        ]
+       },
+       "text": "Front wing 45 → 47",
+       "why": "More front wing for a sharper turn-in. V3's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 1
+       }
       }
      ]
     },
