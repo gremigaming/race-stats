@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "live-ai-steward",
+    date: "2026-12-03",
+    type: "feat",
+    title: "Incidents judged during the race",
+    message:
+      "From 3 December an AI steward follows every race live and judges each incident while the race is still running: contacts, failed take-out attempts, big corner cuts, brake checks, weaving and unsafe rejoins. Nothing shows until it is judged, so a race may show a short \"Being judged\" banner on the Incidents page, and the calls appear within minutes of the flag.",
+    destination: "incidents",
+  },
+  {
     id: "sr-page-option-c",
     date: "2026-12-01",
     type: "feat",
