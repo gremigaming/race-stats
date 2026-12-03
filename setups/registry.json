@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 9,
+ "pending": 10,
  "tracks": [
   {
    "track": "Melbourne",
@@ -2925,6 +2925,61 @@
        "change": null,
        "text": "Starting setup",
        "why": "Derived from your race setup: +wings, softer, higher, open diff, less brake pressure.",
+       "sessions": [
+        {
+         "file": "2026-12-03_20-50-38_Monaco_Race.gmtel.gz",
+         "date": "2026-12-03",
+         "session": "race",
+         "osq": false,
+         "weather": 5,
+         "pace": 80025,
+         "best": 76470,
+         "mean": 80025,
+         "run": 5,
+         "laps": 3,
+         "bb": 58
+        }
+       ],
+       "verdict": {
+        "result": "baseline",
+        "text": "Starting point: 1:20.025 over 1 session."
+       }
+      },
+      {
+       "v": 2,
+       "base": 1,
+       "created": "2026-12-03",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 50,
+        "don": 70,
+        "doff": 25,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 35,
+        "rs": 7,
+        "farb": 1,
+        "rarb": 5,
+        "frh": 24,
+        "rrh": 46,
+        "bb": 56,
+        "bp": 95,
+        "fr": 24.0,
+        "fl": 24.0,
+        "rr": 21.0,
+        "rl": 21.0
+       },
+       "change": {
+        "don": [
+         75,
+         70
+        ]
+       },
+       "text": "On-throttle diff 75% → 70%",
+       "why": "Lots of wheelspin: a more open diff lets the rear wheels take the power.",
        "sessions": [],
        "verdict": {
         "result": "untested",
