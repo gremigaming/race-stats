@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 18,
+ "pending": 19,
  "tracks": [
   {
    "track": "Melbourne",
@@ -3198,6 +3198,19 @@
          "run": 1,
          "laps": 1,
          "bb": 59
+        },
+        {
+         "file": "2026-12-04_20-47-14_Catalunya_Race.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 76349,
+         "best": 76349,
+         "mean": 76919,
+         "run": 5,
+         "laps": 3,
+         "bb": 59
         }
        ],
        "verdict": {
@@ -3364,12 +3377,68 @@
        },
        "text": "Rear anti-roll bar 9 → 11",
        "why": "The front wing is already at 50, so a slightly stiffer rear anti-roll bar helps the car rotate.",
+       "sessions": [
+        {
+         "file": "2026-12-04_20-47-14_Catalunya_Race.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 76919,
+         "best": 76349,
+         "mean": 76919,
+         "run": 5,
+         "laps": 3,
+         "bb": 59
+        }
+       ],
+       "verdict": {
+        "result": "worse",
+        "delta": 1.48,
+        "text": "Worse: average lap 1:16.919 against 1:15.798 on V1 (1.121 s slower)."
+       },
+       "slot": 25
+      },
+      {
+       "v": 3,
+       "base": 1,
+       "created": "2026-12-04",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 35,
+        "don": 100,
+        "doff": 25,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 34,
+        "farb": 4,
+        "rarb": 9,
+        "frh": 21,
+        "rrh": 43,
+        "bb": 55,
+        "bp": 100,
+        "fr": 28.5,
+        "fl": 28.5,
+        "rr": 22.0,
+        "rl": 22.0
+       },
+       "change": {
+        "doff": [
+         30,
+         25
+        ]
+       },
+       "text": "Off-throttle diff 30% → 25%",
+       "why": "The car is reluctant to turn in; a slightly more open diff helps the nose into the corner. V2's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 25
+       }
       }
      ]
     },
