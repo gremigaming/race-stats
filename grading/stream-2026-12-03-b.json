@@ -1,0 +1,270 @@
+{
+ "title": "Stream 3 Dec · 5 picks",
+ "stream": "1203b",
+ "made": "2026-12-04",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1203b-1",
+   "pick": "low",
+   "track": "Monaco",
+   "date": "2026-12-03",
+   "type": "Racing incident",
+   "weather": "Storm",
+   "track_temp": 17,
+   "lap": 3,
+   "race_time": "4:25",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-03_20-50-38_Monaco_Race?inc=265.3&car=9,5",
+   "race_file": "Race_Monaco_2026_12_03_20_59_29.json",
+   "recording": "2026-12-03_20-50-38_Monaco_Race.gmtel.gz",
+   "t0": 265.3,
+   "t1": 265.3,
+   "contacts": [
+    {
+     "t": 265.3,
+     "a": 5,
+     "b": 9
+    }
+   ],
+   "drivers": [
+    {
+     "car": 9,
+     "name": "#65 ReekyStingray56"
+    },
+    {
+     "car": 5,
+     "name": "#49 Kivi"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Kivi at fault",
+    "rule": "V17",
+    "severity": 1,
+    "why": "Kivi ran into the car ahead (closing -46 km/h)",
+    "at_fault": [
+     "#49 Kivi"
+    ],
+    "contacts": 1,
+    "gray_score": 0.0
+   },
+   "claude": "Picked as the low-severity case. My call: Kivi at fault (rule V17: V17), severity 1, blame on #49 Kivi. What I saw: Kivi ran into the car ahead (closing -46 km/h). I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1203b-2",
+   "pick": "high",
+   "track": "Spa",
+   "date": "2026-12-03",
+   "type": "Racing incident",
+   "weather": "Light cloud",
+   "track_temp": 28,
+   "lap": 5,
+   "race_time": "8:56",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-03_19-27-28_Spa_Race?inc=536.5&car=7,8",
+   "race_file": "Race_Spa_2026_12_03_19_37_53.json",
+   "recording": "2026-12-03_19-27-28_Spa_Race.gmtel.gz",
+   "t0": 536.5,
+   "t1": 551.5,
+   "contacts": [
+    {
+     "t": 536.5,
+     "a": 7,
+     "b": 8
+    }
+   ],
+   "drivers": [
+    {
+     "car": 7,
+     "name": "#91 [PRAI SamSam"
+    },
+    {
+     "car": 8,
+     "name": "#21 ZenoK_22"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "ZenoK_22 at fault",
+    "rule": "V17",
+    "severity": 5,
+    "why": "ZenoK_22 moved 5.2 m towards the other car before the touch",
+    "at_fault": [
+     "#21 ZenoK_22"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: ZenoK_22 at fault (rule V17: V17), severity 5, blame on #21 ZenoK_22. What I saw: ZenoK_22 moved 5.2 m towards the other car before the touch. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1203b-3",
+   "pick": "gray",
+   "track": "Monaco",
+   "date": "2026-12-03",
+   "type": "Moved across alongside",
+   "weather": "Storm",
+   "track_temp": 17,
+   "lap": 1,
+   "race_time": "0:26",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-03_20-50-38_Monaco_Race?inc=26.6&car=3,8,2,5",
+   "race_file": "Race_Monaco_2026_12_03_20_59_29.json",
+   "recording": "2026-12-03_20-50-38_Monaco_Race.gmtel.gz",
+   "t0": 26.6,
+   "t1": 41.6,
+   "contacts": [
+    {
+     "t": 26.6,
+     "a": 3,
+     "b": 8
+    },
+    {
+     "t": 28.4,
+     "a": 2,
+     "b": 3
+    },
+    {
+     "t": 29.3,
+     "a": 3,
+     "b": 5
+    },
+    {
+     "t": 33.1,
+     "a": 2,
+     "b": 8
+    }
+   ],
+   "drivers": [
+    {
+     "car": 3,
+     "name": "#21 ZenoK_22"
+    },
+    {
+     "car": 8,
+     "name": "#19 toni2608"
+    },
+    {
+     "car": 2,
+     "name": "#69 Ayrton_Senna109"
+    },
+    {
+     "car": 5,
+     "name": "#49 Kivi"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "ZenoK_22 + Ayrton_Senna109 + toni2608 at fault",
+    "rule": "R8",
+    "severity": 3,
+    "why": "ZenoK_22 ran into the car ahead (closing 47 km/h); aftermath of the first contact, it cost time; but GreMi called a similar one (1102B-5, Las Vegas 2026-11-02) the car ahead at fault; toni2608 moved 1.8 m towards the other car before the touch",
+    "at_fault": [
+     "#21 ZenoK_22",
+     "#69 Ayrton_Senna109",
+     "#19 toni2608"
+    ],
+    "contacts": 4,
+    "gray_score": 1.48
+   },
+   "claude": "Picked because it's a gray area for me. My call: ZenoK_22 + Ayrton_Senna109 + toni2608 at fault (rule R8: shared fault), severity 3, blame on #21 ZenoK_22, #69 Ayrton_Senna109, #19 toni2608. What I saw: ZenoK_22 ran into the car ahead (closing 47 km/h); aftermath of the first contact, it cost time; but GreMi called a similar one (1102B-5, Las Vegas 2026-11-02) the car ahead at fault; toni2608 moved 1.8 m towards the other car before the touch. Why I'm not sure: more than one car gets the blame, and splitting it is a judgement call; the cars were 3.6 m apart along the track, right at the 4 m line between 'side by side' (the car moving over is to blame) and 'one behind the other' (the car behind is to blame); the worst slide was 23°, near the 20° where I count it as harm done."
+  },
+  {
+   "id": "1203b-4",
+   "pick": "gray",
+   "track": "Monaco",
+   "date": "2026-12-03",
+   "type": "Racing incident",
+   "weather": "Storm",
+   "track_temp": 17,
+   "lap": 1,
+   "race_time": "0:31",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-03_20-50-38_Monaco_Race?inc=31.1&car=10,1,7",
+   "race_file": "Race_Monaco_2026_12_03_20_59_29.json",
+   "recording": "2026-12-03_20-50-38_Monaco_Race.gmtel.gz",
+   "t0": 31.1,
+   "t1": 46.1,
+   "contacts": [
+    {
+     "t": 31.1,
+     "a": 1,
+     "b": 10
+    },
+    {
+     "t": 31.7,
+     "a": 1,
+     "b": 7
+    }
+   ],
+   "drivers": [
+    {
+     "car": 10,
+     "name": "#65 SAUZINI=EGY"
+    },
+    {
+     "car": 1,
+     "name": "#8 niet_Lars123"
+    },
+    {
+     "car": 7,
+     "name": "#9 zynwav"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "niet_Lars123 at fault",
+    "rule": "V17",
+    "severity": 3,
+    "why": "niet_Lars123 moved 1.9 m towards the other car before the touch",
+    "at_fault": [
+     "#8 niet_Lars123"
+    ],
+    "contacts": 2,
+    "gray_score": 1.12
+   },
+   "claude": "Picked because it's a gray area for me. My call: niet_Lars123 at fault (rule V17: V17), severity 3, blame on #8 niet_Lars123. What I saw: niet_Lars123 moved 1.9 m towards the other car before the touch. Why I'm not sure: the worst slide was 19°, near the 20° where I count it as harm done; its 2 contacts don't point the same way (niet_Lars123 at fault; Racing incident); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1203b-5",
+   "pick": "gray",
+   "track": "Singapore",
+   "date": "2026-12-03",
+   "type": "Not an incident",
+   "weather": "Light cloud",
+   "track_temp": 28,
+   "lap": 1,
+   "race_time": "0:47",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-03_20-02-09_Singapore_Race?inc=47.5&car=8,3",
+   "race_file": "Race_Singapore_2026_12_03_20_11_31.json",
+   "recording": "2026-12-03_20-02-09_Singapore_Race.gmtel.gz",
+   "t0": 47.5,
+   "t1": 47.5,
+   "contacts": [
+    {
+     "t": 47.5,
+     "a": 3,
+     "b": 8
+    }
+   ],
+   "drivers": [
+    {
+     "car": 8,
+     "name": "#9 zynwav"
+    },
+    {
+     "car": 3,
+     "name": "#69 Ayrton_Senna109"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Not an incident",
+    "rule": "R1",
+    "severity": 1,
+    "why": "nothing: nobody lost 1.0 s or was pushed off",
+    "at_fault": [],
+    "contacts": 1,
+    "gray_score": 0.8
+   },
+   "claude": "Picked because it's a gray area for me. My call: not an incident (rule R1: no incident (light tap or squeeze)), severity 1, blame on nobody. What I saw: nothing: nobody lost 1.0 s or was pushed off. Why I'm not sure: the car behind was closing at only 8 km/h, near the 7 km/h where I stop calling it 'ran into the back'."
+  }
+ ]
+}
