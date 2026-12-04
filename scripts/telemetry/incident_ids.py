@@ -65,13 +65,63 @@ HEADER = struct.Struct("<HBBBBBQfIIBB")
 MAGIC = b"GMTEL1\n"
 
 
-def session_uid(path):
+def raw_session_uid(path):
     """The game's session uid of a recording (.gmtel.gz), from its first record only."""
     try:
         with gzip.open(path, "rb") as f:
             data = f.read(len(MAGIC) + 3 + HEADER.size)
         if not data.startswith(MAGIC):
             return None
-        return f"{HEADER.unpack_from(data, len(MAGIC) + 3)[6]:016x}"
+        return HEADER.unpack_from(data, len(MAGIC) + 3)[6]
     except (OSError, EOFError, struct.error):
         return None
+
+
+# The game sometimes gives a later session the uid of an earlier one (3 Dec 2026: Monaco got Melbourne's
+# uid). A uid that comes back for another track or session type is that uid mixed with how many times it
+# came back, so every race keeps its own id. live/server.py (race-control-stats) does exactly the same.
+UID_MIX = 0x9E3779B97F4A7C15
+REC_NAME = re.compile(r"^(\d{4}-\d\d-\d\d_\d\d-\d\d-\d\d)_(.+)_([A-Za-z]+)$")
+_groups = {}
+
+
+def derive_uid(raw, k):
+    return raw if not k else raw ^ ((k * UID_MIX) & 0xFFFFFFFFFFFFFFFF)
+
+
+def _reuse_index(path, raw):
+    """How many times this uid already came back for another track/session before this recording."""
+    d = os.path.dirname(os.path.abspath(path))
+    if d not in _groups:
+        g = {}
+        for n in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+            if n.endswith(".gmtel.gz"):
+                u = raw_session_uid(os.path.join(d, n))
+                if u is not None:
+                    g.setdefault(u, []).append(n)
+        _groups[d] = g
+    names = _groups[d].get(raw) or []
+    me = os.path.basename(path)
+    if me not in names:
+        names = sorted(names + [me])
+    k, last = 0, None
+    for n in names:
+        m = REC_NAME.match(n.replace(".gmtel.gz", ""))
+        kind = (m.group(2), m.group(3)) if m else (n, "")
+        if last is not None and kind != last:
+            k += 1
+        last = kind
+        if n == me:
+            return k
+    return 0
+
+
+def session_uid(path):
+    """The race's id on the live server and the site: the game's session uid (16 hex digits), made
+    unique when the game reused it for a later session (see derive_uid)."""
+    raw = raw_session_uid(path)
+    if raw is None:
+        return None
+    return f"{derive_uid(raw, _reuse_index(path, raw)):016x}"
+
+

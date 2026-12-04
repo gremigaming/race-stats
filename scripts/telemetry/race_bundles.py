@@ -652,10 +652,10 @@ def race_summary(m):
 
 
 def session_uid(path):
-    """The game's session uid (16 hex digits): the live server publishes the same race under it."""
-    for h, _, _ in gmtel.records(path):
-        return f"{h[6]:016x}"
-    return None
+    """The game's session uid (16 hex digits): the live server publishes the same race under it
+    (made unique when the game reused a uid: incident_ids.session_uid, same rule as live/server.py)."""
+    import incident_ids
+    return incident_ids.session_uid(path)
 
 
 VERDICT_KEYS = ("verdict", "at_fault", "rule", "severity", "why")

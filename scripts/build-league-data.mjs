@@ -737,6 +737,23 @@ const viewerNames = {};
 // Shown names too: the recordings only carry a name when the driver's telemetry is public (older
 // bundles and the live server's copies), the race file has it whenever the game shows it.
 const slotsByFile = new Map(firstPass.map((s) => [s.name, s.slots]));
+// The game sometimes reuses a session uid for a later race (3 Dec 2026: Monaco got Melbourne's). Such a
+// race is published under the uid mixed with how often it came back (scripts/telemetry/incident_ids.py
+// derive_uid, live/server.py in race-control-stats), so its names go under that id too.
+const fileTrack = (f) => f.replace(/^Race_(\d+_)?/, "").replace(/_\d{4}(_\d\d){5}\.json$/, "");
+const byUid = new Map();
+for (const [file, uid] of [...captureOf].sort((a, b) => (a[0].slice(-24) < b[0].slice(-24) ? -1 : 1)))
+  byUid.set(uid, [...(byUid.get(uid) ?? []), file]);
+for (const files of byUid.values()) {
+  let k = 0;
+  files.forEach((file, i) => {
+    if (i && fileTrack(file) !== fileTrack(files[i - 1])) k++;
+    if (!k) return;
+    const raw = BigInt(`0x${captureOf.get(file)}`);
+    const mixed = raw ^ ((BigInt(k) * 0x9E3779B97F4A7C15n) & 0xFFFFFFFFFFFFFFFFn);
+    captureOf.set(file, mixed.toString(16).padStart(16, "0"));
+  });
+}
 for (const [file, uid] of captureOf) {
   const cars = {};
   for (const [ix, slot] of Object.entries(slotsByFile.get(file) ?? {}))
