@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 10,
+ "pending": 11,
  "tracks": [
   {
    "track": "Melbourne",
@@ -7700,12 +7700,68 @@
        },
        "text": "Rear springs 17 → 30",
        "why": "The soft rear lets the floor scrape. 30 keeps it off the ground and makes laps more consistent.",
+       "sessions": [
+        {
+         "file": "2026-12-04_19-12-12_Mexico_OSQ.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "quali",
+         "osq": true,
+         "weather": 1,
+         "pace": 77190,
+         "best": 77190,
+         "mean": 77190,
+         "run": 1,
+         "laps": 1,
+         "bb": 59
+        }
+       ],
+       "verdict": {
+        "result": "worse",
+        "delta": 0.34,
+        "text": "Worse: quali lap 1:17.190 against 1:16.927 on V1 (0.263 s slower)."
+       },
+       "slot": 57
+      },
+      {
+       "v": 3,
+       "base": 1,
+       "created": "2026-12-04",
+       "saved": null,
+       "values": {
+        "fw": 48,
+        "rw": 35,
+        "don": 100,
+        "doff": 30,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 37,
+        "rs": 17,
+        "farb": 13,
+        "rarb": 8,
+        "frh": 23,
+        "rrh": 41,
+        "bb": 55,
+        "bp": 100,
+        "fr": 24.2,
+        "fl": 24.2,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "rw": [
+         32,
+         35
+        ]
+       },
+       "text": "Rear wing 32 → 35",
+       "why": "More rear grip against oversteer and wheelspin. Costs a little top speed. V2's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 57
+       }
       }
      ]
     },
