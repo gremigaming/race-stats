@@ -67,9 +67,7 @@ python3 scripts/ai_steward/live.py done <race_uid>     # prints "missing": [] wh
 If anything is missing (a candidate without a call, a game contact in no judged incident, the scan not at
 the end), fix it and run `done` again. The site shows the race with your calls a few seconds after it passes.
 
-Then keep a copy for the Pages build: save the server's file (`curl -H "Authorization: Bearer $STEWARD_TOKEN"
-https://live.gremigaming.com/steward/calls/<race_uid>`) as `grading/ai-steward/live/<race_uid>.json`, commit
-("Live steward calls <track>") and push to main (`git pull --rebase` first). If the push is refused, say so in
-your last message; the live site already has the calls.
+That's all: the Pages build reads judged races straight from the live server
+(`/steward/judged`), so there is nothing to commit or push. Don't change any files in the repo.
 
 Never change `grading/frozen-calls.json`, `grading/decisions.json` or `races/`. Never re-judge an old race.

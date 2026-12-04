@@ -57,6 +57,25 @@ def track_of_save(file):
     return re.sub(r"^Race_(2_)?|_(Just_in_case|Manual)$", "", t).lower()
 
 
+PUBLIC = os.environ.get('STEWARD_PUBLIC_URL', 'https://live.gremigaming.com/steward/judged')
+
+
+def public_files():
+    """Judged races straight from the live server (public once judged), so the Pages build does not
+    depend on the routine pushing its copy to GitHub. Not used on the server itself (STEWARD_DIR)."""
+    if os.environ.get('STEWARD_DIR') or not PUBLIC:
+        return {}
+    import urllib.request
+    try:
+        req = urllib.request.Request(PUBLIC, headers={'User-Agent': 'race-stats-build'})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            got = json.load(r)
+        return {u: x for u, x in got.items() if isinstance(x, dict) and x.get('uid') == u}
+    except Exception as ex:
+        print('live steward calls: live server not reachable, using the repo copies only:', ex)
+        return {}
+
+
 def steward_files():
     out = {}
     for d in (REPO_CALLS, os.environ.get('STEWARD_DIR')):     # the server's own copy wins (newest)
@@ -67,6 +86,8 @@ def steward_files():
                 continue
             if x.get('uid'):
                 out[x['uid']] = x
+        if d == REPO_CALLS:
+            out.update(public_files())   # the live server's judged copy beats a repo copy
     return out
 
 
@@ -135,7 +156,7 @@ def main():
     if not day:
         print('live steward calls: off (no STEWARD_LIVE_FROM / live-from.txt)')
         return
-    import gmtel, incident_replays as ir
+    import incident_ids, incident_replays as ir
     try:
         frozen = json.load(open(FROZEN, encoding='utf-8'))['races']
     except (OSError, ValueError, KeyError):
@@ -154,7 +175,7 @@ def main():
         if v and v.get('recording'):
             p = os.path.join(cache, v['recording'])
             if os.path.exists(p):
-                uid = gmtel.session_uid(p)
+                uid = incident_ids.session_uid(p)
             off = v.get('offset')
         if uid is None:   # no recording from the PC: the live session with the same track that started before the save
             c = [x for x in st.values() if (x.get('track') or '').lower().replace(' ', '_') == track_of_save(file)
