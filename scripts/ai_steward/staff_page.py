@@ -39,7 +39,7 @@ def _live(date):
         calls = files[r['sid']].get('calls') or {}
         for inc in r['incidents']:
             cid = (inc.get('ai') or {}).get('id')
-            if cid in calls:
+            if cid in calls and 'GreMi review' not in json.dumps(inc):   # GreMi already ruled on it: not a staff question, and the live copy is stale
                 out[inc['id']] = (f, r, inc, calls[cid], SP.roster(f))
     return out
 
