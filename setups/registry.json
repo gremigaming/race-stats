@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 20,
+ "pending": 21,
  "tracks": [
   {
    "track": "Melbourne",
@@ -10249,12 +10249,68 @@
        },
        "text": "Rear wing 23 → 25",
        "why": "More rear wing for a calmer rear in fast corners.",
+       "sessions": [
+        {
+         "file": "2026-12-04_21-05-20_Abu_Dhabi_Race.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 87256,
+         "best": 85844,
+         "mean": 87256,
+         "run": 5,
+         "laps": 4,
+         "bb": 59
+        }
+       ],
+       "verdict": {
+        "result": "worse",
+        "delta": 0.88,
+        "text": "Worse: average lap 1:27.256 against 1:26.491 on V2 (0.765 s slower)."
+       },
+       "slot": 70
+      },
+      {
+       "v": 4,
+       "base": 2,
+       "created": "2026-12-04",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 23,
+        "don": 100,
+        "doff": 20,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 18,
+        "rarb": 1,
+        "frh": 21,
+        "rrh": 44,
+        "bb": 54,
+        "bp": 95,
+        "fr": 27.5,
+        "fl": 27.5,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "bp": [
+         100,
+         95
+        ]
+       },
+       "text": "Brake pressure 100% → 95%",
+       "why": "Frequent lock-ups without ABS. A little less pressure gives more feel in the pedal. V3's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 70
+       }
       }
      ]
     },
