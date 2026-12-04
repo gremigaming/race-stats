@@ -13,6 +13,7 @@ Judge exactly as `STEWARD.md` says (read it, then `brief/gremi-general-rules.jso
 ```bash
 cd race-stats            # the repo; race-stats-maps must sit next to it (track maps)
 export STEWARD_WORK=/tmp/ai-steward/      # STEWARD_TOKEN comes from the environment
+python3 -c 'import numpy, PIL' 2>/dev/null || pip install -q numpy pillow   # the scan needs both
 python3 scripts/ai_steward/live.py sessions           # the race should show as RUNNING
 nohup python3 scripts/ai_steward/live.py follow <race_uid> > /tmp/ai-steward/follow.log 2>&1 &
 ```
