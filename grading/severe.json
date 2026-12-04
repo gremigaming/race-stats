@@ -1,8 +1,57 @@
 {
- "title": "Severity 7+ · every one (69)",
+ "title": "Severity 7+ · every one (70)",
  "stream": "severe",
  "rules": "v1.4",
  "incidents": [
+  {
+   "id": "sev-12032002-225",
+   "pick": "severe",
+   "track": "Singapore",
+   "date": "2026-12-03",
+   "type": "Dive not alongside at T4, then hit SamSam on exit",
+   "track_temp": 28,
+   "lap": 1,
+   "race_time": "0:22",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-03_20-02-09_Singapore_Race?inc=22.5&car=4,5,11",
+   "race_file": "Race_Singapore_2026_12_03_20_11_31.json",
+   "recording": "2026-12-03_20-02-09_Singapore_Race.gmtel.gz",
+   "t0": 22.5,
+   "t1": 24.0,
+   "contacts": [
+    {
+     "t": 23.6,
+     "a": 5,
+     "b": 4
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#91 [PRA] SamSam"
+    },
+    {
+     "car": 5,
+     "name": "#21 ZenoK_22"
+    },
+    {
+     "car": 11,
+     "name": "#8 Stepino81"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "ZenoK_22 at fault",
+    "rule": "AI",
+    "severity": 7,
+    "why": "ZenoK_22 dived from far back (overlap -23 m 2 s before, 0.67 m at contact, closing 20 km/h) into Stepino81 who owned the line (Stepino slid 19 deg, 4->9); unsettled from his own hit (slip 13 deg) he then moved 5.4 m into SamSam on the exit, SamSam spun and fell 8->13.",
+    "at_fault": [
+     "#21 ZenoK_22"
+    ],
+    "contacts": 1,
+    "gray_score": -0.35
+   },
+   "claude": "In the list because it's severity 7+. My call: ZenoK_22 at fault (rule AI: AI), severity 7, blame on #21 ZenoK_22. What I saw: ZenoK_22 dived from far back (overlap -23 m 2 s before, 0.67 m at contact, closing 20 km/h) into Stepino81 who owned the line (Stepino slid 19 deg, 4->9); unsettled from his own hit (slip 13 deg) he then moved 5.4 m into SamSam on the exit, SamSam spun and fell 8->13.. I'm fairly confident: 3 cars are involved, so the first move is hard to pick out."
+  },
   {
    "id": "sev-11281518-404",
    "pick": "severe",
@@ -3339,5 +3388,5 @@
    "claude": "In the list because it's severity 7+. My call: daris_2190 at fault (rule R10: kept full throttle into a braking car), severity 10, blame on #21 daris_2190. What I saw: daris_2190 kept full throttle for 1.0 s after hitting DDRK, pushing it along. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
   }
  ],
- "made": "2026-11-30"
+ "made": "2026-12-04"
 }
