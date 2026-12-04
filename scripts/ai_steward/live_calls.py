@@ -135,6 +135,16 @@ def convert(calls, off, names):
             contacts = [k for k in contacts if not (k['at_fault'] == [car])] + [dict(
                 a=car, b=other, t=at, rule='AI', severity=sev, at_fault=[car],
                 verdict=f"{names(car)} at fault", why=typ)]
+        # a shared touch no longer counts for a driver with his own fault row: his own severity is his
+        # (3 Dec Spa: Yeetmendab's own 3 lost to the shared touch's 5, GreMi review 4 Dec 2026)
+        mine_ = {f[0] for f in faults}
+        for k in contacts:
+            if len(k['at_fault']) > 1 and set(k['at_fault']) & mine_:
+                k['at_fault'] = [x for x in k['at_fault'] if x not in mine_]
+                if k['at_fault']:
+                    k['verdict'] = ' + '.join(names(x) for x in k['at_fault']) + ' at fault'
+                else:
+                    k.update(severity=0, verdict='racing incident')
         if not contacts:
             contacts = [dict(a=cars[0], b=cars[1], t=round(t0 + off, 2), rule='AI', severity=0, at_fault=[], verdict='racing incident', why='')]
         blamed = {k['t'] for k in contacts if k['at_fault']}  # no 'racing incident' row beside a fault call (GreMi, 1 Dec 2026)

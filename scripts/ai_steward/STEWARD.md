@@ -89,7 +89,8 @@ Judge the WHOLE incident: every touch. A later touch can be the fault even when 
 ### Severity (0-10) and penalty points
 Per at-fault driver, per touch (GreMi 29 Nov: "a normal crash should be a 5, a somewhat bigger crash a 6,
 7 and 8 pretty big crashes"): 1-2 = tiny hit when room was left, nobody lost real time; felt faults are at
-least 4 (a light felt tap from behind or a squeeze); 5 = a normal crash: pushed off / spun, real time lost;
+least 4 when the other car lost real time or a place (a felt tap from behind or a squeeze;
+no contact or almost no harm = 3, see 4 Dec); 5 = a normal crash: pushed off / spun, real time lost;
 6 = a bigger crash, big hit at speed or reckless; 7-8 = pretty big crashes: wrecks a car, divebomb from far
 back; 9-10 = deliberate / dangerous. (This is one step above the scale used before 29 Nov; the calls of
 15-29 Nov were moved up one step on 29 Nov.) Wet race: one lower.
@@ -103,14 +104,29 @@ Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settin
 |---|---|---|---|---|---|---|---|---|---|---|
 | points | 0 | -0.5 | -1 | -3 | -5 | -8 | -12 | -18 | -25 | -35 |
 
-### GreMi's 1 Dec rulings (newest, these win)
+### GreMi's 4 Dec rulings (newest, these win over everything below)
+GreMi reviewed the 3 Dec calls ("some drivers are hit a little too hard") and agreed to lower these:
+- No contact, or the victim lost almost nothing (under ~0.5 s, no place, no spin): sev 3, not 4. That covers an
+  unsafe rejoin that the other car avoided, a light touch, and a move into a car that only spun the mover himself.
+- Both to blame (two-sided fight, both too eager, lap 1 packs): 3 each, not 4 each. Only go higher for the
+  driver who clearly did more and caused real harm (lap 1 drifting together: toni 5, #13 3).
+- Small moves: a move under ~1 m toward a car that is not alongside (still behind) = sev 3. A move of ~0.6 m on
+  an exit where both cars slide = `ri`. If the other car holding its line would still have missed by only
+  ~0.2 m, that driver is not to blame.
+- Sev 6 or more only with clear intent or big harm (a hit at ~280 km/h, a car wrecked, ~20 s lost). A big
+  harm crash without intent is 6, not 7 (ZenoK's dive that spun SamSam). Too fast into a corner without intent = 5.
+- Weaving / slipstream games need a CLOSE car: nearest car ~10 m behind is not close, nobody is blocked -> no call.
+- Every at-fault driver gets his OWN severity (Lars 4 / Yeet 3 at Spa); never give a driver the shared touch's
+  severity when his own is lower.
+
+### GreMi's 1 Dec rulings
 - Reaction time: drivers need time to react. A car that suddenly snaps, slides or swerves into another car less
   than ~0.5-1 s before the touch leaves the other driver no time; "did nothing to avoid it" is then no fault
   (1128-SIL2-09: Prijo snapped 35 deg at the start, touch 0.4 s later -> `ri`, not the car alongside).
 - Always check whether each driver was in control before blaming: the car's angle to the track (heading/slip)
   and the steering (opposite lock = catching a slide). A car out of control caused the situation.
 
-### GreMi's 29 Nov rulings (newest, these win)
+### GreMi's 29 Nov rulings
 - Attacker not alongside enough (front wheels not level with the other's rear wheels) must back out: attacker at
   fault even when the car ahead also did something wrong; a car braking for no reason in front is ALSO at fault
   -> `both` (MEL-03, sev 4 each).

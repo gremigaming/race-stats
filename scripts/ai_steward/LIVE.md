@@ -44,7 +44,8 @@ What each kind means and how GreMi wants it judged:
   (`other_reaction`: extra brake, steering away, wheels off) or ended up inches away (`min_gap_m`).
   **A clear attempt to take the other car out gets the full penalty, the same severity as if it had hit**
   (GreMi). A normal defensive move, both drifting together, or no clear intent: `none`.
-- `brakecheck` / `lift` / `weave`: driving games in front of a close car on a straight (brake where nobody
+- `brakecheck` / `lift` / `weave`: driving games in front of a close car on a straight (close = right behind, a few car
+  lengths, really held up; nearest car ~10 m or more behind = nobody blocked = `none`, GreMi 4 Dec) (brake where nobody
   brakes, lifting on a full-throttle straight, 3+ direction changes). Reckless when it is clearly on purpose:
   sev ~6 (GreMi's Monza rulings: slipstream games ~6). Lifting with a problem / after a mistake: `none`.
 - `unsafe_rejoin`: a car came back from off track into the path of a car close behind that had to react.
