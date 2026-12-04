@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 21,
+ "pending": 22,
  "tracks": [
   {
    "track": "Melbourne",
@@ -8865,6 +8865,61 @@
        "change": null,
        "text": "Starting setup",
        "why": "Derived from your race setup: +wings, softer, higher, open diff, less brake pressure.",
+       "sessions": [
+        {
+         "file": "2026-12-04_21-23-14_Brazil_Race2.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "race",
+         "osq": false,
+         "weather": 5,
+         "pace": 92808,
+         "best": 90319,
+         "mean": 92808,
+         "run": 5,
+         "laps": 4,
+         "bb": 58
+        }
+       ],
+       "verdict": {
+        "result": "baseline",
+        "text": "Starting point: 1:32.808 over 1 session."
+       }
+      },
+      {
+       "v": 2,
+       "base": 1,
+       "created": "2026-12-04",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 33,
+        "don": 75,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 35,
+        "rs": 11,
+        "farb": 1,
+        "rarb": 2,
+        "frh": 25,
+        "rrh": 49,
+        "bb": 53,
+        "bp": 95,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 22.0,
+        "rl": 22.0
+       },
+       "change": {
+        "rw": [
+         30,
+         33
+        ]
+       },
+       "text": "Rear wing 30 → 33",
+       "why": "More rear grip against oversteer and wheelspin. Costs a little top speed.",
        "sessions": [],
        "verdict": {
         "result": "untested",
