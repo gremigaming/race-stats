@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 19,
+ "pending": 20,
  "tracks": [
   {
    "track": "Melbourne",
@@ -10013,12 +10013,68 @@
        },
        "text": "Front ride height 21 → 22",
        "why": "The front hits the ground under hard braking.",
+       "sessions": [
+        {
+         "file": "2026-12-04_21-01-55_Abu_Dhabi_OSQ.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "quali",
+         "osq": true,
+         "weather": 0,
+         "pace": 84818,
+         "best": 84818,
+         "mean": 84818,
+         "run": 1,
+         "laps": 1,
+         "bb": 60
+        }
+       ],
+       "verdict": {
+        "result": "better",
+        "delta": -0.18,
+        "text": "Better: quali lap 1:24.818 against 1:24.972 on V2 (0.154 s faster)."
+       },
+       "slot": 69
+      },
+      {
+       "v": 4,
+       "base": 3,
+       "created": "2026-12-04",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 23,
+        "don": 100,
+        "doff": 20,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 18,
+        "rarb": 1,
+        "frh": 22,
+        "rrh": 44,
+        "bb": 54,
+        "bp": 95,
+        "fr": 27.5,
+        "fl": 27.5,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "bp": [
+         100,
+         95
+        ]
+       },
+       "text": "Brake pressure 100% → 95%",
+       "why": "Frequent lock-ups without ABS. A little less pressure gives more feel in the pedal.",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 69
+       }
       }
      ]
     },
