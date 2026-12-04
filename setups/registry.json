@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 16,
+ "pending": 18,
  "tracks": [
   {
    "track": "Melbourne",
@@ -1981,12 +1981,68 @@
        },
        "text": "Front wing 14 → 17",
        "why": "More front grip against the mid-corner understeer.",
+       "sessions": [
+        {
+         "file": "2026-12-04_20-28-07_Jeddah_Race.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 93360,
+         "best": 92834,
+         "mean": 93360,
+         "run": 5,
+         "laps": 3,
+         "bb": 56
+        }
+       ],
+       "verdict": {
+        "result": "worse",
+        "delta": 0.17,
+        "text": "Worse: average lap 1:33.360 against 1:33.197 on V1 (0.163 s slower)."
+       },
+       "slot": 13
+      },
+      {
+       "v": 3,
+       "base": 1,
+       "created": "2026-12-04",
+       "saved": null,
+       "values": {
+        "fw": 14,
+        "rw": 13,
+        "don": 85,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.02,
+        "rt": 0.12,
+        "fs": 41,
+        "rs": 10,
+        "farb": 10,
+        "rarb": 18,
+        "frh": 23,
+        "rrh": 49,
+        "bb": 58,
+        "bp": 100,
+        "fr": 23.7,
+        "fl": 23.7,
+        "rr": 22.4,
+        "rl": 22.4
+       },
+       "change": {
+        "rw": [
+         11,
+         13
+        ]
+       },
+       "text": "Rear wing 11 → 13",
+       "why": "More rear wing for a calmer rear in fast corners. V2's change is undone (it didn't make the car faster).",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 13
+       }
       }
      ]
     },
@@ -3129,12 +3185,68 @@
        },
        "text": "Rear anti-roll bar 9 → 11",
        "why": "The front wing is already at 50, so a slightly stiffer rear anti-roll bar helps the car rotate.",
+       "sessions": [
+        {
+         "file": "2026-12-04_20-44-19_Catalunya_OSQ.gmtel.gz",
+         "date": "2026-12-04",
+         "session": "quali",
+         "osq": true,
+         "weather": 2,
+         "pace": 74801,
+         "best": 74801,
+         "mean": 74801,
+         "run": 1,
+         "laps": 1,
+         "bb": 59
+        }
+       ],
+       "verdict": {
+        "result": "better",
+        "delta": -9.24,
+        "text": "Better: quali lap 1:14.801 against 1:22.413 on V1 (7.612 s faster)."
+       },
+       "slot": 24
+      },
+      {
+       "v": 3,
+       "base": 2,
+       "created": "2026-12-04",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 35,
+        "don": 100,
+        "doff": 25,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 34,
+        "farb": 4,
+        "rarb": 11,
+        "frh": 21,
+        "rrh": 43,
+        "bb": 55,
+        "bp": 100,
+        "fr": 28.5,
+        "fl": 28.5,
+        "rr": 22.0,
+        "rl": 22.0
+       },
+       "change": {
+        "doff": [
+         30,
+         25
+        ]
+       },
+       "text": "Off-throttle diff 30% → 25%",
+       "why": "The car is reluctant to turn in; a slightly more open diff helps the nose into the corner.",
        "sessions": [],
        "verdict": {
         "result": "untested",
         "text": "Not driven yet."
-       },
-       "slot": 24
+       }
       }
      ]
     },
