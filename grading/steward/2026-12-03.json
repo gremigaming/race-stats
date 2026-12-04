@@ -1,0 +1,386 @@
+{
+ "stream": "2026-12-03",
+ "title": "Staff grading · 3 Dec stream",
+ "approved": false,
+ "races": [
+  "3 Dec Spa",
+  "3 Dec Monza",
+  "3 Dec Hungaroring",
+  "3 Dec Singapore"
+ ],
+ "items": [
+  {
+   "id": "1203-SPA-07",
+   "race": "3 Dec Spa",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "niet_Lars123",
+    "Yeetmendab"
+   ],
+   "drivers": [
+    "niet_Lars123",
+    "Yeetmendab"
+   ],
+   "start": "4:21.3",
+   "end": "4:21.5",
+   "ntouch": 1,
+   "type": "Side by side, inside car squeezed, outside car off line",
+   "conf": "low confidence",
+   "reason": "Fully side by side (overlap 4-5 m for 1 s): niet_Lars123 moved 1.7 m toward Yeetmendab, while Yeetmendab sat 1.46 m off his expected line toward Lars and was sliding 8.7 deg; neither hold-line sim avoids the touch. Yeetmendab spun (166 deg), went off 3.5 s and lost 2 places. Both, Lars 5 / Yeet 3 (BAK-22).",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "niet_Lars123",
+      "Yeetmendab"
+     ],
+     "sev": 5,
+     "persev": {
+      "niet_Lars123": 5,
+      "Yeetmendab": 3
+     },
+     "pertype": {
+      "niet_Lars123": "Squeezed a car level alongside",
+      "Yeetmendab": "Held a line 1.5 m off toward the inside car"
+     },
+     "label": "At fault: niet_Lars123 sev 5, Yeetmendab sev 3",
+     "type": "Squeezed a car level alongside",
+     "txt": "4:21.3: niet_Lars123 and Yeetmendab touch. Side by side squeeze.",
+     "pair": [
+      "niet_Lars123",
+      "Yeetmendab"
+     ]
+    }
+   ],
+   "results": [
+    "niet_Lars123: niet_Lars123 (inside) moved 1.7 m toward Yeetmendab who was fully level (overlap 4-5 m); Yeetmendab spun 166 deg",
+    "Yeetmendab: Yeetmendab was 1.46 m off his expected line toward Lars and already sliding 8.7 deg, with 1.1 m left outside"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1203-SPA-07&sid=3fb01dad93acfebe",
+   "drv": [
+    {
+     "name": "niet_Lars123",
+     "sevs": [
+      5
+     ],
+     "total": 5,
+     "pts": -5
+    },
+    {
+     "name": "Yeetmendab",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 5,
+   "ipts": -6,
+   "group": "Who moved",
+   "ask": "Lars and Yeetmendab were fully side by side, Lars moved towards Yeet and Yeet spun and lost 2 places. I gave both the blame (Lars sev 5, Yeet sev 3). Both at fault, or only Lars?",
+   "context": "Why I am not sure: Low confidence. Lars moved 1.7 m towards Yeet, but Yeet was already 1.5 m off his own line towards Lars and sliding before the touch, and neither car holding its line avoids the contact in the sim."
+  },
+  {
+   "id": "1203-MZA-01",
+   "race": "3 Dec Monza",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "toni2608",
+    "Car #13"
+   ],
+   "drivers": [
+    "toni2608",
+    "Car #13",
+    "Car #9"
+   ],
+   "start": "0:08.5",
+   "end": "0:10.9",
+   "ntouch": 3,
+   "type": "Side by side on the start straight, then a move across into T2",
+   "conf": "low confidence",
+   "reason": "Lap 1 start: toni and #13 drifted together side by side on the straight (#13 1.03 m, toni 0.29 m off line; raw toni 0.72 m) and #13 spun P1->P9. 1.8 s later toni moved 1.95 m beyond his line onto #9 into T2 (toni holding line = 2.6 m gap), #9 spun 97 deg. Lap 1, #9 was not fully alongside, so 4 per move.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "toni2608",
+      "Car #13"
+     ],
+     "sev": 6,
+     "persev": {
+      "toni2608": 6,
+      "Car #13": 4
+     },
+     "pertype": {
+      "toni2608": "Drifted into car alongside, then moved across into a car into T2",
+      "Car #13": "Drifted into car alongside on the start straight"
+     },
+     "label": "At fault: toni2608 sev 6, Car #13 sev 4",
+     "type": "Drifted into car alongside, then moved across into a car into T2",
+     "txt": "0:08.5: toni2608 and Car #13 touch. Both drifted together side by side on the straight.",
+     "pair": [
+      "toni2608",
+      "Car #13"
+     ]
+    },
+    {
+     "v": "fault",
+     "who": [
+      "toni2608"
+     ],
+     "sev": 6,
+     "persev": {
+      "toni2608": 6
+     },
+     "pertype": {
+      "toni2608": "Drifted into car alongside, then moved across into a car into T2"
+     },
+     "label": "At fault: toni2608 sev 6",
+     "type": "Drifted into car alongside, then moved across into a car into T2",
+     "txt": "0:10.2: toni2608 and Car #9 touch. Moved across onto a car close behind on the run to T2.",
+     "pair": [
+      "toni2608",
+      "Car #9"
+     ]
+    },
+    {
+     "v": "fault",
+     "who": [
+      "toni2608"
+     ],
+     "sev": 6,
+     "persev": {
+      "toni2608": 6
+     },
+     "pertype": {
+      "toni2608": "Drifted into car alongside, then moved across into a car into T2"
+     },
+     "label": "At fault: toni2608 sev 6",
+     "type": "Drifted into car alongside, then moved across into a car into T2",
+     "txt": "0:10.9: toni2608 and Car #9 touch. Same move continued under braking.",
+     "pair": [
+      "toni2608",
+      "Car #9"
+     ]
+    }
+   ],
+   "results": [
+    "toni2608: Start straight: toni moved 0.72 m toward #13 (raw) as they ran side by side 1.9 m apart; into T2 toni moved 1.95 m off his expected line onto #9 (holding line gave 2.6 m clearance) and #9 spun.",
+    "Car #13: #13 was 1.03 m off its expected line toward toni with toni alongside (overlap 1.8 m); both drifted together, #13 spun and fell P1 to P9."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1203-MZA-01&sid=6675869fb20b0245",
+   "drv": [
+    {
+     "name": "toni2608",
+     "sevs": [
+      6
+     ],
+     "total": 6,
+     "pts": -8
+    },
+    {
+     "name": "Car #13",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    }
+   ],
+   "isev": 6,
+   "ipts": -11,
+   "group": "Lap 1",
+   "ask": "Lap 1 at Monza: toni and car #13 drifted together on the straight (#13 spun from P1 to P9), and 1.8 s later toni moved onto car #9 into T2 and #9 spun. I gave toni sev 6 and #13 sev 4. Is that right, or is the first touch a racing incident?",
+   "context": "Why I am not sure: Low confidence. Two touches close together on lap 1. On the straight both cars were close to their lines (#13 1.0 m off, toni 0.3 m), so the first touch could be shared or nobody's fault; only the T2 move by toni (2 m beyond his line) is clear."
+  },
+  {
+   "id": "1203-HUN-04",
+   "race": "3 Dec Hungaroring",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "Alexowitsh77"
+   ],
+   "drivers": [
+    "Alexowitsh77",
+    "Car #9"
+   ],
+   "start": "3:02.2",
+   "end": "3:03.3",
+   "ntouch": 1,
+   "type": "Outside car moved into the inside car on exit",
+   "conf": "low confidence",
+   "reason": "T2 exit side by side: Alexowitsh (outside, dropping back from 5.0 to 1.8 m overlap) moved 0.6 m off his line toward Car #9 (holding his line = 0.67 m gap), while Car #9 moved 1 m away; both slid (51/83 deg), Car #9 lost 1.35 s and the lead, Alex 2.17 s.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Alexowitsh77"
+     ],
+     "sev": 4,
+     "persev": {
+      "Alexowitsh77": 4
+     },
+     "pertype": {
+      "Alexowitsh77": "Moved into a car alongside on the exit"
+     },
+     "label": "At fault: Alexowitsh77 sev 4",
+     "type": "Moved into a car alongside on the exit",
+     "txt": "3:02.2: Alexowitsh77 and Car #9 touch. Outside car moved into the inside car on exit.",
+     "pair": [
+      "Alexowitsh77",
+      "Car #9"
+     ]
+    }
+   ],
+   "results": [
+    "Alexowitsh77: Left his line toward Car #9 on the T2 exit; holding his line avoided the touch."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1203-HUN-04&sid=3b85d42f911b42b9",
+   "drv": [
+    {
+     "name": "Alexowitsh77",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    }
+   ],
+   "isev": 4,
+   "ipts": -3,
+   "group": "Who moved",
+   "ask": "T2 exit at the Hungaroring: Alexowitsh on the outside, dropping back, moved towards car #9, and #9 lost the lead. I gave Alexowitsh sev 4. At fault, or a racing incident?",
+   "context": "Why I am not sure: Low confidence. Alexowitsh moved only 0.6 m off his line (holding it would have left 0.7 m), and both cars slid a lot (51 and 83 deg), so the slide may have caused the touch more than the move."
+  },
+  {
+   "id": "1203-SIN-01",
+   "race": "3 Dec Singapore",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "Alexowitsh77"
+   ],
+   "drivers": [
+    "Alexowitsh77",
+    "Kivi"
+   ],
+   "start": "0:08.6",
+   "end": "0:09.3",
+   "ntouch": 1,
+   "type": "Pushed alongside car at T1",
+   "conf": "low confidence",
+   "reason": "Lap 1 T1: Kivi was fully alongside (overlap 4.0 m, 9-16 m earlier); Alexowitsh77 on the inside moved 5.8 m toward him while braking 1.0 at the apex, Kivi moved 3.5 m away and lost P9. No expected-line data on lap 1.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Alexowitsh77"
+     ],
+     "sev": 4,
+     "persev": {
+      "Alexowitsh77": 4
+     },
+     "pertype": {
+      "Alexowitsh77": "Squeezed car alongside at T1"
+     },
+     "label": "At fault: Alexowitsh77 sev 4",
+     "type": "Squeezed car alongside at T1",
+     "txt": "0:08.6: Alexowitsh77 and Kivi touch. Squeezed car alongside at T1.",
+     "pair": [
+      "Alexowitsh77",
+      "Kivi"
+     ]
+    }
+   ],
+   "results": [
+    "Alexowitsh77: Inside car moved 5.8 m toward Kivi (level, overlap 4-16 m for 2 s) braking 1.0 at the apex; Kivi moved 3.5 m away and lost the place."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1203-SIN-01&sid=b81124ea1df7d513",
+   "drv": [
+    {
+     "name": "Alexowitsh77",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    }
+   ],
+   "isev": 4,
+   "ipts": -3,
+   "group": "Lap 1",
+   "ask": "Lap 1 T1 in Singapore: Alexowitsh77 on the inside came across towards Kivi, who was fully alongside, and Kivi lost a place. I gave Alexowitsh sev 4. At fault, or normal lap 1 squeeze into T1?",
+   "context": "Why I am not sure: Low confidence. There is no expected-line data on lap 1, so the 5.8 m move towards Kivi may just be the normal line into T1."
+  },
+  {
+   "id": "1203-SPA-05",
+   "race": "3 Dec Spa",
+   "kind": "ri",
+   "call": "ri",
+   "atfault": [],
+   "drivers": [
+    "Alexowitsh77",
+    "toni2608",
+    "Car #91"
+   ],
+   "start": "2:07.8",
+   "end": "2:08.6",
+   "ntouch": 2,
+   "type": "Three wide on the straight, middle car spun",
+   "conf": "low confidence",
+   "reason": "Three wide at 285-299 km/h with ~2 m side gaps: Car #91 moved 0.45 m toward toni2608, toni 0.68 m toward Alexowitsh77 (who moved 0.65 m away). Nobody made a clear move; toni spun (82 deg) and lost 11.8 s. Racing incident.",
+   "touches": [
+    {
+     "v": "ri",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "Racing incident",
+     "type": "",
+     "txt": "2:07.8: toni2608 and Car #91 touch. Three wide squeeze.",
+     "pair": [
+      "toni2608",
+      "Car #91"
+     ]
+    },
+    {
+     "v": "ri",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "Racing incident",
+     "type": "",
+     "txt": "2:07.9: Alexowitsh77 and toni2608 touch. Three wide squeeze.",
+     "pair": [
+      "Alexowitsh77",
+      "toni2608"
+     ]
+    }
+   ],
+   "results": [],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1203-SPA-05&sid=3fb01dad93acfebe",
+   "drv": [],
+   "isev": 0,
+   "ipts": 0,
+   "group": "Racing incident?",
+   "ask": "Three wide at 290 km/h at Spa: car #91, toni and Alexowitsh77 with about 2 m between them, and toni spun and lost 11.8 s. I called it a racing incident. Agree, or was someone at fault?",
+   "context": "Why I am not sure: Low confidence. Nobody made a clear move (all under 0.7 m off their line), but the consequence is big, and toni moved 0.68 m towards Alexowitsh while car #91 moved towards toni."
+  }
+ ]
+}

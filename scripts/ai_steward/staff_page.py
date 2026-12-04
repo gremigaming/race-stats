@@ -27,11 +27,83 @@ def suggest(date):
         i = c['inc']; print(i['id'], c['ai'].get('confidence'), c['ai'].get('points'), SP.fill(i.get('why'), c['slots'])[:160])
 
 
+def _live(date):
+    """Live steward calls (3 Dec 2026 on) of one stream: {(sid, call id): (race file, frozen race, frozen incident, call, slots)}."""
+    sys.path.insert(0, os.path.join(RS, 'scripts', 'telemetry')); sys.path.insert(0, os.path.join(RS, 'scripts', 'ai_steward'))
+    import steward_picks as SP, live_calls as LC
+    files = LC.steward_files()
+    fc = json.load(open(f'{RS}/grading/frozen-calls.json'))['races']; key = date.replace('-', '_'); out = {}
+    for f, r in fc.items():
+        if key not in f or r['sid'] not in files:
+            continue
+        calls = files[r['sid']].get('calls') or {}
+        for inc in r['incidents']:
+            cid = (inc.get('ai') or {}).get('id')
+            if cid in calls:
+                out[inc['id']] = (f, r, inc, calls[cid], SP.roster(f))
+    return out
+
+
+def _mmss(t): return f"{int(t // 60)}:{t % 60:04.1f}"
+
+
+def suggest_live(date):
+    order = {'low': 0, 'medium': 1, 'high': 2}
+    rows = [(order.get(c.get('confidence'), 3), -(c.get('sev') or 0), iid, c) for iid, (_, _, _, c, _) in _live(date).items()
+            if c.get('call') in ('fault', 'both', 'ri')]
+    for o, s, iid, c in sorted(rows)[:15]:
+        print(iid, c.get('confidence'), c.get('call'), c.get('sev'), (c.get('why') or '')[:160])
+
+
+def live_item(pk, f, r, inc, c, slots, date):
+    sess = os.path.join(RS, 'races', date.replace('-', '_'), f)
+    try:
+        cls = {x['index']: re.sub(r'\s+', ' ', x['driver-name']).strip() for x in json.load(open(sess)).get('classification-data') or []}
+    except (OSError, ValueError):
+        cls = {}
+    def nm(car):
+        n = cls.get(int(car)) or disp(__import__('steward_picks').name_of(slots, car))
+        n = re.sub(r"^.*'\d\d (#\d+)$", r'Car \1', n)          # hidden name: "Alpine '26 #91" -> "Car #91"
+        return n.removeprefix('TTV/')
+    d = int(date[8:]); mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][int(date[5:7]) - 1]
+    track = re.sub(r'_\d{4}(_\d\d){5}\.json$', '', f).replace('Race_', '').replace('_', ' ')
+    race = f"{d} {mon} {track}"
+    call = c['call']; af = c.get('at_fault') or []
+    per = {a['car']: a for a in af}
+    touches = []
+    for tc in c.get('touches') or [{'t': c['t0'], 'a': c['car_ids'][0], 'b': c['car_ids'][1], 'who': [a['car'] for a in af], 'sev': c.get('sev')}]:
+        who = [w for w in tc.get('who') or [] if w in per] if call in ('fault', 'both') else []
+        pair = [nm(tc['a']), nm(tc['b'])]
+        if who:
+            v = 'fault'; label = 'At fault: ' + ', '.join(f"{nm(w)} sev {per[w].get('sev')}" for w in who)
+        else:
+            v = {'ri': 'ri'}.get(call, 'light'); label = {'ri': 'Racing incident'}.get(call, 'Light touch')
+        txt = f"{_mmss(tc['t'])}: {pair[0]} and {pair[1]} touch." + (f" {tc['type']}." if tc.get('type') else '')
+        touches.append(dict(v=v, who=[nm(w) for w in who], sev=max((per[w].get('sev') or 0) for w in who) if who else None,
+                            persev={nm(w): per[w].get('sev') for w in who}, pertype={nm(w): per[w].get('type', '') for w in who},
+                            label=label, type=per[who[0]].get('type', '') if who else '', txt=txt, pair=pair))
+    drv = [dict(name=nm(a['car']), sevs=[a.get('sev') or 0], total=a.get('sev') or 0, pts=PTS.get(a.get('sev') or 0, 0)) for a in af]
+    why = re.sub(r'\{S(\d+)\}', lambda m: nm(m.group(1)), c.get('why', ''))
+    notes = [f"{nm(a['car'])}: {a.get('why', '')}" for a in af if a.get('why')]
+    item = dict(id=inc['id'], race=race, kind=call if call != 'both' else 'fault', call=call, atfault=[nm(a['car']) for a in af],
+                drivers=[nm(x) for x in c.get('car_ids') or []], start=_mmss(c['t0']), end=_mmss(c.get('t1', c['t0'])),
+                ntouch=len(touches), type=c.get('type') or {'ri': 'Racing incident'}.get(call, ''),
+                conf=(c.get('confidence') or '') + ' confidence', reason=why, touches=touches, results=notes,
+                engine='', engdiff=False, link=f"{SITE}?id={inc['id']}&sid={r['sid']}", drv=drv, isev=c.get('sev') or 0,
+                ipts=sum(q['pts'] for q in drv), group=pk['group'], ask=pk['ask'], context='Why I am not sure: ' + pk['unsure'])
+    return race, item
+
+
 def build(date):
   PICKS = json.load(open(os.path.join(DIR, f'{date}.picks.json')))
   fc = json.load(open(f'{RS}/grading/frozen-calls.json'))['races']
   items, races = [], []
+  LIVE = _live(date)   # live steward calls (3 Dec 2026 on) have no facts/verdicts files in the repo
   for pk in PICKS:
+      if pk['id'] in LIVE:
+          race, it = live_item(pk, *LIVE[pk['id']], date)
+          if race not in races: races.append(race)
+          items.append(it); continue
       file, r, inc = next((f, r, i) for f, r in fc.items() for i in r['incidents'] if i['id'] == pk['id'])
       rec = r['recording'].replace('_Race.gmtel.gz', '').replace('.gmtel.gz', '')
       date = rec[:10]; base = next(b for b in (f"{RS}/grading/ai-steward/rejudge/{date}/{rec}", f"{RS}/grading/ai-steward/{date}/{rec}") if os.path.exists(b + '.verdicts.json'))
@@ -109,4 +181,4 @@ def build(date):
 
 
 if __name__ == '__main__':
-    {'suggest': suggest, 'build': build}[sys.argv[1]](sys.argv[2])
+    {'suggest': lambda d: suggest(d) or suggest_live(d), 'build': build}[sys.argv[1]](sys.argv[2])
