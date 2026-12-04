@@ -192,11 +192,16 @@ def main():
             v = {'rules': 'ai-live', 'recording': None, 'offset': off, 'incidents': []}
         engine = v.get('engine_incidents', v.get('incidents', []) if v.get('source') != 'ai-live' and not v.get('held') else [])
         if d and d.get('judged') and off is not None:
-            v.update(incidents=convert(d.get('calls') or {}, off, name), engine_incidents=engine, source='ai-live',
-                     held=False, steward_uid=uid, offset=off)
+            ai = convert(d.get('calls') or {}, off, name)
+            # freeze_calls.py freezes `fresh_incidents` when the verdict file carries an old freeze mark:
+            # without this, a cached engine copy got frozen instead of the AI calls (4 Dec 2026)
+            v.pop('frozen', None)
+            v.update(incidents=ai, fresh_incidents=json.loads(json.dumps(ai)), engine_incidents=engine,
+                     source='ai-live', held=False, steward_uid=uid, offset=off)
             applied.append(file)
         else:
-            v.update(incidents=[], engine_incidents=engine, held=True, steward_uid=uid,
+            v.pop('frozen', None)
+            v.update(incidents=[], fresh_incidents=[], engine_incidents=engine, held=True, steward_uid=uid,
                      held_why=('no steward calls yet' if not d else 'steward still judging' if not d.get('judged') else 'race file and live race clocks did not match'))
             held.append(file)
         os.makedirs(os.path.dirname(vf), exist_ok=True)
