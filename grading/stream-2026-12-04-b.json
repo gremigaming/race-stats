@@ -1,0 +1,279 @@
+{
+ "title": "Stream 4 Dec · 5 picks",
+ "stream": "1204b",
+ "made": "2026-12-05",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1204b-1",
+   "pick": "low",
+   "track": "Mexico",
+   "date": "2026-12-04",
+   "type": "Dive and moved into a car at T1",
+   "track_temp": 34,
+   "lap": 2,
+   "race_time": "1:40",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-04_19-15-02_Mexico_Race?inc=100.5&car=1,8",
+   "race_file": "Race_Mexico_2026_12_04_19_23_47.json",
+   "recording": "2026-12-04_19-15-02_Mexico_Race.gmtel.gz",
+   "t0": 100.5,
+   "t1": 100.5,
+   "contacts": [
+    {
+     "t": 100.5,
+     "a": 1,
+     "b": 8
+    }
+   ],
+   "drivers": [
+    {
+     "car": 1,
+     "name": "#15 dolledylano"
+    },
+    {
+     "car": 8,
+     "name": "#8 niet_Lars123"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "dolledylano at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "dolledylano closed from far back (overlap 21 -> 3.2 m) into T1 and moved 2.74 m toward niet_Lars123 at the apex while Lars moved 1.03 m away. Lars lost no place and did not go off: little harm = sev 3.",
+    "at_fault": [
+     "#15 dolledylano"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: dolledylano at fault (rule AI: AI), severity 3, blame on #15 dolledylano. What I saw: dolledylano closed from far back (overlap 21 -> 3.2 m) into T1 and moved 2.74 m toward niet_Lars123 at the apex while Lars moved 1.03 m away. Lars lost no place and did not go off: little harm = sev 3.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1204b-2",
+   "pick": "high",
+   "track": "2 Brazil",
+   "date": "2026-12-04",
+   "type": "Rejoined and dived from far back",
+   "track_temp": 27,
+   "lap": 3,
+   "race_time": "4:09",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-04_21-23-14_Brazil_Race2?inc=249.6&car=2,11",
+   "race_file": "Race_2_Brazil_2026_12_04_21_32_17.json",
+   "recording": "2026-12-04_21-23-14_Brazil_Race2.gmtel.gz",
+   "t0": 249.6,
+   "t1": 249.5,
+   "contacts": [
+    {
+     "t": 249.5,
+     "a": 2,
+     "b": 11
+    }
+   ],
+   "drivers": [
+    {
+     "car": 2,
+     "name": "#22 NEX"
+    },
+    {
+     "car": 11,
+     "name": "#5 ReekyStingray56"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "NEX at fault",
+    "rule": "AI",
+    "severity": 7,
+    "why": "NEX was 48 m behind 2 s earlier, came back from 1 s off track 23% over his apex speed and moved 9.8 m (8.7 m beyond his line) into Reeky at 189 km/h; if NEX had held his line they miss by 0.6 m. Reeky spun, both retired. Third NEX-Reeky contact in 1 lap: staff may want to check intent.",
+    "at_fault": [
+     "#22 NEX"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: NEX at fault (rule AI: AI), severity 7, blame on #22 NEX. What I saw: NEX was 48 m behind 2 s earlier, came back from 1 s off track 23% over his apex speed and moved 9.8 m (8.7 m beyond his line) into Reeky at 189 km/h; if NEX had held his line they miss by 0.6 m. Reeky spun, both retired. Third NEX-Reeky contact in 1 lap: staff may want to check intent.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1204b-3",
+   "pick": "gray",
+   "track": "Mexico",
+   "date": "2026-12-04",
+   "type": "Moved into cars in the T1-T2 pack",
+   "track_temp": 34,
+   "lap": 1,
+   "race_time": "0:12",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-04_19-15-02_Mexico_Race?inc=12.2&car=0,4,5,6",
+   "race_file": "Race_Mexico_2026_12_04_19_23_47.json",
+   "recording": "2026-12-04_19-15-02_Mexico_Race.gmtel.gz",
+   "t0": 12.2,
+   "t1": 22.0,
+   "contacts": [
+    {
+     "t": 12.2,
+     "a": 4,
+     "b": 6
+    },
+    {
+     "t": 16.6,
+     "a": 4,
+     "b": 6
+    },
+    {
+     "t": 17.0,
+     "a": 4,
+     "b": 0
+    },
+    {
+     "t": 22.0,
+     "a": 4,
+     "b": 5
+    }
+   ],
+   "drivers": [
+    {
+     "car": 0,
+     "name": "#99 jasonri12"
+    },
+    {
+     "car": 4,
+     "name": "#8 ItzH1ddegam1ng"
+    },
+    {
+     "car": 5,
+     "name": "#86 Overfast-_"
+    },
+    {
+     "car": 6,
+     "name": "#19 toni2608"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "ItzH1ddegam1ng at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "Side taps at 12.2 s and 16.6 s were level cars with no movement (none). ItzH moved 1.21 m into jasonri12 at T1 (jason off 0.75 s, no place lost) and 3.14 m toward toni at T2 (toni lost nothing); the last touch is Overfast meeting ItzH already sliding 14 deg. Little harm on lap 1: sev 3.",
+    "at_fault": [
+     "#8 ItzH1ddegam1ng"
+    ],
+    "contacts": 4,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: ItzH1ddegam1ng at fault (rule AI: AI), severity 3, blame on #8 ItzH1ddegam1ng. What I saw: Side taps at 12.2 s and 16.6 s were level cars with no movement (none). ItzH moved 1.21 m into jasonri12 at T1 (jason off 0.75 s, no place lost) and 3.14 m toward toni at T2 (toni lost nothing); the last touch is Overfast meeting ItzH already sliding 14 deg. Little harm on lap 1: sev 3.. Why I'm not sure: its 4 contacts don't point the same way (racing incident; racing incident; ItzH1ddegam1ng at fault); 4 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1204b-4",
+   "pick": "gray",
+   "track": "Mexico",
+   "date": "2026-12-04",
+   "type": "Slid wide into a closing car on the T3 exit",
+   "track_temp": 34,
+   "lap": 5,
+   "race_time": "5:23",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-04_19-15-02_Mexico_Race?inc=323.0&car=2,7,10",
+   "race_file": "Race_Mexico_2026_12_04_19_23_47.json",
+   "recording": "2026-12-04_19-15-02_Mexico_Race.gmtel.gz",
+   "t0": 323.0,
+   "t1": 329.9,
+   "contacts": [
+    {
+     "t": 323.0,
+     "a": 2,
+     "b": 7
+    },
+    {
+     "t": 327.2,
+     "a": 2,
+     "b": 7
+    },
+    {
+     "t": 329.9,
+     "a": 7,
+     "b": 10
+    }
+   ],
+   "drivers": [
+    {
+     "car": 2,
+     "name": "#20 QDR_SHW1KS"
+    },
+    {
+     "car": 7,
+     "name": "#21 ZenoK_22"
+    },
+    {
+     "car": 10,
+     "name": "#91 [PRAI samsam"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "ZenoK_22 at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "Lead fight QDR/ZenoK: at T2 every hold-line sim still touches (-0.07 to -0.23 m) and QDR was only 0.62 m off his line, at T3 they were side by side on their lines: racing (QDR took the lead, ZenoK lost 0.71 s). On the T3 exit ZenoK, sliding 8.2 deg, moved 2.92 m off his expected line into Car #91, who was not yet alongside; #91 lost 0.69 s: little harm, sev 3.",
+    "at_fault": [
+     "#21 ZenoK_22"
+    ],
+    "contacts": 3,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: ZenoK_22 at fault (rule AI: AI), severity 3, blame on #21 ZenoK_22. What I saw: Lead fight QDR/ZenoK: at T2 every hold-line sim still touches (-0.07 to -0.23 m) and QDR was only 0.62 m off his line, at T3 they were side by side on their lines: racing (QDR took the lead, ZenoK lost 0.71 s). On the T3 exit ZenoK, sliding 8.2 deg, moved 2.92 m off his expected line into Car #91, who was not yet alongside; #91 lost 0.69 s: little harm, sev 3.. Why I'm not sure: its 3 contacts don't point the same way (racing incident; racing incident; ZenoK_22 at fault); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1204b-5",
+   "pick": "gray",
+   "track": "Austria",
+   "date": "2026-12-04",
+   "type": "Slid into a car alongside at T2",
+   "track_temp": 32,
+   "lap": 1,
+   "race_time": "0:26",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-04_19-34-29_Austria_Race?inc=26.2&car=1,7,12",
+   "race_file": "Race_Austria_2026_12_04_19_41_52.json",
+   "recording": "2026-12-04_19-34-29_Austria_Race.gmtel.gz",
+   "t0": 26.2,
+   "t1": 27.1,
+   "contacts": [
+    {
+     "t": 26.2,
+     "a": 7,
+     "b": 12
+    },
+    {
+     "t": 27.1,
+     "a": 1,
+     "b": 12
+    }
+   ],
+   "drivers": [
+    {
+     "car": 1,
+     "name": "#15 dolledylano"
+    },
+    {
+     "car": 7,
+     "name": "#2 Fuller020286"
+    },
+    {
+     "car": 12,
+     "name": "#2 jardapetarda"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "dolledylano at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "First touch Fuller/Car #2 tiny (0.07-0.1 s). Then dolledylano, still sliding after his T2 lock-up, moved 5.0 m into Car #2 alongside (sim: Car #2 holding its line misses only if dolledylano holds his); only dolledylano lost time (1.1 s) -> sev 3.",
+    "at_fault": [
+     "#15 dolledylano"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: dolledylano at fault (rule AI: AI), severity 3, blame on #15 dolledylano. What I saw: First touch Fuller/Car #2 tiny (0.07-0.1 s). Then dolledylano, still sliding after his T2 lock-up, moved 5.0 m into Car #2 alongside (sim: Car #2 holding its line misses only if dolledylano holds his); only dolledylano lost time (1.1 s) -> sev 3.. Why I'm not sure: its 2 contacts don't point the same way (racing incident; dolledylano at fault); 3 cars are involved, so the first move is hard to pick out."
+  }
+ ]
+}
