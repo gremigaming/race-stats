@@ -1,0 +1,412 @@
+{
+ "stream": "2026-12-04",
+ "title": "Staff grading · 4 Dec stream",
+ "approved": false,
+ "races": [
+  "4 Dec 2 Brazil",
+  "4 Dec Abu Dhabi",
+  "4 Dec Imola",
+  "4 Dec Silverstone",
+  "4 Dec Austria"
+ ],
+ "items": [
+  {
+   "id": "1204-BRA2-28",
+   "race": "4 Dec 2 Brazil",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "Car #6"
+   ],
+   "drivers": [
+    "Car #9",
+    "Car #6"
+   ],
+   "start": "7:40.0",
+   "end": "7:44.2",
+   "ntouch": 2,
+   "type": "Moved into a car alongside at 266 km/h",
+   "conf": "low confidence",
+   "reason": "Final lap on the straight: #6 first moved 1.4 m off his line in front of #9 (light tap), then with #9 alongside (overlap 1.1 m) touched again at 266 km/h; had #6 held his line they miss by 0.8 m, while #9's line still touches. Both spun (speed drop ~200 km/h): big hit at speed, no sign of intent = 6.",
+   "touches": [
+    {
+     "v": "light",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "Light touch",
+     "type": "",
+     "txt": "7:40.0: Car #9 and Car #6 touch. Light tap, #9 lost 6 km/h.",
+     "pair": [
+      "Car #9",
+      "Car #6"
+     ]
+    },
+    {
+     "v": "fault",
+     "who": [
+      "Car #6"
+     ],
+     "sev": 6,
+     "persev": {
+      "Car #6": 6
+     },
+     "pertype": {
+      "Car #6": "Drifted off his line into #9 alongside on the straight at 266 km/h; both spun"
+     },
+     "label": "At fault: Car #6 sev 6",
+     "type": "Drifted off his line into #9 alongside on the straight at 266 km/h; both spun",
+     "txt": "7:44.2: Car #9 and Car #6 touch. Drifted into #9 alongside at 266 km/h, both spun.",
+     "pair": [
+      "Car #9",
+      "Car #6"
+     ]
+    }
+   ],
+   "results": [
+    "Car #6: Final lap on the straight: #6 first moved 1.4 m off his line in front of #9 (light tap), then with #9 alongside (overlap 1.1 m) touched again at 266 km/h; had #6 held his line they miss by 0.8 m, while #9's line still touches. Both spun (speed drop ~200 km/h): big hit at speed, no sign of intent = 6."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-BRA2-28&sid=db1a8f3ad39aa2ae",
+   "drv": [
+    {
+     "name": "Car #6",
+     "sevs": [
+      6
+     ],
+     "total": 6,
+     "pts": -8
+    }
+   ],
+   "isev": 6,
+   "ipts": -8,
+   "group": "Who moved",
+   "ask": "Last lap in Brazil (race 2) on the straight: car #6 moved off his line in front of car #9, then touched him again side by side at 266 km/h and both spun. I gave #6 sev 6 and #9 nothing. Is #6 fully at fault, and is sev 6 right?",
+   "context": "Why I am not sure: Low confidence. #6 holding his line would have missed by 0.8 m, but #9's line still touches as well, and there is no sign of intent. The severity comes from the big crash, not from a clear dangerous move."
+  },
+  {
+   "id": "1204-ABU-29",
+   "race": "4 Dec Abu Dhabi",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "Ayrton_Senna109",
+    "hxyden J14"
+   ],
+   "drivers": [
+    "hxyden J14",
+    "Ayrton_Senna109"
+   ],
+   "start": "7:09.9",
+   "end": "7:10.5",
+   "ntouch": 2,
+   "type": "Moved under braking vs attacker not alongside, T16",
+   "conf": "low confidence",
+   "reason": "Into T16 Senna moved 2.8 m beyond his line toward hxyden under braking (lines say Senna holding his line avoids it, +0.37 / +1.07 m) while hxyden, not alongside (1.65 m), moved 4.5 m away; both slid 17-19 deg and went off. Attacker not alongside plus a defender moving under braking = both (MEL-03): Senna 4, hxyden 3.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Ayrton_Senna109",
+      "hxyden J14"
+     ],
+     "sev": 4,
+     "persev": {
+      "Ayrton_Senna109": 4,
+      "hxyden J14": 3
+     },
+     "pertype": {
+      "Ayrton_Senna109": "Moved toward a car under braking",
+      "hxyden J14": "Went for a gap without being alongside"
+     },
+     "label": "At fault: Ayrton_Senna109 sev 4, hxyden J14 sev 3",
+     "type": "Moved toward a car under braking",
+     "txt": "7:09.9: hxyden J14 and Ayrton_Senna109 touch. Moved under braking / not alongside.",
+     "pair": [
+      "hxyden J14",
+      "Ayrton_Senna109"
+     ]
+    },
+    {
+     "v": "fault",
+     "who": [
+      "Ayrton_Senna109"
+     ],
+     "sev": 4,
+     "persev": {
+      "Ayrton_Senna109": 4
+     },
+     "pertype": {
+      "Ayrton_Senna109": "Moved toward a car under braking"
+     },
+     "label": "At fault: Ayrton_Senna109 sev 4",
+     "type": "Moved toward a car under braking",
+     "txt": "7:10.5: hxyden J14 and Ayrton_Senna109 touch. Moved under braking into a car alongside.",
+     "pair": [
+      "hxyden J14",
+      "Ayrton_Senna109"
+     ]
+    }
+   ],
+   "results": [
+    "Ayrton_Senna109: Senna moved 2.75-2.8 m beyond his line toward hxyden under braking into T16; holding his line misses by 0.4-1.1 m",
+    "hxyden J14: hxyden was not alongside at turn-in (-0.4 m 0.5 s before, 1.65 m at the touch) and kept going"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-ABU-29&sid=8551ea590845ebef",
+   "drv": [
+    {
+     "name": "Ayrton_Senna109",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    },
+    {
+     "name": "hxyden J14",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 4,
+   "ipts": -4,
+   "group": "Both at fault?",
+   "ask": "Abu Dhabi T16: Senna moved 2.8 m towards hxyden under braking, while hxyden was not alongside yet. Both slid and went off. I blamed both (Senna 4, hxyden 3). Both, or only one of them?",
+   "context": "Why I am not sure: Low confidence. Senna holding his line avoids the touch, so his move looks like the main cause. But hxyden was never alongside, and I followed the 3 Dec ruling on Melbourne (MEL-03) that this makes it shared."
+  },
+  {
+   "id": "1204-IMO-16",
+   "race": "4 Dec Imola",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "ItzH1ddegam1ng",
+    "GreMi_Gaming"
+   ],
+   "drivers": [
+    "GreMi_Gaming",
+    "toni2608",
+    "ItzH1ddegam1ng"
+   ],
+   "start": "5:10.8",
+   "end": "5:13.0",
+   "ntouch": 2,
+   "type": "Not alongside vs late move on the run to T17",
+   "conf": "low confidence",
+   "reason": "ItzH was not alongside (overlap 0.01 m, at the edge with -0.22 m room) and went for a gap that was closing; GreMi moved 2.8 m toward him, 1.5 m beyond his expected line, but the hold-line sim touches either way (-0.29/-0.31 m). ItzH spun and lost 13.5 s; toni2608 (braked early, -79%) hit the spinning car and lost 13.8 s = aftermath, not toni's fault.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "ItzH1ddegam1ng",
+      "GreMi_Gaming"
+     ],
+     "sev": 4,
+     "persev": {
+      "ItzH1ddegam1ng": 4,
+      "GreMi_Gaming": 3
+     },
+     "pertype": {
+      "ItzH1ddegam1ng": "Went for a closing gap without being alongside",
+      "GreMi_Gaming": "Moved toward a closing car"
+     },
+     "label": "At fault: ItzH1ddegam1ng sev 4, GreMi_Gaming sev 3",
+     "type": "Went for a closing gap without being alongside",
+     "txt": "5:10.8: GreMi_Gaming and ItzH1ddegam1ng touch. Not alongside vs late move toward the attacker.",
+     "pair": [
+      "GreMi_Gaming",
+      "ItzH1ddegam1ng"
+     ]
+    },
+    {
+     "v": "light",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "Light touch",
+     "type": "",
+     "txt": "5:12.9: toni2608 and ItzH1ddegam1ng touch. Aftermath: toni2608 met the spinning ItzH.",
+     "pair": [
+      "toni2608",
+      "ItzH1ddegam1ng"
+     ]
+    }
+   ],
+   "results": [
+    "ItzH1ddegam1ng: Overlap only 0.01 m (nose at GreMi's tail), room left -0.22 m; spun (84 deg) and toni lost 13.8 s avoiding him",
+    "GreMi_Gaming: Moved 2.8 m (1.5 m beyond his expected line) toward ItzH in the last second"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-IMO-16&sid=61ddc3e39bcb7ff3",
+   "drv": [
+    {
+     "name": "ItzH1ddegam1ng",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    },
+    {
+     "name": "GreMi_Gaming",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 4,
+   "ipts": -4,
+   "group": "Both at fault?",
+   "ask": "Imola: ItzH went for a gap next to GreMi that was closing, without being alongside, and GreMi moved towards him. ItzH spun and lost 13.5 s, and toni then hit the spinning car. I blamed ItzH (sev 4) and GreMi (sev 3), and not toni. Is that right?",
+   "context": "Why I am not sure: Low confidence. GreMi moved 1.5 m beyond his line, but the sim says the cars touch whichever line is held, and ItzH was at the edge with no room. So it could be only ItzH, or a racing incident."
+  },
+  {
+   "id": "1204-SIL-05",
+   "race": "4 Dec Silverstone",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "ItzH1ddegam1ng",
+    "jasonri12"
+   ],
+   "drivers": [
+    "jasonri12",
+    "ItzH1ddegam1ng"
+   ],
+   "start": "1:20.5",
+   "end": "1:20.5",
+   "ntouch": 1,
+   "type": "Turned in on a late inside move",
+   "conf": "low confidence",
+   "reason": "At the T15 apex ItzH1ddegam1ng moved 3.6 m toward jasonri, who was alongside on the inside (3.9 m overlap). jasonri had only arrived in the last 0.5-1 s (from -0.6 m), came in from the run-off (off track 0.5 s before, 5.9 deg slip) and had no room inside (-0.34 m). jasonri went off, slid 33 deg and lost 4.7 s and 5 places.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "ItzH1ddegam1ng",
+      "jasonri12"
+     ],
+     "sev": 4,
+     "persev": {
+      "ItzH1ddegam1ng": 4,
+      "jasonri12": 3
+     },
+     "pertype": {
+      "ItzH1ddegam1ng": "Turned in on a car alongside at T15",
+      "jasonri12": "Late inside move over the kerb"
+     },
+     "label": "At fault: ItzH1ddegam1ng sev 4, jasonri12 sev 3",
+     "type": "Turned in on a car alongside at T15",
+     "txt": "1:20.5: jasonri12 and ItzH1ddegam1ng touch. Turned in on a late inside move.",
+     "pair": [
+      "jasonri12",
+      "ItzH1ddegam1ng"
+     ]
+    }
+   ],
+   "results": [
+    "ItzH1ddegam1ng: moved 3.6 m toward jasonri, who was 3.9 m alongside; jasonri lost 4.7 s",
+    "jasonri12: alongside only in the last 0.5 s, from off track with no room inside"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-SIL-05&sid=d6c1e98d8e6e44b1",
+   "drv": [
+    {
+     "name": "ItzH1ddegam1ng",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    },
+    {
+     "name": "jasonri12",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 4,
+   "ipts": -4,
+   "group": "Both at fault?",
+   "ask": "Silverstone T15: ItzH turned in on jasonri, who had just come up the inside over the kerb from the run-off. jasonri went off and lost 5 places. I blamed both (ItzH 4, jasonri 3). Both, or only one?",
+   "context": "Why I am not sure: Low confidence. jasonri was alongside at the apex (3.9 m overlap), but he only got there in the last half second, from off the track, and had no room on the inside. ItzH may not have been able to see him."
+  },
+  {
+   "id": "1204-AUT-08",
+   "race": "4 Dec Austria",
+   "kind": "noncontact",
+   "call": "fault",
+   "atfault": [
+    "dolledylano"
+   ],
+   "drivers": [
+    "dolledylano",
+    "Fuller020286"
+   ],
+   "start": "1:04.4",
+   "end": "1:04.7",
+   "ntouch": 1,
+   "type": "Braked on a straight with a car close",
+   "conf": "low confidence",
+   "reason": "dolledylano braked 0.62 at 302 km/h on the straight with Fuller 13.7 m behind (Fuller braked full and steered away); braking over 50% on a straight is on the driver ahead (Q43), intent not shown and no contact -> sev 3.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "dolledylano"
+     ],
+     "sev": 3,
+     "persev": {
+      "dolledylano": 3
+     },
+     "pertype": {
+      "dolledylano": "Braked on the straight"
+     },
+     "label": "At fault: dolledylano sev 3",
+     "type": "Braked on the straight",
+     "txt": "1:04.4: dolledylano and Fuller020286, no contact. dolledylano braked 0.62 at 302 km/h on the straight with Fuller 13.7 m behind (Fuller braked full and steered away); braking over 50% on a straight is on the driver ahead (Q43), intent not shown and no contact -> sev 3.",
+     "pair": [
+      "dolledylano",
+      "Fuller020286"
+     ]
+    }
+   ],
+   "results": [
+    "dolledylano: Braked 62% at 302 km/h with Fuller 13.7 m behind, who had to brake fully."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-AUT-08&sid=c2dded834eaa077d",
+   "drv": [
+    {
+     "name": "dolledylano",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 3,
+   "ipts": -1,
+   "group": "Non-contact",
+   "ask": "Austria: dolledylano braked hard (62%) at 302 km/h on the straight with Fuller 13.7 m behind. Fuller had to brake fully and steer away, with no contact. I gave dolledylano sev 3 for braking on the straight. Penalty, or nothing?",
+   "context": "Why I am not sure: Low confidence. Braking over 50% on a straight is on the driver ahead, but there was no contact, intent isn't clear from the data, and 13.7 m is quite a gap. He may have had a reason, like a mistake or a problem with his car."
+  }
+ ]
+}

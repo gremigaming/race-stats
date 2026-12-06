@@ -78,14 +78,17 @@ def live_item(pk, f, r, inc, c, slots, date):
             v = 'fault'; label = 'At fault: ' + ', '.join(f"{nm(w)} sev {per[w].get('sev')}" for w in who)
         else:
             v = {'ri': 'ri'}.get(call, 'light'); label = {'ri': 'Racing incident'}.get(call, 'Light touch')
-        txt = f"{_mmss(tc['t'])}: {pair[0]} and {pair[1]} touch." + (f" {tc['type']}." if tc.get('type') else '')
+        if c.get('kind') != 'contact' and not c.get('touches'):   # weave, brake on a straight, ...: no touch
+            txt = f"{_mmss(tc['t'])}: {pair[0]} and {pair[1]}, no contact. " + re.sub(r'\{S(\d+)\}', lambda m: nm(m.group(1)), c.get('why', ''))
+        else:
+            txt = f"{_mmss(tc['t'])}: {pair[0]} and {pair[1]} touch." + (f" {tc['type']}." if tc.get('type') else '')
         touches.append(dict(v=v, who=[nm(w) for w in who], sev=max((per[w].get('sev') or 0) for w in who) if who else None,
                             persev={nm(w): per[w].get('sev') for w in who}, pertype={nm(w): per[w].get('type', '') for w in who},
                             label=label, type=per[who[0]].get('type', '') if who else '', txt=txt, pair=pair))
     drv = [dict(name=nm(a['car']), sevs=[a.get('sev') or 0], total=a.get('sev') or 0, pts=PTS.get(a.get('sev') or 0, 0)) for a in af]
     why = re.sub(r'\{S(\d+)\}', lambda m: nm(m.group(1)), c.get('why', ''))
     notes = [f"{nm(a['car'])}: {a.get('why', '')}" for a in af if a.get('why')]
-    item = dict(id=inc['id'], race=race, kind=call if call != 'both' else 'fault', call=call, atfault=[nm(a['car']) for a in af],
+    item = dict(id=inc['id'], race=race, kind='noncontact' if c.get('kind') != 'contact' else call if call != 'both' else 'fault', call=call, atfault=[nm(a['car']) for a in af],
                 drivers=[nm(x) for x in c.get('car_ids') or []], start=_mmss(c['t0']), end=_mmss(c.get('t1', c['t0'])),
                 ntouch=len(touches), type=c.get('type') or {'ri': 'Racing incident'}.get(call, ''),
                 conf=(c.get('confidence') or '') + ' confidence', reason=why, touches=touches, results=notes,
