@@ -1,8 +1,58 @@
 {
- "title": "Severity 7+ · every one (70)",
+ "title": "Severity 7+ · every one (71)",
  "stream": "severe",
  "rules": "v1.4",
  "incidents": [
+  {
+   "id": "sev-12042123-4600",
+   "pick": "severe",
+   "track": "2 Brazil",
+   "date": "2026-12-04",
+   "type": "Sudden steer into a car alongside at 266 km/h",
+   "track_temp": 27,
+   "lap": 5,
+   "race_time": "7:40",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-04_21-23-14_Brazil_Race2?inc=460.0&car=12,15",
+   "race_file": "Race_2_Brazil_2026_12_04_21_32_17.json",
+   "recording": "2026-12-04_21-23-14_Brazil_Race2.gmtel.gz",
+   "t0": 460.0,
+   "t1": 464.2,
+   "contacts": [
+    {
+     "t": 460.0,
+     "a": 12,
+     "b": 15
+    },
+    {
+     "t": 464.2,
+     "a": 15,
+     "b": 12
+    }
+   ],
+   "drivers": [
+    {
+     "car": 12,
+     "name": "#9 jardapetarda"
+    },
+    {
+     "car": 15,
+     "name": "#6 zynwav"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "jardapetarda at fault",
+    "rule": "AI",
+    "severity": 8,
+    "why": "Final lap on the straight: a light tap first (#6 drifted 1.4 m, no blame). Then with #9 about 3 m to #6's left and the gap steady for 2 s, #9 steered sharply right (0 to 16% 0.2 s before the touch, 31% at it) while #6's steering stayed at 0, and hit #6 at 266 km/h; both spun. GreMi review 7 Dec: #9 at fault, 8; #6 not to blame.",
+    "at_fault": [
+     "#9 jardapetarda"
+    ],
+    "contacts": 2,
+    "gray_score": -0.25
+   },
+   "claude": "In the list because it's severity 7+. My call: jardapetarda at fault (rule AI: AI), severity 8, blame on #9 jardapetarda. What I saw: Final lap on the straight: a light tap first (#6 drifted 1.4 m, no blame). Then with #9 about 3 m to #6's left and the gap steady for 2 s, #9 steered sharply right (0 to 16% 0.2 s before the touch, 31% at it) while #6's steering stayed at 0, and hit #6 at 266 km/h; both spun. GreMi review 7 Dec: #9 at fault, 8; #6 not to blame.. I'm fairly confident: its 2 contacts don't point the same way (racing incident; jardapetarda at fault)."
+  },
   {
    "id": "sev-12032002-225",
    "pick": "severe",
@@ -3388,5 +3438,5 @@
    "claude": "In the list because it's severity 7+. My call: daris_2190 at fault (rule R10: kept full throttle into a braking car), severity 10, blame on #21 daris_2190. What I saw: daris_2190 kept full throttle for 1.0 s after hitting DDRK, pushing it along. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
   }
  ],
- "made": "2026-12-04"
+ "made": "2026-12-07"
 }
