@@ -235,7 +235,9 @@ function carsOf(data) {
     const name = renameDrivers(d["driver-name"] ?? "");
     if (!hidden && !name) return [];   // AI cars are gone above; "ERC | Samy #13" is a real name
     return [{ index: d.index, name, hidden, shared, combo: `${p["race-number"]}|${p.nationality}|${p.platform}`,
-      seat: p["network-id"] == null ? null : `${p["network-id"]}|${p["race-number"]}|${d.team}` }];
+      seat: p["network-id"] == null ? null : `${p["network-id"]}|${p["race-number"]}|${d.team}`,
+      // the lobby seat alone (no race number or team): stays the same when the lobby switches series
+      lobby: p["network-id"] == null || p.platform === "Unknown" ? null : `${p["network-id"]}|${p.nationality}|${p.platform}` }];
   });
 }
 const bestLaps = (data) =>
@@ -472,6 +474,41 @@ function findMerges(sessions) {
         if (!merges.has(s.name)) merges.set(s.name, new Map());
         merges.get(s.name).set(c.index, to);
         console.log(`seat link: ${s.name} car ${c.index} '${c.name}' -> ${to}`);
+      }
+    }
+  }
+  // LINK_V2 lobby-seat link for screen names (7 Dec 2026): the F2 race at Interlagos (4 Dec) had no
+  // classification screenshots, and every car had a new race number and team, so none of the links
+  // above reached its hidden cars. A hidden car still keeps its lobby seat (network id), nationality
+  // and platform for the whole stream: when that seat carried ONE name in the stream (shown by the
+  // game, or read off the classification screen in another race), the hidden car is that driver.
+  if (process.env.LINK_V2 === "1") {
+    for (const stream of streams) {
+      if (fileTime(stream[0].name) < seatFrom) continue;
+      const day = stream[0].name.match(/(\d{4})_(\d{2})_(\d{2})_\d{2}_\d{2}_\d{2}\.json$/).slice(1).join("-");
+      const lobbies = new Map();
+      for (const s of stream) for (const c of s.cars) {
+        const name = c.hidden ? merges.get(s.name)?.get(c.index) : c.name;
+        if (!name || !c.lobby) continue;
+        if (!lobbies.has(c.lobby)) lobbies.set(c.lobby, new Map());
+        lobbies.get(c.lobby).set(name.toLowerCase(), name);
+      }
+      for (const s of stream) for (const c of s.cars) {
+        if (!c.hidden || !c.lobby || merges.get(s.name)?.has(c.index)) continue;
+        const names = lobbies.get(c.lobby);
+        if (!names || names.size !== 1) continue;
+        const [[key, to]] = [...names];
+        if (s.cars.some((x) => !x.hidden && x.name.toLowerCase() === key)) continue;
+        if ([...(merges.get(s.name)?.values() ?? [])].some((n) => n.toLowerCase() === key)) continue;
+        const id = `${day}|${key}|lobby`;
+        let entry = list.find((e) => e.id === id);
+        if (!entry) list.push(entry = { id, day, name: to, car: "same lobby seat", hidden: [], files: [], off: unmerged.has(id) });
+        if (!entry.hidden.includes(c.name)) entry.hidden.push(c.name);
+        entry.files.push(s.name);
+        if (entry.off) continue;
+        if (!merges.has(s.name)) merges.set(s.name, new Map());
+        merges.get(s.name).set(c.index, to);
+        console.log(`lobby link: ${s.name} car ${c.index} '${c.name}' -> ${to}`);
       }
     }
   }

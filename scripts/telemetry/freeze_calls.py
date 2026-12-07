@@ -22,6 +22,7 @@ Runs after `precedents.py apply` (site build and the live server's league rebuil
     python3 scripts/telemetry/freeze_calls.py CACHE          # freeze + restore (writes the files)
     python3 scripts/telemetry/freeze_calls.py CACHE --read   # restore only (live server: never writes the repo)
 """
+import collections
 import datetime
 import glob
 import hashlib
@@ -37,7 +38,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 FROZEN = os.path.join(ROOT, "grading", "frozen-calls.json")
 REVIEW = os.path.join(ROOT, "grading", "second-look.json")
 FREEZE_AFTER_H = 12   # time for the final upload and same-night staff checks before a race is frozen
-FREEZE_V = 2          # bump when restore() changes: every verdict file is redone (2: incident ids, 1 Dec 2026)
+FREEZE_V = 3          # bump when restore() changes: every verdict file is redone (2: incident ids, 1 Dec 2026; 3: names)
 
 INC_KEYS = ("t0", "t1", "lap", "kind", "cars", "roles", "rule", "severity", "verdict", "why", "weather",
             "at_fault", "calls", "precedent", "rulebook", "drivers", "ai", "id")   # id: incident_ids.py   # ai: the AI steward's call (scripts/ai_steward/to_live.py)
@@ -85,6 +86,47 @@ def merge(frozen, fresh):
             used.add(was["id"])
         new.append(x)
     return sorted(keep + new, key=lambda i: i["t0"])
+
+
+def renames(file):
+    """Car names that changed since the race file was saved: the game's hidden-name default ("Hitech '26 #4")
+    -> the name the site build gave that car (classification screen, lobby-seat link, staff alias). A race
+    frozen before its names were known keeps its calls, but its texts take the names (7 Dec 2026: the
+    4 Dec Interlagos F2 race was frozen with five hidden cars that were only named afterwards)."""
+    try:
+        sessions = os.environ.get("LEAGUE_SESSIONS_DIR") or os.path.join(ROOT, "public", "league", "sessions")   # as fault_engine.py
+        now = json.load(open(os.path.join(sessions, file), encoding="utf-8"))
+        raw = json.load(open(next(iter(glob.glob(os.path.join(ROOT, "races", "*", file)))), encoding="utf-8"))
+    except (OSError, ValueError, StopIteration):
+        return {}
+    shown = {c["index"]: re.sub(r"\s+", " ", c.get("driver-name") or "").strip() for c in now.get("classification-data") or []}
+    out, seen = {}, collections.Counter()
+    for c in raw.get("classification-data") or []:
+        was = re.sub(r"\s+", " ", c.get("driver-name") or "").strip()
+        seen[was] += 1
+        # only toward a real name: an AI car the build shows as "Cadillac '26 #77" keeps "BOTTAS" in its texts
+        if was and shown.get(c["index"]) and shown[c["index"]] != was and not re.search(r" #\d+$", shown[c["index"]]):
+            out[was] = shown[c["index"]]
+    # two cars with one default name ("Haas '26 #2" twice): the text can't tell which one it means
+    return {a: b for a, b in out.items() if seen[a] == 1}
+
+
+def rename_texts(incidents, names):
+    """The incidents' verdict texts with the current names (whole names only: "#6" never touches "#61")."""
+    if not names:
+        return incidents
+    swaps = [(re.compile(re.escape(a) + r"(?!\d)"), b) for a, b in sorted(names.items(), key=lambda x: -len(x[0]))]
+
+    def swap(v):
+        for rx, b in swaps:
+            v = rx.sub(lambda _m: b, v)
+        return v
+    for inc in incidents:
+        for part in [inc, *(inc.get("contacts") or [])]:
+            for k in ("verdict", "why"):
+                if isinstance(part.get(k), str):
+                    part[k] = swap(part[k])
+    return incidents
 
 
 def entry_hash(entry):
@@ -184,12 +226,14 @@ def main(cache, write=True):
                                    "frozen": f.get("verdict"), "frozen_fault": blame(f)[0],
                                    "now": now_inc.get("verdict"), "now_fault": blame(now_inc)[0], "rule_now": now_inc.get("rule")})
         # the entry's freeze day is in the mark: a race frozen again (v1.7 regrade, 25 Nov 2026) keeps "v": 1
-        mark = [FREEZE_V, data.get("precedents"), entry.get("v"), entry.get("frozen"), entry_hash(entry)]
+        names = renames(file)
+        mark = [FREEZE_V, data.get("precedents"), entry.get("v"), entry.get("frozen"), entry_hash(entry),
+                entry_hash(names)]
         if data.get("frozen") == mark:
             kept += 1
             continue
         data["fresh_incidents"] = fresh
-        data["incidents"] = json.loads(json.dumps(entry["incidents"]))
+        data["incidents"] = rename_texts(json.loads(json.dumps(entry["incidents"])), names)
         data["race_code"] = entry.get("code")
         if entry.get("sid") or sid:
             data["session_uid"] = entry.get("sid") or sid

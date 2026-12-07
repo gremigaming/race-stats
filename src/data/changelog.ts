@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "hidden-names-lobby-seat",
+    date: "2026-12-07",
+    type: "fix",
+    title: "Hidden drivers named in every race of a stream",
+    message:
+      "A driver with a hidden name now keeps the name we found for them across the whole stream, even in a race where the results screen could not be read or the lobby switched to F2 cars with new numbers. The race viewer, the incident viewer and the incident texts all show the same name.",
+    destination: "incidents",
+  },
+  {
     id: "live-ai-steward",
     date: "2026-12-03",
     type: "feat",
