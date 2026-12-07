@@ -5948,6 +5948,61 @@
     }
    ]
   },
+  "s-c5b4980c": {
+   "key": "d4e86e824ad2",
+   "by": "GreMi",
+   "track": "2 Brazil",
+   "date": "2026-12-04",
+   "kind": "Drifted together side by side",
+   "source": "staff change",
+   "verdict": "Overfast-_ + toni2608 at fault",
+   "severity": 4,
+   "note": "Toni does turn in to early and runs into you, that is why he get 4 sev, but he didnt reall come off the racingline was ahead, an option there was to back out or go wider later.; Toni does turn in to early and runs into you, that is why he get 4 sev, but he didnt reall come off the racingline was ahe",
+   "who": [
+    "319544045435224067"
+   ],
+   "changes": [
+    "Race_2_Brazil_2026_12_04_21_32_17.json|0|contact|3|0",
+    "Race_2_Brazil_2026_12_04_21_32_17.json|4|contact|3|0"
+   ],
+   "race_file": "Race_2_Brazil_2026_12_04_21_32_17.json",
+   "at": "2026-12-07T09:26:52Z",
+   "recording": "2026-12-04_21-23-14_Brazil_Race2.gmtel.gz",
+   "t": 257.2,
+   "cars": [
+    0,
+    4
+   ],
+   "rulebook": {
+    "verdict": "Racing incident",
+    "rule": "V17"
+   },
+   "contacts": [
+    {
+     "a": 0,
+     "b": 4,
+     "t": 257.3,
+     "x": {
+      "gap": 0.4,
+      "closing": -10,
+      "moved_front": 1.61,
+      "moved_back": 0.46,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 12,
+      "lost": 1,
+      "off": 1,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "both",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 4
+    }
+   ]
+  },
   "s-de56b5a5": {
    "key": "0583e10df126",
    "by": "GreMi",
@@ -6618,6 +6673,17 @@
    "with_precedents": 64,
    "overrides": 4,
    "date": "2026-12-02",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 97,
+   "inc_rulebook": 35,
+   "inc_with_precedents": 35,
+   "contacts": 139,
+   "rulebook": 62,
+   "with_precedents": 64,
+   "overrides": 4,
+   "date": "2026-12-07",
    "rules": "v1.6"
   }
  ]
