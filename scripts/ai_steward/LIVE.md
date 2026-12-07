@@ -59,7 +59,8 @@ What each kind means and how GreMi wants it judged:
 A single-car call with no other car involved is recorded but carries no SR points.
 
 **Inputs first (GreMi 7 Dec):** for every contact, near miss and brake check, read both cars' input story
-(`scripts/ai_steward/inputs.py`, STEWARD.md "7 Dec rule") before deciding: a sudden steer toward the other car
+(`inputs` in each touch of `facts`, and on the candidate itself for near_miss / brakecheck / lift / weave /
+unsafe_rejoin; STEWARD.md "7 Dec rule") before deciding: a sudden steer toward the other car
 decides the touch; braking at the driver's own normal brake point is not a brake check.
 
 Be quick: a call per candidate in under a minute. Judge from the numbers; say so and use `confidence: low`

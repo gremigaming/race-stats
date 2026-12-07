@@ -10,7 +10,15 @@ import json, os, sys, itertools, collections
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import scene, incident as I
+import scene, incident as I, inputs
+
+_IR = {}
+
+
+def _inrec(R):
+    if id(R) not in _IR:
+        _IR.clear(); _IR[id(R)] = inputs.Rec.from_scene(R)
+    return _IR[id(R)]
 
 WORK = scene.W
 
@@ -193,6 +201,10 @@ def run(rec):
         for (t, te, a, b, gm) in T[:8]:
             try:
                 touches.append(touch_facts(R, N, a, b, t, te, gm))
+                try:   # GreMi 7 Dec: both drivers' full input story at every touch (inputs.py)
+                    touches[-1]['inputs'] = inputs.for_facts(inputs.story(_inrec(R), a, b, t), N)
+                except Exception as ex:
+                    touches[-1]['inputs'] = {'error': str(ex)[:120]}
             except Exception as ex:
                 touches.append(dict(t=round(t, 2), time=mmss(t), cars=[nm(a), nm(b)], error=str(ex)[:120]))
         start = T[0][0] - 1.0

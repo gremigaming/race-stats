@@ -39,6 +39,20 @@ class Rec:
                     rows.setdefault(c, []).append([t] + [float(lc.get(k, np.nan)) for k in COLS])
         self.cars = {c: np.array(v) for c, v in rows.items()}
 
+    @classmethod
+    def from_scene(cls, R):
+        """Same arrays from the steward's cached race (scene.race(rec)), so facts.py needs no second read."""
+        import scene
+        self = cls.__new__(cls)
+        self.collisions = R.m['coll']
+        idx = [0] + [scene.I[k] for k in COLS]
+        self.cars = {}
+        for c, a in R.raw.items():
+            A = a[:, idx]; A = A[np.isfinite(A[:, 1 + COLS.index('steer')])]
+            if len(A) > 50:
+                self.cars[int(c)] = A[np.argsort(A[:, 0])]
+        return self
+
     def at(self, c, ts, k):
         A = self.cars[c]; return np.interp(ts, A[:, 0], A[:, 1 + COLS.index(k)])
 
@@ -115,6 +129,30 @@ def story(R, a, b, t):
             sgn=sgn.tolist(), steer=steer.round(3).tolist(), brake=brk.round(3).tolist(), throttle=thr.round(3).tolist(),
             speed=spd.round(1).tolist(), gap=gapm.round(2).tolist(), other_ahead=lon.round(2).tolist(),
             own_brake_curve=own_b[0].round(3).tolist() if own_b else None)
+    return out
+
+
+def for_facts(st, names=None):
+    """What goes into the steward's fact sheet per touch: the flags plus the full 10 Hz input table of both cars
+    (GreMi 7 Dec: always read the whole input story, never one number)."""
+    out = {'note': ('10 Hz, 4 s before to 1 s after the touch (t = session time). steer_toward = steering toward the '
+                    'other car (fraction of full lock, + = toward); own_* = the same driver at the same spot on his other '
+                    'laps (median); side_gap_m = sideways gap, other_ahead_m = + other car ahead. sudden_steer_toward also fires on a '
+                    'normal turn-in: it only counts when the driver steers toward the other car MORE than on his own laps '
+                    '(steer_toward vs own_steer_toward). Read this before judging.')}
+    for c, d in st['cars'].items():
+        own_s = d['own']['steer']; own_b = d['own']['brake']
+        rows = []
+        for i, r in enumerate(d['table']):
+            ost = round(own_s[i] * d['sgn'][i], 2) if own_s else None
+            ob = round(own_b[i], 2) if own_b else None
+            rows.append([r[0], r[1], ost, r[2], ob, r[3], round(r[4]), r[6], r[7]])
+        out[(names or {}).get(c, f'car {c}')] = dict(
+            car=c, sudden_steer_toward=d['sudden'], sudden_steer_size=d['sudden_steer'], sudden_at=d['sudden_at'],
+            steer_toward_max_last_1s=d['steer_toward_max'], steer_toward_vs_own_laps=d['steer_vs_own'],
+            brake_vs_own_laps=d['brake_vs_own'], own_laps_compared=d['own']['laps'], moved_toward_last_1s_m=d['moved_toward_1s'],
+            cols=['t', 'steer_toward', 'own_steer_toward', 'brake', 'own_brake', 'throttle', 'speed', 'side_gap_m', 'other_ahead_m'],
+            table=rows)
     return out
 
 

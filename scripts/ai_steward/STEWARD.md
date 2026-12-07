@@ -107,8 +107,9 @@ Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settin
 ### GreMi's 7 Dec rule: ALWAYS read both drivers' inputs first (newest, wins over everything)
 1204-BRA2-28 was judged wrong: one averaged steering number per touch hid #9 steering 0 -> 31 % right into #6
 in the last 0.2 s before the line, and the call blamed #6 for a drift 4 s earlier. So, for EVERY touch, before
-anything else, read the input story of BOTH cars: `python3 scripts/ai_steward/inputs.py <recording> <t> <a> <b>
-[out.svg]` (or `inputs.story()`): steering toward the other car, brake, throttle, speed and side gap at 10 Hz from
+anything else, read the input story of BOTH cars: every touch in the facts has `inputs` (built by
+`scripts/ai_steward/inputs.py`; the same for near_miss / brakecheck / lift / weave / unsafe_rejoin candidates;
+graph: `python3 scripts/ai_steward/inputs.py <recording> <t> <a> <b> out.svg`): steering toward the other car, brake, throttle, speed and side gap at 10 Hz from
 4 s before to 1 s after, next to the same driver's inputs at the same spot on his other laps (dotted in the SVG).
 - A sudden steer toward the other car (`sudden`: +10 % lock within 0.3 s at 150+ km/h) or steering toward it that
   his own laps do not have there (`steer_vs_own`) decides the touch over earlier drift or slides.

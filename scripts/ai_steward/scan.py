@@ -95,6 +95,11 @@ class Scan:
         if at is not None:
             kw['from_t'] = round(float(t), 1)
             t = at; te = max(te, at)
+        if len(cars) == 2 and kind in ('near_miss', 'brakecheck', 'lift', 'weave', 'unsafe_rejoin') and t + 1.0 <= self.t_end:
+            try:   # GreMi 7 Dec: both drivers' full input story (inputs.py); contacts get it per touch from facts.py
+                kw['inputs'] = facts.inputs.for_facts(facts.inputs.story(facts._inrec(self.R), cars[0], cars[1], float(t)), self.N)
+            except Exception as ex:
+                kw['inputs'] = {'error': str(ex)[:120]}
         self.out.append(dict(id=cid, kind=kind, t=round(float(t), 1), te=round(float(te), 1), time=facts.mmss(t),
                              lap=int(np.interp(t, self.R.cars[cars[0]]['t'], self.R.cars[cars[0]]['lap'])),
                              cars=[self.nm(c) for c in cars], car_ids=cars, host=bool(set(cars) & self.host), **kw))
