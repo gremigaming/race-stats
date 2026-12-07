@@ -1,7 +1,32 @@
 [
- {"id": "1204-BRA2-28", "group": "Who moved", "ask": "Last lap in Brazil (race 2) on the straight: car #6 moved off his line in front of car #9, then touched him again side by side at 266 km/h and both spun. I gave #6 sev 6 and #9 nothing. Is #6 fully at fault, and is sev 6 right?", "unsure": "Low confidence. #6 holding his line would have missed by 0.8 m, but #9's line still touches as well, and there is no sign of intent. The severity comes from the big crash, not from a clear dangerous move."},
- {"id": "1204-ABU-29", "group": "Both at fault?", "ask": "Abu Dhabi T16: Senna moved 2.8 m towards hxyden under braking, while hxyden was not alongside yet. Both slid and went off. I blamed both (Senna 4, hxyden 3). Both, or only one of them?", "unsure": "Low confidence. Senna holding his line avoids the touch, so his move looks like the main cause. But hxyden was never alongside, and I followed the 3 Dec ruling on Melbourne (MEL-03) that this makes it shared."},
- {"id": "1204-IMO-16", "group": "Both at fault?", "ask": "Imola: ItzH went for a gap next to GreMi that was closing, without being alongside, and GreMi moved towards him. ItzH spun and lost 13.5 s, and toni then hit the spinning car. I blamed ItzH (sev 4) and GreMi (sev 3), and not toni. Is that right?", "unsure": "Low confidence. GreMi moved 1.5 m beyond his line, but the sim says the cars touch whichever line is held, and ItzH was at the edge with no room. So it could be only ItzH, or a racing incident."},
- {"id": "1204-SIL-05", "group": "Both at fault?", "ask": "Silverstone T15: ItzH turned in on jasonri, who had just come up the inside over the kerb from the run-off. jasonri went off and lost 5 places. I blamed both (ItzH 4, jasonri 3). Both, or only one?", "unsure": "Low confidence. jasonri was alongside at the apex (3.9 m overlap), but he only got there in the last half second, from off the track, and had no room on the inside. ItzH may not have been able to see him."},
- {"id": "1204-AUT-08", "group": "Non-contact", "ask": "Austria: dolledylano braked hard (62%) at 302 km/h on the straight with Fuller 13.7 m behind. Fuller had to brake fully and steer away, with no contact. I gave dolledylano sev 3 for braking on the straight. Penalty, or nothing?", "unsure": "Low confidence. Braking over 50% on a straight is on the driver ahead, but there was no contact, intent isn't clear from the data, and 13.7 m is quite a gap. He may have had a reason, like a mistake or a problem with his car."}
+ {
+  "id": "1204-BRA2-22",
+  "group": "Both at fault?",
+  "ask": "Brazil race 2, run to T14: toni and Overfast were side by side and both moved 1.2 m off their lines towards each other. Overfast went off and lost the place. I blamed both (toni 4, Overfast 3). Both, or only one of them?",
+  "unsure": "Low confidence. Both made the same move, but if toni had held his line they miss, so he may be the only one at fault. I haven't checked their steering yet, only their lines."
+ },
+ {
+  "id": "1204-ABU-29",
+  "group": "Both at fault?",
+  "ask": "Abu Dhabi T16: Senna moved 2.8 m towards hxyden under braking, while hxyden was not alongside yet. Both slid and went off. I blamed both (Senna 4, hxyden 3). Both, or only one of them?",
+  "unsure": "Low confidence. Senna holding his line avoids the touch, so his move looks like the main cause. But hxyden was never alongside, and I followed the 3 Dec ruling on Melbourne (MEL-03) that this makes it shared."
+ },
+ {
+  "id": "1204-IMO-16",
+  "group": "Both at fault?",
+  "ask": "Imola: ItzH went for a gap next to GreMi that was closing, without being alongside, and GreMi moved towards him. ItzH spun and lost 13.5 s, and toni then hit the spinning car. I blamed ItzH (sev 4) and GreMi (sev 3), and not toni. Is that right?",
+  "unsure": "Low confidence. GreMi moved 1.5 m beyond his line, but the sim says the cars touch whichever line is held, and ItzH was at the edge with no room. So it could be only ItzH, or a racing incident."
+ },
+ {
+  "id": "1204-SIL-05",
+  "group": "Both at fault?",
+  "ask": "Silverstone T15: ItzH turned in on jasonri, who had just come up the inside over the kerb from the run-off. jasonri went off and lost 5 places. I blamed both (ItzH 4, jasonri 3). Both, or only one?",
+  "unsure": "Low confidence. jasonri was alongside at the apex (3.9 m overlap), but he only got there in the last half second, from off the track, and had no room on the inside. ItzH may not have been able to see him."
+ },
+ {
+  "id": "1204-AUT-08",
+  "group": "Non-contact",
+  "ask": "Austria: dolledylano braked hard (62%) at 302 km/h on the straight with Fuller 13.7 m behind. Fuller had to brake fully and steer away, with no contact. I gave dolledylano sev 3 for braking on the straight. Penalty, or nothing?",
+  "unsure": "Low confidence. Braking over 50% on a straight is on the driver ahead, but there was no contact, intent isn't clear from the data, and 13.7 m is quite a gap. He may have had a reason, like a mistake or a problem with his car."
+ }
 ]

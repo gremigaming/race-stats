@@ -11,80 +11,79 @@
  ],
  "items": [
   {
-   "id": "1204-BRA2-28",
+   "id": "1204-BRA2-22",
    "race": "4 Dec 2 Brazil",
    "kind": "fault",
-   "call": "fault",
+   "call": "both",
    "atfault": [
-    "Car #6"
+    "toni2608",
+    "Overfast-_"
    ],
    "drivers": [
-    "Car #9",
-    "Car #6"
+    "Overfast-_",
+    "toni2608"
    ],
-   "start": "7:40.0",
-   "end": "7:44.2",
-   "ntouch": 2,
-   "type": "Moved into a car alongside at 266 km/h",
+   "start": "4:17.2",
+   "end": "4:17.2",
+   "ntouch": 1,
+   "type": "Drifted together side by side",
    "conf": "low confidence",
-   "reason": "Final lap on the straight: #6 first moved 1.4 m off his line in front of #9 (light tap), then with #9 alongside (overlap 1.1 m) touched again at 266 km/h; had #6 held his line they miss by 0.8 m, while #9's line still touches. Both spun (speed drop ~200 km/h): big hit at speed, no sign of intent = 6.",
+   "reason": "Side by side on the run to T14 (overlap 3.5 m) both moved 1.2 m off their lines toward each other; if toni had held his line they miss by 0.46 m. Overfast went off 1.75 s, lost 1.1 s and the place, so toni 4, Overfast 3.",
    "touches": [
-    {
-     "v": "light",
-     "who": [],
-     "sev": null,
-     "persev": {},
-     "pertype": {},
-     "label": "Light touch",
-     "type": "",
-     "txt": "7:40.0: Car #9 and Car #6 touch. Light tap, #9 lost 6 km/h.",
-     "pair": [
-      "Car #9",
-      "Car #6"
-     ]
-    },
     {
      "v": "fault",
      "who": [
-      "Car #6"
+      "toni2608",
+      "Overfast-_"
      ],
-     "sev": 6,
+     "sev": 4,
      "persev": {
-      "Car #6": 6
+      "toni2608": 4,
+      "Overfast-_": 3
      },
      "pertype": {
-      "Car #6": "Drifted off his line into #9 alongside on the straight at 266 km/h; both spun"
+      "toni2608": "Moved 1.2 m off his line into Overfast alongside",
+      "Overfast-_": "Moved 1.2 m off his line toward toni alongside"
      },
-     "label": "At fault: Car #6 sev 6",
-     "type": "Drifted off his line into #9 alongside on the straight at 266 km/h; both spun",
-     "txt": "7:44.2: Car #9 and Car #6 touch. Drifted into #9 alongside at 266 km/h, both spun.",
+     "label": "At fault: toni2608 sev 4, Overfast-_ sev 3",
+     "type": "Moved 1.2 m off his line into Overfast alongside",
+     "txt": "4:17.2: Overfast-_ and toni2608 touch. Both moved 1.2 m toward each other side by side.",
      "pair": [
-      "Car #9",
-      "Car #6"
+      "Overfast-_",
+      "toni2608"
      ]
     }
    ],
    "results": [
-    "Car #6: Final lap on the straight: #6 first moved 1.4 m off his line in front of #9 (light tap), then with #9 alongside (overlap 1.1 m) touched again at 266 km/h; had #6 held his line they miss by 0.8 m, while #9's line still touches. Both spun (speed drop ~200 km/h): big hit at speed, no sign of intent = 6."
+    "toni2608: Side by side on the run to T14 (overlap 3.5 m) both moved 1.2 m off their lines toward each other; if toni had held his line they miss by 0.46 m. Overfast went off 1.75 s, lost 1.1 s and the place, so toni 4, Overfast 3.",
+    "Overfast-_: Side by side on the run to T14 (overlap 3.5 m) both moved 1.2 m off their lines toward each other; if toni had held his line they miss by 0.46 m. Overfast went off 1.75 s, lost 1.1 s and the place, so toni 4, Overfast 3."
    ],
    "engine": "",
    "engdiff": false,
-   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-BRA2-28&sid=db1a8f3ad39aa2ae",
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-BRA2-22&sid=db1a8f3ad39aa2ae",
    "drv": [
     {
-     "name": "Car #6",
+     "name": "toni2608",
      "sevs": [
-      6
+      4
      ],
-     "total": 6,
-     "pts": -8
+     "total": 4,
+     "pts": -3
+    },
+    {
+     "name": "Overfast-_",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
     }
    ],
-   "isev": 6,
-   "ipts": -8,
-   "group": "Who moved",
-   "ask": "Last lap in Brazil (race 2) on the straight: car #6 moved off his line in front of car #9, then touched him again side by side at 266 km/h and both spun. I gave #6 sev 6 and #9 nothing. Is #6 fully at fault, and is sev 6 right?",
-   "context": "Why I am not sure: Low confidence. #6 holding his line would have missed by 0.8 m, but #9's line still touches as well, and there is no sign of intent. The severity comes from the big crash, not from a clear dangerous move."
+   "isev": 4,
+   "ipts": -4,
+   "group": "Both at fault?",
+   "ask": "Brazil race 2, run to T14: toni and Overfast were side by side and both moved 1.2 m off their lines towards each other. Overfast went off and lost the place. I blamed both (toni 4, Overfast 3). Both, or only one of them?",
+   "context": "Why I am not sure: Low confidence. Both made the same move, but if toni had held his line they miss, so he may be the only one at fault. I haven't checked their steering yet, only their lines."
   },
   {
    "id": "1204-ABU-29",
