@@ -6,8 +6,7 @@
   "4 Dec 2 Brazil",
   "4 Dec Abu Dhabi",
   "4 Dec Imola",
-  "4 Dec Silverstone",
-  "4 Dec Austria"
+  "4 Dec Silverstone"
  ],
  "items": [
   {
@@ -346,66 +345,66 @@
    "context": "Why I am not sure: Low confidence. jasonri was alongside at the apex (3.9 m overlap), but he only got there in the last half second, from off the track, and had no room on the inside. ItzH may not have been able to see him."
   },
   {
-   "id": "1204-AUT-08",
-   "race": "4 Dec Austria",
-   "kind": "noncontact",
+   "id": "1204-BRA2-25",
+   "race": "4 Dec 2 Brazil",
+   "kind": "fault",
    "call": "fault",
    "atfault": [
-    "dolledylano"
+    "Car #4"
    ],
    "drivers": [
-    "dolledylano",
+    "Car #4",
     "Fuller020286"
    ],
-   "start": "1:04.4",
-   "end": "1:04.7",
+   "start": "5:12.1",
+   "end": "5:12.1",
    "ntouch": 1,
-   "type": "Braked on a straight with a car close",
+   "type": "Late dive into T4",
    "conf": "low confidence",
-   "reason": "dolledylano braked 0.62 at 302 km/h on the straight with Fuller 13.7 m behind (Fuller braked full and steered away); braking over 50% on a straight is on the driver ahead (Q43), intent not shown and no contact -> sev 3.",
+   "reason": "Into T4 #4 came from 0.8 m behind to alongside in the last 0.5 s (overlap 2.3 m at 0.5 s), braking at 1.0 vs 0.57 on his own laps and 15% later, and moved 0.5 m off his line toward Fuller, who moved away; Fuller ran off 0.75 s, lost 0.8 s and the place.",
    "touches": [
     {
      "v": "fault",
      "who": [
-      "dolledylano"
+      "Car #4"
      ],
-     "sev": 3,
+     "sev": 4,
      "persev": {
-      "dolledylano": 3
+      "Car #4": 4
      },
      "pertype": {
-      "dolledylano": "Braked on the straight"
+      "Car #4": "Dived late up the inside into T4 and pushed Fuller wide"
      },
-     "label": "At fault: dolledylano sev 3",
-     "type": "Braked on the straight",
-     "txt": "1:04.4: dolledylano and Fuller020286, no contact. dolledylano braked 0.62 at 302 km/h on the straight with Fuller 13.7 m behind (Fuller braked full and steered away); braking over 50% on a straight is on the driver ahead (Q43), intent not shown and no contact -> sev 3.",
+     "label": "At fault: Car #4 sev 4",
+     "type": "Dived late up the inside into T4 and pushed Fuller wide",
+     "txt": "5:12.1: Car #4 and Fuller020286 touch. Late dive, pushed Fuller off.",
      "pair": [
-      "dolledylano",
+      "Car #4",
       "Fuller020286"
      ]
     }
    ],
    "results": [
-    "dolledylano: Braked 62% at 302 km/h with Fuller 13.7 m behind, who had to brake fully."
+    "Car #4: Into T4 #4 came from 0.8 m behind to alongside in the last 0.5 s (overlap 2.3 m at 0.5 s), braking at 1.0 vs 0.57 on his own laps and 15% later, and moved 0.5 m off his line toward Fuller, who moved away; Fuller ran off 0.75 s, lost 0.8 s and the place."
    ],
    "engine": "",
    "engdiff": false,
-   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-AUT-08&sid=c2dded834eaa077d",
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1204-BRA2-25&sid=db1a8f3ad39aa2ae",
    "drv": [
     {
-     "name": "dolledylano",
+     "name": "Car #4",
      "sevs": [
-      3
+      4
      ],
-     "total": 3,
-     "pts": -1
+     "total": 4,
+     "pts": -3
     }
    ],
-   "isev": 3,
-   "ipts": -1,
-   "group": "Non-contact",
-   "ask": "Austria: dolledylano braked hard (62%) at 302 km/h on the straight with Fuller 13.7 m behind. Fuller had to brake fully and steer away, with no contact. I gave dolledylano sev 3 for braking on the straight. Penalty, or nothing?",
-   "context": "Why I am not sure: Low confidence. Braking over 50% on a straight is on the driver ahead, but there was no contact, intent isn't clear from the data, and 13.7 m is quite a gap. He may have had a reason, like a mistake or a problem with his car."
+   "isev": 4,
+   "ipts": -3,
+   "group": "Late braking?",
+   "ask": "Brazil race 2, into T4: Car #4 came from behind to alongside Fuller in the last 0.5 s, braking about 0.4 s later than on his own laps, and slid 1.6 m toward Fuller while steering away. Fuller turned in at his normal point. I blamed Car #4 (sev 4). Right, or a racing incident?",
+   "context": "Why I am not sure: Low confidence. The inputs show Fuller turning in at his usual point with less lock than on his own laps, and Car #4 braking late and sliding in. But Car #4 was nearly alongside at the touch, so it could be seen as Fuller closing the door."
   }
  ]
 }
