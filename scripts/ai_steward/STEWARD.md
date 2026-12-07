@@ -104,6 +104,20 @@ Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settin
 |---|---|---|---|---|---|---|---|---|---|---|
 | points | 0 | -0.5 | -1 | -3 | -5 | -8 | -12 | -18 | -25 | -35 |
 
+### GreMi's 7 Dec rule: ALWAYS read both drivers' inputs first (newest, wins over everything)
+1204-BRA2-28 was judged wrong: one averaged steering number per touch hid #9 steering 0 -> 31 % right into #6
+in the last 0.2 s before the line, and the call blamed #6 for a drift 4 s earlier. So, for EVERY touch, before
+anything else, read the input story of BOTH cars: `python3 scripts/ai_steward/inputs.py <recording> <t> <a> <b>
+[out.svg]` (or `inputs.story()`): steering toward the other car, brake, throttle, speed and side gap at 10 Hz from
+4 s before to 1 s after, next to the same driver's inputs at the same spot on his other laps (dotted in the SVG).
+- A sudden steer toward the other car (`sudden`: +10 % lock within 0.3 s at 150+ km/h) or steering toward it that
+  his own laps do not have there (`steer_vs_own`) decides the touch over earlier drift or slides.
+- Brake check = braking clearly EARLIER than his own laps at that spot (`brake_vs_own`, brake curve vs dotted
+  line), with the car behind close. Braking at his normal braking point, even a bit harder, is not a brake check:
+  look at the own-lap brake line before calling "braked on a straight".
+- Steering that matches his own laps (a normal corner) is not a move; judge it by lines and overlap as below.
+- Say in `why` what the inputs showed (e.g. "steered 0 -> 31 % right in 0.2 s, own laps 0 %").
+
 ### GreMi's 4 Dec rulings (newest, these win over everything below)
 GreMi reviewed the 3 Dec calls ("some drivers are hit a little too hard") and agreed to lower these:
 - No contact, or the victim lost almost nothing (under ~0.5 s, no place, no spin): sev 3, not 4. That covers an
