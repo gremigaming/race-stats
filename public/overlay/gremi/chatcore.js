@@ -4,7 +4,10 @@
 //   { id, platform: twitch|youtube|tiktok, name, color, text, html, badges: [{src|svg, title}],
 //     roles: Set(broadcaster, lead, mod, vip, sub, first, gifter, follower), event: false }
 // and one event shape for the activity feed:
-//   { id, platform, kind: follow|sub|resub|gift|giftbomb|raid|cheer|superchat|member|like|share|reward, name, amount, text, input, big: bool }
+//   { id, platform, kind: follow|sub|resub|gift|giftbomb|raid|cheer|superchat|member|like|share|reward|hype|ad, name, amount, text, input, big: bool }
+// hype (Twitch hype train): stage start|level|end, level, pct, top: "name, name"
+// ad (Twitch ad break): stage soon|start|end, secs, minutes, nextAt / endAt (ms), snoozes. "end" is timed here from the start's length:
+//   Streamer.bot sends no ad-ended event.
 // NOTE: never send GetMonitoredYouTubeBroadcasts: Streamer.bot 1.0.x drops the whole connection on it.
 (function () {
   const q = new URLSearchParams(location.search);
@@ -123,7 +126,49 @@
     for (const [k, v] of Object.entries(d)) if (k !== "broadcaster" && v && typeof v === "object" && nm(v)) return nm(v);
     return "";
   }
+  const num = (...v) => { for (const x of v) { const n = parseFloat(x); if (Number.isFinite(n)) return n; } return null; };
+  // Streamer.bot dates: ISO, or "2024-03-03 01:10:20" in UTC without a zone
+  const utc = (v) => { if (!v) return null; let s = String(v); if (/^\d{4}-\d\d-\d\d[ T]\d\d:\d\d(:\d\d)?$/.test(s)) s = s.replace(" ", "T") + "Z";
+                       const t = Date.parse(s); return Number.isFinite(t) ? t : null; };
+  // Hype train: Start / LevelUp / End (Update only moves the % within a level, so it is not shown)
+  function hypeEvent(stage, d, emit) {
+    const h = (d.hypeTrain && typeof d.hypeTrain === "object") ? Object.assign({}, d, d.hypeTrain) : d;
+    const pd = num(h.percentDecimal, h.percent_decimal), level = num(h.level, h.Level, h.current_level) ?? (stage === "start" ? 1 : null);
+    const pct = pd != null && pd <= 1.5 ? Math.round(pd * 100) : num(String(h.percent ?? "").replace("%", ""), h.progressPercent);
+    const t = h.top && typeof h.top === "object" ? h.top : {};
+    const tops = [];
+    for (const k of ["bits", "subs", "subscription", "other"]) { const x = t[k]; const n = x && (x.user || x.userName || x.user_name || x.name); if (n && !tops.includes(n)) tops.push(n); }
+    for (const c of h.top_contributions || h.topContributions || h.top_contributors || []) { const n = c.user_name || c.userName || c.user || c.name; if (n && !tops.includes(n)) tops.push(n); }
+    emit("hype", { name: h.isGoldenKappaTrain ? "Golden Kappa train" : h.isTreasureTrain ? "Treasure train" : "Hype train", stage, level,
+                   prev: num(h.prevLevel, h.previousLevel), pct, top: tops.slice(0, 3).join(", "), big: stage !== "end" });
+  }
+  // Ads: UpcomingAd (every minute from 5 minutes before), AdRun (ad break started). The end is timed from the length.
+  let adEnd = null, adEndAt = 0, adStartAt = 0;
+  function adEvent(stage, d, emit) {
+    const secs = num(d.lengthSeconds, d.length_seconds, d.adLength, d.duration_seconds, d.durationSeconds, d.length, d.duration);
+    if (stage === "soon") {
+      const minutes = num(d.minutes, d.minutesUntil, d.minutesLeft);
+      const nextAt = utc(d.nextAdAt || d.next_ad_at) || (minutes != null ? Date.now() + minutes * 60000 : null);
+      return emit("ad", { name: "Ad break", stage, secs, minutes, nextAt, snoozes: num(d.snoozesLeft, d.snooze_count, d.snoozeCount) });
+    }
+    if (Date.now() - adStartAt < 10000 || Date.now() < adEndAt - 5000) return;   // same break reported twice
+    const len = secs || 60;
+    adStartAt = Date.now();
+    adEndAt = Date.now() + len * 1000;
+    emit("ad", { name: "Ad break", stage: "start", secs: len, endAt: adEndAt, auto: d.isAutomatic, test: d.isTest });
+    clearTimeout(adEnd);
+    adEnd = setTimeout(() => emit("ad", { name: "Ad break", stage: "end", secs: len }), len * 1000);
+  }
+
   function sbEvent(ev, d, on) {
+    const sys = (kind, extra) => on.event && on.event(Object.assign({ id: "ev" + (++seq), at: Date.now(), platform: "twitch", kind, name: "" }, extra));
+    switch (`${ev.source}.${ev.type}`) {
+      case "Twitch.HypeTrainStart": return hypeEvent("start", d, sys);
+      case "Twitch.HypeTrainLevelUp": return hypeEvent("level", d, sys);
+      case "Twitch.HypeTrainEnd": return hypeEvent("end", d, sys);
+      case "Twitch.UpcomingAd": return adEvent("soon", d, sys);
+      case "Twitch.AdRun": return adEvent("start", d, sys);
+    }
     const who = pickName(d);
     if (!who && ev.type !== "ChatMessage" && ev.type !== "Message") console.warn("[chatcore] no name in", ev.type, JSON.stringify(d).slice(0, 800));
     const e = (kind, extra) => on.event && on.event(Object.assign({ id: "ev" + (++seq), at: Date.now(), platform: ev.source === "YouTube" ? "youtube" : "twitch", kind, name: who }, extra));
@@ -155,7 +200,8 @@
     ws.onopen = () => {
       on.status && on.status("sb", true);
       ws.send(JSON.stringify({ request: "Subscribe", id: "gremi-chat", events: {
-        Twitch: ["ChatMessage", "Follow", "Sub", "ReSub", "GiftSub", "GiftBomb", "Raid", "Cheer", "RewardRedemption"],
+        Twitch: ["ChatMessage", "Follow", "Sub", "ReSub", "GiftSub", "GiftBomb", "Raid", "Cheer", "RewardRedemption",
+                 "HypeTrainStart", "HypeTrainLevelUp", "HypeTrainEnd", "UpcomingAd", "AdRun"],
         YouTube: ["Message", "SuperChat", "SuperSticker", "NewSponsor", "MembershipGift", "NewSubscriber"] } }));
     };
     ws.onmessage = (m) => { try { const j = JSON.parse(m.data); if (j.event) sbEvent(j.event, j.data || {}, on); } catch (e) { console.warn(e); } };

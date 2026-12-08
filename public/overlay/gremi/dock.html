@@ -41,6 +41,10 @@ html:hover .body { scrollbar-color:#3a4350 transparent; }
 .ev.rw .t { white-space:normal; overflow-wrap:anywhere; }   /* channel points: reward and the viewer's text stay readable */
 .ev.big { background:linear-gradient(90deg, rgba(225,6,0,.35), rgba(145,70,255,.35)); }
 .ev img.g { height:1.2rem; }
+.ev.ad { background:rgba(210,153,34,.2); }
+/* ad countdown in the top bar: "Ad in 4:12" before a break, "AD 0:41" while it runs */
+.adchip { display:none; font:700 .733rem "Segoe UI"; padding:1px .4rem; border-radius:.6rem; background:#3b2e0a; color:var(--amber); font-variant-numeric:tabular-nums; }
+.adchip.on { display:inline-block; } .adchip.live { background:var(--amber); color:#000; }
 .pf, .bd { display:inline-block; width:1rem; height:1rem; vertical-align:-.2rem; margin-right:.2rem; border-radius:.2rem; flex:none; }
 
 /* chat */
@@ -75,6 +79,7 @@ html:hover .body { scrollbar-color:#3a4350 transparent; }
 .sys b { color:#fff; } .sys .x { color:var(--dim); } .sys .pf { width:.9rem; height:.9rem; }
 .sys.act { background:rgba(124,58,237,.12); border-left-color:#7c3aed; }
 .sys.act.big { background:linear-gradient(90deg, rgba(225,6,0,.28), rgba(145,70,255,.28)); border-left-color:#e10600; }
+.sys.act.ad { background:rgba(210,153,34,.16); border-left-color:var(--amber); }
 .sys.rc { color:var(--dim); font-size:.75rem; }
 .sys.rc .b { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .sys.rc b { color:#ff8a80; font-weight:700; }
@@ -104,11 +109,11 @@ html:hover .body { scrollbar-color:#3a4350 transparent; }
 </style></head>
 <body>
 <div class="bar">
-  <span class="sp" style="margin-left:0"><span title="Streamer.bot (Twitch + YouTube)"><span class="dot" id="d-sb"></span>SB</span><span title="TikFinity (TikTok)"><span class="dot" id="d-tt"></span>TT</span><span title="Race Control waitlist"><span class="dot" id="d-wl"></span>WL</span><span title="Lobby session data"><span class="dot" id="d-live"></span>Lobby</span></span>
+  <span class="sp" style="margin-left:0"><span title="Streamer.bot (Twitch + YouTube)"><span class="dot" id="d-sb"></span>SB</span><span title="TikFinity (TikTok)"><span class="dot" id="d-tt"></span>TT</span><span title="Race Control waitlist"><span class="dot" id="d-wl"></span>WL</span><span title="Lobby session data"><span class="dot" id="d-live"></span>Lobby</span><span class="adchip" id="adchip" title="Twitch ad break"></span></span>
   <span class="sp"><button class="btn" data-p="twitch">TW</button><button class="btn" data-p="youtube">YT</button><button class="btn" data-p="tiktok">TT</button>
     <button class="btn" id="fsm" title="Smaller text">A−</button><button class="btn" id="fsp" title="Bigger text">A+</button></span>
 </div>
-<div class="pane" id="act"><div class="bar"><h2>Activity</h2><span class="sp" id="act-sum"></span></div><div class="body" id="events"><div class="empty">Follows, subs, gifts, raids and channel point rewards show up here.</div></div></div>
+<div class="pane" id="act"><div class="bar"><h2>Activity</h2><span class="sp" id="act-sum"></span></div><div class="body" id="events"><div class="empty">Follows, subs, gifts, raids, channel point rewards, hype trains and ad breaks show up here.</div></div></div>
 <div class="pane" id="chat"><div class="bar"><h2>Chat</h2><span class="sp"><button class="btn" id="clear" title="Clear chat">Clear</button></span></div>
   <div class="body" id="list"></div><button id="more">New messages ↓</button></div>
 <div class="pane" id="bottom"><div class="bar"><h2>Lobby</h2>
@@ -231,7 +236,9 @@ function addChat(m) {
 
 // ---------- activity feed
 const EV = { reward: ["🎟", "redeemed"], follow: ["♥", "followed"], sub: ["★", "subscribed"], resub: ["★", "resubscribed"], gift: ["🎁", "gifted"], giftbomb: ["🎁", "gifted"],
-             raid: ["⚑", "raided"], cheer: ["◆", "cheered"], superchat: ["$", "Super Chat"], member: ["★", "became a member"], share: ["↗", "shared the stream"] };
+             raid: ["⚑", "raided"], cheer: ["◆", "cheered"], superchat: ["$", "Super Chat"], member: ["★", "became a member"], share: ["↗", "shared the stream"],
+             hype: ["🚂", "hype train"], ad: ["📺", "ad break"] };
+const dur = (s) => s % 60 ? (s >= 60 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")} min` : `${s} sec`) : `${s / 60} min`;
 let evCount = 0;
 // what happened, as HTML (the name comes in front of it); the same words go in the activity list and in the chat
 function eventWhat(e) {
@@ -244,17 +251,47 @@ function eventWhat(e) {
   else if (e.kind === "cheer") what = `cheered ${e.amount ?? ""} bits`;
   else if (e.kind === "resub") what = `resubscribed${e.amount ? ` (${e.amount} months)` : ""}`;
   else if (e.kind === "superchat") what = `Super Chat ${esc(e.amount ?? "")}`;
+  else if (e.kind === "hype") what = e.stage === "start" ? `started!${e.level > 1 ? ` <b>Level ${e.level}</b>` : ""}${e.pct != null ? ` <span class="a">(${e.pct}% to the next level)</span>` : ""}`
+    : e.stage === "level" ? `hit <b>level ${e.level ?? "?"}</b>!` : `ended at level ${e.level ?? "?"}${e.top ? ` <span class="a">top: ${esc(e.top)}</span>` : ""}`;
+  else if (e.kind === "ad") {
+    const mins = e.minutes ?? (e.nextAt ? Math.max(0, Math.round((e.nextAt - Date.now()) / 60000)) : null);
+    what = e.stage === "soon" ? `${e.snoozed ? "snoozed, now " : ""}starts in <b>${mins == null ? "a few minutes" : mins <= 1 ? "1 minute" : mins + " minutes"}</b>` +
+             `${e.secs ? ` <span class="a">(${dur(e.secs)} ad${e.snoozes != null ? `, ${e.snoozes} snoozes left` : ""})</span>` : ""}`
+         : e.stage === "start" ? `started <span class="a">(${dur(e.secs)}, back at ${hhmm(new Date(e.endAt))})</span>` : `ended, you're back`;
+  }
   else if (e.kind === "reward") what = `redeemed <b>${esc(e.text)}</b>${e.amount ? ` <span class="a">(${esc(e.amount)} pts)</span>` : ""}`;
   return what;
 }
 // the viewer's own words with the event: resub/cheer/Super Chat messages and channel point text
 const eventSaid = (e) => e.kind === "reward" ? e.input || "" : e.text && e.kind !== "gift" && e.kind !== "sub" ? e.text : "";
+// ad breaks: the top bar counts down, and only a few lines go in the chat:
+// the first heads-up of a break, the 1-minute one, a snooze, the start and the end
+let adPrev = null, adState = null;
+function adTick() {
+  const el = $("adchip"), now = Date.now();
+  if (adState && adState.endAt > now) { const s = Math.ceil((adState.endAt - now) / 1000); el.textContent = `AD ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; el.className = "adchip on live"; }
+  else if (adState && adState.nextAt > now) { const s = Math.ceil((adState.nextAt - now) / 1000); el.textContent = `Ad in ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; el.className = "adchip on"; }
+  else el.className = "adchip";
+}
+setInterval(adTick, 1000);
+function adLine(e) {
+  if (e.stage === "start") adState = { endAt: e.endAt };
+  if (e.stage === "end") adState = null;
+  if (e.stage !== "soon") { adPrev = null; adTick(); return true; }
+  adState = { nextAt: e.nextAt };
+  const moved = adPrev && adPrev.nextAt && e.nextAt && Math.abs(e.nextAt - adPrev.nextAt) > 60000;
+  const first = !adPrev || e.at - adPrev.at > 3 * 60000;
+  if (moved) e.snoozed = true;
+  adPrev = e; adTick();
+  return first || moved || (e.minutes != null && e.minutes <= 1);
+}
 function addEvent(e) {
+  if (e.kind === "ad" && !adLine(e)) return;
   const box = $("events"); if (!evCount) box.innerHTML = "";
   evCount++;
   const [k] = EV[e.kind] || ["•"], what = eventWhat(e), said = eventSaid(e);
   const el = document.createElement("div");
-  el.className = "ev" + (e.big ? " big" : "") + (e.kind === "reward" ? " rw" : ""); el.dataset.pl = e.platform; if (hidden.has(e.platform)) el.style.display = "none";
+  el.className = "ev" + (e.big ? " big" : "") + (e.kind === "reward" ? " rw" : "") + (e.kind === "ad" ? " ad" : ""); el.dataset.pl = e.platform; if (hidden.has(e.platform)) el.style.display = "none";
   const plain = (h) => { const t = document.createElement("div"); t.innerHTML = h; return t.textContent; };
   el.title = `${e.name} ${plain(what)}${said ? ` “${said}”` : ""}`;
   el.innerHTML = `<span class="k">${k}</span>${C.ICON[e.platform] || ""}<span class="t"><b>${esc(e.name)}</b> ${what}${said ? ` <span class="a">“${esc(said)}”</span>` : ""}</span>` +
@@ -262,7 +299,7 @@ function addEvent(e) {
   box.prepend(el);
   while (box.children.length > 10) box.lastChild.remove();   // last 10 only
   $("act-sum").textContent = evCount + " this session";
-  sysLine(`act${e.big ? " big" : ""}`, e.platform, k, `${C.ICON[e.platform] || ""}<b>${esc(e.name)}</b> ${what}${said ? ` <span class="x">“${esc(said)}”</span>` : ""}`, e.at);
+  sysLine(`act${e.big ? " big" : ""}${e.kind === "ad" ? " ad" : ""}`, e.platform, k, `${C.ICON[e.platform] || ""}<b>${esc(e.name)}</b> ${what}${said ? ` <span class="x">“${esc(said)}”</span>` : ""}`, e.at);
 }
 
 // ---------- small lines in the chat: every activity, and every message Race Control sends
@@ -463,6 +500,11 @@ if (q.has("demo")) {
   ev.forEach(([platform, kind, name, amount], i) => addEvent({ platform, kind, name, amount, at: now - (ev.length - i) * 30000 }));
   addEvent({ platform: "tiktok", kind: "gift", name: "markbonner189", amount: 5, text: "Rose", coins: 5, at: now - 20000 });
   addEvent({ platform: "twitch", kind: "giftbomb", name: "0verfast", amount: 5, big: true, at: now });
+  addEvent({ platform: "twitch", kind: "hype", name: "Hype train", stage: "start", level: 1, pct: 40, big: true, at: now });
+  addEvent({ platform: "twitch", kind: "hype", name: "Hype train", stage: "level", level: 2, big: true, at: now });
+  addEvent({ platform: "twitch", kind: "hype", name: "Hype train", stage: "end", level: 3, top: "0verfast, speedy_sam", at: now });
+  addEvent({ platform: "twitch", kind: "ad", name: "Ad break", stage: "soon", minutes: 5, secs: 60, snoozes: 3, nextAt: now + 60000, at: now - 240000 });
+  addEvent({ platform: "twitch", kind: "ad", name: "Ad break", stage: "soon", minutes: 1, secs: 60, snoozes: 3, nextAt: now + 60000, at: now });
   addEvent({ platform: "twitch", kind: "reward", name: "kimi_fan77", text: "Pick my next track", amount: 2500, input: "Monza please, I want to see the T1 chaos", at: now });
   sentSeen = 0;
   showSent([{ id: 1, at: now / 1000, where: "twitch", label: "Join", text: "Want to race with GreMi? Join the Discord, the lobby opens after every race: discord.gg/gremi" },
