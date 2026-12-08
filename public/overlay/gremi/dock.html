@@ -133,7 +133,7 @@ html:hover .body { scrollbar-color:#3a4350 transparent; }
 <div class="pane" id="act"><div class="bar"><h2>Activity</h2><span class="sp" id="act-sum"></span></div><div class="body" id="events"><div class="empty">Follows, subs, gifts, raids, channel point rewards, hype trains and ad breaks show up here.</div></div></div>
 <div class="pane" id="chat"><div class="bar"><h2>Chat</h2><span class="sp"><button class="btn" id="clear" title="Clear chat">Clear</button></span></div>
   <div class="body" id="list"></div><button id="more">New messages ↓</button>
-  <form id="say" autocomplete="off"><select id="say-to" title="Where it goes"><option value="all">All</option><option value="twitch">Twitch</option><option value="youtube">YouTube</option></select><input id="say-text" maxlength="450" placeholder="Message as GreMi…"><button class="btn">Send</button></form></div>
+  <form id="say" autocomplete="off"><select id="say-to" title="Where it goes"><option value="all">All</option><option value="twitch">Twitch</option><option value="youtube">YouTube</option><option value="tiktok">TikTok</option></select><input id="say-text" maxlength="450" placeholder="Message as GreMi…"><button class="btn">Send</button></form></div>
 <div id="mod"></div>
 <div class="pane" id="bottom"><div class="bar"><h2>Lobby</h2>
   <div class="tabs"><button class="tab on" data-t="waitlist">Waitlist<span class="cnt" id="wl-n"></span></button><button class="tab" data-t="lobby">Drivers<span class="cnt" id="lb-n" style="background:#30363d;color:#ccc"></span></button></div>
@@ -538,8 +538,8 @@ function renderLobby() {
 }
 
 // ---------- chat box + moderation (GreMi 2026-12-08), through the Streamer.bot action "GreMi Dock Chat" (dock-chat.cs).
-// Send to All (Twitch + YouTube) or one platform, as the broadcaster. Click a name in chat: kick (1 s timeout, clears their
-// messages), timeout 1 / 10 min, ban (second click confirms). TikTok has no way in for this: TikFinity only reads.
+// Send to All (Twitch + YouTube + TikTok) or one platform, as the broadcaster (TikTok through TikFinity's chatbot, as the join message). Click a name in chat: kick (1 s timeout, clears their
+// messages), timeout 1 / 10 min, ban (second click confirms). TikTok has no outside way to mute or block: do that in TikTok LIVE Studio / the app.
 const CHAT_ACTION = q.get("sbchat") || "GreMi Dock Chat", byEl = new Map(), pend = new Map();
 const modNote = (html, err) => sysLine("mod" + (err ? " err" : ""), null, err ? "⚠" : "🛡", html);
 function sbChat(args, label) {
@@ -564,13 +564,13 @@ function sbChatReply(msg) {
 }
 $("say-to").value = store.get("sayTo", "all"); $("say-to").onchange = () => store.set("sayTo", $("say-to").value);
 $("say").onsubmit = (e) => { e.preventDefault(); const t = $("say-text").value.trim(); if (!t) return; const to = $("say-to").value;
-  if (sbChat({ mode: "send", platform: to, message: t }, `Message to ${to === "all" ? "Twitch + YouTube" : to === "twitch" ? "Twitch" : "YouTube"}`)) $("say-text").value = ""; };
+  if (sbChat({ mode: "send", platform: to, message: t }, `Message to ${({ all: "Twitch + YouTube + TikTok", twitch: "Twitch", youtube: "YouTube", tiktok: "TikTok" })[to]}`)) $("say-text").value = ""; };
 const mod = $("mod");
 const closeMod = () => (mod.style.display = "none");
 list.addEventListener("click", (ev) => { const n = ev.target.closest(".who .n"); if (!n) return; const el = n.closest(".m"), m = el && byEl.get(el.id); if (!m) return;
   ev.stopPropagation();
   const pl = { twitch: "Twitch", youtube: "YouTube", tiktok: "TikTok" }[m.platform] || m.platform;
-  if (m.platform === "tiktok") mod.innerHTML = `<div class="h"><b>${esc(m.name)}</b> on TikTok</div><div class="h">TikTok can't be moderated from here: use TikTok LIVE Studio or the app.</div>`;
+  if (m.platform === "tiktok") mod.innerHTML = `<div class="h"><b>${esc(m.name)}</b> on TikTok</div><div class="h">TikTok has no outside way to mute or block. In TikTok LIVE Studio or the app: click the name, then Mute (time or whole LIVE) or Block.</div>`;
   else if (m.roles.has("broadcaster")) mod.innerHTML = `<div class="h">That's you.</div>`;
   else mod.innerHTML = `<div class="h"><b>${esc(m.name)}</b> on ${pl}</div>` +
     [["timeout", 1, "Kick (clear messages)"], ["timeout", 60, "Timeout 1 min"], ["timeout", 600, "Timeout 10 min"], ["timeout", 3600, "Timeout 1 hour"], ["ban", 0, "Ban"]]

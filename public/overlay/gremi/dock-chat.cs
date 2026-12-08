@@ -1,10 +1,12 @@
 // Streamer.bot action "GreMi Dock Chat": chat box and moderation menu of the GreMi dock (dock.html).
 // Setup (once): Streamer.bot > Actions > right-click > Add, name it exactly  GreMi Dock Chat
 //   Sub-Actions > right-click > Core > C# > Execute C# Code, paste this whole file, Compile (should say "Compiled successfully"), Save.
+//   TikTok messages go through TikFinity, like the "Join message Tiktok" action: TikFinity > Chatbot > "Allow Streamer.bot to push
+//   messages to TikFinity" must be on (https://tikfinity.zerody.one/streamerbot-integration). TikTok can't be moderated from outside.
 //   No trigger needed: the dock runs it over the WebSocket server (DoAction).
 // Args from the dock:
 //   mode      send | timeout | ban
-//   platform  all | twitch | youtube
+//   platform  all | twitch | youtube | tiktok   (all = Twitch + YouTube + TikTok)
 //   message   (send) the text, sent as the broadcaster account
 //   user, userId  (timeout/ban) the viewer's name and platform id
 //   seconds   (timeout) length; 1 = "kick" (clears their messages, they can chat again right away)
@@ -22,13 +24,18 @@ public class CPHInline
         string mode = Arg("mode"), platform = Arg("platform"), reqId = Arg("reqId");
         string msg = Arg("message"), user = Arg("user"), userId = Arg("userId"), reason = Arg("reason");
         int secs; if (!int.TryParse(Arg("seconds"), out secs)) secs = 60;
-        bool tw = platform == "all" || platform == "twitch", yt = platform == "all" || platform == "youtube";
+        bool tw = platform == "all" || platform == "twitch", yt = platform == "all" || platform == "youtube", tt = platform == "all" || platform == "tiktok";
         var done = new List<string>(); var failed = new List<string>();
 
         if (mode == "send" && msg.Length > 0)
         {
             if (tw) (Call("SendMessage", msg, false, true) ? done : failed).Add("Twitch");
             if (yt) (Call("SendYouTubeMessageToLatestMonitored", msg, false, true) || Call("SendYouTubeMessage", msg, false, true) ? done : failed).Add("YouTube");
+            if (tt)   // TikFinity's chatbot posts it from the TikTok account logged in there (no answer comes back)
+            {
+                try { CPH.WebsocketBroadcastJson("{\"action\":\"sendChatbotMessage\",\"args\":{\"message\":\"" + Esc(msg) + "\"}}"); done.Add("TikTok"); }
+                catch (Exception e) { CPH.LogWarn("GreMi Dock Chat: TikTok send failed: " + e.Message); failed.Add("TikTok"); }
+            }
         }
         else if (mode == "timeout" && user.Length > 0)
         {
@@ -57,7 +64,7 @@ public class CPHInline
     }
 
     string Arg(string k) { object v; return CPH.TryGetArg(k, out v) && v != null ? v.ToString().Trim() : ""; }
-    static string Esc(string s) { return (s ?? "").Replace("\\", "\\\\").Replace("\"", "\\\""); }
+    static string Esc(string s) { return (s ?? "").Replace("\\", "\\\\").Replace("\"", "\\\"").Replace("\r", " ").Replace("\n", " "); }
 
     // Calls CPH.<name>(args...), filling optional (or missing string) parameters with their defaults / null.
     bool Call(string name, params object[] args)
