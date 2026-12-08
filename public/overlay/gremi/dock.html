@@ -5,6 +5,7 @@
      Bots from every platform are hidden. Waitlist: Race Control dock.json (Twitch + YouTube) + TikTok interest read here
      (answered through Streamer.bot DoAction, same as the old Waitlist dock). Lobby SR: live.gremigaming.com + league safety data.
      ?fs=15 size of everything (A−/A+, Ctrl+scroll, Ctrl +/−/0)  ?me=extra,own,names (kept off the waitlist)  ?rc=https://104-154-182-45.sslip.io  ?sbpass=  ?demo (lobby, someone to kick)  ?demo=race (on track)
+     Chat box (All / Twitch / YouTube) and click-a-name moderation run the Streamer.bot action "GreMi Dock Chat" (dock-chat.cs, ?sbchat= other name).
      Tabs switch by themselves: on track only Drivers, in the lobby Waitlist (Drivers when someone is over a kick line). -->
 <html lang="en"><head><meta charset="utf-8"><title>GreMi Dock</title>
 <style>
@@ -84,7 +85,20 @@ html:hover .body { scrollbar-color:#3a4350 transparent; }
 .sys.rc { color:var(--dim); font-size:.75rem; }
 .sys.rc .b { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .sys.rc b { color:#ff8a80; font-weight:700; }
-#more { position:absolute; bottom:.667rem; left:50%; transform:translateX(-50%); display:none; font:600 .8rem "Segoe UI"; color:#fff; background:#7c3aed; border:0; border-radius:.933rem; padding:.333rem .8rem; cursor:pointer; }
+#more { position:absolute; bottom:3rem; left:50%; transform:translateX(-50%); display:none; font:600 .8rem "Segoe UI"; color:#fff; background:#7c3aed; border:0; border-radius:.933rem; padding:.333rem .8rem; cursor:pointer; }
+
+/* chat box + moderation (Streamer.bot action "GreMi Dock Chat", dock-chat.cs) */
+#chat { position:relative; }
+#say { display:flex; gap:.267rem; padding:.333rem .4rem; border-top:1px solid var(--line); background:#0b0e13; flex:none; }
+#say select, #say input { font:.8rem "Segoe UI"; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:.333rem; padding:.2rem .333rem; }
+#say input { flex:1; min-width:0; } #say input:focus, #say select:focus { outline:1px solid #7c3aed; }
+.pane.closed > #say { display:none; }
+.m .who .n { cursor:pointer; }
+#mod { position:fixed; z-index:20; display:none; background:#11161d; border:1px solid var(--line); border-radius:.4rem; padding:.333rem; box-shadow:0 6px 20px rgba(0,0,0,.6); min-width:11rem; }
+#mod .h { font-size:.733rem; color:var(--dim); padding:0 .2rem .267rem; } #mod .h b { color:#fff; }
+#mod button { display:block; width:100%; text-align:left; margin:.133rem 0; } #mod button.red { background:#3a1215; border-color:#6e1d22; color:#ffb4ae; }
+#mod button.sure { background:var(--red); color:#fff; }
+.sys.mod { color:var(--dim); font-size:.75rem; } .sys.mod.err { color:#ff8a80; }
 
 /* waitlist + lobby */
 #bottom { flex:none; border-top:1px solid var(--line); } #bottom .body { max-height:34vh; padding:.267rem .4rem .4rem; }
@@ -118,7 +132,9 @@ html:hover .body { scrollbar-color:#3a4350 transparent; }
 </div>
 <div class="pane" id="act"><div class="bar"><h2>Activity</h2><span class="sp" id="act-sum"></span></div><div class="body" id="events"><div class="empty">Follows, subs, gifts, raids, channel point rewards, hype trains and ad breaks show up here.</div></div></div>
 <div class="pane" id="chat"><div class="bar"><h2>Chat</h2><span class="sp"><button class="btn" id="clear" title="Clear chat">Clear</button></span></div>
-  <div class="body" id="list"></div><button id="more">New messages ↓</button></div>
+  <div class="body" id="list"></div><button id="more">New messages ↓</button>
+  <form id="say" autocomplete="off"><select id="say-to" title="Where it goes"><option value="all">All</option><option value="twitch">Twitch</option><option value="youtube">YouTube</option></select><input id="say-text" maxlength="450" placeholder="Message as GreMi…"><button class="btn">Send</button></form></div>
+<div id="mod"></div>
 <div class="pane" id="bottom"><div class="bar"><h2>Lobby</h2>
   <div class="tabs"><button class="tab on" data-t="waitlist">Waitlist<span class="cnt" id="wl-n"></span></button><button class="tab" data-t="lobby">Drivers<span class="cnt" id="lb-n" style="background:#30363d;color:#ccc"></span></button></div>
   <span class="sp" id="session"></span></div>
@@ -220,7 +236,7 @@ function addChat(m) {
   const el = document.createElement("div");
   el.className = `m ${C.tier(m)}${m.roles.has("first") ? " first" : ""}${!self && (ME.test(m.text) || toMe) ? " me to-me" : ""}`;
   el.dataset.pl = m.platform; el.dataset.k = k; if (hidden.has(m.platform)) el.style.display = "none";
-  el.id = "m-" + m.id; el.dataset.n = m.name; el.dataset.t = String(m.text || "").slice(0, 140);
+  el.id = "m-" + m.id; el.dataset.n = m.name; byEl.set(el.id, m); if (byEl.size > 600) byEl.delete(byEl.keys().next().value); el.dataset.t = String(m.text || "").slice(0, 140);
   let rp = "", html = m.html;
   if (r) {
     const parent = r.id && document.getElementById(r.id.startsWith("m-") ? r.id : "m-" + r.id);
@@ -521,6 +537,54 @@ function renderLobby() {
   autoTab(rows);
 }
 
+// ---------- chat box + moderation (GreMi 2026-12-08), through the Streamer.bot action "GreMi Dock Chat" (dock-chat.cs).
+// Send to All (Twitch + YouTube) or one platform, as the broadcaster. Click a name in chat: kick (1 s timeout, clears their
+// messages), timeout 1 / 10 min, ban (second click confirms). TikTok has no way in for this: TikFinity only reads.
+const CHAT_ACTION = q.get("sbchat") || "GreMi Dock Chat", byEl = new Map(), pend = new Map();
+const modNote = (html, err) => sysLine("mod" + (err ? " err" : ""), null, err ? "⚠" : "🛡", html);
+function sbChat(args, label) {
+  if (!sb || !sbReady) { modNote(`${esc(label)}: <b>Streamer.bot not connected</b>`, true); return false; }
+  const reqId = "gdc" + Date.now() + Math.random().toString(36).slice(2, 6);
+  sb.send(JSON.stringify({ request: "DoAction", id: reqId, action: { name: CHAT_ACTION }, args: Object.assign({ reqId }, args) }));
+  pend.set(reqId, { label, t: setTimeout(() => { pend.delete(reqId);
+    modNote(`${esc(label)}: no answer from Streamer.bot. Is the action <b>${esc(CHAT_ACTION)}</b> set up (dock-chat.cs)?`, true); }, 8000) });
+  return true;
+}
+function sbChatReply(msg) {
+  const r = msg && (msg.gdock ? msg : msg.data && msg.data.gdock ? msg.data : null);
+  if (r && r.gdock === "result") { const p = pend.get(r.reqId); if (!p) return true; clearTimeout(p.t); pend.delete(r.reqId);
+    const ok = r.ok || [], bad = r.failed || [];
+    if (bad.length) modNote(`${esc(p.label)}: <b>failed on ${esc(bad.join(" + "))}</b>${ok.length ? `, done on ${esc(ok.join(" + "))}` : ""} (Streamer.bot log has why)`, true);
+    else if (ok.length) { if (r.mode !== "send") modNote(`${esc(p.label)} <span class="x">(${esc(ok.join(" + "))})</span>`); }
+    else modNote(`${esc(p.label)}: nothing to do`, true);
+    return true; }
+  if (msg && msg.id && pend.has(msg.id) && msg.status && msg.status !== "ok") { const p = pend.get(msg.id); clearTimeout(p.t); pend.delete(msg.id);
+    modNote(`${esc(p.label)}: Streamer.bot says <b>${esc(msg.error || msg.status)}</b>. Is the action <b>${esc(CHAT_ACTION)}</b> set up?`, true); return true; }
+  return false;
+}
+$("say-to").value = store.get("sayTo", "all"); $("say-to").onchange = () => store.set("sayTo", $("say-to").value);
+$("say").onsubmit = (e) => { e.preventDefault(); const t = $("say-text").value.trim(); if (!t) return; const to = $("say-to").value;
+  if (sbChat({ mode: "send", platform: to, message: t }, `Message to ${to === "all" ? "Twitch + YouTube" : to === "twitch" ? "Twitch" : "YouTube"}`)) $("say-text").value = ""; };
+const mod = $("mod");
+const closeMod = () => (mod.style.display = "none");
+list.addEventListener("click", (ev) => { const n = ev.target.closest(".who .n"); if (!n) return; const el = n.closest(".m"), m = el && byEl.get(el.id); if (!m) return;
+  ev.stopPropagation();
+  const pl = { twitch: "Twitch", youtube: "YouTube", tiktok: "TikTok" }[m.platform] || m.platform;
+  if (m.platform === "tiktok") mod.innerHTML = `<div class="h"><b>${esc(m.name)}</b> on TikTok</div><div class="h">TikTok can't be moderated from here: use TikTok LIVE Studio or the app.</div>`;
+  else if (m.roles.has("broadcaster")) mod.innerHTML = `<div class="h">That's you.</div>`;
+  else mod.innerHTML = `<div class="h"><b>${esc(m.name)}</b> on ${pl}</div>` +
+    [["timeout", 1, "Kick (clear messages)"], ["timeout", 60, "Timeout 1 min"], ["timeout", 600, "Timeout 10 min"], ["timeout", 3600, "Timeout 1 hour"], ["ban", 0, "Ban"]]
+      .map(([mo, sec, t]) => `<button class="btn${mo === "ban" ? " red" : ""}" data-mo="${mo}" data-s="${sec}">${t}</button>`).join("");
+  mod.style.display = "block";
+  const r = n.getBoundingClientRect(), w = mod.offsetWidth, h = mod.offsetHeight;
+  mod.style.left = Math.max(4, Math.min(innerWidth - w - 4, r.left)) + "px"; mod.style.top = (r.bottom + h + 4 > innerHeight ? Math.max(4, r.top - h - 4) : r.bottom + 4) + "px";
+  mod.onclick = (e) => { e.stopPropagation(); const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.mo === "ban" && !b.classList.contains("sure")) { b.classList.add("sure"); b.textContent = `Ban ${m.name} for good? Click again`; return; }
+    const sec = +b.dataset.s, label = b.dataset.mo === "ban" ? `Banned ${m.name}` : sec <= 1 ? `Kicked ${m.name}` : `Timed out ${m.name} for ${dur(sec)}`;
+    sbChat({ mode: b.dataset.mo, platform: m.platform, user: m.login || m.name, userId: m.uid || "", seconds: sec }, label); closeMod(); };
+});
+addEventListener("click", (e) => { if (!mod.contains(e.target)) closeMod(); }); addEventListener("keydown", (e) => { if (e.key === "Escape") closeMod(); });
+
 // ---------- Streamer.bot actions (TikTok join answers)
 let sb = null, sbReady = false;
 async function sha256b64(s) { const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return btoa(String.fromCharCode(...new Uint8Array(buf))); }
@@ -528,10 +592,11 @@ function sbActions() {
   sbReady = false;
   try { sb = new WebSocket(`ws://${q.get("sb") || "127.0.0.1:8080"}/`); } catch (e) { return setTimeout(sbActions, 15000); }
   sb.onmessage = async (m) => { let msg; try { msg = JSON.parse(m.data); } catch (e) { return; }
+    if (sbChatReply(msg)) return;
     if (msg.request === "Hello") {
       if (msg.authentication && q.get("sbpass")) { const secret = await sha256b64(q.get("sbpass") + msg.authentication.salt);
         sb.send(JSON.stringify({ request: "Authenticate", id: "auth", authentication: await sha256b64(secret + msg.authentication.challenge) })); }
-      sbReady = true; } };
+      sbReady = true; sb.send(JSON.stringify({ request: "Subscribe", id: "gdsub", events: { General: ["Custom"] } })); } };   // chat action answers
   sb.onclose = () => { sbReady = false; setTimeout(sbActions, 15000); };
 }
 function sbAction(name, args) { if (name && sb && sbReady) sb.send(JSON.stringify({ request: "DoAction", id: "gdock" + Date.now(), action: { name }, args: args || {} })); }

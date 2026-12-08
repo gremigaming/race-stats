@@ -74,7 +74,7 @@
     if (meta.firstMessage || m.firstMessage || d.isFirstMessage) roles.add("first");
     if (LEAD.has(login) || LEAD.has(lower(name))) roles.add("lead");
     const badges = (u.badges || m.badges || []).map((b) => ({ src: b.imageUrl || b.ImageUrl || b.image_url, title: b.name || b.Name || "" })).filter((b) => b.src);
-    return { id: "tw" + (d.messageId || m.msgId || ++seq), platform: "twitch", name, login, color: u.color || m.color, text,
+    return { id: "tw" + (d.messageId || m.msgId || ++seq), platform: "twitch", name, login, uid: String(u.id || m.userId || d.userId || ""), color: u.color || m.color, text,
              html: render(text, d.emotes || m.emotes || []), badges, roles, bot: isBot(login) || isBot(name), reply: twitchReply(d, m) };
   }
   // Twitch reply threads. Streamer.bot 1.0 / EventSub: reply{parent_user_name, parent_message_body, ...}; older builds and IRC
@@ -99,7 +99,7 @@
     if (u.isSponsor) { roles.add("sub"); badges.push(BADGE.member); }
     if (u.isVerified) badges.push(BADGE.verified);
     if (LEAD.has(lower(u.name))) roles.add("lead");
-    return { id: "yt" + (d.eventId || d.id || ++seq), platform: "youtube", name: u.name || "", login: lower(u.name), color: null, text,
+    return { id: "yt" + (d.eventId || d.id || ++seq), platform: "youtube", name: u.name || "", login: lower(u.name), uid: String(u.id || u.channelId || d.userId || ""), color: null, text,
              html: render(text, d.emotes || []), badges, roles, bot: isBot(u.name) };
   }
   function tiktokMsg(d) {
