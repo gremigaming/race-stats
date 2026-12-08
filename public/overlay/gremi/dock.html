@@ -4,7 +4,8 @@
      Chat + activity: Streamer.bot (ws://127.0.0.1:8080, Twitch + YouTube) and TikFinity (ws://localhost:21213, TikTok), via chatcore.js.
      Bots from every platform are hidden. Waitlist: Race Control dock.json (Twitch + YouTube) + TikTok interest read here
      (answered through Streamer.bot DoAction, same as the old Waitlist dock). Lobby SR: live.gremigaming.com + league safety data.
-     ?fs=15 size of everything (A−/A+, Ctrl+scroll, Ctrl +/−/0)  ?me=extra,own,names (kept off the waitlist)  ?rc=https://104-154-182-45.sslip.io  ?sbpass=  ?demo -->
+     ?fs=15 size of everything (A−/A+, Ctrl+scroll, Ctrl +/−/0)  ?me=extra,own,names (kept off the waitlist)  ?rc=https://104-154-182-45.sslip.io  ?sbpass=  ?demo (lobby, someone to kick)  ?demo=race (on track)
+     Tabs switch by themselves: on track only Drivers, in the lobby Waitlist (Drivers when someone is over a kick line). -->
 <html lang="en"><head><meta charset="utf-8"><title>GreMi Dock</title>
 <style>
 :root { --bg:#0e1116; --panel:#161b22; --line:#262d36; --text:#e9eef4; --dim:#8b949e; --fs:15px;
@@ -98,10 +99,12 @@ html:hover .body { scrollbar-color:#3a4350 transparent; }
 .wait .msg { grid-column:2 / -1; color:var(--dim); font-size:.733rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .name { font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .ago { color:var(--dim); font-size:.733rem; }
-.row { display:grid; grid-template-columns:1fr auto auto; gap:.133rem .533rem; align-items:center; background:var(--panel); border:1px solid var(--line); border-left:.2rem solid var(--line); border-radius:.4rem; padding:.267rem .533rem; margin:.2rem 0; }
+.row { display:grid; grid-template-columns:1fr auto auto auto; gap:.133rem .533rem; align-items:center; background:var(--panel); border:1px solid var(--line); border-left:.2rem solid var(--line); border-radius:.4rem; padding:.267rem .533rem; margin:.2rem 0; }
 .row.ban { border-left-color:var(--red); background:#2a1215; } .row.kick { border-left-color:var(--red); } .row.warn { border-left-color:var(--amber); } .row.ok { border-left-color:var(--green); }
 .sr { font-size:1.067rem; font-weight:700; font-variant-numeric:tabular-nums; text-align:right; min-width:2.267rem; }
 .chg { font-variant-numeric:tabular-nums; text-align:right; min-width:2.8rem; font-weight:600; font-size:.8rem; }
+.row.head { background:none; border:0; padding:0 .533rem; margin:0; color:var(--dim); font-size:.667rem; text-transform:uppercase; letter-spacing:.05em; } .row.head span:not(:first-child) { text-align:right; }
+.cnt.alarm { background:var(--red) !important; color:#fff !important; }
 .up { color:var(--green); } .down { color:var(--red); } .flat { color:var(--dim); }
 .tags { grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:.267rem; }
 .tag { font-size:.7rem; padding:1px .4rem; border-radius:.667rem; background:#21262d; color:var(--dim); }
@@ -383,22 +386,32 @@ function onJoinChat(platform, user, name, text) {
 }
 
 // ---------- lobby SR (same as Race Control's /dock)
-const LIVE = "https://live.gremigaming.com", LEAGUE_LIVE = "https://replays.gremigaming.com/league/",
+// Tabs follow the game (GreMi 2026-12-08): on track (live session running) only Drivers shows; in the lobby the
+// Waitlist shows, unless someone from the last session is over a kick line: then Drivers. A click still switches
+// until the state changes again.
+const LIVE = "https://live.gremigaming.com", LEAGUE_LIVE = "https://replays.gremigaming.com/league/", REPLAYS = "https://replays.gremigaming.com/",
       LEAGUE_PAGES = "https://gremigaming.github.io/race-stats/league/", RAW = "https://raw.githubusercontent.com/gremigaming/race-stats/main/races/";
-const HOSTS = /^(ttv\/)?gremi[ _]?gaming$/i;
-const norm = (n) => String(n || "").replace(/[\s ]+/g, " ").trim().toLowerCase();
+const HOSTS = /^(ttv\/)?gremi[ _]?gaming$/i, NONAME = /^(car #\d+|player)?$/i;
+const norm = (n) => String(n || "").replace(/[\s ]+/g, " ").trim().toLowerCase();
+const uidHex = (u) => typeof u === "number" ? BigInt(u).toString(16).padStart(16, "0") : String(u);
+const startedMs = (s) => { const v = String(s || "").trim().replace(" ", "T"); return Date.parse(/(Z|[+-]\d\d:?\d\d)$/i.test(v) ? v : `${v}Z`); };
 let league = { drivers: new Map(), settings: {}, cur: -1, kicks: new Map(), aliases: new Map() }, session = store.get("session", null), cars = [];
+if (session) session.live = false;   // until the live server says otherwise
 function currentStream(streams) {
   if (!streams || !streams.length) return -1;
   const last = streams[streams.length - 1].date, now = new Date(), day = (d) => d.toLocaleDateString("en-CA", { timeZone: "Europe/Amsterdam" });
   const hour = +now.toLocaleString("en-GB", { timeZone: "Europe/Amsterdam", hour: "2-digit", hour12: false });
   return last === day(now) || (last === day(new Date(now - 86400000)) && hour < 8) ? streams.length - 1 : -1;
 }
+// a league file: the live server's build first (newest), then GitHub Pages
+async function leagueFile(name, liveIdx) {
+  try { const p = liveIdx && liveIdx.assetPaths && liveIdx.assetPaths[name];
+        if (p) return await getJson(/^https?:/.test(p) ? p : LEAGUE_LIVE + p.replace(/^\//, "")); } catch (e) {}
+  try { return await getJson(LEAGUE_PAGES + name + "?t=" + Date.now()); } catch (e) { return null; }
+}
 async function loadLeague() {
-  let safety = null;
-  try { const idx = await getJson(LEAGUE_LIVE + "index.json?t=" + Date.now(), 6000); const p = idx.assetPaths && idx.assetPaths["safety.json"];
-        if (p) safety = await getJson(/^https?:/.test(p) ? p : LEAGUE_LIVE + p.replace(/^\//, "")); } catch (e) {}
-  if (!safety) { try { safety = await getJson(LEAGUE_PAGES + "safety.json?t=" + Date.now()); } catch (e) {} }
+  const liveIdx = await getJson(LEAGUE_LIVE + "index.json?t=" + Date.now(), 6000).catch(() => null);
+  const safety = await leagueFile("safety.json", liveIdx);
   if (safety) { league.drivers = new Map(safety.drivers.map((d) => [norm(d.name), d]));
     league.settings = Object.assign({ kick_race: 30, kick_stream: 60 }, safety.settings || {}); league.cur = currentStream(safety.streams); }
   try {
@@ -411,19 +424,56 @@ async function loadLeague() {
     }
     league.aliases = aliases; league.kicks = kicks;
   } catch (e) {}
+  await loadNames(liveIdx);
   renderLobby();
 }
-function driverInfo(name) {
+
+// ---------- names of hidden cars ("Car #69"), from the website (GreMi 2026-12-08: no nameless cars in the dock).
+// 1. viewer-names.json: the names the site found for each session (classification screen, hidden-name merges).
+// 2. Earlier sessions tonight: the same race number (and team) had a name there.
+let viewerNames = {}, byNum = new Map(), manifests = new Map();
+async function loadNames(liveIdx) {
+  const [pages, live] = await Promise.all([getJson(LEAGUE_PAGES + "viewer-names.json?t=" + Date.now()).catch(() => null), leagueFile("viewer-names.json", liveIdx)]);
+  const vn = Object.assign({}, (pages && pages.sessions) || {});
+  for (const [uid, cs] of Object.entries((live && live.sessions) || {})) vn[uid] = Object.assign({}, vn[uid] || {}, cs);
+  if (pages || live) viewerNames = vn;
+  const idx = await getJson(REPLAYS + "index.json?t=" + Date.now()).catch(() => null);
+  const since = Date.now() - 10 * 3600e3, nums = new Map();
+  const recent = ((idx && idx.races) || []).filter((r) => startedMs(r.started) > since).sort((a, b) => startedMs(b.started) - startedMs(a.started)).slice(0, 20);
+  for (const r of recent) {
+    let m = manifests.get(r.uid);
+    if (!m) { m = await getJson(`${REPLAYS}${encodeURIComponent(r.uid)}/manifest.json`).catch(() => null); if (m && m.finished) manifests.set(r.uid, m); }
+    if (!m) continue;
+    const vs = viewerNames[m.session_uid || r.session_uid] || viewerNames[r.uid] || {};
+    for (const [ix, c] of Object.entries(m.cars || {})) {
+      const name = vs[ix] || c.name;
+      if (c.ai || NONAME.test(String(name || "").trim()) || HOSTS.test(name)) continue;
+      for (const k of [`${c.number}|${c.team}`, `${c.number}`]) { if (!nums.has(k)) nums.set(k, new Set()); nums.get(k).add(name); }
+    }
+  }
+  if (idx) byNum = nums;
+}
+function carName(c) {
+  if (!NONAME.test(c.name)) return { name: c.name, found: false };
+  const vs = (session && viewerNames[uidHex(session.uid)]) || {};
+  if (vs[c.ix] && !NONAME.test(vs[c.ix])) return { name: vs[c.ix], found: true };
+  for (const k of [`${c.number}|${c.team}`, `${c.number}`]) { const s = byNum.get(k); if (s && s.size === 1) return { name: [...s][0], found: true }; }
+  return { name: c.name, found: false, unknown: true };
+}
+
+function driverInfo(c) {
+  const { name, found, unknown } = carName(c);
   const key = norm(league.aliases.get(norm(name)) || name), d = league.drivers.get(key);
-  const out = { name, sr: null, change: 0, tags: [], level: "ok", kicked: league.kicks.get(key) || 0 };
-  if (/^Car #\d+$/.test(name)) { out.tags.push(["blue", "hidden name"]); out.level = "warn"; return out; }
+  const out = { name, sr: null, change: null, worst: 0, tags: [], level: "ok", kicked: league.kicks.get(key) || 0, found };
+  if (unknown) { out.tags.push(["blue", "name not found yet"]); out.level = "warn"; return out; }
   if (!d) { out.tags.push(["", "new driver"]); return out; }
   out.sr = d.sr; const s = league.settings;
   if (league.cur >= 0) { const i = d.history.findIndex((h) => h.stream === league.cur);
     if (i >= 0 && d.history[i].raced) out.change = d.history[i].sr - (i > 0 ? d.history[i - 1].sr : 50); }
   let raceLoss = 0;
   for (const se of d.sessions || []) { if (se.stream !== league.cur || !se.race) continue; const net = se.netGrav ?? se.net ?? 0; if (net < 0) raceLoss = Math.max(raceLoss, -net); }
-  const streamLoss = Math.max(0, -out.change);
+  out.worst = raceLoss;
+  const streamLoss = Math.max(0, -(out.change || 0));
   if (d.banned || d.sr <= 0) { out.level = "ban"; out.tags.push(["red", "BANNED"]); }
   else if (raceLoss >= s.kick_race || streamLoss >= s.kick_stream) { out.level = "kick"; out.tags.push(["red", "KICK"]);
     out.tags.push(["", raceLoss >= s.kick_race ? `lost ${raceLoss.toFixed(1)} in one race (line ${s.kick_race})` : `lost ${streamLoss.toFixed(1)} this stream (line ${s.kick_stream})`]); }
@@ -434,30 +484,41 @@ function driverInfo(name) {
 }
 async function pollLive() {
   try {
-    const live = await getJson(LIVE + "/live.json"); dot("d-live", true);
-    const s = (live.sessions || [])[0];
-    if (s && (!session || s.uid !== session.uid)) { session = { uid: s.uid, track: s.track, session: s.session }; store.set("session", session); }
+    const live = await getJson(LIVE + "/live.json?t=" + Date.now()); dot("d-live", true);
+    const s = (live.sessions || []).slice().sort((a, b) => startedMs(b.started) - startedMs(a.started))[0];
+    if (s && (!session || uidHex(s.uid) !== uidHex(session.uid))) { session = { uid: s.uid, track: s.track, session: s.session }; store.set("session", session); }
     if (session) {
-      const hex = typeof session.uid === "number" ? BigInt(session.uid).toString(16).padStart(16, "0") : String(session.uid);
-      const m = await getJson(`${LIVE}/s/${hex}/manifest.json`).catch(() => null);
-      if (m) { cars = Object.values(m.cars || {}).filter((c) => !c.ai && c.name && !HOSTS.test(c.name)).map((c) => c.name);
-               session.track = m.track; session.session = m.session; session.live = !!s && s.uid === session.uid && !m.finished; }
+      const m = await getJson(`${LIVE}/s/${uidHex(session.uid)}/manifest.json`).catch(() => null);
+      if (m) { cars = Object.entries(m.cars || {}).filter(([, c]) => !c.ai && !HOSTS.test(c.name || "")).map(([ix, c]) => ({ ix, name: String(c.name || "").trim(), number: c.number, team: c.team }));
+               session.track = m.track; session.session = m.session; session.live = !!s && uidHex(s.uid) === uidHex(session.uid) && !m.finished; }
+      else if (!s) session.live = false;
     }
   } catch (e) { dot("d-live", false); }
   renderLobby();
 }
+let phase = null;
+function autoTab(rows) {
+  const racing = !!(session && session.live), kick = rows.some((r) => r.level === "kick" || r.level === "ban");
+  document.querySelector('.tab[data-t="waitlist"]').style.display = racing ? "none" : "";
+  $("lb-n").classList.toggle("alarm", kick);
+  const now = (racing ? "race" : "lobby") + (kick ? "+kick" : "");
+  if (now !== phase) { phase = now; showTab(racing || kick ? "lobby" : "waitlist"); }
+}
+const fmtChg = (v) => v == null ? `<span class="chg flat">–</span>` : v > .05 ? `<span class="chg up">+${v.toFixed(1)}</span>` : v < -.05 ? `<span class="chg down">−${Math.abs(v).toFixed(1)}</span>` : `<span class="chg flat">±0</span>`;
 function renderLobby() {
-  if (!session || !cars.length) return;
-  $("session").textContent = `${session.track} · ${session.session}${session.live ? "" : " (last)"}`;
+  if (!session || !cars.length) { autoTab([]); return; }
+  $("session").textContent = `${session.track} · ${session.session}${session.live ? " · live" : " (last)"}`;
   $("lb-n").textContent = cars.length;
   const order = { ban: 0, kick: 1, warn: 2, ok: 3 };
   const rows = cars.map(driverInfo).sort((a, b) => order[a.level] - order[b.level] || (b.sr ?? -1) - (a.sr ?? -1));
-  $("lobby").innerHTML = rows.map((r) => {
-    const chg = r.change > .05 ? `<span class="chg up">+${r.change.toFixed(1)}</span>` : r.change < -.05 ? `<span class="chg down">−${Math.abs(r.change).toFixed(1)}</span>` : `<span class="chg flat">±0</span>`;
+  $("lobby").innerHTML = `<div class="row head"><span>Driver</span><span title="SR gained or lost this stream">Stream</span><span title="Biggest SR loss in one race this stream">Worst race</span><span>SR</span></div>` +
+    rows.map((r) => {
     const tags = r.tags.slice(); if (r.kicked) tags.push(["amber", `kicked ${r.kicked}× before`]);
-    return `<div class="row ${r.level}"><span class="name" title="${esc(r.name)}">${esc(r.name)}</span>${chg}<span class="sr">${r.sr == null ? "–" : Math.round(r.sr)}</span>` +
+    const worst = r.worst > .05 ? `<span class="chg down">−${r.worst.toFixed(1)}</span>` : `<span class="chg flat">–</span>`;
+    return `<div class="row ${r.level}"><span class="name" title="${esc(r.name)}${r.found ? " (name hidden in game, found on the website)" : ""}">${esc(r.name)}</span>${fmtChg(r.change)}${worst}<span class="sr">${r.sr == null ? "–" : Math.round(r.sr)}</span>` +
       (tags.length ? `<div class="tags">${tags.map(([c, t]) => `<span class="tag ${c}">${esc(t)}</span>`).join("")}</div>` : "") + `</div>`;
   }).join("");
+  autoTab(rows);
 }
 
 // ---------- Streamer.bot actions (TikTok join answers)
@@ -510,6 +571,17 @@ if (q.has("demo")) {
   showSent([{ id: 1, at: now / 1000, where: "twitch", label: "Join", text: "Want to race with GreMi? Join the Discord, the lobby opens after every race: discord.gg/gremi" },
             { id: 2, at: now / 1000, where: "twitch", label: "Simgasm", text: "Use code GREMI10 for 10% off at Simgasm: simgasm.com/gremi_gaming" }]);
   renderWaitlist();
+  // ?demo=race: on track; ?demo: lobby with someone over the kick line
+  const h = (sr, rows) => ({ name: "", sr, history: [{ stream: 4, sr: sr - rows.reduce((a, x) => a + x, 0), raced: true }, { stream: 5, sr, raced: true }],
+    sessions: rows.map((net) => ({ stream: 5, race: true, net })) });
+  league.cur = 5; league.settings = { kick_race: 30, kick_stream: 60 };
+  for (const [n, sr, rows] of [["0verfast", 74, [4.1, -2.3]], ["speedy_sam", 61, [-12.4, 3]], ["Bananensaus17", 22, [q.get("demo") === "race" ? -8 : -33.5]], ["Lisa Racing", 48, [1.2]]])
+    league.drivers.set(norm(n), Object.assign(h(sr, rows), { name: n }));
+  viewerNames = { "00000000000000ab": { 3: "Lisa Racing" } }; byNum = new Map([["27|2", new Set(["speedy_sam"])], ["27", new Set(["speedy_sam"])]]);
+  session = { uid: "00000000000000ab", track: "Suzuka", session: "Race", live: q.get("demo") === "race" };
+  cars = [{ ix: "0", name: "0verfast", number: 7, team: 1 }, { ix: "1", name: "Car #27", number: 27, team: 2 }, { ix: "2", name: "Bananensaus17", number: 17, team: 3 },
+          { ix: "3", name: "Car #44", number: 44, team: 4 }, { ix: "4", name: "Car #88", number: 88, team: 5 }, { ix: "5", name: "kimi_fan77", number: 5, team: 6 }];
+  renderLobby();
 } else {
   C.connectSB(on); C.connectTF(on); sbActions();
   pollWaitlist(); setInterval(pollWaitlist, 5000); setInterval(renderWaitlist, 30000);
