@@ -9,7 +9,10 @@ mid-stream and on days without a stream).
 Only finished streams count. A stream that is still live in the Twitch stream
 log (race-control-stats streams.json, "end" null) is left out until it ends;
 without the log, the newest stream is left out until its last race is
-LIVE_GAP_H hours old. Ties keep the order "fewer races first" for the counting
+LIVE_GAP_H hours old. Each row says whether the driver raced in the newest
+stream ("last"): GreMi 2026-12-08, a role only moves to a driver who joined the
+stream that just ended. "stream_ids" names each stream by its first race
+(date and time), so two streams on one day are told apart. Ties keep the order "fewer races first" for the counting
 awards (6 wins in 7 races beats 6 wins in 9).
 
   wins       most race wins
@@ -32,7 +35,7 @@ SESSIONS = os.environ.get("LEAGUE_SESSIONS_DIR", os.path.join("public", "league"
 OUT = os.environ.get("AWARDS_OUT", os.path.join("public", "league", "awards.json"))
 STREAMS = 5
 STREAM_GAP_H = 3
-MIN_RACES = 5   # GreMi 2026-11-12: 3 races let one lucky stream beat a regular
+MIN_RACES = 8   # GreMi 2026-11-12: 3 races let one lucky stream beat a regular; raised to 8 on 2026-12-08 (5 still let short runs win)
 LIVE_GAP_H = 2
 FINISHED = {"FINISHED", "ACTIVE", ""}
 HIDDEN = re.compile(r"^\d+ #\d+$")
@@ -109,8 +112,9 @@ def race_stats(data, stats):
             stats[key]["overtakes"] += 1
 
 
-def rank(stats):
-    """{award: [{"name", "value", "races", "text"}, best first]}."""
+def rank(stats, last=()):
+    """{award: [{"name", "value", "races", "last", "text"}, best first]}.
+    last: lower names that raced in the newest stream."""
     rows = list(stats.values())
     for s in rows:
         s["per_race"] = s["incidents"] / s["races"]
@@ -131,7 +135,8 @@ def rank(stats):
         # equal counts: fewer races first (better per race); equal clean/dotd: more races first
         tie = 1 if key in ("wins", "fastest", "overtakes") else -1
         pool.sort(key=lambda s: ((-s[key] if reverse else s[key]), tie * s["races"], s["name"].lower()))
-        return [{"name": s["name"], "value": round(s[key], 3), "races": s["races"], "text": text(s)} for s in pool]
+        return [{"name": s["name"], "value": round(s[key], 3), "races": s["races"],
+                 "last": s["name"].lower() in last, "text": text(s)} for s in pool]
 
     return {
         "wins": table(rows, "wins", True, lambda s: plural(s["wins"], "win")),
@@ -190,14 +195,18 @@ def main():
     files = [f for f in glob.glob(os.path.join(SESSIONS, "Race_*.json")) if stamp(f)]
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     streams = finished(group_streams(files), stream_log(), amsterdam(now))[-STREAMS:]
-    stats = {}
-    for stream in streams:
+    stats, newest = {}, {}
+    for i, stream in enumerate(streams):
         for f in stream:
             with open(f, encoding="utf-8") as fh:
-                race_stats(json.load(fh), stats)
+                data = json.load(fh)
+            race_stats(data, stats)
+            if i == len(streams) - 1:
+                race_stats(data, newest)
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "streams": [stamp(s[0]).strftime("%Y-%m-%d") for s in streams],
-           "awards": rank(stats)}
+           "stream_ids": [stamp(s[0]).strftime("%Y-%m-%dT%H:%M") for s in streams],
+           "awards": rank(stats, set(newest))}
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(out, fh, separators=(",", ":"))
     print(f"awards: {len(stats)} drivers over {len(streams)} streams")
