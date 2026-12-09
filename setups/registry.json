@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 4,
+ "pending": 5,
  "tracks": [
   {
    "track": "Melbourne",
@@ -7291,15 +7291,70 @@
          "laps": 3,
          "driven": 5,
          "bb": 56
+        },
+        {
+         "file": "2026-12-09_20-48-31_Singapore_Race.gmtel.gz",
+         "date": "2026-12-09",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 93216,
+         "best": 92415,
+         "mean": 93216,
+         "run": 5,
+         "laps": 2,
+         "driven": 5,
+         "bb": 57
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 1.67,
-        "text": "Worse: average lap 1:33.533 against 1:31.997 on V1 (1.536 s slower). 5 of 10 laps driven: the next version comes after 10."
+        "delta": 1.5,
+        "text": "Worse: average lap 1:33.374 against 1:31.997 on V1 (1.377 s slower)."
        },
        "slot": 52,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 1,
+       "created": "2026-12-09",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 36,
+        "don": 100,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 2,
+        "rarb": 6,
+        "frh": 20,
+        "rrh": 42,
+        "bb": 56,
+        "bp": 95,
+        "fr": 29.0,
+        "fl": 29.0,
+        "rr": 21.0,
+        "rl": 21.0
+       },
+       "change": {
+        "bp": [
+         100,
+         95
+        ]
+       },
+       "text": "Brake pressure 100% → 95%",
+       "why": "Frequent lock-ups without ABS. A little less pressure gives more feel in the pedal. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
