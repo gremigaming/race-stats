@@ -172,6 +172,7 @@ def main():
     except (OSError, ValueError, KeyError):
         frozen = {}
     st = steward_files()
+    taken = {e['code'] for e in frozen.values() if e.get('code')}   # the same race code freeze_calls.py gives
     held, applied = [], []
     for f in sorted(glob.glob(os.path.join(SESSIONS, 'Race_*.json')), key=lambda f: stamp(f) or datetime.datetime.min):
         file = os.path.basename(f)
@@ -203,6 +204,13 @@ def main():
         engine = v.get('engine_incidents', v.get('incidents', []) if v.get('source') != 'ai-live' and not v.get('held') else [])
         if d and d.get('judged') and off is not None:
             ai = convert(d.get('calls') or {}, off, name)
+            # the incident ids (1209-MEL-01, incident_ids.py) right here: on the live server freeze_calls.py runs
+            # before this script (and not at all on a quick steward publish), so without this the site showed
+            # recent races without ids until they were frozen (9 Dec 2026)
+            code = incident_ids.race_code(file, taken)
+            if code:
+                incident_ids.number(ai, code, keep=False)
+                v['race_code'] = code
             # freeze_calls.py freezes `fresh_incidents` when the verdict file carries an old freeze mark:
             # without this, a cached engine copy got frozen instead of the AI calls (4 Dec 2026)
             v.pop('frozen', None)

@@ -37,7 +37,7 @@ const changelog: ChangelogEntry[] = [
     type: "feat",
     title: "Live judging progress and faster incident calls",
     message:
-      "While the stewards judge a race, the Incidents page now shows how far they are, with a percentage and a bar (\"64%, 29 of 45 incidents judged\"). Once every call is in, the incidents and your new SR go on the site first, before the slower extras, and the page picks them up within seconds.",
+      "While the stewards judge a race, the Incidents page now shows how far they are, with a percentage and a bar (\"64%, 29 of 45 incidents judged\"). Once every call is in, the incidents and your new SR go on the site first, before the slower extras, and the page picks them up within seconds, each with its incident id (like 1209-MEL-01) from the start.",
     destination: "incidents",
   },
   {
