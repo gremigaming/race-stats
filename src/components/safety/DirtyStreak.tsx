@@ -1,12 +1,22 @@
-import { Flame } from "lucide-react";
 import type { DirtyStreak, SrSettings } from "../../league/safety";
 import { cn } from "../../utils/cn";
 
 /**
- * Dirty streak highlight (GreMi, 9 Dec 2026): drivers whose last races were dirty get a flame chip on the SR
- * ranking and a banner on their own SR page with the multiplier their next race's penalties (and kick points)
- * start at. Numbers come from safety.json (scripts/safety_rating.py, same steps as the SR itself).
+ * Dirty streak highlight (GreMi, 9 Dec 2026): drivers whose last races were dirty get a mark in the SR ranking and
+ * a banner on their own SR page with the multiplier their next race's penalties (and kick points) start at.
+ * Numbers come from safety.json (scripts/safety_rating.py, same steps as the SR itself). The ranking also marks
+ * a kick warning / kick in the latest stream (kickStatus) and banned drivers. Emotes picked by GreMi.
  */
+
+export const EMOTE = { streak: "💥", warn: "⚠️", kick: "❌", ban: "⛔" } as const;
+type Status = keyof typeof EMOTE;
+const EMOJI_FONT = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
+
+const Emote = ({ e, className }: { e: string; className?: string }) => (
+  <span aria-hidden className={cn("leading-none", className)} style={{ fontFamily: EMOJI_FONT }}>
+    {e}
+  </span>
+);
 
 export const fmtMult = (v: number) => `x${Number.isInteger(Math.round(v * 100) / 10) ? v.toFixed(1) : v.toFixed(2)}`;
 
@@ -32,7 +42,7 @@ export function StreakChip({ streak, className }: { streak: DirtyStreak; classNa
         className,
       )}
     >
-      <Flame className="size-3" aria-hidden />
+      <Emote e={EMOTE.streak} className="text-[11px]" />
       {streak.races}
       <span className="font-normal opacity-70">·</span>
       <span className="font-mono">{fmtMult(streak.next)}</span>
@@ -41,36 +51,78 @@ export function StreakChip({ streak, className }: { streak: DirtyStreak; classNa
   );
 }
 
-/** Ranking row on a dirty streak (GreMi, 9 Dec 2026: option B toned down): thin edge line and a fade from the left. */
-export const streakRowClass = (s: DirtyStreak) =>
-  s.races >= 2
-    ? "bg-gradient-to-r from-red-500/[0.10] to-transparent to-55% shadow-[inset_2px_0_0_rgba(248,113,113,.6)]"
-    : "bg-gradient-to-r from-orange-500/[0.10] to-transparent to-55% shadow-[inset_2px_0_0_rgba(251,146,60,.6)]";
+const ROW: Record<Status | "hot", string> = {
+  streak: "bg-gradient-to-r from-orange-500/[0.10] to-transparent to-55% shadow-[inset_2px_0_0_rgba(251,146,60,.6)]",
+  hot: "bg-gradient-to-r from-red-500/[0.10] to-transparent to-55% shadow-[inset_2px_0_0_rgba(248,113,113,.6)]",
+  warn: "bg-gradient-to-r from-yellow-500/[0.10] to-transparent to-55% shadow-[inset_2px_0_0_rgba(250,204,21,.6)]",
+  kick: "bg-gradient-to-r from-red-500/[0.12] to-transparent to-55% shadow-[inset_2px_0_0_rgba(248,113,113,.7)]",
+  ban: "bg-gradient-to-r from-red-900/30 to-transparent to-55% shadow-[inset_2px_0_0_rgba(239,68,68,.9)]",
+};
+const TEXT: Record<Status | "hot", string> = {
+  streak: "text-orange-300",
+  hot: "text-red-300",
+  warn: "text-yellow-300",
+  kick: "text-red-300",
+  ban: "text-red-400",
+};
+const LABEL: Record<Status, string> = { streak: "", warn: "warning", kick: "kicked", ban: "banned" };
+const TITLE: Record<Exclude<Status, "streak">, string> = {
+  warn: "Close to a kick line in the latest stream",
+  kick: "Over a kick line in the latest stream",
+  ban: "Banned: SR 0",
+};
 
-/** Short mark right after the driver's name in the ranking: flame + next race multiplier. */
-export function StreakMark({ streak }: { streak: DirtyStreak }) {
-  const hot = streak.races >= 2;
+export interface RankStatus {
+  streak: DirtyStreak | null;
+  kick?: "warn" | "kick";
+  banned?: boolean;
+}
+
+/** Ranking row (GreMi, 9 Dec 2026: option B toned down): thin edge line and a fade from the left. Worst status wins. */
+export function statusRowClass(st: RankStatus): string | false {
+  if (st.banned) return ROW.ban;
+  if (st.kick === "kick") return ROW.kick;
+  if (st.streak) return st.streak.races >= 2 ? ROW.hot : ROW.streak;
+  if (st.kick === "warn") return ROW.warn;
+  return false;
+}
+
+function Mark({ kind, text, title, hot }: { kind: Status; text: string; title: string; hot?: boolean }) {
   return (
-    <span
-      title={streakTitle(streak)}
-      aria-label={streakTitle(streak)}
-      className="ml-2 inline-flex items-center gap-[3px] align-middle text-[11px] font-normal"
-    >
-      <Flame className={cn("size-[11px]", hot ? "text-red-400/85" : "text-orange-400/85")} aria-hidden />
-      <span className={cn("font-mono", hot ? "text-red-300" : "text-orange-300")}>{fmtMult(streak.next)}</span>
+    <span title={title} aria-label={title} className="ml-2 inline-flex items-center gap-1 align-middle text-[11px] font-normal">
+      <Emote e={EMOTE[kind]} className="text-[12px]" />
+      <span className={cn("font-mono", TEXT[hot ? "hot" : kind])}>{text}</span>
     </span>
   );
 }
 
-/** Line under the ranking that explains the marked rows. */
-export function StreakLegend({ count, className }: { count: number; className?: string }) {
-  if (!count) return null;
+/** Short marks right after the driver's name in the ranking: 💥 x1.5, ⚠️ warning, ❌ kicked, ⛔ banned. */
+export function StatusMarks({ st }: { st: RankStatus }) {
+  const other: Exclude<Status, "streak"> | null = st.banned ? "ban" : st.kick ?? null;
   return (
-    <p className={cn("flex items-center gap-2 text-xs text-zinc-400", className)}>
-      <span className="size-3 shrink-0 rounded-sm bg-gradient-to-r from-orange-500/25 to-transparent shadow-[inset_2px_0_0_rgba(251,146,60,.6)]" />
-      <Flame className="size-[11px] shrink-0 text-orange-400/85" aria-hidden />
-      Dirty streak: that driver's penalties in their next race count at the multiplier shown (higher after more dirty
-      races in a row). One clean race ends it.
+    <>
+      {st.streak && !st.banned && (
+        <Mark kind="streak" text={fmtMult(st.streak.next)} title={streakTitle(st.streak)} hot={st.streak.races >= 2} />
+      )}
+      {other && <Mark kind={other} text={LABEL[other]} title={TITLE[other]} />}
+    </>
+  );
+}
+
+/** Line under the ranking that explains the marks. */
+export function StatusLegend({ className }: { className?: string }) {
+  const item = (k: Status, text: string) => (
+    <span className="inline-flex items-center gap-1.5">
+      <Emote e={EMOTE[k]} className="text-[12px]" />
+      {text}
+    </span>
+  );
+  return (
+    <p className={cn("flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-zinc-400", className)}>
+      {item("streak", "Dirty streak: next race penalties count at the multiplier shown. One clean race ends it.")}
+      {item("warn", "Close to a kick line last stream")}
+      {item("kick", "Kicked last stream")}
+      {item("ban", "Banned (SR 0)")}
     </p>
   );
 }
@@ -94,7 +146,7 @@ export function StreakBanner({ streak, settings }: { streak: DirtyStreak; settin
           hot ? "bg-red-500/20 text-red-300" : "bg-orange-500/20 text-orange-300",
         )}
       >
-        <Flame className="size-6" />
+        <Emote e={EMOTE.streak} className="text-2xl" />
       </span>
       <div className="min-w-0 flex-1">
         <h4 className="text-[15px] font-semibold text-zinc-100">

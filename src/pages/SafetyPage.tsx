@@ -8,7 +8,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { cardClass, interactiveFocusClass } from "../components/Card";
 import { RankLegend, RankTile } from "../components/safety/RankTile";
-import { StreakLegend, StreakMark, streakRowClass } from "../components/safety/DirtyStreak";
+import { StatusLegend, StatusMarks, statusRowClass } from "../components/safety/DirtyStreak";
 import {
   changeClass,
   SafetyPersonal,
@@ -252,7 +252,8 @@ export function SafetyPage() {
       </div>
     );
   }
-  const allRows = league.safetyData.drivers.filter((d) => !d.banned);
+  // Banned drivers stay in the ranking with ⛔ (GreMi, 9 Dec 2026)
+  const allRows = league.safetyData.drivers;
   const streakOf = (d: SafetyDriver) => dirtyStreak(d, league.safetyData);
   // Drivers who sat out the last 5 streams are hidden, except the one this viewer picked as "me".
   const firstActiveStream = lastStreamIndex - ACTIVE_STREAMS + 1;
@@ -442,7 +443,7 @@ export function SafetyPage() {
                   const key = driverKey(d.name);
                   const isMe = !embed && key === league.selectedDriver;
                   const openDriver = () => openPersonal(key);
-                  const streak = streakOf(d);
+                  const status = { streak: streakOf(d), kick: d.kickStatus, banned: d.banned };
                   return (
                     <tr
                       key={key}
@@ -452,7 +453,7 @@ export function SafetyPage() {
                         tableRowClass,
                         !embed &&
                           "cursor-pointer transition-colors hover:bg-white/[0.03]",
-                        !embed && streak && !isMe && streakRowClass(streak),
+                        !embed && !isMe && statusRowClass(status),
                         isMe &&
                           "bg-red-500/[0.09] shadow-[inset_3px_0_0_#f87171]",
                       )}
@@ -500,7 +501,7 @@ export function SafetyPage() {
                             )}
                           >
                             {d.name}
-                            {streak && <StreakMark streak={streak} />}
+                            <StatusMarks st={status} />
                             {isMe && (
                               <span className="ml-2 rounded-full bg-red-500/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-red-300">
                                 you
@@ -548,7 +549,7 @@ export function SafetyPage() {
             </table>
           </HorizontalScrollRegion>
           <RankLegend className="mt-4" />
-          {!embed && <StreakLegend count={rows.filter((d) => streakOf(d)).length} className="mt-3" />}
+          {!embed && <StatusLegend className="mt-3" />}
         </section>
       )}
 

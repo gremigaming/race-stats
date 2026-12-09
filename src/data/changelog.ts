@@ -26,9 +26,9 @@ const changelog: ChangelogEntry[] = [
     id: "dirty-streak-highlight",
     date: "2026-12-09",
     type: "feat",
-    title: "Dirty streak shown on the SR ranking and your SR page",
+    title: "Dirty streak, kick and ban marks in the SR ranking",
     message:
-      "Drivers on a dirty streak are marked in the SR ranking with the penalty multiplier their next race starts at. Your own SR page shows a banner with the same numbers and what happens if the next race is dirty too.",
+      "The SR ranking marks drivers on a dirty streak (💥 with the multiplier their next race starts at), drivers close to a kick line or kicked last stream (⚠️ / ❌) and banned drivers (⛔). Your own SR page shows a banner with your streak numbers and what happens if the next race is dirty too.",
     destination: "safety",
   },
   {
