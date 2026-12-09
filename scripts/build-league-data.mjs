@@ -366,11 +366,23 @@ function findMerges(sessions) {
   }
   const merges = new Map(); // file -> Map(car index -> name)
   const list = [];
+  // Names a screen read can snap to (close spelling): every name the telemetry shows, the
+  // targets of races/aliases.json, real names the game showed on a hidden car (the AI that took
+  // over a leaver), and every name the screen gave in an earlier stream. A driver who always
+  // hides his name ("[PRA] SamSam", read "[PRAI samsam") otherwise got a new spelling, and a new
+  // driver, in every stream (GreMi 9 Dec 2026).
   const known = [...new Set(sessions.flatMap((s) => s.cars.filter((c) => !c.hidden).map((c) => c.name)))];
+  const addKnown = (name) => {
+    if (name && !known.some((k) => norm(k) === norm(name))) known.push(name.replace(/[\s\u00a0]+/g, " ").trim());
+  };
+  for (const name of aliases.values()) addKnown(name);
+  for (const s of sessions)
+    for (const r of Object.values(s.slots)) if (r.hidden && r.name && r.name !== `${r.team} #${r.number}`) addKnown(r.name);
   for (const stream of streams) {
     const day = stream[0].name.match(/(\d{4})_(\d{2})_(\d{2})_\d{2}_\d{2}_\d{2}\.json$/).slice(1).join("-");
     const byName = new Map();
     for (const f of screenNames(stream, known)) byName.set(f.name, [...(byName.get(f.name) ?? []), f]);
+    for (const name of byName.keys()) if (!unmerged.has(`${day}|${name.toLowerCase()}|screen`)) addKnown(name);
     for (const [to, fs] of byName) {
       const id = `${day}|${to.toLowerCase()}|screen`;
       const entry = { id, day, name: to, car: "classification screen", source: "screen",

@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "screen-names-one-driver",
+    date: "2026-12-09",
+    type: "fix",
+    title: "Hidden drivers keep one name across streams",
+    message:
+      "When the results screen is read a little differently from one stream to the next, a hidden driver now keeps the name he already has instead of turning into a new driver with his own stats and SR.",
+    destination: "drivers",
+  },
+  {
     id: "sr-tier-at-incident",
     date: "2026-12-09",
     type: "fix",
