@@ -69,7 +69,7 @@ for (const s of SETUPS) {
   });
   await page.goto(base);
   await page.waitForTimeout(3000);
-  const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0] || "f1";
+  const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0] || "all";
   await page.goto(`${base}${scope}/race/${encodeURIComponent(uid)}?t=240&perf`);
   await page.waitForSelector("canvas", { timeout: 30000 });
   // the whole-track map ("Loading track") and chunks around the playhead

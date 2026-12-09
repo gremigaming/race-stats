@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "leaderboard-follows-games",
+    date: "2026-12-09",
+    type: "fix",
+    title: "Leaderboard follows the Games filter",
+    message:
+      "The leaderboard now shows the games picked in the view options. With All games it ranks every F1 26, F1 25 and F2 race together, instead of forcing you to pick one game. The leaderboard and setup pictures in Discord update again too.",
+    destination: "drivers",
+  },
+  {
     id: "hidden-names-lobby-seat",
     date: "2026-12-07",
     type: "fix",

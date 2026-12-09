@@ -30,7 +30,7 @@ const shot = async (page, name, fullPage = true) => {
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
 await page.goto(base);
 await page.waitForTimeout(5000);
-const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0];
+const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0] || "all"; // the home page no longer redirects to a game
 // logged out
 await page.goto(`${base}${scope}/setups`);
 await page.waitForTimeout(3000);

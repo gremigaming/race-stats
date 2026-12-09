@@ -34,9 +34,9 @@ const page = await browser.newPage({ viewport: { width: 1100, height: 900 }, dev
 await page.addInitScript(() => localStorage.setItem("league-driver-onboarding-dismissed", "true"));
 await page.goto(base);
 await page.waitForTimeout(4000);
-const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0];
+const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0] || "all"; // the home page no longer redirects to a game
 await page.goto(`${base}${scope}/drivers?embed=1`);
-await page.waitForSelector("#leaderboard-card");
+await page.waitForSelector("#leaderboard-card", { timeout: 90000 });
 await page.waitForTimeout(3000);
 const card = await page.$("#leaderboard-card");
 await card.screenshot({ path: join(out, "leaderboard.png") });
@@ -51,7 +51,7 @@ console.log(`discord card: ${hash} (${scope})`);
 
 // The safety rating ranking (everyone) for the safety rating channel
 await page.goto(`${base}${scope}/safety?embed=1`);
-await page.waitForSelector("#safety-card table");
+await page.waitForSelector("#safety-card table", { timeout: 90000 });
 await page.waitForTimeout(3000);
 const sr = await page.$("#safety-card");
 await sr.screenshot({ path: join(out, "safety.png") });

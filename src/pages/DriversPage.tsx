@@ -21,7 +21,6 @@ import { useTelemetry } from "../context/TelemetryContext";
 import {
   LEADERBOARD_SERIES_OPTIONS,
   seriesForFormula,
-  type LeaderboardSeries,
 } from "../utils/leaderboardSeries";
 import {
   isNamedDriver,
@@ -59,8 +58,6 @@ export function DriversPage() {
   const navigate = useNavigate();
   const location = useLocation();
   const [mode, setMode] = useState<"drivers" | "teams">("drivers");
-  const [selectedSeries, setSelectedSeries] =
-    useState<LeaderboardSeries>("f1-26");
   // The Discord picture: same table, top 15, with the site address
   const embed = new URLSearchParams(location.search).has("embed");
   const activeMode = embed ? "drivers" : mode;
@@ -77,11 +74,9 @@ export function DriversPage() {
       isRaceSession(r.session) &&
       (!activeFormulaKey || raceFormulaKey(r.session) === activeFormulaKey),
   );
-  const selectedFormulaSeries = embed
-    ? null
-    : activeFormulaKey
-      ? seriesForFormula(activeFormulaKey)
-      : selectedSeries;
+  // Follows the Games filter in the view options: one game, or all combined
+  const selectedFormulaSeries =
+    embed || !activeFormulaKey ? null : seriesForFormula(activeFormulaKey);
   const visibleRaces = selectedFormulaSeries
     ? races.filter(
         (r) =>
@@ -115,11 +110,7 @@ export function DriversPage() {
     0,
   );
   const leaderboardSearchParams = new URLSearchParams(location.search);
-  if (!activeFormulaKey && selectedFormulaSeries) {
-    leaderboardSearchParams.set("dnaSeries", selectedFormulaSeries);
-  } else {
-    leaderboardSearchParams.delete("dnaSeries");
-  }
+  leaderboardSearchParams.delete("dnaSeries");
   const leaderboardSearch = leaderboardSearchParams.toString();
 
   return (
@@ -165,15 +156,6 @@ export function DriversPage() {
                   { value: "teams", label: "Teams" },
                 ]}
               />
-              {!activeFormulaKey && (
-                <SegmentedControl<LeaderboardSeries>
-                  size="sm"
-                  ariaLabel="Leaderboard series"
-                  value={selectedSeries}
-                  onChange={setSelectedSeries}
-                  options={LEADERBOARD_SERIES_OPTIONS}
-                />
-              )}
             </div>
           }
         />

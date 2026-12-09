@@ -31,7 +31,7 @@ await page.addInitScript(() => {
 });
 await page.goto(base);
 await page.waitForTimeout(5000);
-const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0];
+const scope = new URL(page.url()).pathname.replace(/^\/race-stats\//, "").split("/")[0] || "all"; // the home page no longer redirects to a game
 const shoot = async (name, path, fullPage = false) => {
   await page.goto(`${base}${scope}/${path}`);
   await page.waitForTimeout(4000);
