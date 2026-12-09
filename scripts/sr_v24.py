@@ -359,7 +359,7 @@ def simulate_window(data, **kw):
                     cnt[c] += 1
                     if not dirty and any(cnt[x] >= P["DIRTY"][x] for x in cnt):
                         dirty = True; lvl = s["level"] + 1; trig = True
-                        if P.get("TRIGGER_NO_STREAK"): sm = 1.0   # the incident that makes the race dirty counts at its own value
+                        if P.get("TRIGGER_NO_STREAK"): sm = 1.0   # off since 9 Dec: the trigger keeps the streak you came in with
                 sm_max = max(sm_max, sm)
                 hb = HAB.get(row[4].get("id")) if len(row) > 4 else None
                 hx = hb[0] if hb else 1.0   # repeat habit: stacks with the tier and the streak, no cap
@@ -460,7 +460,8 @@ WINDOW7_VARIANTS = [("Pick: gravity 4% joined / 2% skipped", WINDOW7_PICK), ("4%
 # ---- SR v2.5 = draft 7 pick, LIVE from 4 Nov 2026 (GreMi). Items keep their v2.2 points in safety.json
 # (the staff page edits on that scale); the site shows them on the v2.5 scale with this conversion.
 V25 = dict(WINDOW4, **WINDOW7_PICK)
-V25["TRIGGER_NO_STREAK"] = True   # GreMi 30 Nov: the incident that makes a race dirty never gets the streak
+V25["TRIGGER_NO_STREAK"] = False  # GreMi 9 Dec: the incident that makes a race dirty counts at the streak you already had;
+                                  # only the incidents after it get the next step (30 Nov forced it to x1)
 V25["TIER_AT_INCIDENT"] = True    # GreMi 9 Dec: the SR tier is set by the SR at the moment of each incident (OK'd 9 Dec)
 
 

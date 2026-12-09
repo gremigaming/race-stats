@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "dirty-streak-trigger",
+    date: "2026-12-09",
+    type: "fix",
+    title: "Dirty streak keeps counting on the incident that makes a race dirty",
+    message:
+      "If you are already on a dirty streak, the incident that makes your next race dirty now counts at your current streak multiplier instead of x1. Only the incidents after it go up to the next step.",
+    destination: "safety",
+  },
+  {
     id: "screen-names-one-driver",
     date: "2026-12-09",
     type: "fix",
