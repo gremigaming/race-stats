@@ -1,4 +1,7 @@
-"""The five award roles in GreMi's Discord, ranked over the last 5 streams.
+"""The five award roles in GreMi's Discord, ranked over this month's streams.
+
+GreMi 2026-12-09: only the races of the calendar month of the newest finished
+stream count (Amsterdam time), so the rankings start fresh each month.
 
 Writes public/league/awards.json after build-league-data.mjs. Race Control (the
 Discord bot) reads it, keeps only drivers linked to a Discord member (never
@@ -33,7 +36,6 @@ import re
 
 SESSIONS = os.environ.get("LEAGUE_SESSIONS_DIR", os.path.join("public", "league", "sessions"))
 OUT = os.environ.get("AWARDS_OUT", os.path.join("public", "league", "awards.json"))
-STREAMS = 5
 STREAM_GAP_H = 3
 MIN_RACES = 8   # GreMi 2026-11-12: 3 races let one lucky stream beat a regular; raised to 8 on 2026-12-08 (5 still let short runs win)
 LIVE_GAP_H = 2
@@ -191,10 +193,18 @@ def finished(streams, log, now):
     return streams
 
 
+def this_month(streams):
+    """The finished streams in the calendar month of the newest one."""
+    if not streams:
+        return streams
+    month = stamp(streams[-1][0]).strftime("%Y-%m")
+    return [s for s in streams if stamp(s[0]).strftime("%Y-%m") == month]
+
+
 def main():
     files = [f for f in glob.glob(os.path.join(SESSIONS, "Race_*.json")) if stamp(f)]
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    streams = finished(group_streams(files), stream_log(), amsterdam(now))[-STREAMS:]
+    streams = this_month(finished(group_streams(files), stream_log(), amsterdam(now)))
     stats, newest = {}, {}
     for i, stream in enumerate(streams):
         for f in stream:
@@ -206,6 +216,7 @@ def main():
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "streams": [stamp(s[0]).strftime("%Y-%m-%d") for s in streams],
            "stream_ids": [stamp(s[0]).strftime("%Y-%m-%dT%H:%M") for s in streams],
+           "month": stamp(streams[-1][0]).strftime("%Y-%m") if streams else None,
            "awards": rank(stats, set(newest))}
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(out, fh, separators=(",", ":"))
