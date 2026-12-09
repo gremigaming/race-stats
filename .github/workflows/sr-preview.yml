@@ -1,0 +1,94 @@
+name: SR preview of a fix (nothing published)
+
+# Runs the site build's data steps twice on the build cache: once as main is now, once with a patch
+# (.github/sr-preview/<name>.patch) applied, and prints which drivers' SR would change. Nothing is
+# committed, deployed or saved to the cache. Used to show GreMi a fix before it goes live.
+
+on:
+  workflow_dispatch:
+    inputs:
+      patch:
+        description: "Patch name in .github/sr-preview/ (without .patch)"
+        required: true
+      races:
+        description: "Race files to list the SR lines of (space separated parts of the name)"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sr-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile || pnpm install --no-frozen-lockfile
+      - uses: actions/cache/restore@v4
+        with:
+          path: /tmp/telemetry-cache
+          key: telemetry-${{ github.run_id }}
+          restore-keys: telemetry-
+      - name: Read the classification screens
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CLASSIFICATION_KEY: ${{ secrets.CLASSIFICATION_KEY }}
+        run: |
+          python3 -m pip install --quiet --break-system-packages cryptography numpy || true
+          python3 scripts/telemetry/classification_ocr.py /tmp/telemetry-cache .cache/classification.json || echo "classification OCR failed"
+      - name: SR as main is now
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LINK_V2: "1"
+          FAULT_JOBS: "4"
+          SR_RULES: v2.5
+        run: |
+          set -x
+          node scripts/build-league-data.mjs > /tmp/build-before.log 2>&1 || tail -20 /tmp/build-before.log
+          python3 scripts/telemetry/fault_engine.py /tmp/telemetry-cache || true
+          python3 scripts/telemetry/precedents.py apply /tmp/telemetry-cache || true
+          python3 scripts/ai_steward/live_calls.py /tmp/telemetry-cache || true
+          python3 scripts/telemetry/freeze_calls.py /tmp/telemetry-cache --read || true
+          python3 scripts/performance_rating.py /tmp/telemetry-cache || true
+          python3 scripts/safety_rating.py
+          cp public/league/safety.json /tmp/safety-before.json
+      - name: SR with the fix
+        env:
+          PATCH_NAME: ${{ inputs.patch }}
+          GITHUB_TOKEN: ${{ github.token }}
+          LINK_V2: "1"
+          FAULT_JOBS: "4"
+          SR_RULES: v2.5
+        run: |
+          set -x
+          git apply --whitespace=nowarn ".github/sr-preview/$PATCH_NAME.patch"
+          git status --short
+          node scripts/build-league-data.mjs > /tmp/build-after.log 2>&1 || tail -20 /tmp/build-after.log
+          grep -a "session id from the live server" /tmp/build-after.log || true
+          python3 scripts/telemetry/fault_engine.py /tmp/telemetry-cache || true
+          python3 scripts/telemetry/precedents.py apply /tmp/telemetry-cache || true
+          python3 scripts/ai_steward/live_calls.py /tmp/telemetry-cache || true
+          python3 scripts/telemetry/freeze_calls.py /tmp/telemetry-cache --read || true
+          python3 scripts/performance_rating.py /tmp/telemetry-cache || true
+          python3 scripts/safety_rating.py
+          cp public/league/safety.json /tmp/safety-after.json
+      - name: What changes
+        env:
+          RACES: ${{ inputs.races }}
+        run: python3 scripts/sr_preview_compare.py /tmp/safety-before.json /tmp/safety-after.json $RACES
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sr-preview
+          path: |
+            /tmp/safety-before.json
+            /tmp/safety-after.json
