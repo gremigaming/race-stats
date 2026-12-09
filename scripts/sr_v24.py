@@ -8,7 +8,7 @@
   Ledger   as v2.2: net = min(bonus, 4) - 0.5 x incident pts - other pts, 3 neutral buffer races,
            last 50 races, 0.8 per 10 races back; base = min(100, 50 + K x average).
   Sting    0.5 x incident pts, fading like v2.2.     SR = max(0, base - sting) - gravity.
-  Rule 1   penalty x tier of your SR before the race: <60 1.0, 60s 1.2, 70s 1.4, 80s 1.6, 90s 1.8, 100 2.0.
+  Rule 1   penalty x tier of your SR before the race (v2.5 TIER_AT_INCIDENT: right before each incident): <60 1.0, 60s 1.2, 70s 1.4, 80s 1.6, 90s 1.8, 100 2.0.
   Rule 2   dirty race = 1 big (sev 6+ / R9) or 2 medium or 3 small incidents. Penalties after the
            trigger use the next streak step (1.5, 2.0, 2.5 ...); the step carries into your next
            races and only resets after a clean race. Applies to every penalty (also track limits).
@@ -335,11 +335,16 @@ def simulate_window(data, **kw):
                 s["level"] = 0   # a whole stream missed: the streak ends
             s["last_stream"] = stream_of[league[k]]
             b, its = r[k]; s["skips"] = 0
-            pos = tier(P["POS"], s["sr"], 1.0)
+            pos0 = pos = tier(P["POS"], s["sr"], 1.0)
+            raw0 = s["sr"] + s["hidden"]   # SR before the race (above 100 too: losing a bit there keeps the 100 tier)
             cnt = dict(big=0, medium=0, small=0); dirty = False; pen = 0.0; lvl = s["level"]; ninc = 0; sm_max = 1.0
             calc = []
             for row in its:
                 kind, c, p = row[1], row[2], row[3]
+                # Rule 1 at the moment of the incident (GreMi, 9 Dec 2026): the SR tier comes from the SR right before
+                # this incident = SR before the race minus what this race already cost (the newest race counts in full)
+                sr_now = max(0.0, min(100.0, raw0 - pen)) if P.get("TIER_AT_INCIDENT") else s["sr"]
+                pos = tier(P["POS"], sr_now, 1.0)
                 sm = 1.0 if lvl == 0 else P["STREAK_FIRST"] + P["STREAK_STEP"] * (lvl - 1)
                 if P["STREAK_MAX"]: sm = min(sm, P["STREAK_MAX"])
                 t_ = P["TABLE"] or {}
@@ -362,7 +367,7 @@ def simulate_window(data, **kw):
                 if hb: s.setdefault("hx", {}).setdefault((len(s["nets"]), hb[1]), []).append([p * pos * sm * (hx - 1), len(calc)])
                 if P["TRACE"] and len(row) > 4:
                     calc.append(dict(item=row[4], base=p, cls=c, pos=pos, streak=sm, habit=hx, habit_tip=hb[3] if hb else None,
-                                     habit_count=hb[4] if hb else None, cost=p * pos * sm * hx, trigger=trig))
+                                     habit_count=hb[4] if hb else None, cost=p * pos * sm * hx, trigger=trig, sr=sr_now if P.get("TIER_AT_INCIDENT") else None))
             if dirty: s["level"] += 1; s["dirty"] += 1; s["best"] = max(s["best"], s["level"])
             else: s["level"] = 0
             bm = 1.0 - max(0.0, (s["sr"] - 50.0) / 10.0) * P["BONUS_DIM"]
@@ -374,7 +379,7 @@ def simulate_window(data, **kw):
             s["nets"].append(bb - pen + fixed)
             if P["TRACE"]:   # per race, for the live SR's race cards (v2.5)
                 s.setdefault("trace", []).append(dict(k=k, bonus_raw=b * P["BONUS_SCALE"], bonus=bb, cut=1.0 - bm, pen=pen,
-                                                      dirty=dirty, pos=pos, streak=sm_max, grav=0.0, grav_own=0.0, grav_skip=0.0, calc=calc,
+                                                      dirty=dirty, pos=pos0, pos_max=max([pos0] + [c_["pos"] for c_ in calc]), streak=sm_max, grav=0.0, grav_own=0.0, grav_skip=0.0, calc=calc,
                                                       fixed=fixed, refund=0.0, refunded=0.0))
             back = back_w = 0.0
             for key in REFUND.get((n, k), ()):   # habit fixed: its extras in the races that still count go back
@@ -456,6 +461,7 @@ WINDOW7_VARIANTS = [("Pick: gravity 4% joined / 2% skipped", WINDOW7_PICK), ("4%
 # (the staff page edits on that scale); the site shows them on the v2.5 scale with this conversion.
 V25 = dict(WINDOW4, **WINDOW7_PICK)
 V25["TRIGGER_NO_STREAK"] = True   # GreMi 30 Nov: the incident that makes a race dirty never gets the streak
+V25["TIER_AT_INCIDENT"] = False   # GreMi 9 Dec: the SR tier is set by the SR at the moment of each incident (on after GreMi OKs the change list)
 
 
 def v25_pts(pts, cat, P=V25, item=None):

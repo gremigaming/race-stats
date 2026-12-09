@@ -165,7 +165,7 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
       `Dirty race: ${s.dirty_big} big incident${s.dirty_big > 1 ? "s" : ""} (severity 6+), ${s.dirty_medium} medium (4-5) or ${s.dirty_small} small (1-3). The incident that makes the race dirty counts at its normal value; penalties after it count x${n(s.streak_first)}. If your previous race was dirty too, the other penalties already count x${n(s.streak_first)} and after the trigger x${n(s.streak_max > 0 ? Math.min(step2, s.streak_max) : step2)}, and so on. A clean race resets the streak.${cap}`,
       ...(s.habit_on
         ? [
-            `Repeat habits: if one of your top 3 driving tips (on your personal SR page, for at least ${n(s.habit_hours ?? 24)} hours) warned about the kind of incident you cause, it costs x${n(s.habit_x1 ?? 1.25)} once the habit showed up in ${s.habit_step1} of your last ${s.habit_races} races, and x${n(s.habit_x2 ?? 1.5)} from ${s.habit_step2}. This comes on top of the SR tier and the dirty streak. The incident viewer still shows the normal penalty.`,
+            `Repeat habits: if one of your top 3 driving tips (on your personal SR page, for at least ${n(s.habit_hours ?? 24)} hours) warned about the kind of incident you cause, it costs x${n(s.habit_x1 ?? 1.25)} once the habit showed up in ${s.habit_step1} of your last ${s.habit_races} races, and x${n(s.habit_x2 ?? 1.5)} from ${s.habit_step2}. This comes on top of the SR tier and the dirty streak, and the incident's breakdown on your SR page shows it.`,
           ]
         : []),
       "Contacts with AI cars don't count. Staff can change or add a penalty.",
@@ -207,7 +207,7 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
       </>
     ),
     "Kicks and bans": li([
-      `Lose ${n(s.kick_race)} points in one race or ${n(s.kick_stream)} in one stream and you sit out the rest of that stream.`,
+      `Lose ${n(s.kick_race)} kick points in one race or ${n(s.kick_stream)} in one stream and you sit out the rest of that stream. Kick points are your penalty points with the dirty streak and repeat-habit multipliers, but without the SR tier.`,
       "Drop to 0 and you're no longer welcome in the lobby.",
       "Staff check flagged incidents. If you think a penalty was wrong, let us know.",
     ]),

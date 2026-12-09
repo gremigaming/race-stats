@@ -105,6 +105,8 @@ export interface SafetyCalc {
   pos: number;
   streak: number;
   cost: number;
+  /** Your SR right before this incident (sets its SR tier: SR before the race minus what the race already cost). */
+  sr?: number;
   /** small / medium / big for contacts, null for track limits, pit exit, retirements. */
   cls: string | null;
   /** This incident made the race dirty. */

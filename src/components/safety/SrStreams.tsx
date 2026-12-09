@@ -123,8 +123,8 @@ const TONE: Record<Tone, { bar: string; chip: string }> = {
   zinc: { bar: "bg-zinc-500", chip: "bg-zinc-500/15 text-zinc-300" },
 };
 
-/** The SR cost of a call, without the repeat-habit extra (that one shows on the race and in Driving tips). */
-const costOf = (c?: SafetyCalc) => (c ? c.base * c.pos * c.streak : null);
+/** The SR cost of a call as it counts now: with the repeat-habit extra, unless that went back when the habit was fixed. */
+const costOf = (c?: SafetyCalc) => (c ? (c.habit && !c.habitRefunded ? c.cost : c.base * c.pos * c.streak) : null);
 
 function rowInfo(row: Row, me: string) {
   if (row.kind === "item") {
@@ -741,13 +741,19 @@ function Drawer({
                 {c.cls ? `${cap(c.cls)} incident` : "Penalty"}: <b className="font-mono text-zinc-300">{f2(c.base)}</b>
               </span>
               {c.pos !== 1 && (
-                <span title="A higher SR loses a bit more per incident">
+                <span title="A higher SR loses a bit more per incident: the tier comes from your SR right before this incident">
                   × <b className="font-mono text-zinc-300">{f2(c.pos)}</b> your SR tier
+                  {c.sr != null ? ` (SR ${f1(c.sr)} at that moment)` : ""}
                 </span>
               )}
               {c.streak !== 1 && (
                 <span title="Incidents after the race was already dirty count extra">
                   × <b className="font-mono text-zinc-300">{f2(c.streak)}</b> dirty streak
+                </span>
+              )}
+              {c.habit && !c.habitRefunded && (
+                <span title={`Driving tip: ${c.habitTip ?? ""}. ${c.habitRaces ?? ""} of your recent races had this habit`} className="text-orange-300">
+                  × <b className="font-mono">{f2(c.habit)}</b> repeat habit{c.habitTip ? ` (${c.habitTip})` : ""}
                 </span>
               )}
               <span className="font-mono text-red-300">= −{f1(info.cost)}</span>
@@ -904,7 +910,7 @@ function HowItAddsUp({ params }: { params?: SrSettings }) {
           Repeat habits: an incident that one of your top 3 driving tips already warned about (the tip was on your page
           for at least {f2(p.habit_hours ?? 24)} hours) costs x{f2(p.habit_x1 ?? 1.25)} once the habit happened in{" "}
           {p.habit_step1} of your last {p.habit_races} races, and x{f2(p.habit_x2 ?? 1.5)} from {p.habit_step2}. It comes on
-          top of the SR tier and the dirty streak. The incident itself still shows the normal penalty. Stay clear of the
+          top of the SR tier and the dirty streak. The incident shows the extra in its breakdown. Stay clear of the
           habit for {p.habit_fixed_races} races in a row (over at least {p.habit_fixed_streams} streams, no dirty race) and
           it's fixed: +{f2(p.habit_fixed_bonus ?? 2)} SR, every repeat-habit extra of it in the races that still count is
           given back, and the count starts again.

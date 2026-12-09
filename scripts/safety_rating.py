@@ -950,10 +950,10 @@ for si, stream in enumerate(streams):
         for n in set(present) | set(items):
             loss = -sum((sr_v24.v25_pts(i["pts"], i["cat"], P25, i) if V25 else i["pts"]) for i in items[n] if i["pts"] < 0)
             stream_loss[n] += loss
-            if is_race and loss >= KICK_RACE: flags[n].append(f"{short(f)}: lost {loss:g} in one race (kick line {KICK_RACE})")
+            if is_race and loss >= KICK_RACE and not V25: flags[n].append(f"{short(f)}: lost {loss:g} in one race (kick line {KICK_RACE})")
             entries[n].append({"file": name, "race": is_race, "items": items[n], "stream": si})
     for n, loss in stream_loss.items():
-        if loss >= KICK_STREAM: flags[n].append(f"Stream of {when(stream[0]):%d %b %Y}: lost {loss:g} (kick line {KICK_STREAM})")
+        if loss >= KICK_STREAM and not V25: flags[n].append(f"Stream of {when(stream[0]):%d %b %Y}: lost {loss:g} (kick line {KICK_STREAM})")
     for n in entries:
         sr, avg = current(n, si, True)
         history[n].append({"stream": si, "date": when(stream[0]).strftime("%Y-%m-%d"), "sr": sr, "raced": n in stream_loss,
@@ -1068,6 +1068,7 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
                       calc=[dict(text=c["item"]["text"], lap=c["item"].get("lap"), cat=c["item"]["cat"],
                                  quali=c["item"] not in s_["items"], base=round(c["base"], 2), pos=c["pos"],
                                  streak=c["streak"], cost=round(c["cost"], 2), cls=c["cls"], trigger=c["trigger"],
+                                 **({"sr": round(c["sr"], 1)} if c.get("sr") is not None else {}),
                                  **({"habit": c["habit"], "habitTip": c["habit_tip"], "habitRaces": c["habit_count"]}
                                     if c.get("habit", 1.0) > 1 else {}),
                                  **({"habitRefunded": True} if c.get("refunded") else {}))
@@ -1079,6 +1080,24 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
             for q in pend: q["weight"] = s_["weight"]
             pend = []
         for q in pend: q["weight"] = 1.0   # qualifying waiting for its race
+        # Kick points (GreMi, 9 Dec 2026): base points x dirty streak x repeat habit, never the SR tier (that one is for
+        # the SR total only). One race = its own items, one stream = every race + qualifying in it.
+        kick_stream = collections.defaultdict(float)
+        for s_ in d["sessions"]:
+            if s_.get("carry"):
+                if s_ in pend: kick_stream[s_["stream"]] += s_["penalty"]   # qualifying with no race after it yet
+                continue
+            t = tr.get(s_["file"]) if s_["race"] else None
+            if t is None: continue
+            kp = lambda c: c["base"] * c["streak"] * c.get("habit", 1.0)
+            race_k = sum(kp(c) for c in t.get("calc", []) if c["item"] in s_["items"])
+            s_["kick"] = round(race_k, 1)
+            kick_stream[s_["stream"]] += sum(kp(c) for c in t.get("calc", []))
+            if race_k >= KICK_RACE - 1e-9:
+                d["flags"].append(f"{short(s_['file'])} {when(s_['file']):%d %b %Y %H:%M}: lost {race_k:.1f} kick points in one race (kick line {KICK_RACE:g})")
+        for si, loss in sorted(kick_stream.items()):
+            if loss >= KICK_STREAM - 1e-9:
+                d["flags"].append(f"Stream of {when(streams[si][0]):%d %b %Y}: lost {loss:.1f} kick points (kick line {KICK_STREAM:g})")
     drivers.sort(key=lambda x: (-x["sr"], x["name"].lower()))
     out["scale"] = sr_v24.v25_scale(P25)
     out["settings"] = SR_SET   # the numbers this build used (staff page: SR settings)

@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "kick-points-and-habit-breakdown",
+    date: "2026-12-09",
+    type: "fix",
+    title: "Kick points and repeat habits in the incident breakdown",
+    message:
+      "The kick line now counts kick points: your penalties with the dirty-streak and repeat-habit multipliers, but without the SR tier. The lines are 25 points in one race and 40 in one stream. An incident's breakdown on your SR page now shows its repeat-habit multiplier and includes it in the cost.",
+    destination: "personal-safety",
+  },
+  {
     id: "leaderboard-follows-games",
     date: "2026-12-09",
     type: "fix",

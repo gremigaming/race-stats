@@ -38,7 +38,7 @@
       0.4,
       0.2
     ],
-    "kick_race": 20.0,
+    "kick_race": 25.0,
     "kick_stream": 40.0,
     "contact_by_sev": true,
     "contact_sev1": 0,
@@ -63,10 +63,25 @@
     "habit_fixed_streams": 2,
     "habit_fixed_bonus": 2.0
   },
-  "updated": "2026-12-01T14:36:37Z",
-  "by": "GreMi",
-  "reason": "Repeat-habit multiplier on (x1.25 / x1.5, no cap, habit fixed +2 and extras back)",
+  "updated": "2026-12-09T13:30:00Z",
+  "by": "GreMi_Gaming",
+  "reason": "Kick points now include the dirty streak and repeat habit (not the SR tier): 25 per race, 40 per stream.",
   "history": [
+    {
+      "at": "2026-12-09T13:30:00Z",
+      "by": "GreMi_Gaming",
+      "reason": "Kick points now include the dirty streak and repeat habit (not the SR tier): 25 per race, 40 per stream.",
+      "changed": {
+        "kick_race": [
+          25.0,
+          20.0
+        ],
+        "kick_stream": [
+          40.0,
+          40.0
+        ]
+      }
+    },
     {
       "at": "2026-12-01T14:36:37Z",
       "by": "GreMi",
