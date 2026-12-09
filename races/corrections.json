@@ -2030,6 +2030,69 @@
         "sid": "d7418c954a7fddae"
       },
       "text": "lap 1, with Jakubm18_F1, Aston Martin '26 #28: severity 4/10, to blame (AI steward) 3; Squeezed a car alongside at the apex"
+    },
+    {
+      "id": "Race_Suzuka_2026_12_09_20_44_06.json|9|contact|5|s1796845394.3",
+      "type": "incident",
+      "reason": "This was a slight tap, not really anything",
+      "by": "319544045435224067",
+      "at": "2026-12-09T21:36:16Z",
+      "file": "Race_Suzuka_2026_12_09_20_44_06.json",
+      "driver": "pensadorr",
+      "car": 9,
+      "pts": 0.0,
+      "call": {
+        "kind": "Dive not alongside into T15, took P2 wit",
+        "fault": "clear",
+        "severity": 4
+      },
+      "learn": true,
+      "owner": true,
+      "was": 0.0,
+      "inc": {
+        "t": 1796845394.32,
+        "te": 1796845394.92,
+        "pair": [
+          9,
+          11
+        ],
+        "names": [
+          "pensadorr",
+          "QDR_SHW1KS"
+        ],
+        "sid": "55559b1d17ec25ef"
+      },
+      "blame": true,
+      "lap": 5,
+      "text": "Casio Triangle, with QDR_SHW1KS: staff call (Dive not alongside into T15, took P2 wit)"
+    },
+    {
+      "id": "Race_Suzuka_2026_12_09_20_44_06.json|11|contact|5|0",
+      "type": "incident",
+      "reason": "This was a slight tap, not really anything",
+      "by": "319544045435224067",
+      "at": "2026-12-09T21:36:16Z",
+      "file": "Race_Suzuka_2026_12_09_20_44_06.json",
+      "driver": "QDR_SHW1KS",
+      "car": 11,
+      "pts": 0.0,
+      "call": {
+        "kind": "Dive not alongside into T15, took P2 wit",
+        "fault": "clear",
+        "severity": 4
+      },
+      "learn": true,
+      "owner": true,
+      "was": -3.0,
+      "inc": {
+        "t": 1796845394.32,
+        "pair": [
+          9,
+          11
+        ],
+        "sid": "55559b1d17ec25ef"
+      },
+      "text": "Casio Triangle, with pensadorr: severity 4/10, to blame (AI steward) 3; Dive not alongside into T15"
     }
   ]
 }
