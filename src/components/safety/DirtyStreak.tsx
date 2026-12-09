@@ -41,21 +41,24 @@ export function StreakChip({ streak, className }: { streak: DirtyStreak; classNa
   );
 }
 
-/** Ranking row on a dirty streak (GreMi picked a subtle version of option B, 9 Dec 2026): thin edge line, faint tint. */
+/** Ranking row on a dirty streak (GreMi, 9 Dec 2026: option B toned down): thin edge line and a fade from the left. */
 export const streakRowClass = (s: DirtyStreak) =>
   s.races >= 2
-    ? "bg-red-500/[0.04] shadow-[inset_2px_0_0_rgba(248,113,113,.6)]"
-    : "bg-orange-500/[0.035] shadow-[inset_2px_0_0_rgba(251,146,60,.55)]";
+    ? "bg-gradient-to-r from-red-500/[0.10] to-transparent to-55% shadow-[inset_2px_0_0_rgba(248,113,113,.6)]"
+    : "bg-gradient-to-r from-orange-500/[0.10] to-transparent to-55% shadow-[inset_2px_0_0_rgba(251,146,60,.6)]";
 
-/** Small grey line under the driver's name in the ranking. */
-export function StreakLine({ streak }: { streak: DirtyStreak }) {
+/** Short mark right after the driver's name in the ranking: flame + next race multiplier. */
+export function StreakMark({ streak }: { streak: DirtyStreak }) {
   const hot = streak.races >= 2;
   return (
-    <div title={streakTitle(streak)} className="mt-px flex items-center gap-1 text-[11px] font-normal text-zinc-400">
-      <Flame className={cn("size-[11px]", hot ? "text-red-400/80" : "text-orange-400/80")} aria-hidden />
-      Dirty streak{streak.races > 1 ? ` (${streak.races} races)` : ""} · next race
+    <span
+      title={streakTitle(streak)}
+      aria-label={streakTitle(streak)}
+      className="ml-2 inline-flex items-center gap-[3px] align-middle text-[11px] font-normal"
+    >
+      <Flame className={cn("size-[11px]", hot ? "text-red-400/85" : "text-orange-400/85")} aria-hidden />
       <span className={cn("font-mono", hot ? "text-red-300" : "text-orange-300")}>{fmtMult(streak.next)}</span>
-    </div>
+    </span>
   );
 }
 
@@ -64,9 +67,10 @@ export function StreakLegend({ count, className }: { count: number; className?: 
   if (!count) return null;
   return (
     <p className={cn("flex items-center gap-2 text-xs text-zinc-400", className)}>
-      <span className="size-3 shrink-0 rounded-sm bg-orange-500/[0.06] shadow-[inset_2px_0_0_rgba(251,146,60,.55)]" />
-      Dirty streak: penalties in that driver's next race count extra. One clean race ends it. {count}{" "}
-      {count === 1 ? "driver is" : "drivers are"} on one now.
+      <span className="size-3 shrink-0 rounded-sm bg-gradient-to-r from-orange-500/25 to-transparent shadow-[inset_2px_0_0_rgba(251,146,60,.6)]" />
+      <Flame className="size-[11px] shrink-0 text-orange-400/85" aria-hidden />
+      Dirty streak: that driver's penalties in their next race count at the multiplier shown (higher after more dirty
+      races in a row). One clean race ends it.
     </p>
   );
 }

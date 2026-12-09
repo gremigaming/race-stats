@@ -8,7 +8,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { cardClass, interactiveFocusClass } from "../components/Card";
 import { RankLegend, RankTile } from "../components/safety/RankTile";
-import { StreakLegend, StreakLine, streakRowClass } from "../components/safety/DirtyStreak";
+import { StreakLegend, StreakMark, streakRowClass } from "../components/safety/DirtyStreak";
 import {
   changeClass,
   SafetyPersonal,
@@ -500,6 +500,7 @@ export function SafetyPage() {
                             )}
                           >
                             {d.name}
+                            {streak && <StreakMark streak={streak} />}
                             {isMe && (
                               <span className="ml-2 rounded-full bg-red-500/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-red-300">
                                 you
@@ -512,7 +513,6 @@ export function SafetyPage() {
                             )}
                           </button>
                         )}
-                        {!embed && streak && <StreakLine streak={streak} />}
                       </td>
                       <td
                         className={tableCellClass({
