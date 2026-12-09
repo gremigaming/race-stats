@@ -1444,12 +1444,29 @@
        },
        "text": "Rear springs 13 → 30",
        "why": "The soft rear lets the floor scrape. 30 keeps it off the ground and makes laps more consistent. V2's change is undone (it didn't make the car faster).",
-       "sessions": [],
+       "sessions": [
+        {
+         "file": "2026-12-09_20-35-06_Suzuka_Race.gmtel.gz",
+         "date": "2026-12-09",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 92425,
+         "best": 92039,
+         "mean": 92425,
+         "run": 5,
+         "laps": 3,
+         "driven": 5,
+         "bb": 59
+        }
+       ],
        "verdict": {
-        "result": "untested",
-        "text": "Not driven yet."
+        "result": "worse",
+        "delta": 1.32,
+        "text": "Worse: average lap 1:32.425 against 1:31.219 on V1 (1.206 s slower). 5 of 10 laps driven: the next version comes after 10."
        },
-       "slot": 7
+       "slot": 7,
+       "lapsDriven": 5
       }
      ]
     },
