@@ -1114,6 +1114,7 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
         loss = kick_stream.get(last_si, 0.0)
         if race_max >= KICK_RACE - 1e-9 or loss >= KICK_STREAM - 1e-9: d["kickStatus"] = "kick"
         elif race_max >= KICK_WARN_RACE - 1e-9 or loss >= KICK_WARN_STREAM - 1e-9: d["kickStatus"] = "warn"
+        if d.get("kickStatus"): d["kickLast"] = dict(race=round(race_max, 1), stream=round(loss, 1))
     drivers.sort(key=lambda x: (-x["sr"], x["name"].lower()))
     out["scale"] = sr_v24.v25_scale(P25)
     out["settings"] = SR_SET   # the numbers this build used (staff page: SR settings)

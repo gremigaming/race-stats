@@ -131,7 +131,7 @@ const HOW_IT_WORKS: { title: string; body: ReactNode }[] = [
   {
     title: "Marks in the ranking",
     body: li([
-      `${EMOTE.streak} Dirty streak: your last race was dirty, so penalties in your next race count extra (the number shows how much). One clean race ends it.`,
+      `${EMOTE.streak} Dirty multiplier: your last race was dirty, so penalties in your next race count extra (the number shows how much). One clean race resets it.`,
       `${EMOTE.warn} Warning: you came close to a kick line in the last stream.`,
       `${EMOTE.kick} Kicked: you went over a kick line in the last stream.`,
       `${EMOTE.ban} Banned: your SR dropped to 0.`,
@@ -158,7 +158,7 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
   const step2 = s.streak_first + s.streak_step;
   const cap =
     s.streak_max > 0
-      ? ` The streak multiplier stops at x${n(s.streak_max)}.`
+      ? ` The dirty multiplier stops at x${n(s.streak_max)}.`
       : "";
   const w = s.window_weights;
   const steps = w.slice(1).map((x) => srPct(x));
@@ -174,10 +174,10 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
       tiers.length
         ? `The higher your SR, the more a penalty costs: ${tiers.join(", ")}. It's your SR at the moment of each incident: what you already lost earlier in the race counts.`
         : "Your SR doesn't change what a penalty costs.",
-      `Dirty race: ${s.dirty_big} big incident${s.dirty_big > 1 ? "s" : ""} (severity 6+), ${s.dirty_medium} medium (4-5) or ${s.dirty_small} small (1-3). Penalties after the incident that makes the race dirty count x${n(s.streak_first)}. If your previous race was dirty too, every penalty up to and including that incident already counts x${n(s.streak_first)}, and the ones after it x${n(s.streak_max > 0 ? Math.min(step2, s.streak_max) : step2)}, and so on. A clean race resets the streak.${cap}`,
+      `Dirty race: ${s.dirty_big} big incident${s.dirty_big > 1 ? "s" : ""} (severity 6+), ${s.dirty_medium} medium (4-5) or ${s.dirty_small} small (1-3). Penalties after the incident that makes the race dirty count x${n(s.streak_first)}. If your previous race was dirty too, every penalty up to and including that incident already counts x${n(s.streak_first)}, and the ones after it x${n(s.streak_max > 0 ? Math.min(step2, s.streak_max) : step2)}, and so on. A clean race resets the dirty multiplier.${cap}`,
       ...(s.habit_on
         ? [
-            `Repeat habits: if one of your top 3 driving tips (on your personal SR page, for at least ${n(s.habit_hours ?? 24)} hours) warned about the kind of incident you cause, it costs x${n(s.habit_x1 ?? 1.25)} once the habit showed up in ${s.habit_step1} of your last ${s.habit_races} races, and x${n(s.habit_x2 ?? 1.5)} from ${s.habit_step2}. This comes on top of the SR tier and the dirty streak, and the incident's breakdown on your SR page shows it.`,
+            `Repeat habits: if one of your top 3 driving tips (on your personal SR page, for at least ${n(s.habit_hours ?? 24)} hours) warned about the kind of incident you cause, it costs x${n(s.habit_x1 ?? 1.25)} once the habit showed up in ${s.habit_step1} of your last ${s.habit_races} races, and x${n(s.habit_x2 ?? 1.5)} from ${s.habit_step2}. This comes on top of the SR tier and the dirty multiplier, and the incident's breakdown on your SR page shows it.`,
           ]
         : []),
       "Contacts with AI cars don't count. Staff can change or add a penalty.",
@@ -219,12 +219,12 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
       </>
     ),
     "Kicks and bans": li([
-      `Lose ${n(s.kick_race)} kick points in one race or ${n(s.kick_stream)} in one stream and you sit out the rest of that stream. Kick points are your penalty points with the dirty streak and repeat-habit multipliers, but without the SR tier.`,
+      `Lose ${n(s.kick_race)} kick points in one race or ${n(s.kick_stream)} in one stream and you sit out the rest of that stream. Kick points are your penalty points with the dirty and repeat-habit multipliers, but without the SR tier.`,
       "Drop to 0 and you're no longer welcome in the lobby.",
       "Staff check flagged incidents. If you think a penalty was wrong, let us know.",
     ]),
     "Marks in the ranking": li([
-      `${EMOTE.streak} Dirty streak, with the multiplier for the driver's next race (e.g. ${EMOTE.streak} x${n(s.streak_first)}): their last race was dirty (${s.dirty_big} big, ${s.dirty_medium} medium or ${s.dirty_small} small incidents). Every penalty in the next race counts x${n(s.streak_first)}, kick points too, and each extra dirty race in a row adds x${n(s.streak_step)}${s.streak_max > 0 ? ` up to x${n(s.streak_max)}` : ""}. One clean race ends the streak. Your own SR page shows the details.`,
+      `${EMOTE.streak} Dirty multiplier for the driver's next race (e.g. ${EMOTE.streak} x${n(s.streak_first)}): their last race was dirty (${s.dirty_big} big, ${s.dirty_medium} medium or ${s.dirty_small} small incidents). Every penalty in the next race counts x${n(s.streak_first)}, kick points too, and each extra dirty race in a row adds x${n(s.streak_step)}${s.streak_max > 0 ? ` up to x${n(s.streak_max)}` : ""}. One clean race resets it. Your own SR page shows the details.`,
       `${EMOTE.warn} Warning: in the last stream the driver lost at least 15 kick points in one race or 30 in the stream, without going over a kick line (the same warning chat gives).`,
       `${EMOTE.kick} Kicked: in the last stream the driver went over a kick line (${n(s.kick_race)} in one race or ${n(s.kick_stream)} in one stream).`,
       `${EMOTE.ban} Banned: SR 0. The driver stays in the ranking but is no longer welcome in the lobby.`,

@@ -22,7 +22,7 @@ import { RankTile } from "./RankTile";
 import { DrivingTips, useDriverTips } from "./DrivingTips";
 import { MonthPrizes, usePrizeTeaser } from "./MonthPrizes";
 import { changeClass, fmtDate, SrStreams } from "./SrStreams";
-import { StreakBanner, StreakChip } from "./DirtyStreak";
+import { StatusBanners, StreakChip } from "./DirtyStreak";
 
 export { changeClass, parseSessionFile, useIncidentsLink } from "./SrStreams";
 
@@ -134,7 +134,12 @@ export function SafetyPersonal({
   return (
     <div className="space-y-5">
       <Hero driver={driver} position={position} of={of} streak={streak} selected={tab === "streams" ? index : null} onPick={openStream} />
-      {streak && <StreakBanner streak={streak} settings={srSettings(data)} />}
+      <StatusBanners
+        driver={driver}
+        streak={streak}
+        settings={srSettings(data)}
+        lastStreamDate={data.streams[data.streams.length - 1]?.date}
+      />
       {driver.flags.length > 0 && (
         <div className="space-y-1 rounded-xl bg-amber-500/10 p-3 text-xs text-amber-300">
           {driver.flags.map((f) => (

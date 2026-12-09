@@ -748,7 +748,7 @@ function Drawer({
               )}
               {c.streak !== 1 && (
                 <span title="Incidents after the race was already dirty count extra">
-                  × <b className="font-mono text-zinc-300">{f2(c.streak)}</b> dirty streak
+                  × <b className="font-mono text-zinc-300">{f2(c.streak)}</b> dirty multiplier
                 </span>
               )}
               {c.habit && !c.habitRefunded && (
@@ -897,10 +897,10 @@ function HowItAddsUp({ params }: { params?: SrSettings }) {
       <p>
         A race's net score (the number on each race tile) is its bonus minus its penalties minus its gravity. Bonus drops{" "}
         {pct(p.bonus_cut)} for every 10 SR above 50{p.no_bonus_dirty ? ", and a dirty race gets none" : ""}. Each
-        penalty is multiplied by your SR tier at the moment of that incident ({tiers}) and, after a dirty race, by the dirty streak
+        penalty is multiplied by your SR tier at the moment of that incident ({tiers}) and, after a dirty race, by the dirty multiplier
         (x{f2(p.streak_first)}, then +{f2(p.streak_step)} for each dirty race in a row
-        {p.streak_max > 0 ? `, at most x${f2(p.streak_max)}` : ""}). The incident that makes a race dirty counts at its
-        normal value; only the penalties after it get the next step. A race is dirty after{" "}
+        {p.streak_max > 0 ? `, at most x${f2(p.streak_max)}` : ""}). The incident that makes a race dirty keeps the
+        multiplier you already had; only the penalties after it get the next step. A race is dirty after{" "}
         {p.dirty_big} big, {p.dirty_medium} medium or {p.dirty_small} small incidents. Gravity pulls you back towards
         50 after every league race: {pct(p.gravity_joined)} of the distance after a race you join, {pct(p.gravity_skipped)}{" "}
         after one you skip.
@@ -1055,7 +1055,7 @@ function RaceMath({ session, params }: { session: SafetySession; params?: SrSett
       {calc.map((c, i) => {
         const mult = [`${f2(c.base)}`];
         if (c.pos !== 1) mult.push(`${f2(c.pos)} SR tier`);
-        if (c.streak !== 1) mult.push(`${f2(c.streak)} dirty streak`);
+        if (c.streak !== 1) mult.push(`${f2(c.streak)} dirty multiplier`);
         if (c.habit) mult.push(`${f2(c.habit)} repeat habit`);
         return (
           <MathRow

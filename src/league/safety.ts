@@ -178,6 +178,8 @@ export interface SafetyDriver {
   streak?: DirtyStreak;
   /** Latest stream (GreMi, 9 Dec 2026): "kick" = over a kick line, "warn" = 15+ in one race or 30+ in the stream (chat warning). */
   kickStatus?: "warn" | "kick";
+  /** Kick points of the latest stream (most in one race, whole stream), only with a kickStatus. */
+  kickLast?: { race: number; stream: number };
 }
 
 export interface DirtyStreak {

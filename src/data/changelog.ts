@@ -26,18 +26,18 @@ const changelog: ChangelogEntry[] = [
     id: "dirty-streak-highlight",
     date: "2026-12-09",
     type: "feat",
-    title: "Dirty streak, kick and ban marks in the SR ranking",
+    title: "Dirty multiplier, kick and ban marks in the SR ranking",
     message:
-      "The SR ranking marks drivers on a dirty streak (💥 with the multiplier their next race starts at), drivers close to a kick line or kicked last stream (⚠️ / ❌) and banned drivers (⛔). Your own SR page shows a banner with your streak numbers and what happens if the next race is dirty too.",
+      "The dirty streak is now called the dirty multiplier. The SR ranking marks drivers who carry one into their next race (💥 x1.5), drivers close to a kick line or kicked last stream (⚠️ / ❌) and banned drivers (⛔). Your own SR page explains each one in a message at the top.",
     destination: "safety",
   },
   {
     id: "dirty-streak-trigger",
     date: "2026-12-09",
     type: "fix",
-    title: "Dirty streak keeps counting on the incident that makes a race dirty",
+    title: "Dirty multiplier keeps counting on the incident that makes a race dirty",
     message:
-      "If you are already on a dirty streak, the incident that makes your next race dirty now counts at your current streak multiplier instead of x1. Only the incidents after it go up to the next step.",
+      "If you already carry a dirty multiplier, the incident that makes your next race dirty now counts at that multiplier instead of x1. Only the incidents after it go up to the next step.",
     destination: "safety",
   },
   {

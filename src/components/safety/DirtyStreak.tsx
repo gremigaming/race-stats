@@ -1,9 +1,10 @@
-import type { DirtyStreak, SrSettings } from "../../league/safety";
+import type { DirtyStreak, SafetyDriver, SrSettings } from "../../league/safety";
 import { cn } from "../../utils/cn";
 
 /**
- * Dirty streak highlight (GreMi, 9 Dec 2026): drivers whose last races were dirty get a mark in the SR ranking and
- * a banner on their own SR page with the multiplier their next race's penalties (and kick points) start at.
+ * Dirty multiplier highlight (GreMi, 9 Dec 2026; "dirty streak" is called the dirty multiplier on the site from now
+ * on): drivers whose last race was dirty get a mark in the SR ranking and a message on their own SR page with the
+ * multiplier their next race's penalties (and kick points) start at.
  * Numbers come from safety.json (scripts/safety_rating.py, same steps as the SR itself). The ranking also marks
  * a kick warning / kick in the latest stream (kickStatus) and banned drivers. Emotes picked by GreMi.
  */
@@ -26,10 +27,10 @@ const tone = (races: number) =>
     ? "bg-red-500/15 text-red-300 ring-red-400/35"
     : "bg-orange-500/15 text-orange-300 ring-orange-400/30";
 
-const lastDirty = (races: number) => (races === 1 ? "Last race was dirty" : `Last ${races} races were dirty`);
+const lastDirty = (races: number) => (races === 1 ? "your last race was dirty" : `your last ${races} races were dirty`);
 
 export function streakTitle(s: DirtyStreak) {
-  return `Dirty streak: ${lastDirty(s.races).toLowerCase()}. Penalties and kick points in the next race count ${fmtMult(s.next)}.`;
+  return `Dirty multiplier ${fmtMult(s.next)} on the next race: ${lastDirty(s.races)}.`;
 }
 
 /** Compact chip next to the name on the personal page: 💥 + next race multiplier. */
@@ -119,7 +120,7 @@ export function StatusLegend({ className }: { className?: string }) {
   );
   return (
     <p className={cn("flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-zinc-400", className)}>
-      {item("streak", "Dirty streak: next race penalties count at the multiplier shown. One clean race ends it.")}
+      {item("streak", "Dirty multiplier: next race penalties count at the multiplier shown. One clean race resets it.")}
       {item("warn", "Close to a kick line last stream")}
       {item("kick", "Kicked last stream")}
       {item("ban", "Banned (SR 0)")}
@@ -127,51 +128,116 @@ export function StatusLegend({ className }: { className?: string }) {
   );
 }
 
-/** Banner on a driver's own SR page. */
-export function StreakBanner({ streak, settings }: { streak: DirtyStreak; settings: SrSettings }) {
-  const hot = streak.races >= 2;
-  const dirty = `${settings.dirty_big} big, ${settings.dirty_medium} medium or ${settings.dirty_small} small incident${settings.dirty_small === 1 ? "" : "s"}`;
+const BANNER: Record<Status | "hot", { box: string; tile: string; big: string }> = {
+  streak: { box: "from-orange-500/[0.16] to-orange-500/[0.04] ring-orange-400/30", tile: "bg-orange-500/20", big: "text-orange-300" },
+  hot: { box: "from-red-500/[0.16] to-red-500/[0.04] ring-red-400/35", tile: "bg-red-500/20", big: "text-red-300" },
+  warn: { box: "from-yellow-500/[0.14] to-yellow-500/[0.03] ring-yellow-400/30", tile: "bg-yellow-500/20", big: "text-yellow-300" },
+  kick: { box: "from-red-500/[0.18] to-red-500/[0.04] ring-red-400/40", tile: "bg-red-500/20", big: "text-red-300" },
+  ban: { box: "from-red-900/40 to-red-950/20 ring-red-500/50", tile: "bg-red-900/40", big: "text-red-400" },
+};
+
+function Banner({
+  kind,
+  title,
+  body,
+  note,
+  big,
+  label,
+}: {
+  kind: Status | "hot";
+  title: string;
+  body: string;
+  note?: string;
+  big: string;
+  label: string;
+}) {
+  const t = BANNER[kind];
   return (
-    <section
-      className={cn(
-        "flex flex-wrap items-center gap-4 rounded-2xl p-4 ring-1 ring-inset sm:flex-nowrap sm:p-5",
-        hot
-          ? "bg-gradient-to-r from-red-500/[0.16] to-red-500/[0.04] ring-red-400/35"
-          : "bg-gradient-to-r from-orange-500/[0.16] to-orange-500/[0.04] ring-orange-400/30",
-      )}
-    >
-      <span
-        className={cn(
-          "grid size-11 shrink-0 place-items-center rounded-xl",
-          hot ? "bg-red-500/20 text-red-300" : "bg-orange-500/20 text-orange-300",
-        )}
-      >
-        <Emote e={EMOTE.streak} className="text-2xl" />
+    <section className={cn("flex flex-wrap items-center gap-4 rounded-2xl bg-gradient-to-r p-4 ring-1 ring-inset sm:flex-nowrap sm:p-5", t.box)}>
+      <span className={cn("grid size-11 shrink-0 place-items-center rounded-xl", t.tile)}>
+        <Emote e={EMOTE[kind === "hot" ? "streak" : kind]} className="text-2xl" />
       </span>
       <div className="min-w-0 flex-1">
-        <h4 className="text-[15px] font-semibold text-zinc-100">
-          Dirty streak: {streak.races === 1 ? "your last race was dirty" : `your last ${streak.races} races were dirty`}
-        </h4>
-        <p className="mt-0.5 text-sm text-zinc-300">
-          Your next race has a penalty multiplier: every penalty in it counts {fmtMult(streak.next)}, and so do your
-          kick points. If that race is dirty too, every penalty after the incident that makes it dirty counts{" "}
-          {fmtMult(streak.after)}.
-        </p>
-        <p className="mt-1 text-xs text-zinc-500">
-          One clean race ends the streak. A race is dirty with {dirty}.
-        </p>
+        <h4 className="text-[15px] font-semibold text-zinc-100">{title}</h4>
+        <p className="mt-0.5 text-sm text-zinc-300">{body}</p>
+        {note && <p className="mt-1 text-xs text-zinc-500">{note}</p>}
       </div>
       <div className="ml-auto text-right">
-        <div
-          className={cn(
-            "font-mono text-4xl font-bold leading-none tabular-nums",
-            hot ? "text-red-300" : "text-orange-300",
-          )}
-        >
-          {fmtMult(streak.next)}
-        </div>
-        <div className="mt-1 text-[11px] uppercase tracking-wider text-zinc-500">next race</div>
+        <div className={cn("font-mono text-4xl font-bold leading-none tabular-nums", t.big)}>{big}</div>
+        <div className="mt-1 text-[11px] uppercase tracking-wider text-zinc-500">{label}</div>
       </div>
     </section>
+  );
+}
+
+const pts = (v: number) => (Math.round(v * 10) / 10).toFixed(1);
+const day = (iso?: string) =>
+  iso ? new Date(`${iso.slice(0, 10)}T12:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "the last stream";
+
+/** Messages on a driver's own SR page (GreMi, 9 Dec 2026): ⛔ banned, ❌ kicked or ⚠️ warning, and 💥 dirty multiplier. */
+export function StatusBanners({
+  driver,
+  streak,
+  settings,
+  lastStreamDate,
+}: {
+  driver: SafetyDriver;
+  streak: DirtyStreak | null;
+  settings: SrSettings;
+  lastStreamDate?: string;
+}) {
+  const k = driver.kickLast;
+  const overRace = k ? k.race >= settings.kick_race - 1e-9 : false;
+  const warnRace = k ? k.race >= 15 - 1e-9 : false;
+  const dirty = `${settings.dirty_big} big, ${settings.dirty_medium} medium or ${settings.dirty_small} small incident${settings.dirty_small === 1 ? "" : "s"}`;
+  return (
+    <>
+      {driver.banned ? (
+        <Banner
+          kind="ban"
+          title="Banned: your SR is 0"
+          body="Your safety rating dropped to 0, so you're no longer welcome in the lobby."
+          note="Think this is wrong? Talk to the staff on Discord."
+          big="0.0"
+          label="SR"
+        />
+      ) : driver.kickStatus === "kick" && k ? (
+        <Banner
+          kind="kick"
+          title="Kicked last stream"
+          body={
+            overRace
+              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} kick points in one race, over the kick line of ${pts(settings.kick_race)}, so you sat out the rest of that stream.`
+              : `On ${day(lastStreamDate)} you lost ${pts(k.stream)} kick points in the stream, over the kick line of ${pts(settings.kick_stream)}, so you sat out the rest of that stream.`
+          }
+          note="Staff check every kick. If you think a penalty was wrong, open the incident under Streams and press Protest."
+          big={pts(overRace ? k.race : k.stream)}
+          label={`kick line ${pts(overRace ? settings.kick_race : settings.kick_stream)}`}
+        />
+      ) : driver.kickStatus === "warn" && k ? (
+        <Banner
+          kind="warn"
+          title="Warning: close to a kick"
+          body={
+            warnRace
+              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} kick points in one race. At ${pts(settings.kick_race)} in one race or ${pts(settings.kick_stream)} in one stream you sit out the rest of that stream.`
+              : `On ${day(lastStreamDate)} you lost ${pts(k.stream)} kick points in the stream. At ${pts(settings.kick_race)} in one race or ${pts(settings.kick_stream)} in one stream you sit out the rest of that stream.`
+          }
+          note="Every stream starts again at 0."
+          big={pts(warnRace ? k.race : k.stream)}
+          label={`kick line ${pts(warnRace ? settings.kick_race : settings.kick_stream)}`}
+        />
+      ) : null}
+      {streak && !driver.banned && (
+        <Banner
+          kind={streak.races >= 2 ? "hot" : "streak"}
+          title={`Dirty multiplier ${fmtMult(streak.next)} on your next race`}
+          body={`${lastDirty(streak.races).replace(/^y/, "Y")}, so every penalty in your next race counts ${fmtMult(streak.next)}. If that race is dirty too, every penalty after the incident that makes it dirty counts ${fmtMult(streak.after)}.`}
+          note={`One clean race resets it to x1. A race is dirty with ${dirty}.`}
+          big={fmtMult(streak.next)}
+          label="next race"
+        />
+      )}
+    </>
   );
 }
