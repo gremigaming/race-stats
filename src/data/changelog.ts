@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "steward-progress",
+    date: "2026-12-09",
+    type: "feat",
+    title: "Live judging progress and faster incident calls",
+    message:
+      "While the stewards judge a race, the Incidents page now shows how far they are, with a percentage and a bar (\"64%, 29 of 45 incidents judged\"). Once every call is in, the incidents and your new SR go on the site first, before the slower extras, and the page picks them up within seconds.",
+    destination: "incidents",
+  },
+  {
     id: "dirty-streak-trigger",
     date: "2026-12-09",
     type: "fix",
