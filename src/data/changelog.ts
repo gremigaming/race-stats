@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "sr-tier-at-incident",
+    date: "2026-12-09",
+    type: "fix",
+    title: "SR tier set at the moment of each incident",
+    message:
+      "The SR-tier multiplier now uses your SR right before each incident, so what you already lost earlier in a race counts. An incident's breakdown on your SR page shows the SR it was judged at.",
+    destination: "personal-safety",
+  },
+  {
     id: "kick-points-and-habit-breakdown",
     date: "2026-12-09",
     type: "fix",

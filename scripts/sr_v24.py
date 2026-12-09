@@ -461,7 +461,7 @@ WINDOW7_VARIANTS = [("Pick: gravity 4% joined / 2% skipped", WINDOW7_PICK), ("4%
 # (the staff page edits on that scale); the site shows them on the v2.5 scale with this conversion.
 V25 = dict(WINDOW4, **WINDOW7_PICK)
 V25["TRIGGER_NO_STREAK"] = True   # GreMi 30 Nov: the incident that makes a race dirty never gets the streak
-V25["TIER_AT_INCIDENT"] = False   # GreMi 9 Dec: the SR tier is set by the SR at the moment of each incident (on after GreMi OKs the change list)
+V25["TIER_AT_INCIDENT"] = True    # GreMi 9 Dec: the SR tier is set by the SR at the moment of each incident (OK'd 9 Dec)
 
 
 def v25_pts(pts, cat, P=V25, item=None):

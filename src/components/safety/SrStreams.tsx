@@ -897,7 +897,7 @@ function HowItAddsUp({ params }: { params?: SrSettings }) {
       <p>
         A race's net score (the number on each race tile) is its bonus minus its penalties minus its gravity. Bonus drops{" "}
         {pct(p.bonus_cut)} for every 10 SR above 50{p.no_bonus_dirty ? ", and a dirty race gets none" : ""}. Each
-        penalty is multiplied by your SR tier before the race ({tiers}) and, after a dirty race, by the dirty streak
+        penalty is multiplied by your SR tier at the moment of that incident ({tiers}) and, after a dirty race, by the dirty streak
         (x{f2(p.streak_first)}, then +{f2(p.streak_step)} for each dirty race in a row
         {p.streak_max > 0 ? `, at most x${f2(p.streak_max)}` : ""}). The incident that makes a race dirty counts at its
         normal value; only the penalties after it get the next step. A race is dirty after{" "}

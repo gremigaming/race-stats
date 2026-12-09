@@ -160,7 +160,7 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
       `Track-limit time penalties and crossing the pit exit line: ${n(s.penalty_track)}.`,
       `Quitting a race: ${n(s.penalty_dnf)}. Retiring because someone else wrecked you, or after you already finished, doesn't count.`,
       tiers.length
-        ? `The higher your SR, the more a penalty costs: ${tiers.join(", ")}.`
+        ? `The higher your SR, the more a penalty costs: ${tiers.join(", ")}. It's your SR at the moment of each incident: what you already lost earlier in the race counts.`
         : "Your SR doesn't change what a penalty costs.",
       `Dirty race: ${s.dirty_big} big incident${s.dirty_big > 1 ? "s" : ""} (severity 6+), ${s.dirty_medium} medium (4-5) or ${s.dirty_small} small (1-3). The incident that makes the race dirty counts at its normal value; penalties after it count x${n(s.streak_first)}. If your previous race was dirty too, the other penalties already count x${n(s.streak_first)} and after the trigger x${n(s.streak_max > 0 ? Math.min(step2, s.streak_max) : step2)}, and so on. A clean race resets the streak.${cap}`,
       ...(s.habit_on
