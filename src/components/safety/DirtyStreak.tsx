@@ -26,11 +26,13 @@ const tone = (races: number) =>
     ? "bg-red-500/15 text-red-300 ring-red-400/35"
     : "bg-orange-500/15 text-orange-300 ring-orange-400/30";
 
+const lastDirty = (races: number) => (races === 1 ? "Last race was dirty" : `Last ${races} races were dirty`);
+
 export function streakTitle(s: DirtyStreak) {
-  return `Dirty streak: ${s.races} dirty ${s.races === 1 ? "race" : "races"} in a row. Penalties and kick points in the next race count ${fmtMult(s.next)}.`;
+  return `Dirty streak: ${lastDirty(s.races).toLowerCase()}. Penalties and kick points in the next race count ${fmtMult(s.next)}.`;
 }
 
-/** Compact chip for tables: flame, races in a row, next race multiplier. */
+/** Compact chip next to the name on the personal page: 💥 + next race multiplier. */
 export function StreakChip({ streak, className }: { streak: DirtyStreak; className?: string }) {
   return (
     <span
@@ -43,8 +45,6 @@ export function StreakChip({ streak, className }: { streak: DirtyStreak; classNa
       )}
     >
       <Emote e={EMOTE.streak} className="text-[11px]" />
-      {streak.races}
-      <span className="font-normal opacity-70">·</span>
       <span className="font-mono">{fmtMult(streak.next)}</span>
       <span className="font-normal opacity-80">next race</span>
     </span>
@@ -150,12 +150,12 @@ export function StreakBanner({ streak, settings }: { streak: DirtyStreak; settin
       </span>
       <div className="min-w-0 flex-1">
         <h4 className="text-[15px] font-semibold text-zinc-100">
-          Dirty streak: {streak.races} dirty {streak.races === 1 ? "race" : "races"} in a row
+          Dirty streak: {streak.races === 1 ? "your last race was dirty" : `your last ${streak.races} races were dirty`}
         </h4>
         <p className="mt-0.5 text-sm text-zinc-300">
-          Every penalty in your next race counts {fmtMult(streak.next)}, kick points too. If that race turns dirty
-          again, the incident that does it counts at its normal value and the penalties after it count{" "}
-          {fmtMult(streak.after)}.
+          Your next race has a penalty multiplier: every penalty in it counts {fmtMult(streak.next)}, and so do your
+          kick points. If that race is dirty too, the incident that makes it dirty counts at its normal value and every
+          penalty after it counts {fmtMult(streak.after)}.
         </p>
         <p className="mt-1 text-xs text-zinc-500">
           One clean race ends the streak. A race is dirty with {dirty}.
