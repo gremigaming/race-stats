@@ -1010,18 +1010,28 @@ if (month) {
 writeFileSync(join(OUT, "recent.txt"), lines.join("\n") + "\n");
 
 // All-time stream race numbers per named driver, for Race Control's quick answers
-// (GreMi 2026-12-09: it guessed "all time" from the latest stream only). One short
-// line per driver, keyed by lowercase name; the bot picks the asker's and the named
-// drivers' lines, so the file can grow without growing the prompt.
+// (GreMi 2026-12-09: it answered "all time" from the latest stream only). Split per
+// game like the site's leaderboard tabs (F1 26 / F1 25 / F2), so the numbers match
+// what drivers see there. One line per driver, keyed by lowercase name; the bot picks
+// the asker's and the named drivers' lines, so the file can grow without growing the prompt.
+const gameOf = (data) => {
+  const formula = data["session-info"]?.formula ?? "";
+  if (/f2/i.test(formula)) return "F2";
+  const m = formula.match(/\d{2}/);
+  return m ? `F1 ${m[0]}` : `F1 ${data["game-year"] ?? ""}`.trim();
+};
 const career = {};
+const gameRaces = {};
 let firstDay = null;
 let raceCount = 0;
 for (const f of [...raceFiles].reverse()) {
   const data = JSON.parse(readFileSync(join(OUT, "sessions", f), "utf8"));
   if (!/race/i.test(data["session-info"]?.["session-type"] ?? "")) continue;
   const day = new Date(atOf(f)).toISOString().slice(0, 10);
+  const game = gameOf(data);
   firstDay ??= day;
   raceCount += 1;
+  gameRaces[game] = (gameRaces[game] ?? 0) + 1;
   const fl = data.records?.fastest?.lap;
   const seenHere = new Set();
   data["classification-data"].forEach((d, ix) => {
@@ -1033,9 +1043,10 @@ for (const f of [...raceFiles].reverse()) {
     const status = fc ? fc["result-status"] ?? "" : ld["result-status"] ?? "";
     const position = fc ? fc.position ?? null : ld["car-position"] > 0 ? ld["car-position"] : null;
     const ok = finishedStatus(status) && position;
-    const r = (career[name.toLowerCase()] ??= { name, starts: 0, wins: 0, podiums: 0, fl: 0, dnf: 0, points: 0, first: day, last: day });
+    const c = (career[name.toLowerCase()] ??= { name, first: day, last: day, games: {} });
+    c.last = day;
+    const r = (c.games[game] ??= { starts: 0, wins: 0, podiums: 0, fl: 0, dnf: 0, points: 0 });
     r.starts += 1;
-    r.last = day;
     if (ok && position === 1) r.wins += 1;
     if (ok && position <= 3) r.podiums += 1;
     if (OUT_STATUSES.includes(status)) r.dnf += 1;
@@ -1043,15 +1054,23 @@ for (const f of [...raceFiles].reverse()) {
     r.points += fc ? fc.points ?? 0 : ok ? POINTS[position - 1] ?? 0 : 0;
   });
 }
-const careerLine = (r) => `${r.name}: ${r.starts} races, ${r.wins} wins, ${r.podiums} podiums, ` +
-  `${r.fl} fastest laps, ${r.dnf} DNFs, ${r.points} points (raced ${r.first} to ${r.last})`;
+const games = Object.keys(gameRaces).sort((a, b) => gameRaces[b] - gameRaces[a]);
+const careerLine = (c) => `${c.name} (raced ${c.first} to ${c.last}): ` + games.filter((g) => c.games[g])
+  .map((g) => { const r = c.games[g]; return `${g} ${r.starts} races, ${r.wins} wins, ${r.podiums} podiums, ` +
+    `${r.fl} fastest laps, ${r.dnf} DNFs, ${r.points} points`; }).join("; ");
 const careerRows = Object.values(career);
-const topBy = (k) => [...careerRows].sort((a, b) => b[k] - a[k] || b.starts - a.starts).slice(0, 5)
-  .map((r) => `${r.name} ${r[k]}`).join(", ");
+const stat = (c, g, k) => (g ? [g] : games).reduce((n, x) => n + (c.games[x]?.[k] ?? 0), 0);
+const topBy = (g, k) => [...careerRows].sort((a, b) => stat(b, g, k) - stat(a, g, k))
+  .slice(0, 5).map((c) => `${c.name} ${stat(c, g, k)}`).join(", ");
+const top = [];
+for (const g of games.slice(0, 2))
+  top.push(`${g} most wins: ${topBy(g, "wins")}`, `${g} most points: ${topBy(g, "points")}`);
+top.push(`all games most wins: ${topBy(null, "wins")}`, `all games most podiums: ${topBy(null, "podiums")}`,
+  `all games most fastest laps: ${topBy(null, "fl")}`, `all games most races: ${topBy(null, "starts")}`);
 writeFileSync(join(OUT, "alltime.json"), JSON.stringify({
-  about: `All stream races since ${firstDay} (${raceCount} races)`,
-  top: [`most wins: ${topBy("wins")}`, `most podiums: ${topBy("podiums")}`,
-    `most fastest laps: ${topBy("fl")}`, `most points: ${topBy("points")}`, `most races: ${topBy("starts")}`],
-  drivers: Object.fromEntries(careerRows.map((r) => [r.name.toLowerCase(), careerLine(r)])),
+  about: `Every stream race since ${firstDay}: ${games.map((g) => `${g} ${gameRaces[g]}`).join(", ")} ` +
+    `(${raceCount} in all). Split per game like the site's leaderboard tabs.`,
+  top,
+  drivers: Object.fromEntries(careerRows.map((c) => [c.name.toLowerCase(), careerLine(c)])),
 }));
 console.log(`all-time stream stats: ${careerRows.length} drivers over ${raceCount} races`);
