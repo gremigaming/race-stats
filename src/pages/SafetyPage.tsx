@@ -8,7 +8,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { cardClass, interactiveFocusClass } from "../components/Card";
 import { RankLegend, RankTile } from "../components/safety/RankTile";
-import { StreakChip, StreakLegend } from "../components/safety/DirtyStreak";
+import { StreakLegend, StreakLine, streakRowClass } from "../components/safety/DirtyStreak";
 import {
   changeClass,
   SafetyPersonal,
@@ -442,6 +442,7 @@ export function SafetyPage() {
                   const key = driverKey(d.name);
                   const isMe = !embed && key === league.selectedDriver;
                   const openDriver = () => openPersonal(key);
+                  const streak = streakOf(d);
                   return (
                     <tr
                       key={key}
@@ -451,6 +452,7 @@ export function SafetyPage() {
                         tableRowClass,
                         !embed &&
                           "cursor-pointer transition-colors hover:bg-white/[0.03]",
+                        !embed && streak && !isMe && streakRowClass(streak),
                         isMe &&
                           "bg-red-500/[0.09] shadow-[inset_3px_0_0_#f87171]",
                       )}
@@ -510,7 +512,7 @@ export function SafetyPage() {
                             )}
                           </button>
                         )}
-                        {!embed && streakOf(d) && <StreakChip streak={streakOf(d)!} className="ml-2" />}
+                        {!embed && streak && <StreakLine streak={streak} />}
                       </td>
                       <td
                         className={tableCellClass({

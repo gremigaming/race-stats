@@ -28,7 +28,7 @@ const changelog: ChangelogEntry[] = [
     type: "feat",
     title: "Dirty streak shown on the SR ranking and your SR page",
     message:
-      "Drivers on a dirty streak get a flame chip in the SR ranking with the number of dirty races in a row and the multiplier their next race starts at. Your own SR page shows a banner with the same numbers and what happens if the next race is dirty too.",
+      "Drivers on a dirty streak are marked in the SR ranking with the penalty multiplier their next race starts at. Your own SR page shows a banner with the same numbers and what happens if the next race is dirty too.",
     destination: "safety",
   },
   {

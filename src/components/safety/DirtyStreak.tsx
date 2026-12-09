@@ -41,16 +41,32 @@ export function StreakChip({ streak, className }: { streak: DirtyStreak; classNa
   );
 }
 
-/** Line under the ranking that explains the chip. */
+/** Ranking row on a dirty streak (GreMi picked a subtle version of option B, 9 Dec 2026): thin edge line, faint tint. */
+export const streakRowClass = (s: DirtyStreak) =>
+  s.races >= 2
+    ? "bg-red-500/[0.04] shadow-[inset_2px_0_0_rgba(248,113,113,.6)]"
+    : "bg-orange-500/[0.035] shadow-[inset_2px_0_0_rgba(251,146,60,.55)]";
+
+/** Small grey line under the driver's name in the ranking. */
+export function StreakLine({ streak }: { streak: DirtyStreak }) {
+  const hot = streak.races >= 2;
+  return (
+    <div title={streakTitle(streak)} className="mt-px flex items-center gap-1 text-[11px] font-normal text-zinc-400">
+      <Flame className={cn("size-[11px]", hot ? "text-red-400/80" : "text-orange-400/80")} aria-hidden />
+      Dirty streak{streak.races > 1 ? ` (${streak.races} races)` : ""} · next race
+      <span className={cn("font-mono", hot ? "text-red-300" : "text-orange-300")}>{fmtMult(streak.next)}</span>
+    </div>
+  );
+}
+
+/** Line under the ranking that explains the marked rows. */
 export function StreakLegend({ count, className }: { count: number; className?: string }) {
   if (!count) return null;
   return (
-    <p className={cn("flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-zinc-400", className)}>
-      <StreakChip streak={{ races: 2, next: 2, after: 2.5 }} className="pointer-events-none" />
-      <span>
-        Dirty streak: dirty races in a row and the penalty multiplier for that driver's next race. A clean race ends
-        it. {count} {count === 1 ? "driver is" : "drivers are"} on one now.
-      </span>
+    <p className={cn("flex items-center gap-2 text-xs text-zinc-400", className)}>
+      <span className="size-3 shrink-0 rounded-sm bg-orange-500/[0.06] shadow-[inset_2px_0_0_rgba(251,146,60,.55)]" />
+      Dirty streak: penalties in that driver's next race count extra. One clean race ends it. {count}{" "}
+      {count === 1 ? "driver is" : "drivers are"} on one now.
     </p>
   );
 }
