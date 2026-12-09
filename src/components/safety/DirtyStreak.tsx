@@ -68,8 +68,8 @@ const TEXT: Record<Status | "hot", string> = {
 };
 const LABEL: Record<Status, string> = { streak: "", warn: "warning", kick: "kicked", ban: "banned" };
 const TITLE: Record<Exclude<Status, "streak">, string> = {
-  warn: "Close to a kick line in the latest stream",
-  kick: "Over a kick line in the latest stream",
+  warn: "Close to the kick threshold in the latest stream",
+  kick: "Breached the kick threshold in the latest stream",
   ban: "Banned: SR 0",
 };
 
@@ -121,7 +121,7 @@ export function StatusLegend({ className }: { className?: string }) {
   return (
     <p className={cn("flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-zinc-400", className)}>
       {item("streak", "Dirty multiplier: next race penalties count at the multiplier shown. One clean race resets it.")}
-      {item("warn", "Close to a kick line last stream")}
+      {item("warn", "Close to the kick threshold last stream")}
       {item("kick", "Kicked last stream")}
       {item("ban", "Banned (SR 0)")}
     </p>
@@ -209,12 +209,12 @@ export function StatusBanners({
           title="Kicked last stream"
           body={
             overRace
-              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} penalty points in one race, over the kick line of ${line(settings.kick_race)}, so you sat out the rest of that stream.`
-              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} penalty points in total, over the stream kick line of ${line(settings.kick_stream)}, so you sat out the rest of that stream.`
+              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} SR in one race, breaching the kick threshold of ${line(settings.kick_race)} SR loss in one race, so you sat out the rest of that stream.`
+              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} SR in total, breaching the kick threshold of ${line(settings.kick_stream)} SR loss in one stream, so you sat out the rest of that stream.`
           }
           note="Staff check every kick. If you think a penalty was wrong, open the incident under Streams and press Protest."
           big={pts(overRace ? k.race : k.stream)}
-          label={overRace ? `race kick line ${line(settings.kick_race)}` : `stream kick line ${line(settings.kick_stream)}`}
+          label={overRace ? `race kick threshold ${line(settings.kick_race)}` : `stream kick threshold ${line(settings.kick_stream)}`}
         />
       ) : driver.kickStatus === "warn" && k ? (
         <Banner
@@ -222,12 +222,12 @@ export function StatusBanners({
           title="Warning: close to a kick"
           body={
             warnRace
-              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} penalty points in one race. At ${line(settings.kick_race)} in one race or ${line(settings.kick_stream)} in one stream you sit out the rest of that stream.`
-              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} penalty points in total. At ${line(settings.kick_stream)} in one stream (or ${line(settings.kick_race)} in one race) you sit out the rest of that stream.`
+              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} SR in one race. The kick threshold is ${line(settings.kick_race)} SR loss in one race or ${line(settings.kick_stream)} in one stream.`
+              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} SR in total. The kick threshold is ${line(settings.kick_stream)} SR loss in one stream (or ${line(settings.kick_race)} in one race).`
           }
           note="Every stream starts again at 0."
           big={pts(warnRace ? k.race : k.stream)}
-          label={warnRace ? `race kick line ${line(settings.kick_race)}` : `stream kick line ${line(settings.kick_stream)}`}
+          label={warnRace ? `race kick threshold ${line(settings.kick_race)}` : `stream kick threshold ${line(settings.kick_stream)}`}
         />
       ) : null}
       {streak && !driver.banned && (

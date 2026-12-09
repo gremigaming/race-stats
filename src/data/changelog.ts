@@ -28,8 +28,17 @@ const changelog: ChangelogEntry[] = [
     type: "feat",
     title: "Dirty multiplier, kick and ban marks in the SR ranking",
     message:
-      "The dirty streak is now called the dirty multiplier. The SR ranking marks drivers who carry one into their next race (💥 x1.5), drivers close to a kick line or kicked last stream (⚠️ / ❌) and banned drivers (⛔). Your own SR page explains each one in a message at the top.",
+      "The dirty streak is now called the dirty multiplier. The SR ranking marks drivers who carry one into their next race (💥 x1.5), drivers close to the kick threshold or kicked last stream (⚠️ / ❌) and banned drivers (⛔). Your own SR page explains each one in a message at the top.",
     destination: "safety",
+  },
+  {
+    id: "steward-progress",
+    date: "2026-12-09",
+    type: "feat",
+    title: "Live judging progress and faster incident calls",
+    message:
+      "While the stewards judge a race, the Incidents page now shows how far they are, with a percentage and a bar (\"64%, 29 of 45 incidents judged\"). Once every call is in, the incidents and your new SR go on the site first, before the slower extras, and the page picks them up within seconds.",
+    destination: "incidents",
   },
   {
     id: "dirty-streak-trigger",

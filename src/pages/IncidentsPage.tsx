@@ -1,9 +1,10 @@
 import { ArrowLeft, ChevronDown, ChevronLeft, Clapperboard, Eye, EyeOff, Flame, PanelRight, Pause, Play, RotateCcw, ShieldCheck, SlidersHorizontal, Swords, TriangleAlert, Trophy, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useQueryClient } from "@tanstack/react-query";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useBackNavigation } from "../hooks/useBackNavigation";
 import { useStewardSignal } from "../hooks/useStewardSignal";
-import { aiJudged, aiOnly, callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, useBeingJudged, useLeagueCalls, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
+import { aiJudged, aiOnly, callsOfRace, pickIncident, raceOfCall, raceOfFile, chronological, biggestFirst, chunkStart, raceTime, replayClock, rowsOf, streamOf, streamsOf, progressOf, progressText, useBeingJudged, useLeagueCalls, useStewardProgress, useManifests, useRaceIndex, type RaceRef, type Row } from "../components/incidents/data";
 import { IncidentStrip } from "../components/incidents/IncidentStrip";
 import { CAR_COLORS, IncidentMap, type Clock, type IncidentSeries } from "../components/incidents/IncidentMap";
 import { KIND_META, KIND_ORDER, type IncidentKind } from "../viewer/incidentKinds";
@@ -139,6 +140,20 @@ export function IncidentsPage() {
     }
     return out;
   }, [beingJudged, races]);
+  /** Races of this page still being judged, with the steward's progress (GreMi 2026-12-09: show a percentage). */
+  const judgingHere = useMemo(
+    () => races.filter((r) => judging.has(r.uid) && (scope === "range" ? inRange.some((x) => x.uid === r.uid) : r.uid === raceUid)),
+    [races, judging, scope, inRange, raceUid],
+  );
+  const { data: progress } = useStewardProgress(judgingHere.length > 0);
+  // a race just came out of "being judged": load its calls now, not after the minute the calls are cached for
+  const queryClient = useQueryClient();
+  const judgedCount = beingJudged?.length ?? 0;
+  const lastJudged = useRef(judgedCount);
+  useEffect(() => {
+    if (judgedCount < lastJudged.current) void queryClient.invalidateQueries({ queryKey: ["league-calls"] });
+    lastJudged.current = judgedCount;
+  }, [judgedCount, queryClient]);
 
   const rowsByRace = useMemo(() => {
     const out = new Map<string, Row[]>();
@@ -473,12 +488,29 @@ export function IncidentsPage() {
         <span className="ml-auto text-xs text-zinc-500">{listRows.length}</span>
       </div>
       <ul className="min-h-0 flex-1 overflow-y-auto">
-        {[...judging].some((u) => (scope === "range" ? inRange.some((r) => r.uid === u) : u === raceUid)) && (
-          <li className="flex items-center gap-2 border-b border-amber-300/20 bg-amber-300/10 px-3 py-2 text-xs text-amber-200">
-            <span className="size-1.5 shrink-0 animate-pulse rounded-full bg-amber-300" />
-            {scope === "range"
-              ? "Some races are still being judged by the stewards. Their incidents show here once every call is in."
-              : "Being judged: the stewards are still judging this race. Its incidents show here once every call is in."}
+        {judgingHere.length > 0 && (
+          <li className="border-b border-amber-300/20 bg-amber-300/10 px-3 py-2 text-xs text-amber-200">
+            <div className="flex items-center gap-2">
+              <span className="size-1.5 shrink-0 animate-pulse rounded-full bg-amber-300" />
+              {scope === "range"
+                ? "Some races are still being judged by the stewards. Their incidents show here once every call is in."
+                : "Being judged: the stewards are still judging this race. Its incidents show here once every call is in."}
+            </div>
+            {judgingHere.map((r) => {
+              const p = progressOf(r, progress);
+              const text = progressText(p);
+              if (!p || !text) return null;
+              return (
+                <div key={r.uid} className="mt-1.5 pl-3.5">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <span className="truncate">{scope === "range" ? `${r.track}: ${text}` : text}</span>
+                  </div>
+                  <div className="mt-1 h-1 overflow-hidden rounded-full bg-amber-300/15">
+                    <div className="h-full rounded-full bg-amber-300 transition-[width] duration-700" style={{ width: `${p.pct}%` }} />
+                  </div>
+                </div>
+              );
+            })}
           </li>
         )}
         {listRows.map((r) => {

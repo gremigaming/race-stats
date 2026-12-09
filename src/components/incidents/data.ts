@@ -152,7 +152,63 @@ export function useBeingJudged() {
     queryKey: ["league-being-judged"],
     queryFn: () => loadLeagueJson<{ being_judged?: string[] }>("incidents.json").then((d) => d.being_judged ?? []),
     staleTime: 60_000,
+    // while a race is being judged, look again every 10 s so its incidents show as soon as they are published
+    refetchInterval: (q) => ((q.state.data as string[] | undefined)?.length ? 10_000 : false),
   });
+}
+
+/** One race the live AI steward is working on (live server /steward/progress, counts only). */
+export interface StewardProgress {
+  uid: string;
+  track?: string;
+  started?: string;
+  finished: boolean;
+  judged: boolean;
+  /** Incidents (candidates) the steward found so far, and how many of them it has called. */
+  found: number;
+  judged_count: number;
+  /** 0-100 (99 at most until the fail-safe passes). */
+  pct: number;
+}
+
+const STEWARD_PROGRESS = "https://live.gremigaming.com/steward/progress";
+
+/** How far the live steward is with each recent race (GreMi 2026-12-09: a percentage on "Being judged"),
+ * polled every 5 s only while a race on the page is being judged. */
+export function useStewardProgress(enabled: boolean) {
+  return useQuery({
+    queryKey: ["steward-progress"],
+    queryFn: async () => {
+      const ctl = new AbortController();
+      const timer = window.setTimeout(() => ctl.abort(), 5_000);
+      try {
+        const r = await fetch(STEWARD_PROGRESS, { cache: "no-store", signal: ctl.signal });
+        if (!r.ok) throw new Error("steward progress unavailable");
+        return ((await r.json()) as { races?: StewardProgress[] }).races ?? [];
+      } finally {
+        window.clearTimeout(timer);
+      }
+    },
+    enabled,
+    retry: false,
+    staleTime: 0,
+    refetchInterval: enabled ? 5_000 : false,
+  });
+}
+
+/** The steward progress of one race of the race index (the live server's uid is one of its ids). */
+export function progressOf(r: RaceIndexEntry, all: StewardProgress[] | undefined): StewardProgress | null {
+  if (!all?.length) return null;
+  const ids = new Set(raceIds(r));
+  return all.find((p) => ids.has(p.uid)) ?? null;
+}
+
+/** "64% (29 of 45 incidents judged)", "checking the race", or "judged, publishing". */
+export function progressText(p: StewardProgress | null): string | null {
+  if (!p) return null;
+  if (p.judged) return "every call is in, publishing now";
+  if (!p.found) return p.finished ? "checking the last lap" : "following the race";
+  return `${p.pct}% (${p.judged_count} of ${p.found} incident${p.found === 1 ? "" : "s"} judged${p.finished ? "" : ", race still running"})`;
 }
 
 const norm = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, "");
