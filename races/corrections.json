@@ -1900,6 +1900,71 @@
         "sid": "d6c1e98d8e6e44b1"
       },
       "text": "Abbey, with ItzH1ddegam1ng: severity 3/10, to blame (AI steward) 1; Moved into a car alongside on the straight"
+    },
+    {
+      "id": "Race_Jeddah_2026_11_25_20_41_45.json|11|contact|1|s1795635249.1",
+      "type": "incident",
+      "reason": "Was a racing incident",
+      "by": "319544045435224067",
+      "at": "2026-12-09T12:36:13Z",
+      "file": "Race_Jeddah_2026_11_25_20_41_45.json",
+      "driver": "Jakubm18_F1",
+      "car": 11,
+      "pts": 0.0,
+      "call": {
+        "kind": "Racing incident",
+        "fault": "clear",
+        "severity": 3
+      },
+      "learn": true,
+      "owner": true,
+      "was": 0.0,
+      "inc": {
+        "t": 1795635249.14,
+        "te": 1795635249.94,
+        "pair": [
+          2,
+          11
+        ],
+        "names": [
+          "NEX",
+          "Jakubm18_F1"
+        ],
+        "id": "1125-JED-13",
+        "sid": "d7418c954a7fddae"
+      },
+      "blame": true,
+      "lap": 1,
+      "text": "Hairpin, with NEX: staff call (Racing incident)"
+    },
+    {
+      "id": "Race_Jeddah_2026_11_25_20_41_45.json|2|contact|1|3",
+      "type": "incident",
+      "reason": "Was a racing incident",
+      "by": "319544045435224067",
+      "at": "2026-12-09T12:36:13Z",
+      "file": "Race_Jeddah_2026_11_25_20_41_45.json",
+      "driver": "NEX",
+      "car": 2,
+      "pts": 0.0,
+      "call": {
+        "kind": "Racing incident",
+        "fault": "clear",
+        "severity": 3
+      },
+      "learn": true,
+      "owner": true,
+      "was": -6.0,
+      "inc": {
+        "t": 1795635249.14,
+        "pair": [
+          2,
+          11
+        ],
+        "id": "1125-JED-13",
+        "sid": "d7418c954a7fddae"
+      },
+      "text": "Hairpin, with Jakubm18_F1: severity 6/10, to blame (AI steward) 6; Not alongside enough into T10"
     }
   ]
 }
