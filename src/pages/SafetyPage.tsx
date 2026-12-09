@@ -8,6 +8,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
 import { cardClass, interactiveFocusClass } from "../components/Card";
 import { RankLegend, RankTile } from "../components/safety/RankTile";
+import { StreakChip, StreakLegend } from "../components/safety/DirtyStreak";
 import {
   changeClass,
   SafetyPersonal,
@@ -31,6 +32,7 @@ import { driverKey } from "../league/league";
 import { isoDay } from "../league/filter";
 import { formatShortDate } from "../utils/format";
 import {
+  dirtyStreak,
   SR_START,
   sevPoints,
   signedHalf,
@@ -38,6 +40,7 @@ import {
   srPct,
   srSettings,
   srWindowRaces,
+  type SafetyDriver,
   type SrSettings,
 } from "../league/safety";
 import { cn } from "../utils/cn";
@@ -250,6 +253,7 @@ export function SafetyPage() {
     );
   }
   const allRows = league.safetyData.drivers.filter((d) => !d.banned);
+  const streakOf = (d: SafetyDriver) => dirtyStreak(d, league.safetyData);
   // Drivers who sat out the last 5 streams are hidden, except the one this viewer picked as "me".
   const firstActiveStream = lastStreamIndex - ACTIVE_STREAMS + 1;
   const rows = allRows.filter(
@@ -506,6 +510,7 @@ export function SafetyPage() {
                             )}
                           </button>
                         )}
+                        {!embed && streakOf(d) && <StreakChip streak={streakOf(d)!} className="ml-2" />}
                       </td>
                       <td
                         className={tableCellClass({
@@ -541,6 +546,7 @@ export function SafetyPage() {
             </table>
           </HorizontalScrollRegion>
           <RankLegend className="mt-4" />
+          {!embed && <StreakLegend count={rows.filter((d) => streakOf(d)).length} className="mt-3" />}
         </section>
       )}
 

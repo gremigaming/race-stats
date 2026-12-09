@@ -5,11 +5,14 @@ import { useRememberedState } from "../../hooks/usePageMemory";
 import { cardHighlight } from "../Card";
 import { SegmentedControl } from "../ui/SegmentedControl";
 import {
+  dirtyStreak,
   rankOf,
   SAFETY_CATEGORIES,
   SR_RANKS,
   SR_START,
   signedHalf,
+  srSettings,
+  type DirtyStreak,
   type SafetyCategory,
   type SafetyData,
   type SafetyDriver,
@@ -19,6 +22,7 @@ import { RankTile } from "./RankTile";
 import { DrivingTips, useDriverTips } from "./DrivingTips";
 import { MonthPrizes, usePrizeTeaser } from "./MonthPrizes";
 import { changeClass, fmtDate, SrStreams } from "./SrStreams";
+import { StreakBanner, StreakChip } from "./DirtyStreak";
 
 export { changeClass, parseSessionFile, useIncidentsLink } from "./SrStreams";
 
@@ -95,6 +99,7 @@ export function SafetyPersonal({
     setTab("streams");
   };
 
+  const streak = dirtyStreak(driver, data);
   const tips = useDriverTips(driver, data);
   const prize = usePrizeTeaser(driver.name);
   const tabs: { key: PersonalTab; label: string; teaser: ReactNode; icon: typeof Flag }[] = [
@@ -128,7 +133,8 @@ export function SafetyPersonal({
 
   return (
     <div className="space-y-5">
-      <Hero driver={driver} position={position} of={of} selected={tab === "streams" ? index : null} onPick={openStream} />
+      <Hero driver={driver} position={position} of={of} streak={streak} selected={tab === "streams" ? index : null} onPick={openStream} />
+      {streak && <StreakBanner streak={streak} settings={srSettings(data)} />}
       {driver.flags.length > 0 && (
         <div className="space-y-1 rounded-xl bg-amber-500/10 p-3 text-xs text-amber-300">
           {driver.flags.map((f) => (
@@ -199,12 +205,14 @@ function Hero({
   driver,
   position,
   of,
+  streak,
   selected,
   onPick,
 }: {
   driver: SafetyDriver;
   position: number;
   of: number;
+  streak: DirtyStreak | null;
   selected: number | null;
   onPick: (i: number) => void;
 }) {
@@ -231,6 +239,7 @@ function Hero({
                 provisional until 3 races
               </span>
             )}
+            {streak && <StreakChip streak={streak} />}
           </div>
           <p className="mt-0.5 text-sm text-zinc-400">
             #{position} of {of} · rank {rank.rank} · {driver.races} {driver.races === 1 ? "race" : "races"} counted

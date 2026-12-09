@@ -173,6 +173,15 @@ export interface SafetyDriver {
   }[];
   sessions: SafetySession[];
   flags: string[];
+  /** SR v2.5 dirty streak right now (GreMi, 9 Dec 2026): dirty races in a row, the multiplier the next race's
+   *  penalties and kick points start at, and the one after that race turns dirty too. Missing = no streak. */
+  streak?: DirtyStreak;
+}
+
+export interface DirtyStreak {
+  races: number;
+  next: number;
+  after: number;
 }
 
 /** SR v2.5: how item points (stored on the v2.2 scale, which staff edit) are shown. */
@@ -268,6 +277,27 @@ export const SR_SETTINGS_DEFAULT: SrSettings = {
 };
 
 export const srSettings = (data?: SafetyData | null): SrSettings => ({ ...SR_SETTINGS_DEFAULT, ...(data?.settings ?? {}) });
+
+/** The streak multiplier after `level` dirty races in a row (same steps as scripts/sr_v24.py). */
+export function streakMult(s: SrSettings, level: number): number {
+  if (level <= 0) return 1;
+  const v = s.streak_first + s.streak_step * (level - 1);
+  return s.streak_max > 0 ? Math.min(v, s.streak_max) : v;
+}
+
+/** A driver's dirty streak now: from the build (safety_rating.py) or, for older data, the last races in a row
+ *  that were dirty. Null when the last race was clean. */
+export function dirtyStreak(d: SafetyDriver, data?: SafetyData | null): DirtyStreak | null {
+  if (data?.rules !== "v2.5") return null;
+  if (d.streak) return d.streak.races > 0 ? d.streak : null;
+  if (d.banned) return null;
+  let races = 0;
+  const raced = d.sessions.filter((x) => x.race && x.dirty !== undefined);
+  for (let i = raced.length - 1; i >= 0 && raced[i].dirty; i--) races++;
+  if (!races) return null;
+  const s = srSettings(data);
+  return { races, next: streakMult(s, races), after: streakMult(s, races + 1) };
+}
 
 /** How many of your own races the SR window covers. */
 export const srWindowRaces = (s: SrSettings) => s.window_step * s.window_weights.length;

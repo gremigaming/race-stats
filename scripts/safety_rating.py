@@ -1044,6 +1044,14 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
         d["sr"] = half(r["sr_raw"]) if r else SR_START_V25
         d["change"] = half(d["sr"] - (d["history"][-2]["sr"] if len(d["history"]) > 1 else SR_START_V25))
         d["banned"] = d["sr"] <= 0
+        # Dirty streak (GreMi, 9 Dec 2026): dirty races in a row right now and the multiplier the next race's
+        # penalties (and kick points) start at; "after" = once that race turns dirty too. Same steps as sr_v24.
+        lvl = (r or {}).get("streak_now", 0)
+        if lvl:
+            def _sm(l):
+                v = P25["STREAK_FIRST"] + P25["STREAK_STEP"] * (l - 1)
+                return min(v, P25["STREAK_MAX"]) if P25["STREAK_MAX"] else v
+            d["streak"] = dict(races=lvl, next=round(_sm(lvl), 2), after=round(_sm(lvl + 1), 2))
         pend = []
         for s_ in d["sessions"]:
             for key in ("sting", "net", "bonus", "bonusCounted", "incident", "other", "withQuali"): s_.pop(key, None)

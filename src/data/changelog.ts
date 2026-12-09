@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "dirty-streak-highlight",
+    date: "2026-12-09",
+    type: "feat",
+    title: "Dirty streak shown on the SR ranking and your SR page",
+    message:
+      "Drivers on a dirty streak get a flame chip in the SR ranking with the number of dirty races in a row and the multiplier their next race starts at. Your own SR page shows a banner with the same numbers and what happens if the next race is dirty too.",
+    destination: "safety",
+  },
+  {
     id: "screen-names-one-driver",
     date: "2026-12-09",
     type: "fix",

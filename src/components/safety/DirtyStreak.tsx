@@ -1,0 +1,105 @@
+import { Flame } from "lucide-react";
+import type { DirtyStreak, SrSettings } from "../../league/safety";
+import { cn } from "../../utils/cn";
+
+/**
+ * Dirty streak highlight (GreMi, 9 Dec 2026): drivers whose last races were dirty get a flame chip on the SR
+ * ranking and a banner on their own SR page with the multiplier their next race's penalties (and kick points)
+ * start at. Numbers come from safety.json (scripts/safety_rating.py, same steps as the SR itself).
+ */
+
+export const fmtMult = (v: number) => `x${Number.isInteger(Math.round(v * 100) / 10) ? v.toFixed(1) : v.toFixed(2)}`;
+
+/** 1 dirty race = orange, 2+ in a row = red. */
+const tone = (races: number) =>
+  races >= 2
+    ? "bg-red-500/15 text-red-300 ring-red-400/35"
+    : "bg-orange-500/15 text-orange-300 ring-orange-400/30";
+
+export function streakTitle(s: DirtyStreak) {
+  return `Dirty streak: ${s.races} dirty ${s.races === 1 ? "race" : "races"} in a row. Penalties and kick points in the next race count ${fmtMult(s.next)}.`;
+}
+
+/** Compact chip for tables: flame, races in a row, next race multiplier. */
+export function StreakChip({ streak, className }: { streak: DirtyStreak; className?: string }) {
+  return (
+    <span
+      title={streakTitle(streak)}
+      aria-label={streakTitle(streak)}
+      className={cn(
+        "inline-flex items-center gap-1 whitespace-nowrap rounded-full px-1.5 py-0.5 align-middle text-[10.5px] font-semibold ring-1 ring-inset",
+        tone(streak.races),
+        className,
+      )}
+    >
+      <Flame className="size-3" aria-hidden />
+      {streak.races}
+      <span className="font-normal opacity-70">·</span>
+      <span className="font-mono">{fmtMult(streak.next)}</span>
+      <span className="font-normal opacity-80">next race</span>
+    </span>
+  );
+}
+
+/** Line under the ranking that explains the chip. */
+export function StreakLegend({ count, className }: { count: number; className?: string }) {
+  if (!count) return null;
+  return (
+    <p className={cn("flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-zinc-400", className)}>
+      <StreakChip streak={{ races: 2, next: 2, after: 2.5 }} className="pointer-events-none" />
+      <span>
+        Dirty streak: dirty races in a row and the penalty multiplier for that driver's next race. A clean race ends
+        it. {count} {count === 1 ? "driver is" : "drivers are"} on one now.
+      </span>
+    </p>
+  );
+}
+
+/** Banner on a driver's own SR page. */
+export function StreakBanner({ streak, settings }: { streak: DirtyStreak; settings: SrSettings }) {
+  const hot = streak.races >= 2;
+  const dirty = `${settings.dirty_big} big, ${settings.dirty_medium} medium or ${settings.dirty_small} small incident${settings.dirty_small === 1 ? "" : "s"}`;
+  return (
+    <section
+      className={cn(
+        "flex flex-wrap items-center gap-4 rounded-2xl p-4 ring-1 ring-inset sm:flex-nowrap sm:p-5",
+        hot
+          ? "bg-gradient-to-r from-red-500/[0.16] to-red-500/[0.04] ring-red-400/35"
+          : "bg-gradient-to-r from-orange-500/[0.16] to-orange-500/[0.04] ring-orange-400/30",
+      )}
+    >
+      <span
+        className={cn(
+          "grid size-11 shrink-0 place-items-center rounded-xl",
+          hot ? "bg-red-500/20 text-red-300" : "bg-orange-500/20 text-orange-300",
+        )}
+      >
+        <Flame className="size-6" />
+      </span>
+      <div className="min-w-0 flex-1">
+        <h4 className="text-[15px] font-semibold text-zinc-100">
+          Dirty streak: {streak.races} dirty {streak.races === 1 ? "race" : "races"} in a row
+        </h4>
+        <p className="mt-0.5 text-sm text-zinc-300">
+          Every penalty in your next race counts {fmtMult(streak.next)}, kick points too. If that race turns dirty
+          again, the incident that does it counts at its normal value and the penalties after it count{" "}
+          {fmtMult(streak.after)}.
+        </p>
+        <p className="mt-1 text-xs text-zinc-500">
+          One clean race ends the streak. A race is dirty with {dirty}.
+        </p>
+      </div>
+      <div className="ml-auto text-right">
+        <div
+          className={cn(
+            "font-mono text-4xl font-bold leading-none tabular-nums",
+            hot ? "text-red-300" : "text-orange-300",
+          )}
+        >
+          {fmtMult(streak.next)}
+        </div>
+        <div className="mt-1 text-[11px] uppercase tracking-wider text-zinc-500">next race</div>
+      </div>
+    </section>
+  );
+}
