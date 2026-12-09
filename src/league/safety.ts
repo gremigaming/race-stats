@@ -176,7 +176,7 @@ export interface SafetyDriver {
   /** SR v2.5 dirty streak right now (GreMi, 9 Dec 2026): dirty races in a row, the multiplier the next race's
    *  penalties and kick points start at, and the one after that race turns dirty too. Missing = no streak. */
   streak?: DirtyStreak;
-  /** Latest stream (GreMi, 9 Dec 2026): "kick" = over a kick line, "warn" = 70%+ of one. */
+  /** Latest stream (GreMi, 9 Dec 2026): "kick" = over a kick line, "warn" = 15+ in one race or 30+ in the stream (chat warning). */
   kickStatus?: "warn" | "kick";
 }
 

@@ -154,8 +154,8 @@ export function StreakBanner({ streak, settings }: { streak: DirtyStreak; settin
         </h4>
         <p className="mt-0.5 text-sm text-zinc-300">
           Your next race has a penalty multiplier: every penalty in it counts {fmtMult(streak.next)}, and so do your
-          kick points. If that race is dirty too, the incident that makes it dirty counts at its normal value and every
-          penalty after it counts {fmtMult(streak.after)}.
+          kick points. If that race is dirty too, every penalty after the incident that makes it dirty counts{" "}
+          {fmtMult(streak.after)}.
         </p>
         <p className="mt-1 text-xs text-zinc-500">
           One clean race ends the streak. A race is dirty with {dirty}.

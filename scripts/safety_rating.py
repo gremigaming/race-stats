@@ -871,7 +871,7 @@ def stream_avg(n, si):
     ks = [k for k, e in enumerate(es) if e["stream"] == si]; nr = sum(es[k]["race"] for k in ks)
     return round(sum(session_net(es[k], k in recent)[0] for k in ks) / nr, 2) if nr else None
 
-KICK_WARN = 0.7   # warning icon in the SR ranking from 70% of a kick line (GreMi, 9 Dec 2026)
+KICK_WARN_RACE, KICK_WARN_STREAM = 15.0, 30.0   # ⚠️ in the SR ranking; same as the chat warnings (race-control-stats bot/kick_warnings.py)
 KICK_RACE, KICK_STREAM = (SR_SET["kick_race"], SR_SET["kick_stream"]) if V25 else (40, 80) if V22 else (20, 40)   # v2.2 contact points are doubled, so the kick lines are too
 all_incs = []
 for si, stream in enumerate(streams):
@@ -1108,12 +1108,12 @@ if V25:   # SR v2.5: score the v2.2 data with the draft 7 rules (scripts/sr_v24.
             if loss >= KICK_STREAM - 1e-9:
                 d["flags"].append(f"Stream of {when(streams[si][0]):%d %b %Y}: lost {loss:.1f} kick points (kick line {KICK_STREAM:g})")
         # Kick status of the latest stream (GreMi, 9 Dec 2026), shown in the SR ranking: "kick" = over a kick line,
-        # "warn" = KICK_WARN of a line or more without going over. Same kick points as the lines above.
+        # "warn" = KICK_WARN_RACE / KICK_WARN_STREAM or more without going over. Same kick points as the lines above.
         last_si = len(streams) - 1
         race_max = max([s_["kick"] for s_ in d["sessions"] if s_.get("stream") == last_si and "kick" in s_], default=0.0)
         loss = kick_stream.get(last_si, 0.0)
         if race_max >= KICK_RACE - 1e-9 or loss >= KICK_STREAM - 1e-9: d["kickStatus"] = "kick"
-        elif race_max >= KICK_WARN * KICK_RACE or loss >= KICK_WARN * KICK_STREAM: d["kickStatus"] = "warn"
+        elif race_max >= KICK_WARN_RACE - 1e-9 or loss >= KICK_WARN_STREAM - 1e-9: d["kickStatus"] = "warn"
     drivers.sort(key=lambda x: (-x["sr"], x["name"].lower()))
     out["scale"] = sr_v24.v25_scale(P25)
     out["settings"] = SR_SET   # the numbers this build used (staff page: SR settings)
