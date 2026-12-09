@@ -23,7 +23,7 @@ const liveBase = opt("--base");
 const only = opt("--only");
 const [dist] = args;
 // Bump on a visual change: every hash changes, so cached pictures are dropped
-const LAYOUT = "1";
+const LAYOUT = "2"; // 2: race dates on the card (GreMi 2026-12-09)
 
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css",
   ".json": "application/json", ".png": "image/png", ".ico": "image/x-icon", ".svg": "image/svg+xml",
@@ -63,6 +63,20 @@ if (only) {
   drivers = drivers.filter((d) => want.has(d.name.toLowerCase()));
 }
 
+// The races the tips look at: the SR's counted races (weight > 0), as in src/league/tips.ts.
+// GreMi 2026-12-09: drivers thought old tips were new, so the card and /dt say which races.
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const dayOf = (file) => file.match(/(\d{4})_(\d{2})_(\d{2})_\d{2}_\d{2}_\d{2}\.json$/)?.slice(1, 4).join("-") ?? null;
+const shortDay = (day) => `${+day.slice(8, 10)} ${MONTHS[+day.slice(5, 7) - 1]}`;
+function racesSpan(d) {
+  const days = (d.sessions ?? []).filter((s) => s.race && (s.weight ?? 0) > 0).map((s) => dayOf(s.file)).filter(Boolean).sort();
+  if (!days.length) return null;
+  const from = days[0], to = days[days.length - 1];
+  const n = days.length;
+  return { races: n, from, to,
+    text: `From your last ${n} race${n === 1 ? "" : "s"}: ${shortDay(from)}${from === to ? "" : ` to ${shortDay(to)}`}` };
+}
+
 const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {});
 const page = await browser.newPage({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: 2, timezoneId: "Europe/Amsterdam" });
 await page.addInitScript(() => localStorage.setItem("league-driver-onboarding-dismissed", "true"));
@@ -97,7 +111,8 @@ for (const d of drivers) {
     }
     await page.waitForTimeout(700);
     const [rank, , colour] = rankOf(d.sr ?? 0);
-    const text = await page.evaluate(({ name, sr, rank, colour, races, provisional, banned }) => {
+    const span = racesSpan(d);
+    const text = await page.evaluate(({ name, sr, rank, colour, races, provisional, banned, span }) => {
       document.getElementById("dt-card")?.remove();
       const section = document.querySelector("[data-driving-tips]") ?? document.querySelector("[role=tabpanel]");
       if (!section) throw new Error("no tips section");
@@ -110,7 +125,8 @@ for (const d of drivers) {
       const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
       head.innerHTML =
         `<div style="min-width:0"><div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a1a1aa;font-weight:600">GreMi Gang · Driving tips</div>`
-        + `<div style="font-size:30px;font-weight:700;color:#fafafa;line-height:1.2;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(name)}</div></div>`
+        + `<div style="font-size:30px;font-weight:700;color:#fafafa;line-height:1.2;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(name)}</div>`
+        + (span ? `<div style="font-size:13px;color:#a1a1aa;margin-top:4px">${esc(span)}</div>` : "") + `</div>`
         + (banned ? "" :
           `<div style="display:flex;align-items:center;gap:12px;flex-shrink:0">`
           + `<div style="text-align:right"><div style="font-size:12px;color:#a1a1aa">Safety rating${provisional ? " · provisional" : ""}</div>`
@@ -131,14 +147,14 @@ for (const d of drivers) {
       // Only the card on the page, so nothing behind it shows through at the edges
       for (const el of document.body.children) if (el !== card) el.style.visibility = "hidden";
       return body.innerText;
-    }, { name: d.name, sr: d.sr ?? 0, rank, colour, races: d.races ?? 0, provisional: !!d.provisional, banned: !!d.banned });
+    }, { name: d.name, sr: d.sr ?? 0, rank, colour, races: d.races ?? 0, provisional: !!d.provisional, banned: !!d.banned, span: span?.text });
     const file = `${slug(d.name)}.png`;
     await page.locator("#dt-card").screenshot({ path: join(tipsOut, file) });
     await page.evaluate(() => {
       for (const el of document.body.children) el.style.visibility = "";
     });
-    const hash = createHash("sha256").update(LAYOUT + d.name + (d.sr ?? "") + text).digest("hex").slice(0, 12);
-    index[d.name] = { picture: `tips/${file}`, hash };
+    const hash = createHash("sha256").update(LAYOUT + d.name + (d.sr ?? "") + (span?.text ?? "") + text).digest("hex").slice(0, 12);
+    index[d.name] = { picture: `tips/${file}`, hash, ...(span ? { races: span.races, from: span.from, to: span.to } : {}) };
   } catch (e) {
     console.log(`tips picture for ${d.name} failed: ${String(e.message ?? e).split("\n")[0]}`);
     if (first) break; // the page never loaded: no point trying everyone
