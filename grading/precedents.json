@@ -5761,6 +5761,61 @@
     }
    ]
   },
+  "s-87d38136": {
+   "key": "92591d47ec13",
+   "by": "GreMi",
+   "track": "Suzuka",
+   "date": "2026-12-09",
+   "kind": "Dive not alongside into T15, took P2 wit",
+   "source": "staff change",
+   "verdict": "Racing incident",
+   "severity": 0,
+   "note": "This was a slight tap, not really anything; This was a slight tap, not really anything",
+   "who": [
+    "319544045435224067"
+   ],
+   "changes": [
+    "Race_Suzuka_2026_12_09_20_44_06.json|9|contact|5|s1796845394.3",
+    "Race_Suzuka_2026_12_09_20_44_06.json|11|contact|5|0"
+   ],
+   "race_file": "Race_Suzuka_2026_12_09_20_44_06.json",
+   "at": "2026-12-09T21:36:16Z",
+   "recording": "2026-12-09_20-35-06_Suzuka_Race.gmtel.gz",
+   "t": 450.7,
+   "cars": [
+    9,
+    11
+   ],
+   "rulebook": {
+    "verdict": "Not an incident",
+    "rule": "R1"
+   },
+   "contacts": [
+    {
+     "a": 9,
+     "b": 11,
+     "t": 450.7,
+     "x": {
+      "gap": 4.8,
+      "closing": 31,
+      "moved_front": -0.51,
+      "moved_back": 0.88,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 7,
+      "lost": 0,
+      "off": 0,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 11
+    }
+   ]
+  },
   "s-894dd0ba": {
    "key": "aec4eab2794e",
    "by": "GreMi",
@@ -6893,6 +6948,17 @@
    "contacts": 143,
    "rulebook": 62,
    "with_precedents": 64,
+   "overrides": 4,
+   "date": "2026-12-09",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 101,
+   "inc_rulebook": 36,
+   "inc_with_precedents": 36,
+   "contacts": 144,
+   "rulebook": 63,
+   "with_precedents": 65,
    "overrides": 4,
    "date": "2026-12-09",
    "rules": "v1.6"
