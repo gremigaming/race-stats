@@ -14,7 +14,8 @@ QUALI, RACE and WET, saved as "TRACK - KIND - V<n>". After a stream this:
 2. gives every change a verdict: the version against the one it was based on
    (average clean race lap, or the quali lap),
 3. for every track that isn't finished and whose newest version was driven,
-   adds the next version: one change nobody tried yet on that setup, picked from
+   adds the next version once the newest has 10+ laps in its own conditions
+   (dry, or one rain level for WET; GreMi 2026-12-09): one change nobody tried yet on that setup, picked from
    what the telemetry shows (setup_manager.advise), else from a fixed list.
    A worse change is undone first; a better one is kept.
 
@@ -80,6 +81,9 @@ EXPLORE = [
     ({"fw": -2}, "Less front wing for a calmer front end."),
     ({"doff": -5}, "A more open off-throttle diff for an easier turn-in."),
 ]
+# Laps GreMi drives on the newest version, in that setup's conditions, before
+# the next version is made (GreMi 2026-12-09)
+MIN_LAPS = 10
 BETTER, WORSE = -0.15, 0.15   # % of the lap time; between them there's no clear difference
 
 
@@ -153,7 +157,7 @@ def sessions_by_version(reg, metrics):
                     "file": name, "date": date, "session": session, "osq": "_OSQ" in name,
                     "weather": r.get("weather"), "pace": r.get("best") if kind == "quali" else r.get("mean"),
                     "best": r.get("best"), "mean": r.get("mean"), "run": run,
-                    "laps": len(r.get("clean") or []), "bb": setup.get("bb"), "_r": r})
+                    "laps": len(r.get("clean") or []), "driven": len(r.get("laps") or []), "bb": setup.get("bb"), "_r": r})
     return out
 
 
@@ -168,6 +172,19 @@ def counted(kind, sessions):
     elif kind == "race":
         s = [x for x in s if (x["weather"] or 0) < 3]
     return s
+
+
+def laps_in_conditions(kind, sessions):
+    """Laps driven on a version in its own conditions: dry for QUALI and RACE;
+    for WET the most laps at one rain level (light rain and heavy rain drive
+    differently, so they don't add up)."""
+    if kind != "wet":
+        return sum(x.get("driven", 0) for x in sessions if (x["weather"] or 0) < 3)
+    per_level = {}
+    for x in sessions:
+        if (x["weather"] or 0) >= 3:
+            per_level[x["weather"]] = per_level.get(x["weather"], 0) + x.get("driven", 0)
+    return max(per_level.values(), default=0)
 
 
 def mean_pace(s):
@@ -245,8 +262,19 @@ def run(reg, metrics, today):
             for v in versions:
                 v["sessions"] = [{k: x[k] for k in x if k != "_r"} for x in counted(kind, found[v["v"]])]
                 v["verdict"] = verdict(kind, v, by_v.get(v.get("base")), found)
+            # A waiting version (not in the game yet) made before its predecessor had 10 laps in
+            # the same conditions is taken back; it comes again once those laps are driven
+            while (len(versions) > 1 and not versions[-1].get("saved")
+                   and laps_in_conditions(kind, found[versions[-2]["v"]]) < MIN_LAPS):
+                versions.pop()
             last = versions[-1]
             if t.get("finished") or not last.get("saved") or last["verdict"]["result"] == "untested":
+                continue
+            # No new version before 10 laps on this one in the same conditions (GreMi 2026-12-09)
+            driven = laps_in_conditions(kind, found[last["v"]])
+            last["lapsDriven"] = driven
+            if driven < MIN_LAPS:
+                last["verdict"]["text"] += f" {driven} of {MIN_LAPS} laps driven: the next version comes after {MIN_LAPS}."
                 continue
             # Keep a change that helped (or the starting point); undo one that didn't
             keep = last["verdict"]["result"] in ("baseline", "better")
@@ -274,6 +302,9 @@ def main():
     metrics_file = os.path.join(cache, f"metrics-v{SM.METRICS_VERSION}.json")
     metrics = json.load(open(metrics_file)) if os.path.exists(metrics_file) else {}
     reg = json.load(open(REGISTRY))
+    if not metrics:   # no measurements (setup_manager.py failed): judging on nothing would undo every version
+        print("setup loop: no telemetry measurements, registry left as it was")
+        return
     before = json.dumps(reg, sort_keys=True)
     pending = run(reg, metrics, datetime.date.today().isoformat())
     if json.dumps(reg, sort_keys=True) != before:
