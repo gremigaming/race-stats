@@ -219,13 +219,13 @@ function howItWorksV25(s: SrSettings): Record<string, ReactNode> {
       </>
     ),
     "Kicks and bans": li([
-      `Lose ${n(s.kick_race)} kick points in one race or ${n(s.kick_stream)} in one stream and you sit out the rest of that stream. Kick points are your penalty points with the dirty and repeat-habit multipliers, but without the SR tier.`,
+      `Lose ${n(s.kick_race)} penalty points in one race or ${n(s.kick_stream)} in one stream and you sit out the rest of that stream. For this, your penalties count with the dirty and repeat-habit multipliers, but without the SR tier.`,
       "Drop to 0 and you're no longer welcome in the lobby.",
       "Staff check flagged incidents. If you think a penalty was wrong, let us know.",
     ]),
     "Marks in the ranking": li([
-      `${EMOTE.streak} Dirty multiplier for the driver's next race (e.g. ${EMOTE.streak} x${n(s.streak_first)}): their last race was dirty (${s.dirty_big} big, ${s.dirty_medium} medium or ${s.dirty_small} small incidents). Every penalty in the next race counts x${n(s.streak_first)}, kick points too, and each extra dirty race in a row adds x${n(s.streak_step)}${s.streak_max > 0 ? ` up to x${n(s.streak_max)}` : ""}. One clean race resets it. Your own SR page shows the details.`,
-      `${EMOTE.warn} Warning: in the last stream the driver lost at least 15 kick points in one race or 30 in the stream, without going over a kick line (the same warning chat gives).`,
+      `${EMOTE.streak} Dirty multiplier for the driver's next race (e.g. ${EMOTE.streak} x${n(s.streak_first)}): their last race was dirty (${s.dirty_big} big, ${s.dirty_medium} medium or ${s.dirty_small} small incidents). Every penalty in the next race counts x${n(s.streak_first)}, and each extra dirty race in a row adds x${n(s.streak_step)}${s.streak_max > 0 ? ` up to x${n(s.streak_max)}` : ""}. One clean race resets it. Your own SR page shows the details.`,
+      `${EMOTE.warn} Warning: in the last stream the driver lost at least 15 penalty points in one race or 30 in the stream, without going over a kick line (the same warning chat gives).`,
       `${EMOTE.kick} Kicked: in the last stream the driver went over a kick line (${n(s.kick_race)} in one race or ${n(s.kick_stream)} in one stream).`,
       `${EMOTE.ban} Banned: SR 0. The driver stays in the ranking but is no longer welcome in the lobby.`,
     ]),

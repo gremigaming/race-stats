@@ -4,7 +4,7 @@ import { cn } from "../../utils/cn";
 /**
  * Dirty multiplier highlight (GreMi, 9 Dec 2026; "dirty streak" is called the dirty multiplier on the site from now
  * on): drivers whose last race was dirty get a mark in the SR ranking and a message on their own SR page with the
- * multiplier their next race's penalties (and kick points) start at.
+ * multiplier their next race's penalties start at.
  * Numbers come from safety.json (scripts/safety_rating.py, same steps as the SR itself). The ranking also marks
  * a kick warning / kick in the latest stream (kickStatus) and banned drivers. Emotes picked by GreMi.
  */
@@ -209,8 +209,8 @@ export function StatusBanners({
           title="Kicked last stream"
           body={
             overRace
-              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} kick points in one race, over the kick line of ${line(settings.kick_race)}, so you sat out the rest of that stream.`
-              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} kick points in total, over the stream kick line of ${line(settings.kick_stream)}, so you sat out the rest of that stream.`
+              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} penalty points in one race, over the kick line of ${line(settings.kick_race)}, so you sat out the rest of that stream.`
+              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} penalty points in total, over the stream kick line of ${line(settings.kick_stream)}, so you sat out the rest of that stream.`
           }
           note="Staff check every kick. If you think a penalty was wrong, open the incident under Streams and press Protest."
           big={pts(overRace ? k.race : k.stream)}
@@ -222,8 +222,8 @@ export function StatusBanners({
           title="Warning: close to a kick"
           body={
             warnRace
-              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} kick points in one race. At ${line(settings.kick_race)} in one race or ${line(settings.kick_stream)} in one stream you sit out the rest of that stream.`
-              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} kick points in total. At ${line(settings.kick_stream)} in one stream (or ${line(settings.kick_race)} in one race) you sit out the rest of that stream.`
+              ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} penalty points in one race. At ${line(settings.kick_race)} in one race or ${line(settings.kick_stream)} in one stream you sit out the rest of that stream.`
+              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} penalty points in total. At ${line(settings.kick_stream)} in one stream (or ${line(settings.kick_race)} in one race) you sit out the rest of that stream.`
           }
           note="Every stream starts again at 0."
           big={pts(warnRace ? k.race : k.stream)}
