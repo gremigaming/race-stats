@@ -189,7 +189,8 @@ export function StatusBanners({
 }) {
   const k = driver.kickLast;
   const overRace = k ? k.race >= settings.kick_race - 1e-9 : false;
-  const warnRace = k ? k.race >= 15 - 1e-9 : false;
+  // Warning: race (15+ in one race) or stream total (30+ in the stream, GreMi); show the one closest to its kick line
+  const warnRace = k ? k.race >= 15 - 1e-9 && (k.stream < 30 - 1e-9 || k.race / settings.kick_race >= k.stream / settings.kick_stream) : false;
   const dirty = `${settings.dirty_big} big, ${settings.dirty_medium} medium or ${settings.dirty_small} small incident${settings.dirty_small === 1 ? "" : "s"}`;
   return (
     <>
@@ -209,11 +210,11 @@ export function StatusBanners({
           body={
             overRace
               ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} kick points in one race, over the kick line of ${line(settings.kick_race)}, so you sat out the rest of that stream.`
-              : `On ${day(lastStreamDate)} you lost ${pts(k.stream)} kick points in the stream, over the kick line of ${line(settings.kick_stream)}, so you sat out the rest of that stream.`
+              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} kick points in total, over the stream kick line of ${line(settings.kick_stream)}, so you sat out the rest of that stream.`
           }
           note="Staff check every kick. If you think a penalty was wrong, open the incident under Streams and press Protest."
           big={pts(overRace ? k.race : k.stream)}
-          label={`kick line ${line(overRace ? settings.kick_race : settings.kick_stream)}`}
+          label={overRace ? `race kick line ${line(settings.kick_race)}` : `stream kick line ${line(settings.kick_stream)}`}
         />
       ) : driver.kickStatus === "warn" && k ? (
         <Banner
@@ -222,11 +223,11 @@ export function StatusBanners({
           body={
             warnRace
               ? `On ${day(lastStreamDate)} you lost ${pts(k.race)} kick points in one race. At ${line(settings.kick_race)} in one race or ${line(settings.kick_stream)} in one stream you sit out the rest of that stream.`
-              : `On ${day(lastStreamDate)} you lost ${pts(k.stream)} kick points in the stream. At ${line(settings.kick_race)} in one race or ${line(settings.kick_stream)} in one stream you sit out the rest of that stream.`
+              : `In the ${day(lastStreamDate)} stream you lost ${pts(k.stream)} kick points in total. At ${line(settings.kick_stream)} in one stream (or ${line(settings.kick_race)} in one race) you sit out the rest of that stream.`
           }
           note="Every stream starts again at 0."
           big={pts(warnRace ? k.race : k.stream)}
-          label={`kick line ${line(warnRace ? settings.kick_race : settings.kick_stream)}`}
+          label={warnRace ? `race kick line ${line(settings.kick_race)}` : `stream kick line ${line(settings.kick_stream)}`}
         />
       ) : null}
       {streak && !driver.banned && (
