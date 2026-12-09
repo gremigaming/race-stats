@@ -9,7 +9,7 @@ down or switched off it shows sample numbers. Not linked from GridMi.
 import pathlib
 import sys
 
-API = "https://live.gremigaming.com"
+API = "https://104-154-182-45.sslip.io"
 
 src = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "../race-control-stats") / "giveaway" / "site"
 out = pathlib.Path(__file__).resolve().parents[1] / "public" / "giveaway"
