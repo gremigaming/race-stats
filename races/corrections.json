@@ -1965,6 +1965,71 @@
         "sid": "d7418c954a7fddae"
       },
       "text": "Hairpin, with Jakubm18_F1: severity 6/10, to blame (AI steward) 6; Not alongside enough into T10"
+    },
+    {
+      "id": "Race_Jeddah_2026_11_25_20_41_45.json|11|contact|1|s1795635213.6",
+      "type": "incident",
+      "reason": "He should have turned a bit later",
+      "by": "319544045435224067",
+      "at": "2026-12-09T12:37:18Z",
+      "file": "Race_Jeddah_2026_11_25_20_41_45.json",
+      "driver": "Jakubm18_F1",
+      "car": 11,
+      "pts": 0.0,
+      "call": {
+        "kind": "Squeezed a car alongside at the apex",
+        "fault": "clear",
+        "severity": 2
+      },
+      "learn": true,
+      "owner": true,
+      "was": 0.0,
+      "inc": {
+        "t": 1795635213.59,
+        "te": 1795635216.64,
+        "pair": [
+          2,
+          11
+        ],
+        "names": [
+          "NEX",
+          "Jakubm18_F1"
+        ],
+        "id": "1125-JED-01",
+        "sid": "d7418c954a7fddae"
+      },
+      "blame": true,
+      "lap": 1,
+      "text": "lap 1, with NEX: staff call (Squeezed a car alongside at the apex)"
+    },
+    {
+      "id": "Race_Jeddah_2026_11_25_20_41_45.json|2|contact|1|0",
+      "type": "incident",
+      "reason": "He should have turned a bit later",
+      "by": "319544045435224067",
+      "at": "2026-12-09T12:37:18Z",
+      "file": "Race_Jeddah_2026_11_25_20_41_45.json",
+      "driver": "NEX",
+      "car": 2,
+      "pts": -1.0,
+      "call": {
+        "kind": "Squeezed a car alongside at the apex",
+        "fault": "fault",
+        "severity": 2
+      },
+      "learn": true,
+      "owner": true,
+      "was": -3.0,
+      "inc": {
+        "t": 1795635213.59,
+        "pair": [
+          2,
+          11
+        ],
+        "id": "1125-JED-01",
+        "sid": "d7418c954a7fddae"
+      },
+      "text": "lap 1, with Jakubm18_F1, Aston Martin '26 #28: severity 4/10, to blame (AI steward) 3; Squeezed a car alongside at the apex"
     }
   ]
 }
