@@ -46,7 +46,8 @@ What each kind means and how GreMi wants it judged:
   (GreMi). A normal defensive move, both drifting together, or no clear intent: `none`.
 - `brakecheck` / `lift` / `weave`: driving games in front of a close car on a straight (close = right behind, a few car
   lengths, really held up; nearest car ~10 m or more behind = nobody blocked = `none`, GreMi 4 Dec) (brake where nobody
-  brakes, lifting on a full-throttle straight, 3+ direction changes). Reckless when it is clearly on purpose:
+  brakes, lifting on a full-throttle straight, 3+ direction changes in bigger strides: median swing >= 3 m;
+  small controller stick taps are not weaving, GreMi 30 Nov). Reckless when it is clearly on purpose:
   sev ~6 (GreMi's Monza rulings: slipstream games ~6). Lifting with a problem / after a mistake: `none`.
 - `unsafe_rejoin`: a car came back from off track into the path of a car close behind that had to react.
   STEWARD.md rejoin rules (aggressive rejoin that leaves no time = rejoiner at fault, sev 5+).
@@ -62,6 +63,9 @@ A single-car call with no other car involved is recorded but carries no SR point
 (`inputs` in each touch of `facts`, and on the candidate itself for near_miss / brakecheck / lift / weave /
 unsafe_rejoin; STEWARD.md "7 Dec rule") before deciding: a sudden steer toward the other car
 decides the touch; braking at the driver's own normal brake point is not a brake check.
+
+**Ghosted cars (GreMi 9 Dec):** a contact where the two car bodies then sink into each other is a drive-through of a
+ghosted car, not a touch: no fault for that touch, even though the game logged it (STEWARD.md "9 Dec rule").
 
 Be quick: a call per candidate in under a minute. Judge from the numbers; say so and use `confidence: low`
 when the data cannot show it.

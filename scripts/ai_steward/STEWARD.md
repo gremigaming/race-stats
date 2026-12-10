@@ -9,7 +9,8 @@ a separate step (not you) turns them into the live calls. Never re-judge a race 
 ## Your input
 `grading/ai-steward/<date>/<rec>.facts.json`, built from the raw telemetry by `prepare.py`:
 - `incidents[]`: one per group of game-logged contacts (same pair within 6 s, or a shared car within 3 s).
-  Only contacts the GAME logged count (ghosted / pass-through overlaps are already removed).
+  Only contacts the GAME logged count. Overlaps with no game contact are removed, but the game often ALSO logs a
+  contact just before cars drive through a ghosted car: see "GreMi's 9 Dec rule: ghosted cars" below.
 - per touch: `where` (straight / braking into Tn / apex / exit), `front` / `behind`, `overlap_m`
   (how far the car behind has its nose past the front car's tail: 5.1 = level, 2.5 = front wheels at the
   other's rear wheels, below 1 = behind), `overlap_history_m` (2.0 / 1.5 / 1.0 / 0.5 / 0.2 s before),
@@ -54,14 +55,16 @@ Judge the WHOLE incident: every touch. A later touch can be the fault even when 
 ### When it is nothing / racing incident
 - Barely-felt tap, nobody lost real time (< ~0.5 s, lap 1 < ~1 s), nobody spun, went off or lost a place: `none`.
 - A clear tap a driver felt with a consequence (goes wide, loses a place) but no clear wrong move: `ri`.
-- Both made a small mistake, or both drifted together the same way: `ri`.
+- `ri` only when BOTH had a hard time avoiding it. If both did something wrong (both drifted together, both too
+  eager), or either could easily have avoided it (no lift, no steering away): `both` (GreMi 30 Nov).
 - Lost control (already sliding, rejoining after their own off, bounced off a wall) with no one to blame: `ri`
   (or blame the car that caused the first slide).
 - Touch while a car is still spinning from an earlier hit = aftermath of the first touch (the first hitter owns it).
 - Lap 1 pack: a car hit by others first is not at fault for what follows.
 - Only the car that closed the gap lost time: `ri` unless it was clearly hit.
 - After the finish line: ignore.
-- When unsure: `ri`, but a clear fault must not escape.
+- When the data cannot show who did it: `ri` with `confidence: low`, but a clear fault must not escape, and
+  "both did something wrong" is `both`, not `ri`.
 
 ### Who is at fault (rulebook v1.6 + GreMi's later rulings)
 1. Rear-end, or braking too late / too soft into the car ahead: the car behind. Braked 30%+ later than the field
@@ -104,7 +107,25 @@ Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settin
 |---|---|---|---|---|---|---|---|---|---|---|
 | points | 0 | -0.5 | -1 | -3 | -5 | -8 | -12 | -18 | -25 | -35 |
 
-### GreMi's 7 Dec rule: ALWAYS read both drivers' inputs first (newest, wins over everything)
+### GreMi's 9 Dec rule: ghosted cars (newest, wins over everything)
+Driving THROUGH a ghosted car is not a touch, even when the game logged a contact for that pair (it often logs one
+~0.5-1.4 s before the bodies sink into each other). If two car bodies end up inside each other (centres < 3.5 m
+along and < 1.4 m across = impossible for real cars), that touch is a ghost pass-through: no fault, and a car
+that is already ghosted is never part of a touch. Only a touch that really moved one of the cars counts.
+
+### GreMi's 30 Nov rulings (still in force)
+- RI only if both had a hard time avoiding it; otherwise `both` (see "When it is nothing / racing incident").
+- Silverstone pit-lane shortcut (pit assist into the pits to cross the line sooner) = `fault` sev 5, unless the
+  driver really pits.
+- A retired car rolling back onto the track = that driver's fault.
+- Braking where others don't: `ri` if he always brakes there (check his own laps), else a brake check.
+- Weaving = bigger strides (median side-to-side swing >= 3 m); small controller stick taps are not weaving.
+- Moving over before braking is allowed (defender sets his line before the braking zone).
+- A failed attempt to take a car out (no contact) = full severity, as if it had hit.
+- Severity 6 needs clear intent or big harm (also 4 Dec).
+- Never write "GreMi graded" (or similar) in `why`; give your own reasoning.
+
+### GreMi's 7 Dec rule: ALWAYS read both drivers' inputs first (wins over everything below)
 1204-BRA2-28 was judged wrong: one averaged steering number per touch hid #9 steering 0 -> 31 % right into #6
 in the last 0.2 s before the line, and the call blamed #6 for a drift 4 s earlier. So, for EVERY touch, before
 anything else, read the input story of BOTH cars: every touch in the facts has `inputs` (built by
