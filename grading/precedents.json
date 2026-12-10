@@ -4927,6 +4927,60 @@
     }
    ]
   },
+  "s-2eb80957": {
+   "key": "ecc1784868e9",
+   "by": "GreMi",
+   "track": "Shanghai",
+   "date": "2026-12-09",
+   "kind": "Too fast up the inside at the hairpin",
+   "source": "staff change",
+   "verdict": "Slywhite at fault",
+   "severity": 4,
+   "note": "Braked at his normal point but carried 11-23 km/h more than his own average into the hairpin (98 vs 75 km/h at the touch), still on full brake at the apex, and went up the inside of Stepino81, who took his normal line and speed. Too fast into the corner, no intent; Stepino lost 1.4 s and a place (Gr",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_Shanghai_2026_12_09_20_13_43.json|0|contact|4|s1796843459.1"
+   ],
+   "race_file": "Race_Shanghai_2026_12_09_20_13_43.json",
+   "at": "2026-12-10T10:20:00Z",
+   "recording": "2026-12-09_20-04-27_Shanghai_Race.gmtel.gz",
+   "t": 373.2,
+   "cars": [
+    0,
+    1
+   ],
+   "rulebook": {
+    "verdict": "1 at fault",
+    "rule": "V17"
+   },
+   "contacts": [
+    {
+     "a": 0,
+     "b": 1,
+     "t": 373.3,
+     "x": {
+      "gap": 3.1,
+      "closing": 60.0,
+      "moved_front": 3.41,
+      "moved_back": -5.7,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 3,
+      "lost": 1,
+      "off": 2,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "back",
+     "rulebook": "front",
+     "rule": "V17",
+     "front": 1
+    }
+   ]
+  },
   "s-3d9566e1": {
    "key": "4d8181145caf",
    "by": "GreMi",
@@ -6288,6 +6342,60 @@
     }
    ]
   },
+  "s-bd8d1bde": {
+   "key": "9b5d8817ca99",
+   "by": "GreMi",
+   "track": "Shanghai",
+   "date": "2026-12-09",
+   "kind": "Light touch, nobody lost anything",
+   "source": "staff change",
+   "verdict": "Racing incident",
+   "severity": 0,
+   "note": "Both played a part: NEX braked 17 m later than his own average from not alongside, toni2608 moved 1.5 m toward NEX while already braking. The touch cost toni nothing and NEX only lost the place himself, so no penalty (GreMi OK 10 Dec)",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_Shanghai_2026_12_09_20_13_43.json|7|contact|1|0"
+   ],
+   "race_file": "Race_Shanghai_2026_12_09_20_13_43.json",
+   "at": "2026-12-10T10:20:00Z",
+   "recording": "2026-12-09_20-04-27_Shanghai_Race.gmtel.gz",
+   "t": 89.7,
+   "cars": [
+    4,
+    7
+   ],
+   "rulebook": {
+    "verdict": "Not an incident",
+    "rule": "R1"
+   },
+   "contacts": [
+    {
+     "a": 4,
+     "b": 7,
+     "t": 89.8,
+     "x": {
+      "gap": 5.3,
+      "closing": 27,
+      "moved_front": -2.98,
+      "moved_back": 2.55,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 8,
+      "lost": 1,
+      "off": 0,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 4
+    }
+   ]
+  },
   "s-c5b4980c": {
    "key": "d4e86e824ad2",
    "by": "GreMi",
@@ -7121,6 +7229,17 @@
    "contacts": 149,
    "rulebook": 68,
    "with_precedents": 70,
+   "overrides": 5,
+   "date": "2026-12-10",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 104,
+   "inc_rulebook": 38,
+   "inc_with_precedents": 38,
+   "contacts": 151,
+   "rulebook": 69,
+   "with_precedents": 71,
    "overrides": 5,
    "date": "2026-12-10",
    "rules": "v1.6"
