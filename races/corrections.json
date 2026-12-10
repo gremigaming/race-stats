@@ -2193,6 +2193,78 @@
         "severity": 3
       },
       "text": "Memorial Corner, with NEX: severity 3/10, to blame (staff call) 1; Ran into the back of NEX at T7 on throttle, set off the pile-up behind"
+    },
+    {
+      "type": "incident",
+      "by": "claude (GreMi decision)",
+      "at": "2026-12-10T10:20:00Z",
+      "file": "Race_Shanghai_2026_12_09_20_13_43.json",
+      "learn": true,
+      "owner": true,
+      "blame": true,
+      "lap": 4,
+      "inc": {
+        "t": 1796843459.08,
+        "te": 1796843459.1,
+        "pair": [
+          0,
+          1
+        ],
+        "names": [
+          "Slywhite",
+          "Stepino81"
+        ],
+        "id": "1209-CHN-34",
+        "sid": "88c0e72acd9acb70"
+      },
+      "id": "Race_Shanghai_2026_12_09_20_13_43.json|0|contact|4|s1796843459.1",
+      "driver": "Slywhite",
+      "car": 0,
+      "pts": -3.0,
+      "was": 0.0,
+      "reason": "Braked at his normal point but carried 11-23 km/h more than his own average into the hairpin (98 vs 75 km/h at the touch), still on full brake at the apex, and went up the inside of Stepino81, who took his normal line and speed. Too fast into the corner, no intent; Stepino lost 1.4 s and a place (GreMi OK 10 Dec)",
+      "call": {
+        "kind": "Too fast up the inside at the hairpin",
+        "fault": "fault",
+        "severity": 4
+      },
+      "text": "hairpin, with Stepino81: staff call (Too fast up the inside at the hairpin)"
+    },
+    {
+      "type": "incident",
+      "by": "claude (GreMi decision)",
+      "at": "2026-12-10T10:20:00Z",
+      "file": "Race_Shanghai_2026_12_09_20_13_43.json",
+      "learn": true,
+      "owner": true,
+      "blame": null,
+      "lap": 1,
+      "inc": {
+        "t": 1796843175.58,
+        "te": 1796843175.54,
+        "pair": [
+          4,
+          7
+        ],
+        "names": [
+          "toni2608",
+          "NEX"
+        ],
+        "id": "1209-CHN-16",
+        "sid": "88c0e72acd9acb70"
+      },
+      "id": "Race_Shanghai_2026_12_09_20_13_43.json|7|contact|1|0",
+      "driver": "NEX",
+      "car": 7,
+      "pts": 0.0,
+      "was": -1.0,
+      "reason": "Both played a part: NEX braked 17 m later than his own average from not alongside, toni2608 moved 1.5 m toward NEX while already braking. The touch cost toni nothing and NEX only lost the place himself, so no penalty (GreMi OK 10 Dec)",
+      "call": {
+        "kind": "Light touch, nobody lost anything",
+        "fault": "clear",
+        "severity": 3
+      },
+      "text": "lap 1, with toni2608: staff call (Light touch, nobody lost anything)"
     }
   ]
 }
