@@ -768,6 +768,15 @@ def main():
             # hidden cars sharing a name are redone (v13 adds the team)
             if m.get("bundle") != VERSION and not (m.get("bundle") == 12 and len(names) == len(set(names))):
                 raise ValueError
+            # the race id is worked out again: a kept bundle can carry an old one (9 Dec 2026: Singapore
+            # kept Spa's id after the game reused Melbourne's uid for both)
+            rec = os.path.join(a.cache, os.path.basename(n))
+            sid = session_uid(rec) if os.path.exists(rec) else None
+            if sid and sid != m.get("session_uid"):
+                m["session_uid"] = sid
+                with open(os.path.join(kept, "manifest.json"), "w") as f:
+                    json.dump(m, f, separators=(",", ":"))
+                print("  race id corrected", rid, sid)
             shutil.copytree(kept, os.path.join(a.out, rid), dirs_exist_ok=True)
         except (OSError, ValueError):
             try:

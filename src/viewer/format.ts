@@ -382,7 +382,10 @@ function loadViewerNames(): Promise<ViewerNames> {
 
 /** Give hidden cars their classification-screen name everywhere in the manifest (cars, verdict texts). */
 export function applyViewerNames(m: RaceManifest, names: ViewerNames): RaceManifest {
-  const cars = names[m.session_uid ?? m.uid] ?? names[m.uid];
+  // A live race's uid is its race id; its session_uid is the game's raw uid, which the game can reuse
+  // for later races (9 Dec 2026: Melbourne, Spa, Singapore), so it would give them Melbourne's names.
+  // A site bundle's uid is its recording name and its session_uid the race id.
+  const cars = /^[0-9a-f]{16}$/.test(m.uid) ? names[m.uid] : names[m.session_uid ?? m.uid] ?? names[m.uid];
   if (!cars) return m;
   const swaps: [RegExp, string][] = [];
   for (const [car, name] of Object.entries(cars)) {

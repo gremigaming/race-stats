@@ -841,6 +841,9 @@ for (const [raw, files] of byUid) {
     }
   }
 }
+// a pinned race without a classification capture (Spa 9 Dec 2026, rebuilt from the live recording)
+for (const [file, uid] of Object.entries(uidPins))
+  if (!captureOf.has(file) && slotsByFile.has(file)) captureOf.set(file, uid);
 for (const [file, uid] of captureOf) {
   const cars = {};
   for (const [ix, slot] of Object.entries(slotsByFile.get(file) ?? {}))
