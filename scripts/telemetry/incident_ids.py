@@ -14,10 +14,13 @@ and every SR item's `inc.id` (safety_rating.py) -> incident viewer, SR page and 
 The race itself is named by the game's session uid (`sid`, 16 hex digits, read from the recording): the
 live server publishes the race under that uid, so the site finds the race without guessing from names.
 """
+import datetime
 import gzip
+import json
 import os
 import re
 import struct
+import urllib.request
 
 TRACK = {
     "Abu_Dhabi": "ABU", "Austria": "AUT", "Baku": "BAK", "Brazil": "BRA", "Catalunya": "CAT", "Barcelona": "CAT",
@@ -116,12 +119,112 @@ def _reuse_index(path, raw):
     return 0
 
 
+# The count above only sees the recordings that reached the release. When the PC dropped one (9 Dec 2026:
+# Spa reused Melbourne's uid and the recorder threw it away, then Singapore reused it again) the count is one
+# short and a race takes another race's id. The live server saw every session, so its race list decides:
+# pins first (races/session-uids.json), then the live index (same uid family, track and session, nearest
+# start), then the count. build-league-data.mjs liveUid() does the same.
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+PINS_FILE = os.path.join(ROOT, "races", "session-uids.json")
+LIVE_INDEX_URL = os.environ.get("LIVE_INDEX_URL", "https://replays.gremigaming.com/index.json")
+_pins = None
+_live = None
+
+
+def _pinned():
+    global _pins
+    if _pins is None:
+        try:
+            with open(PINS_FILE, encoding="utf-8") as f:
+                _pins = json.load(f).get("recordings") or {}
+        except (OSError, ValueError):
+            _pins = {}
+    return _pins
+
+
+def _live_races(cache_dir):
+    """The live server's race list; a copy is kept next to the recordings for runs without network."""
+    global _live
+    if _live is not None:
+        return _live
+    copy = os.path.join(cache_dir, "live-index.json")
+    races = None
+    try:
+        req = urllib.request.Request(LIVE_INDEX_URL, headers={"User-Agent": "gridmi-build/1"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            races = json.load(r).get("races")
+        if isinstance(races, list):
+            try:
+                with open(copy, "w", encoding="utf-8") as f:
+                    json.dump({"races": races}, f)
+            except OSError:
+                pass
+    except Exception:  # noqa: BLE001 - offline or server down: use the last copy
+        races = None
+    if not isinstance(races, list):
+        try:
+            with open(copy, encoding="utf-8") as f:
+                races = json.load(f).get("races")
+        except (OSError, ValueError):
+            races = None
+    _live = races if isinstance(races, list) else []
+    return _live
+
+
+def _norm_track(t):
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+
+
+def _rec_start_utc(stem):
+    m = REC_NAME.match(stem)
+    if not m:
+        return None, None, None
+    try:
+        from zoneinfo import ZoneInfo
+        local = datetime.datetime.strptime(m.group(1), "%Y-%m-%d_%H-%M-%S").replace(tzinfo=ZoneInfo("Europe/Amsterdam"))
+    except Exception:  # noqa: BLE001
+        return None, None, None
+    return local.astimezone(datetime.timezone.utc), m.group(2), m.group(3)
+
+
+def live_uid(raw, track, kind, start_utc, races, before_s=40 * 60, after_s=15 * 60):
+    """The live server's id for a session of this uid family, track and kind that started near start_utc."""
+    if kind and not kind.lower().startswith("race"):
+        return None
+    family = {f"{derive_uid(raw, k):016x}" for k in range(0, 32)}
+    best, gap = None, None
+    for r in races:
+        if r.get("uid") not in family or _norm_track(r.get("track")) != _norm_track(track):
+            continue
+        try:
+            t = datetime.datetime.fromisoformat(str(r.get("started")).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        d = (t - start_utc).total_seconds()  # live start minus recording start: about 0..+1 min
+        if -before_s <= d <= after_s and (gap is None or abs(d) < gap):
+            best, gap = r["uid"], abs(d)
+    return best
+
+
 def session_uid(path):
     """The race's id on the live server and the site: the game's session uid (16 hex digits), made
     unique when the game reused it for a later session (see derive_uid)."""
     raw = raw_session_uid(path)
     if raw is None:
         return None
-    return f"{derive_uid(raw, _reuse_index(path, raw)):016x}"
+    stem = os.path.basename(path).replace(".gmtel.gz", "")
+    pin = _pinned().get(stem)
+    if pin:
+        return pin
+    k = _reuse_index(path, raw)
+    start, track, kind = _rec_start_utc(stem)
+    if start is not None:
+        # only ask the live server about a uid family it can have mixed (one that came back)
+        d = os.path.dirname(os.path.abspath(path))
+        if k or len({n for n in (_groups.get(d, {}).get(raw) or [])}) > 1:
+            found = live_uid(raw, track, kind, start, _live_races(d))
+            if found:
+                return found
+    return f"{derive_uid(raw, k):016x}"
 
 

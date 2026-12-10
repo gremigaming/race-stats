@@ -94,6 +94,8 @@ public class GmTelemetryRecorder
     DateTime startedAt;
     ulong sessionUid;
     ulong doneUid;      // a session whose results came in: its file is closed and sent straight away
+    int doneTrack = -1, doneType = -1; // ...and its track and session type: the game can give the next
+                                       // session the same uid (9 Dec 2026: Melbourne, Spa, Singapore)
     int trackId = -1;
     int sessionType = 0;
     int telemetryRecords;
@@ -185,6 +187,15 @@ public class GmTelemetryRecorder
         if (uid == 0 || player == 255) return; // menus or spectating
         if (Live != null) Live.Offer(p);
         if (id == 4) latestParticipants = p;
+        bool newSession = false;
+        if (id == 1 && p.Length > HeaderLen + 7)
+        {
+            int t = (sbyte)p[HeaderLen + 7], st = p[HeaderLen + 6];
+            // same uid, other track or session type: a new session (the game reused the uid)
+            if (uid == doneUid && (t != doneTrack || st != doneType)) { doneUid = 0; newSession = true; }
+            else if (file != null && uid == sessionUid && trackId != -1 && (t != trackId || st != sessionType)) newSession = true;
+            if (newSession) finishedUid = 0;
+        }
         if (uid == doneUid) return;            // results are in, the file has gone to the uploader
         int numCars = format >= 2026 ? 24 : 22;
 
@@ -197,7 +208,7 @@ public class GmTelemetryRecorder
             case 6: trailer = 3; break;   // telemetry (+ MFD panels, suggested gear)
             case 3: case 8: case 13: case 14: trailer = -1; break; // event, results, motion ex, time trial: whole
             case 1: // session: whole, every few seconds
-                if ((DateTime.UtcNow - lastSession).TotalSeconds < 5 && uid == sessionUid) return;
+                if ((DateTime.UtcNow - lastSession).TotalSeconds < 5 && uid == sessionUid && !newSession) return;
                 trailer = -1; break;
             case 4: // participants: whole, now and then
                 if ((DateTime.UtcNow - lastParticipants).TotalSeconds < 30 && uid == sessionUid) return;
@@ -208,7 +219,7 @@ public class GmTelemetryRecorder
             default: return;
         }
 
-        if (file == null || uid != sessionUid) Open(uid);
+        if (file == null || uid != sessionUid || newSession) Open(uid);
         lastPacket = DateTime.UtcNow;
 
         if (id == 1)
@@ -238,6 +249,8 @@ public class GmTelemetryRecorder
             if (id == 8)
             {
                 doneUid = uid;
+                doneTrack = trackId;
+                doneType = sessionType;
                 ResultsPacket = p;
                 ResultsParticipants = latestParticipants;
                 ResultsSessionType = sessionType;

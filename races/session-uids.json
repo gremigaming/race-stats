@@ -1,0 +1,11 @@
+{
+  "about": "Race ids (session uids) fixed by hand when the game reused a uid and the PC dropped a session, so counting the uploaded recordings gives the wrong id. Keys: recording name (telemetry release, without .gmtel.gz) and race file. Read by scripts/telemetry/incident_ids.py session_uid and scripts/build-league-data.mjs. 9 Dec 2026: Melbourne's uid ce9f36da6a7fb6b8 came back for Spa (only the live server has it) and Singapore.",
+  "recordings": {
+    "2026-12-09_19-27-33_Spa_Race": "50a84f631535caad",
+    "2026-12-09_20-48-31_Singapore_Race": "f2f1c5a894eb4e92"
+  },
+  "files": {
+    "Race_Spa_2026_12_09_19_38_25.json": "50a84f631535caad",
+    "Race_Singapore_2026_12_09_20_58_03.json": "f2f1c5a894eb4e92"
+  }
+}

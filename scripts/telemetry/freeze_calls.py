@@ -183,7 +183,10 @@ def main(cache, write=True):
         else:
             fresh = data["incidents"]
         entry = races.get(file)
-        sid = data.get("session_uid") or incident_ids.session_uid(os.path.join(cache, data.get("recording") or "-"))
+        # worked out again every build, never taken from the cached copy: a reused game uid gave Singapore
+        # (9 Dec 2026) Spa's id once, and the cache kept it. No recording: the live steward's race.
+        sid = (incident_ids.session_uid(os.path.join(cache, data.get("recording") or "-"))
+               or data.get("steward_uid") or data.get("session_uid"))
         if entry is None and data.get("held"):
             continue   # the live AI steward has not judged it yet (scripts/ai_steward/live_calls.py): nothing to freeze
         if entry is None:

@@ -803,6 +803,44 @@ for (const files of byUid.values()) {
     captureOf.set(file, mixed.toString(16).padStart(16, "0"));
   });
 }
+// The count above only sees race files that have a capture. When the PC dropped a session (9 Dec 2026: Spa
+// reused Melbourne's uid and was never saved, then Singapore reused it again) the count is one short and a
+// race takes another race's id. The live server saw every session, so it decides: pins first
+// (races/session-uids.json "files"), then its race list (same uid family and track, started up to 40 min
+// before the save). scripts/telemetry/incident_ids.py session_uid does the same for recordings.
+const uidPins = existsSync("races/session-uids.json") ? (JSON.parse(readFileSync("races/session-uids.json", "utf8")).files ?? {}) : {};
+let liveRaces = [];
+try {
+  const r = await fetch(process.env.LIVE_INDEX_URL || "https://replays.gremigaming.com/index.json", { signal: AbortSignal.timeout(15000) });
+  if (r.ok) liveRaces = (await r.json()).races ?? [];
+} catch {
+  console.log("live race list unreachable: reused session ids keep the local count");
+}
+const amsWall = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Amsterdam", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+const asFileTime = (iso) => { // a UTC time as fileTime() counts (Amsterdam wall clock read as UTC)
+  const p = Object.fromEntries(amsWall.formatToParts(new Date(iso)).map((x) => [x.type, x.value]));
+  return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute);
+};
+const normTrack = (t) => (t ?? "").toLowerCase().replace(/[^a-z0-9]/g, "");
+for (const [raw, files] of byUid) {
+  const family = new Set(Array.from({ length: 32 }, (_, k) =>
+    (BigInt(`0x${raw}`) ^ ((BigInt(k) * 0x9E3779B97F4A7C15n) & 0xFFFFFFFFFFFFFFFFn)).toString(16).padStart(16, "0")));
+  for (const file of files) {
+    if (uidPins[file]) { captureOf.set(file, uidPins[file]); continue; }
+    if (files.length < 2) continue;
+    const saved = fileTime(file);
+    let best = null, gap = Infinity;
+    for (const r of liveRaces) {
+      if (!family.has(r.uid) || normTrack(r.track) !== normTrack(fileTrack(file))) continue;
+      const d = saved - asFileTime(r.started);
+      if (d >= -60 * 1000 && d <= 40 * 60 * 1000 && d < gap) { best = r.uid; gap = d; }
+    }
+    if (best && best !== captureOf.get(file)) {
+      console.log(`session id from the live server: ${file} ${captureOf.get(file)} -> ${best}`);
+      captureOf.set(file, best);
+    }
+  }
+}
 for (const [file, uid] of captureOf) {
   const cars = {};
   for (const [ix, slot] of Object.entries(slotsByFile.get(file) ?? {}))
