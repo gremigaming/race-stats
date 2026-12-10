@@ -55,14 +55,30 @@ def suggest_live(date):
         print(iid, c.get('confidence'), c.get('call'), c.get('sev'), (c.get('why') or '')[:160])
 
 
+_VN = {}
+
+
+def _viewer_names():
+    """{session_uid: {slot: name}} from the built site (league/viewer-names.json)."""
+    if not _VN:
+        import urllib.request
+        try:
+            _VN.update(json.load(urllib.request.urlopen('https://gremigaming.github.io/race-stats/league/viewer-names.json', timeout=30))['sessions'])
+        except Exception as ex:
+            print('viewer-names not loaded:', ex)
+    return _VN
+
+
 def live_item(pk, f, r, inc, c, slots, date):
     sess = os.path.join(RS, 'races', date.replace('-', '_'), f)
     try:
         cls = {x['index']: re.sub(r'\s+', ' ', x['driver-name']).strip() for x in json.load(open(sess)).get('classification-data') or []}
     except (OSError, ValueError):
         cls = {}
+    real = _viewer_names().get(str(json.load(open(os.path.join(RS, 'grading', 'frozen-calls.json')))['races'].get(f, {}).get('sid')), {})
     def nm(car):
-        n = cls.get(int(car)) or disp(__import__('steward_picks').name_of(slots, car))
+        # real names everywhere (GreMi): league/viewer-names.json (screen-read / lobby names) before the race file
+        n = real.get(str(int(car))) or cls.get(int(car)) or disp(__import__('steward_picks').name_of(slots, car))
         n = re.sub(r"^.*'\d\d (#\d+)$", r'Car \1', n)          # hidden name: "Alpine '26 #91" -> "Car #91"
         return n.removeprefix('TTV/')
     d = int(date[8:]); mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][int(date[5:7]) - 1]
