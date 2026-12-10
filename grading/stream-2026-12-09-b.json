@@ -1,0 +1,274 @@
+{
+ "title": "Stream 9 Dec · 5 picks",
+ "stream": "1209b",
+ "made": "2026-12-10",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1209b-1",
+   "pick": "low",
+   "track": "Melbourne",
+   "date": "2026-12-09",
+   "type": "Squeezed the car alongside at T12",
+   "track_temp": 29,
+   "lap": 3,
+   "race_time": "3:54",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-09_19-10-42_Melbourne_Race?inc=234.1&car=1,5",
+   "race_file": "Race_Melbourne_2026_12_09_19_18_51.json",
+   "recording": "2026-12-09_19-10-42_Melbourne_Race.gmtel.gz",
+   "t0": 234.1,
+   "t1": 235.0,
+   "contacts": [
+    {
+     "t": 234.1,
+     "a": 1,
+     "b": 5
+    }
+   ],
+   "drivers": [
+    {
+     "car": 1,
+     "name": "#2 Slywhite"
+    },
+    {
+     "car": 5,
+     "name": "#2 Alexowitsh77"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Slywhite at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "Alexowitsh77 was alongside on the outside (overlap 11.3 -> 4.4 m); Car #2 on the inside moved 3.03 m toward him vs the expected line (holding its line would have missed by 0.08 m), Alexowitsh77 moved 2.04 m away. Game bump 0; he lost 0.19 s, no slide; the place went in the pass Car #2 was already making. Light harm: sev 3.",
+    "at_fault": [
+     "#2 Slywhite"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: Slywhite at fault (rule AI: AI), severity 3, blame on #2 Slywhite. What I saw: Alexowitsh77 was alongside on the outside (overlap 11.3 -> 4.4 m); Car #2 on the inside moved 3.03 m toward him vs the expected line (holding its line would have missed by 0.08 m), Alexowitsh77 moved 2.04 m away. Game bump 0; he lost 0.19 s, no slide; the place went in the pass Car #2 was already making. Light harm: sev 3.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1209b-2",
+   "pick": "high",
+   "track": "Melbourne",
+   "date": "2026-12-09",
+   "type": "Squeezed the car alongside at T11",
+   "track_temp": 29,
+   "lap": 3,
+   "race_time": "3:47",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-09_19-10-42_Melbourne_Race?inc=227.9&car=5,9",
+   "race_file": "Race_Melbourne_2026_12_09_19_18_51.json",
+   "recording": "2026-12-09_19-10-42_Melbourne_Race.gmtel.gz",
+   "t0": 227.9,
+   "t1": 228.1,
+   "contacts": [
+    {
+     "t": 227.9,
+     "a": 5,
+     "b": 9
+    }
+   ],
+   "drivers": [
+    {
+     "car": 5,
+     "name": "#2 Alexowitsh77"
+    },
+    {
+     "car": 9,
+     "name": "#9 zynwav"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Alexowitsh77 at fault",
+    "rule": "AI",
+    "severity": 5,
+    "why": "Car #9 was alongside on the outside from before turn-in (overlap 8.9 -> 2.9 m); Alexowitsh77 on the inside stayed on the brakes past his own release point (brake 1.0 vs 0.0 own) and turned in less than on his own laps (-43% vs -56%), moving 5.9 m toward #9 in 1 s, while #9 moved 1.39 m away from its line. #9 was pushed off (0.75 s), lost 2.67 s and 2 places.",
+    "at_fault": [
+     "#2 Alexowitsh77"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: Alexowitsh77 at fault (rule AI: AI), severity 5, blame on #2 Alexowitsh77. What I saw: Car #9 was alongside on the outside from before turn-in (overlap 8.9 -> 2.9 m); Alexowitsh77 on the inside stayed on the brakes past his own release point (brake 1.0 vs 0.0 own) and turned in less than on his own laps (-43% vs -56%), moving 5.9 m toward #9 in 1 s, while #9 moved 1.39 m away from its line. #9 was pushed off (0.75 s), lost 2.67 s and 2 places.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1209b-3",
+   "pick": "gray",
+   "track": "Losail",
+   "date": "2026-12-09",
+   "type": "Squeezed a car alongside and spun himself",
+   "track_temp": 33,
+   "lap": 2,
+   "race_time": "1:48",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-09_19-48-26_Losail_Race?inc=108.0&car=3,9,10",
+   "race_file": "Race_Losail_2026_12_09_19_57_26.json",
+   "recording": "2026-12-09_19-48-26_Losail_Race.gmtel.gz",
+   "t0": 108.0,
+   "t1": 110.6,
+   "contacts": [
+    {
+     "t": 108.0,
+     "a": 10,
+     "b": 9
+    },
+    {
+     "t": 109.8,
+     "a": 3,
+     "b": 9
+    }
+   ],
+   "drivers": [
+    {
+     "car": 3,
+     "name": "#2 Alexowitsh77"
+    },
+    {
+     "car": 9,
+     "name": "#15 dolledylano"
+    },
+    {
+     "car": 10,
+     "name": "#25 EliasHIF2010"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "EliasHIF2010 at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "Run to T2: EliasHIF steered 0.22 toward and moved 1.3 m at dolledylano alongside (dolle 0.5 m from the edge, went off); Elias spun and retired, dolle lost ~0.9 s: a move that mainly spun the mover, sev 3. Later Alexowitsh/dolle touch at T2 while dolle rejoined: no harm.",
+    "at_fault": [
+     "#25 EliasHIF2010"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: EliasHIF2010 at fault (rule AI: AI), severity 3, blame on #25 EliasHIF2010. What I saw: Run to T2: EliasHIF steered 0.22 toward and moved 1.3 m at dolledylano alongside (dolle 0.5 m from the edge, went off); Elias spun and retired, dolle lost ~0.9 s: a move that mainly spun the mover, sev 3. Later Alexowitsh/dolle touch at T2 while dolle rejoined: no harm.. Why I'm not sure: its 2 contacts don't point the same way (EliasHIF2010 at fault; racing incident); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1209b-4",
+   "pick": "gray",
+   "track": "Shanghai",
+   "date": "2026-12-09",
+   "type": "Not alongside, hit a car at T2",
+   "track_temp": 26,
+   "lap": 1,
+   "race_time": "0:17",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-09_20-04-27_Shanghai_Race?inc=17.1&car=4,5,9,13",
+   "race_file": "Race_Shanghai_2026_12_09_20_13_43.json",
+   "recording": "2026-12-09_20-04-27_Shanghai_Race.gmtel.gz",
+   "t0": 17.1,
+   "t1": 19.1,
+   "contacts": [
+    {
+     "t": 17.1,
+     "a": 4,
+     "b": 5
+    },
+    {
+     "t": 17.9,
+     "a": 4,
+     "b": 9
+    },
+    {
+     "t": 19.1,
+     "a": 13,
+     "b": 9
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#19 toni2608"
+    },
+    {
+     "car": 5,
+     "name": "#9 zynwav"
+    },
+    {
+     "car": 9,
+     "name": "#25 EliasHIF2010"
+    },
+    {
+     "car": 13,
+     "name": "#19 Axgp OS10"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Axgp OS10 at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "T1 touches (Car #9 rejoining lightly into toni, Elias and toni side by side) cost nobody anything. At T2 Car #19 (slot 13), not alongside (overlap 1.0 m), moved 3.8 m into Elias who moved 1.9 m away; only Car #19 itself slid 40 deg and went off: sev 3 (4 Dec).",
+    "at_fault": [
+     "#19 Axgp OS10"
+    ],
+    "contacts": 3,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: Axgp OS10 at fault (rule AI: AI), severity 3, blame on #19 Axgp OS10. What I saw: T1 touches (Car #9 rejoining lightly into toni, Elias and toni side by side) cost nobody anything. At T2 Car #19 (slot 13), not alongside (overlap 1.0 m), moved 3.8 m into Elias who moved 1.9 m away; only Car #19 itself slid 40 deg and went off: sev 3 (4 Dec).. Why I'm not sure: its 3 contacts don't point the same way (racing incident; racing incident; Axgp OS10 at fault); 4 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1209b-5",
+   "pick": "gray",
+   "track": "Shanghai",
+   "date": "2026-12-09",
+   "type": "Squeezed a car off on the T12 exit",
+   "track_temp": 26,
+   "lap": 1,
+   "race_time": "1:01",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-09_20-04-27_Shanghai_Race?inc=61.8&car=4,14,17",
+   "race_file": "Race_Shanghai_2026_12_09_20_13_43.json",
+   "recording": "2026-12-09_20-04-27_Shanghai_Race.gmtel.gz",
+   "t0": 61.8,
+   "t1": 67.9,
+   "contacts": [
+    {
+     "t": 61.8,
+     "a": 4,
+     "b": 14
+    },
+    {
+     "t": 67.0,
+     "a": 4,
+     "b": 14
+    },
+    {
+     "t": 67.9,
+     "a": 4,
+     "b": 17
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#19 toni2608"
+    },
+    {
+     "car": 14,
+     "name": "#25 Yeetmendab"
+    },
+    {
+     "car": 17,
+     "name": "#28 Jackjack065847"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "toni2608 at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "Braking into T12 both moved together side by side (none); on the exit toni moved 1.7 m onto Yeetmendab who still had overlap (1.0 m) and Yeet went off 1.8 s and lost 3 places; toni's later 14 km/h tap on a sliding Car #28 cost nothing.",
+    "at_fault": [
+     "#19 toni2608"
+    ],
+    "contacts": 3,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: toni2608 at fault (rule AI: AI), severity 4, blame on #19 toni2608. What I saw: Braking into T12 both moved together side by side (none); on the exit toni moved 1.7 m onto Yeetmendab who still had overlap (1.0 m) and Yeet went off 1.8 s and lost 3 places; toni's later 14 km/h tap on a sliding Car #28 cost nothing.. Why I'm not sure: its 3 contacts don't point the same way (racing incident; toni2608 at fault; racing incident); 3 cars are involved, so the first move is hard to pick out."
+  }
+ ]
+}
