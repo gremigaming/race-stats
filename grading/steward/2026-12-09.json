@@ -1,0 +1,419 @@
+{
+ "stream": "2026-12-09",
+ "title": "Staff grading · 9 Dec stream",
+ "approved": false,
+ "races": [
+  "9 Dec Texas",
+  "9 Dec Shanghai",
+  "9 Dec Melbourne",
+  "9 Dec Losail"
+ ],
+ "items": [
+  {
+   "id": "1209-USA-03",
+   "race": "9 Dec Texas",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "toni2608",
+    "Car #88"
+   ],
+   "drivers": [
+    "Car #88",
+    "toni2608",
+    "Yeetmendab"
+   ],
+   "start": "0:28.3",
+   "end": "0:30.3",
+   "ntouch": 2,
+   "type": "Rejoining car not alongside vs door closed; spin into Yeetmendab",
+   "conf": "low confidence",
+   "reason": "Toni was rejoining (1.0 s off track) and not alongside (overlap -0.4 m) when Car #88 (slot 1) steered toward him 0.47 vs 0.23 on own laps, side gap 2.3 -> 0.4 m. Toni lost it (slip 41 deg, full opposite lock) and slid into Yeetmendab, who spun and dropped 15th -> 18th.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "toni2608",
+      "Car #88"
+     ],
+     "sev": 5,
+     "persev": {
+      "toni2608": 5,
+      "Car #88": 3
+     },
+     "pertype": {
+      "toni2608": "Rejoined into a car, spun into another",
+      "Car #88": "Steered into a car beside"
+     },
+     "label": "At fault: toni2608 sev 5, Car #88 sev 3",
+     "type": "Rejoined into a car, spun into another",
+     "txt": "0:28.3: Car #88 and toni2608 touch. Rejoin into car / squeeze.",
+     "pair": [
+      "Car #88",
+      "toni2608"
+     ]
+    },
+    {
+     "v": "fault",
+     "who": [
+      "toni2608"
+     ],
+     "sev": 5,
+     "persev": {
+      "toni2608": 5
+     },
+     "pertype": {
+      "toni2608": "Rejoined into a car, spun into another"
+     },
+     "label": "At fault: toni2608 sev 5",
+     "type": "Rejoined into a car, spun into another",
+     "txt": "0:29.8: toni2608 and Yeetmendab touch. Spun into a car.",
+     "pair": [
+      "toni2608",
+      "Yeetmendab"
+     ]
+    }
+   ],
+   "results": [
+    "toni2608: Rejoining from off track, not alongside; then spun into Yeetmendab who spun and lost 3 places",
+    "Car #88: Steered toward toni ~0.24 more than own laps, closing the gap from 2.3 to 0.4 m"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1209-USA-03&sid=f72688146155a1a5",
+   "drv": [
+    {
+     "name": "toni2608",
+     "sevs": [
+      5
+     ],
+     "total": 5,
+     "pts": -5
+    },
+    {
+     "name": "Car #88",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 5,
+   "ipts": -6,
+   "group": "Both at fault?",
+   "ask": "Texas: toni was rejoining from off track (not alongside) when Car #88 steered toward him (47% vs 23% on its own laps). toni lost the car and slid into Yeetmendab, who spun and dropped 3 places. I blamed both (toni 5, Car #88 3). Both, or only toni?",
+   "context": "Why I am not sure: Low confidence. A rejoin is on the rejoiner, but Car #88 steered toward him more than on its own laps, closing the gap from 2.3 to 0.4 m. Was that a squeeze or just its line?"
+  },
+  {
+   "id": "1209-CHN-07",
+   "race": "9 Dec Shanghai",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "Car #88"
+   ],
+   "drivers": [
+    "Car #88",
+    "RB #2"
+   ],
+   "start": "0:22.3",
+   "end": "0:22.3",
+   "ntouch": 1,
+   "type": "Squeezed a car alongside on the exit",
+   "conf": "low confidence",
+   "reason": "On the T2 exit Car #88 tracked out on its own line (steering matched own laps 0.12 vs 0.09) closing the side gap 3.9 -> 2.1 m on Car #2 (slot 6) alongside (overlap 3.9 m) while #2 steered away; light touch, then #2 spun and lost 8 places. A car alongside must get room; low confidence as the touch was light.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Car #88"
+     ],
+     "sev": 4,
+     "persev": {
+      "Car #88": 4
+     },
+     "pertype": {
+      "Car #88": "Squeezed a car alongside on the T2 exit"
+     },
+     "label": "At fault: Car #88 sev 4",
+     "type": "Squeezed a car alongside on the T2 exit",
+     "txt": "0:22.3: Car #88 and RB #2 touch. Squeezed a car alongside on the exit.",
+     "pair": [
+      "Car #88",
+      "RB #2"
+     ]
+    }
+   ],
+   "results": [
+    "Car #88: Car #88 tracked out 2.4 m toward Car #2 (slot 6) alongside it (overlap 3.9 m, side gap 3.9 -> 2.1 m) while Car #2 steered away; Car #2 spun (58 deg) and fell 7th to 15th."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1209-CHN-07&sid=88c0e72acd9acb70",
+   "drv": [
+    {
+     "name": "Car #88",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    }
+   ],
+   "isev": 4,
+   "ipts": -3,
+   "group": "Squeeze or racing incident?",
+   "ask": "Shanghai T2 exit: Car #88 tracked out on its normal line (steering like its own laps) while Car #2 was fully alongside on the outside. Light touch, then Car #2 spun and lost 8 places. I blamed Car #88 (sev 4). Fault, or racing incident?",
+   "context": "Why I am not sure: Low confidence. A car alongside must get room on the exit, but its inputs match its own laps and the touch was light, so the spin may be mostly Car #2's own slide."
+  },
+  {
+   "id": "1209-MEL-11",
+   "race": "9 Dec Melbourne",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "Car #9"
+   ],
+   "drivers": [
+    "GreMi_Gaming",
+    "Car #9"
+   ],
+   "start": "4:58.6",
+   "end": "4:59.6",
+   "ntouch": 2,
+   "type": "Braked early and moved across in front of a close car before T9",
+   "conf": "low confidence",
+   "reason": "Inputs: Car #9 braked 0.9-1.0 at 298.0 s (own laps 0 there, brake point -51%) and again 0.93 at 299.2 s (own 0), with GreMi 4-6 m behind; it moved 2.77 m toward GreMi vs the expected line (holding its line would have missed by 0.10 m). GreMi only lifted, steering like his own laps. Harm small (GreMi 0.14 s, 7 deg slide), no clear sign it was on purpose.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Car #9"
+     ],
+     "sev": 4,
+     "persev": {
+      "Car #9": 4
+     },
+     "pertype": {
+      "Car #9": "Early braking and moving across in front of GreMi"
+     },
+     "label": "At fault: Car #9 sev 4",
+     "type": "Early braking and moving across in front of GreMi",
+     "txt": "4:58.6: GreMi_Gaming and Car #9 touch. Moved across after braking early on the run to T9.",
+     "pair": [
+      "GreMi_Gaming",
+      "Car #9"
+     ]
+    },
+    {
+     "v": "fault",
+     "who": [
+      "Car #9"
+     ],
+     "sev": 4,
+     "persev": {
+      "Car #9": 4
+     },
+     "pertype": {
+      "Car #9": "Early braking and moving across in front of GreMi"
+     },
+     "label": "At fault: Car #9 sev 4",
+     "type": "Early braking and moving across in front of GreMi",
+     "txt": "4:59.4: GreMi_Gaming and Car #9 touch. Braked again early in front of GreMi.",
+     "pair": [
+      "GreMi_Gaming",
+      "Car #9"
+     ]
+    }
+   ],
+   "results": [
+    "Car #9: Braked 0.9-1.0 at ~300 km/h where his own laps do not brake (brake point -51% vs own), then moved 2.77 m across toward GreMi 4-6 m behind, and braked again (0.93 vs 0 own) before T9. GreMi lost only 0.14 s (sev 3 per touch, 3+1 = 4)."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1209-MEL-11&sid=ce9f36da6a7fb6b8",
+   "drv": [
+    {
+     "name": "Car #9",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    }
+   ],
+   "isev": 4,
+   "ipts": -3,
+   "group": "Brake check?",
+   "ask": "Melbourne: Car #9 braked hard twice where it never brakes on his other laps, with GreMi 4-6 m behind, and moved across toward him. GreMi only lifted and lost 0.14 s. I blamed Car #9 (sev 4). Brake check, or nothing?",
+   "context": "Why I am not sure: Low confidence. The inputs clearly show braking where its own laps don't, but the harm was tiny and nothing shows it was on purpose (a mistake or a car problem is possible)."
+  },
+  {
+   "id": "1209-QAT-12",
+   "race": "9 Dec Losail",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "Alexowitsh77",
+    "Car #28"
+   ],
+   "drivers": [
+    "Alexowitsh77",
+    "Car #28"
+   ],
+   "start": "1:39.1",
+   "end": "1:39.3",
+   "ntouch": 1,
+   "type": "Not alongside dive + turn-in into T1, both spun",
+   "conf": "low confidence",
+   "reason": "Into T1 Alexowitsh closed at 20 km/h with only 0.7 m overlap (not alongside), Car #28 (slot 19) turned 1.67 m off its line toward him (its line clears by 3.1 m). Both spun (2-3 s, 3 places each): both, Alex 4 (did more), Car #28 3. Inputs empty this lap.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Alexowitsh77",
+      "Car #28"
+     ],
+     "sev": 4,
+     "persev": {
+      "Alexowitsh77": 4,
+      "Car #28": 3
+     },
+     "pertype": {
+      "Alexowitsh77": "Not alongside into T1",
+      "Car #28": "Turned in on the attacker"
+     },
+     "label": "At fault: Alexowitsh77 sev 4, Car #28 sev 3",
+     "type": "Not alongside into T1",
+     "txt": "1:39.1: Alexowitsh77 and Car #28 touch. Dive not alongside + turn-in.",
+     "pair": [
+      "Alexowitsh77",
+      "Car #28"
+     ]
+    }
+   ],
+   "results": [
+    "Alexowitsh77: overlap 0.7 m (3.4 m behind 0.5 s before), closing 20 km/h",
+    "Car #28: 1.67 m off expected line toward Alexowitsh; holding his line clears by 3.1 m"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1209-QAT-12&sid=6b06c995c2e6c808",
+   "drv": [
+    {
+     "name": "Alexowitsh77",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    },
+    {
+     "name": "Car #28",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 4,
+   "ipts": -4,
+   "group": "Both at fault?",
+   "ask": "Losail T1: Alexowitsh closed at 20 km/h with only 0.7 m overlap (not alongside) and Car #28 turned 1.7 m off his line toward him. Both spun and lost 3 places. I blamed both (Alex 4, Car #28 3). Both, or only Alex?",
+   "context": "Why I am not sure: Low confidence. The input data was empty for this lap, so I could only judge from lines. Alex wasn't alongside, but Car #28's normal line would have left 3 m."
+  },
+  {
+   "id": "1209-CHN-14",
+   "race": "9 Dec Shanghai",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "toni2608"
+   ],
+   "drivers": [
+    "toni2608",
+    "Yeetmendab",
+    "Car #28"
+   ],
+   "start": "1:01.8",
+   "end": "1:07.9",
+   "ntouch": 3,
+   "type": "Squeezed a car off on the T12 exit",
+   "conf": "low confidence",
+   "reason": "Braking into T12 both moved together side by side (none); on the exit toni moved 1.7 m onto Yeetmendab who still had overlap (1.0 m) and Yeet went off 1.8 s and lost 3 places; toni's later 14 km/h tap on a sliding Car #28 cost nothing.",
+   "touches": [
+    {
+     "v": "light",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "Light touch",
+     "type": "",
+     "txt": "1:01.8: toni2608 and Yeetmendab touch.",
+     "pair": [
+      "toni2608",
+      "Yeetmendab"
+     ]
+    },
+    {
+     "v": "fault",
+     "who": [
+      "toni2608"
+     ],
+     "sev": 4,
+     "persev": {
+      "toni2608": 4
+     },
+     "pertype": {
+      "toni2608": "Squeezed a car off on the T12 exit"
+     },
+     "label": "At fault: toni2608 sev 4",
+     "type": "Squeezed a car off on the T12 exit",
+     "txt": "1:07.0: toni2608 and Yeetmendab touch. Squeezed a car off on the exit.",
+     "pair": [
+      "toni2608",
+      "Yeetmendab"
+     ]
+    },
+    {
+     "v": "light",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "Light touch",
+     "type": "",
+     "txt": "1:07.9: toni2608 and Car #28 touch.",
+     "pair": [
+      "toni2608",
+      "Car #28"
+     ]
+    }
+   ],
+   "results": [
+    "toni2608: On the T12 exit toni moved 1.7 m toward Yeetmendab on the inside (overlap 1.0-2.6 m over the last second, toni left himself 0.4 m) and Yeet went off for 1.8 s, dropping 12th to 15th."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1209-CHN-14&sid=88c0e72acd9acb70",
+   "drv": [
+    {
+     "name": "toni2608",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    }
+   ],
+   "isev": 4,
+   "ipts": -3,
+   "group": "Squeeze on the exit?",
+   "ask": "Shanghai T12: side by side into the corner, then on the exit toni moved 1.7 m onto Yeetmendab, who still had 1 m of overlap. Yeet went off and lost 3 places. I blamed toni (sev 4). Right, or racing incident?",
+   "context": "Why I am not sure: Low confidence. Yeet only had 1 m overlap at that point, so he may not have been alongside enough to be owed room."
+  }
+ ]
+}
