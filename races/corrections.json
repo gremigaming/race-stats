@@ -2122,6 +2122,77 @@
       },
       "lap": 1,
       "text": "turn 1, with EliasHIF2010: staff call (ghosted car, not a touch)"
+    },
+    {
+      "type": "incident",
+      "by": "claude (GreMi decision)",
+      "at": "2026-12-10T07:55:00Z",
+      "file": "Race_Singapore_2026_12_09_20_58_03.json",
+      "learn": true,
+      "owner": true,
+      "blame": true,
+      "lap": 2,
+      "inc": {
+        "t": 1796845888.66,
+        "te": 1796845890.44,
+        "pair": [
+          0,
+          3
+        ],
+        "names": [
+          "Slywhite",
+          "NEX"
+        ],
+        "id": "1209-SIN-08",
+        "sid": "f2f1c5a894eb4e92"
+      },
+      "id": "Race_Singapore_2026_12_09_20_58_03.json|3|contact|2|0",
+      "driver": "NEX",
+      "car": 3,
+      "pts": -1.0,
+      "was": -3.0,
+      "reason": "Not alongside enough at turn-in (front wheels at Sly's rear wheels), should have backed out. Braked earlier than his own laps and took T7 at his normal speed, so a light touch, and the pile-up behind is not on him (GreMi OK 10 Dec)",
+      "call": {
+        "kind": "Dive not alongside at T7",
+        "fault": "clear",
+        "severity": 3
+      },
+      "text": "Memorial Corner, with Slywhite: staff call (Dive not alongside at T7)"
+    },
+    {
+      "type": "incident",
+      "by": "claude (GreMi decision)",
+      "at": "2026-12-10T07:55:00Z",
+      "file": "Race_Singapore_2026_12_09_20_58_03.json",
+      "learn": true,
+      "owner": true,
+      "blame": true,
+      "lap": 2,
+      "inc": {
+        "t": 1796845888.66,
+        "te": 1796845890.44,
+        "pair": [
+          0,
+          3
+        ],
+        "names": [
+          "Slywhite",
+          "NEX"
+        ],
+        "id": "1209-SIN-08",
+        "sid": "f2f1c5a894eb4e92"
+      },
+      "id": "Race_Singapore_2026_12_09_20_58_03.json|9|contact|2|0",
+      "driver": "Mergibloxi05",
+      "car": 9,
+      "pts": -1.0,
+      "was": 0.0,
+      "reason": "Hit NEX from behind 0.8 s after the first touch, about 3 m behind on part throttle without lifting, while NEX was at his normal corner speed; that hit set off the chain behind him (GreMi OK 10 Dec)",
+      "call": {
+        "fault": "clear",
+        "severity": 3
+      },
+      "text": "Memorial Corner, with NEX: severity 3/10, to blame (staff call) 1; Ran into the back of NEX at T7 on throttle, set off the pile-up behind"
     }
   ]
 }
