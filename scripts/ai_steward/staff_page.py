@@ -81,6 +81,13 @@ def live_item(pk, f, r, inc, c, slots, date):
         n = real.get(str(int(car))) or cls.get(int(car)) or disp(__import__('steward_picks').name_of(slots, car))
         n = re.sub(r"^.*'\d\d (#\d+)$", r'Car \1', n)          # hidden name: "Alpine '26 #91" -> "Car #91"
         return n.removeprefix('TTV/')
+    # race number -> slot for hidden cars ("Alpine '26 #91" at index 4 -> "#91": 4), to put real names in the texts
+    num = {m.group(1): i for i, n0 in cls.items() for m in [re.search(r"'\d\d #(\d+)$", n0)] if m}
+    def real_txt(t):
+        t = re.sub(r'\{S(\d+)\}', lambda m: nm(m.group(1)), t or '')
+        t = re.sub(r'Car #\d+ \(slot (\d+)\)', lambda m: nm(m.group(1)), t)
+        t = re.sub(r'\bslot (\d+)\b', lambda m: nm(m.group(1)), t)
+        return re.sub(r'Car #(\d+)', lambda m: nm(num[m.group(1)]) if m.group(1) in num else m.group(0), t)
     d = int(date[8:]); mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][int(date[5:7]) - 1]
     track = re.sub(r'_\d{4}(_\d\d){5}\.json$', '', f).replace('Race_', '').replace('_', ' ')
     race = f"{d} {mon} {track}"
@@ -95,21 +102,21 @@ def live_item(pk, f, r, inc, c, slots, date):
         else:
             v = {'ri': 'ri'}.get(call, 'light'); label = {'ri': 'Racing incident'}.get(call, 'Light touch')
         if c.get('kind') != 'contact' and not c.get('touches'):   # weave, brake on a straight, ...: no touch
-            txt = f"{_mmss(tc['t'])}: {pair[0]} and {pair[1]}, no contact. " + re.sub(r'\{S(\d+)\}', lambda m: nm(m.group(1)), c.get('why', ''))
+            txt = f"{_mmss(tc['t'])}: {pair[0]} and {pair[1]}, no contact. " + real_txt(c.get('why', ''))
         else:
             txt = f"{_mmss(tc['t'])}: {pair[0]} and {pair[1]} touch." + (f" {tc['type']}." if tc.get('type') else '')
         touches.append(dict(v=v, who=[nm(w) for w in who], sev=max((per[w].get('sev') or 0) for w in who) if who else None,
                             persev={nm(w): per[w].get('sev') for w in who}, pertype={nm(w): per[w].get('type', '') for w in who},
                             label=label, type=per[who[0]].get('type', '') if who else '', txt=txt, pair=pair))
     drv = [dict(name=nm(a['car']), sevs=[a.get('sev') or 0], total=a.get('sev') or 0, pts=PTS.get(a.get('sev') or 0, 0)) for a in af]
-    why = re.sub(r'\{S(\d+)\}', lambda m: nm(m.group(1)), c.get('why', ''))
-    notes = [f"{nm(a['car'])}: {a.get('why', '')}" for a in af if a.get('why')]
+    why = real_txt(c.get('why', ''))
+    notes = [f"{nm(a['car'])}: {real_txt(a.get('why', ''))}" for a in af if a.get('why')]
     item = dict(id=inc['id'], race=race, kind='noncontact' if c.get('kind') != 'contact' else call if call != 'both' else 'fault', call=call, atfault=[nm(a['car']) for a in af],
                 drivers=[nm(x) for x in c.get('car_ids') or []], start=_mmss(c['t0']), end=_mmss(c.get('t1', c['t0'])),
                 ntouch=len(touches), type=c.get('type') or {'ri': 'Racing incident'}.get(call, ''),
                 conf=(c.get('confidence') or '') + ' confidence', reason=why, touches=touches, results=notes,
                 engine='', engdiff=False, link=f"{SITE}?id={inc['id']}&sid={r['sid']}", drv=drv, isev=c.get('sev') or 0,
-                ipts=sum(q['pts'] for q in drv), group=pk['group'], ask=pk['ask'], context='Why I am not sure: ' + pk['unsure'])
+                ipts=sum(q['pts'] for q in drv), group=pk['group'], ask=real_txt(pk['ask']), context='Why I am not sure: ' + real_txt(pk['unsure']))
     return race, item
 
 
@@ -184,7 +191,7 @@ def build(date):
           type=x.get('type') or {'none': 'Not an incident', 'ri': 'Racing incident'}.get(call, ''),
           conf=(x.get('confidence') or '') + ' confidence', reason=re.sub(r'\s*\[S\d+\]', '', x.get('why', '')), touches=touches, results=res,
           engine='', engdiff=False, link=link, drv=drv, isev=x.get('sev') or 0, ipts=sum(q['pts'] for q in drv),
-          group=pk['group'], ask=pk['ask'], context='Why I am not sure: ' + pk['unsure']))
+          group=pk['group'], ask=real_txt(pk['ask']), context='Why I am not sure: ' + real_txt(pk['unsure'])))
   out = os.path.join(DIR, f'{date}.json')
   old = json.load(open(out)) if os.path.exists(out) else {}
   d = int(date[8:]); mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][int(date[5:7]) - 1]
