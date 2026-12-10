@@ -5950,6 +5950,157 @@
     }
    ]
   },
+  "s-930194bb": {
+   "key": "16ebda015cfc",
+   "by": "GreMi",
+   "track": "Singapore",
+   "date": "2026-12-09",
+   "kind": "Dive not alongside at T7",
+   "source": "staff change",
+   "verdict": "Racing incident",
+   "severity": 0,
+   "note": "Not alongside enough at turn-in (front wheels at Sly's rear wheels), should have backed out. Braked earlier than his own laps and took T7 at his normal speed, so a light touch, and the pile-up behind is not on him (GreMi OK 10 Dec); Hit NEX from behind 0.8 s after the first touch, about 3 m behind o",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_Singapore_2026_12_09_20_58_03.json|3|contact|2|0",
+    "Race_Singapore_2026_12_09_20_58_03.json|9|contact|2|0"
+   ],
+   "race_file": "Race_Singapore_2026_12_09_20_58_03.json",
+   "at": "2026-12-10T07:55:00Z",
+   "recording": "2026-12-09_20-48-31_Singapore_Race.gmtel.gz",
+   "t": 127.7,
+   "cars": [
+    0,
+    3,
+    6,
+    7,
+    9,
+    12
+   ],
+   "rulebook": {
+    "verdict": "Racing incident",
+    "rule": "V17"
+   },
+   "contacts": [
+    {
+     "a": 0,
+     "b": 3,
+     "t": 128.0,
+     "x": {
+      "gap": 3.7,
+      "closing": 24,
+      "moved_front": 1.37,
+      "moved_back": -0.36,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 6,
+      "lost": 0,
+      "off": 0,
+      "cars": 6,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 0
+    },
+    {
+     "a": 3,
+     "b": 9,
+     "t": 128.8,
+     "x": {
+      "gap": 9.8,
+      "closing": 32,
+      "moved_front": -1.04,
+      "moved_back": 4.27,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 28,
+      "lost": 1,
+      "off": 0,
+      "cars": 6,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 3
+    },
+    {
+     "a": 9,
+     "b": 12,
+     "t": 129.0,
+     "x": {
+      "gap": 6.9,
+      "closing": 18,
+      "moved_front": -2.87,
+      "moved_back": 1.07,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 120,
+      "lost": 4,
+      "off": 0,
+      "cars": 6,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 9
+    },
+    {
+     "a": 7,
+     "b": 12,
+     "t": 129.3,
+     "x": {
+      "gap": 8.6,
+      "closing": 21,
+      "moved_front": 0.84,
+      "moved_back": -1.95,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 120,
+      "lost": 4,
+      "off": 0,
+      "cars": 6,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 7
+    },
+    {
+     "a": 6,
+     "b": 7,
+     "t": 129.5,
+     "x": {
+      "gap": 7.7,
+      "closing": 31,
+      "moved_front": -1.58,
+      "moved_back": 0.11,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 57,
+      "lost": 2,
+      "off": 0,
+      "cars": 6,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 6
+    }
+   ]
+  },
   "s-9675d8d4": {
    "key": "5ab034eb15e1",
    "by": "GreMi",
@@ -6961,6 +7112,17 @@
    "with_precedents": 65,
    "overrides": 4,
    "date": "2026-12-09",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 102,
+   "inc_rulebook": 37,
+   "inc_with_precedents": 37,
+   "contacts": 149,
+   "rulebook": 68,
+   "with_precedents": 70,
+   "overrides": 5,
+   "date": "2026-12-10",
    "rules": "v1.6"
   }
  ]
