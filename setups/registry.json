@@ -8983,15 +8983,29 @@
          "laps": 1,
          "driven": 1,
          "bb": 57
+        },
+        {
+         "file": "2026-12-12_19-19-24_Las_Vegas_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 94022,
+         "best": 94022,
+         "mean": 94166,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 57
         }
        ],
        "verdict": {
         "result": "better",
         "delta": -2.63,
-        "text": "Better: quali lap 1:33.842 against 1:36.373 on V2 (2.531 s faster). 1 of 10 laps driven: the next version comes after 10."
+        "text": "Better: quali lap 1:33.842 against 1:36.373 on V2 (2.531 s faster). 6 of 10 laps driven: the next version comes after 10."
        },
        "slot": 63,
-       "lapsDriven": 1
+       "lapsDriven": 6
       }
      ]
     },
@@ -9198,12 +9212,29 @@
        },
        "text": "Rear wing 5 → 7",
        "why": "More rear wing for a calmer rear in fast corners.",
-       "sessions": [],
+       "sessions": [
+        {
+         "file": "2026-12-12_19-19-24_Las_Vegas_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 94166,
+         "best": 94022,
+         "mean": 94166,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 57
+        }
+       ],
        "verdict": {
-        "result": "untested",
-        "text": "Not driven yet."
+        "result": "better",
+        "delta": -1.52,
+        "text": "Better: average lap 1:34.166 against 1:35.618 on V2 (1.452 s faster). 6 of 10 laps driven: the next version comes after 10."
        },
-       "slot": 64
+       "slot": 64,
+       "lapsDriven": 6
       }
      ]
     },
