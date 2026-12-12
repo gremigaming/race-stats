@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 6,
+ "pending": 7,
  "tracks": [
   {
    "track": "Melbourne",
@@ -2116,15 +2116,70 @@
          "laps": 3,
          "driven": 5,
          "bb": 56
+        },
+        {
+         "file": "2026-12-12_20-29-07_Jeddah_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 92836,
+         "best": 92378,
+         "mean": 92836,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 56
         }
        ],
        "verdict": {
-        "result": "worse",
-        "delta": 0.17,
-        "text": "Worse: average lap 1:33.360 against 1:33.197 on V1 (0.163 s slower). 5 of 10 laps driven: the next version comes after 10."
+        "result": "same",
+        "delta": -0.11,
+        "text": "No clear difference: average lap 1:33.098 against 1:33.197 on V1."
        },
        "slot": 13,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 3,
+       "base": 1,
+       "created": "2026-12-12",
+       "saved": null,
+       "values": {
+        "fw": 14,
+        "rw": 13,
+        "don": 85,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.02,
+        "rt": 0.12,
+        "fs": 41,
+        "rs": 10,
+        "farb": 10,
+        "rarb": 18,
+        "frh": 23,
+        "rrh": 49,
+        "bb": 58,
+        "bp": 100,
+        "fr": 23.7,
+        "fl": 23.7,
+        "rr": 22.4,
+        "rl": 22.4
+       },
+       "change": {
+        "rw": [
+         11,
+         13
+        ]
+       },
+       "text": "Rear wing 11 → 13",
+       "why": "More rear wing for a calmer rear in fast corners. V2's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
