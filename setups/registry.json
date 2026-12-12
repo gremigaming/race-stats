@@ -1712,15 +1712,29 @@
          "laps": 1,
          "driven": 1,
          "bb": 58
+        },
+        {
+         "file": "2026-12-12_21-27-23_Bahrain_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 90759,
+         "best": 90759,
+         "mean": 91650,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 58
         }
        ],
        "verdict": {
         "result": "worse",
         "delta": 2.9,
-        "text": "Worse: quali lap 1:30.735 against 1:28.180 on V1 (2.555 s slower). 1 of 10 laps driven: the next version comes after 10."
+        "text": "Worse: quali lap 1:30.735 against 1:28.180 on V1 (2.555 s slower). 6 of 10 laps driven: the next version comes after 10."
        },
        "slot": 9,
-       "lapsDriven": 1
+       "lapsDriven": 6
       }
      ]
     },
@@ -1827,12 +1841,29 @@
        },
        "text": "Rear springs 5 → 30",
        "why": "The soft rear lets the floor scrape. 30 keeps it off the ground and makes laps more consistent.",
-       "sessions": [],
+       "sessions": [
+        {
+         "file": "2026-12-12_21-27-23_Bahrain_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 91650,
+         "best": 90759,
+         "mean": 91650,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 58
+        }
+       ],
        "verdict": {
-        "result": "untested",
-        "text": "Not driven yet."
+        "result": "worse",
+        "delta": 0.65,
+        "text": "Worse: average lap 1:31.650 against 1:31.057 on V1 (0.593 s slower). 6 of 10 laps driven: the next version comes after 10."
        },
-       "slot": 10
+       "slot": 10,
+       "lapsDriven": 6
       }
      ]
     },
