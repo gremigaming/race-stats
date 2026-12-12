@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 5,
+ "pending": 6,
  "tracks": [
   {
    "track": "Melbourne",
@@ -8096,15 +8096,70 @@
          "laps": 3,
          "driven": 5,
          "bb": 59
+        },
+        {
+         "file": "2026-12-12_19-35-59_Mexico_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 2,
+         "pace": 79625,
+         "best": 77837,
+         "mean": 79625,
+         "run": 5,
+         "laps": 3,
+         "driven": 5,
+         "bb": 59
         }
        ],
        "verdict": {
-        "result": "better",
-        "delta": -0.18,
-        "text": "Better: average lap 1:17.728 against 1:17.870 on V1 (0.142 s faster). 5 of 10 laps driven: the next version comes after 10."
+        "result": "worse",
+        "delta": 1.04,
+        "text": "Worse: average lap 1:18.677 against 1:17.870 on V1 (0.806 s slower)."
        },
        "slot": 58,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 3,
+       "base": 1,
+       "created": "2026-12-12",
+       "saved": null,
+       "values": {
+        "fw": 48,
+        "rw": 32,
+        "don": 100,
+        "doff": 30,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 37,
+        "rs": 30,
+        "farb": 13,
+        "rarb": 8,
+        "frh": 23,
+        "rrh": 41,
+        "bb": 55,
+        "bp": 100,
+        "fr": 24.2,
+        "fl": 24.2,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "rs": [
+         17,
+         30
+        ]
+       },
+       "text": "Rear springs 17 → 30",
+       "why": "The soft rear lets the floor scrape. 30 keeps it off the ground and makes laps more consistent. V2's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
