@@ -2952,15 +2952,29 @@
          "laps": 1,
          "driven": 1,
          "bb": 58
+        },
+        {
+         "file": "2026-12-12_20-12-14_Monaco_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 74839,
+         "best": 74839,
+         "mean": 75114,
+         "run": 5,
+         "laps": 2,
+         "driven": 5,
+         "bb": 57
         }
        ],
        "verdict": {
         "result": "worse",
         "delta": 9.48,
-        "text": "Worse: quali lap 1:18.087 against 1:11.326 on V1 (6.761 s slower). 1 of 10 laps driven: the next version comes after 10."
+        "text": "Worse: quali lap 1:18.087 against 1:11.326 on V1 (6.761 s slower). 6 of 10 laps driven: the next version comes after 10."
        },
        "slot": 21,
-       "lapsDriven": 1
+       "lapsDriven": 6
       }
      ]
     },
@@ -3053,12 +3067,29 @@
        },
        "text": "Rear wing 45 → 48",
        "why": "More rear grip against oversteer and wheelspin. Costs a little top speed.",
-       "sessions": [],
+       "sessions": [
+        {
+         "file": "2026-12-12_20-12-14_Monaco_Race.gmtel.gz",
+         "date": "2026-12-12",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 75114,
+         "best": 74839,
+         "mean": 75114,
+         "run": 5,
+         "laps": 2,
+         "driven": 5,
+         "bb": 57
+        }
+       ],
        "verdict": {
-        "result": "untested",
-        "text": "Not driven yet."
+        "result": "worse",
+        "delta": 2.78,
+        "text": "Worse: average lap 1:15.114 against 1:13.080 on V1 (2.034 s slower). 6 of 10 laps driven: the next version comes after 10."
        },
-       "slot": 22
+       "slot": 22,
+       "lapsDriven": 6
       }
      ]
     },
