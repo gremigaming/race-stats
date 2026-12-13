@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 13,
+ "pending": 15,
  "tracks": [
   {
    "track": "Melbourne",
@@ -3440,15 +3440,74 @@
          "laps": 1,
          "driven": 1,
          "bb": 59
+        },
+        {
+         "file": "2026-12-13_15-56-37_Catalunya_Race.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 76131,
+         "best": 76131,
+         "mean": 76944,
+         "run": 5,
+         "laps": 3,
+         "driven": 5,
+         "bb": 58
         }
        ],
        "verdict": {
         "result": "better",
         "delta": -9.79,
-        "text": "Better: quali lap 1:14.348 against 1:22.413 on V1 (8.065 s faster). 7 of 10 laps driven: the next version comes after 10."
+        "text": "Better: quali lap 1:14.348 against 1:22.413 on V1 (8.065 s faster)."
        },
        "slot": 24,
-       "lapsDriven": 7
+       "lapsDriven": 12
+      },
+      {
+       "v": 3,
+       "base": 2,
+       "created": "2026-12-13",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 35,
+        "don": 100,
+        "doff": 30,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 34,
+        "farb": 4,
+        "rarb": 11,
+        "frh": 21,
+        "rrh": 43,
+        "bb": 55,
+        "bp": 100,
+        "fr": 28.5,
+        "fl": 28.5,
+        "rr": 21.5,
+        "rl": 21.5
+       },
+       "change": {
+        "rr": [
+         22.0,
+         21.5
+        ],
+        "rl": [
+         22.0,
+         21.5
+        ]
+       },
+       "text": "Rear tyre pressure 22.0 → 21.5",
+       "why": "The rear tyres get hot; slightly lower pressure keeps them cooler.",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
@@ -3583,15 +3642,74 @@
          "laps": 3,
          "driven": 5,
          "bb": 59
+        },
+        {
+         "file": "2026-12-13_15-56-37_Catalunya_Race.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 76944,
+         "best": 76131,
+         "mean": 76944,
+         "run": 5,
+         "laps": 3,
+         "driven": 5,
+         "bb": 58
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 1.48,
-        "text": "Worse: average lap 1:16.919 against 1:15.798 on V1 (1.121 s slower). 7 of 10 laps driven: the next version comes after 10."
+        "delta": 1.49,
+        "text": "Worse: average lap 1:16.931 against 1:15.798 on V1 (1.133 s slower)."
        },
        "slot": 25,
-       "lapsDriven": 7
+       "lapsDriven": 12
+      },
+      {
+       "v": 3,
+       "base": 1,
+       "created": "2026-12-13",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 35,
+        "don": 100,
+        "doff": 30,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 34,
+        "farb": 4,
+        "rarb": 9,
+        "frh": 21,
+        "rrh": 43,
+        "bb": 55,
+        "bp": 100,
+        "fr": 28.5,
+        "fl": 28.5,
+        "rr": 21.5,
+        "rl": 21.5
+       },
+       "change": {
+        "rr": [
+         22.0,
+         21.5
+        ],
+        "rl": [
+         22.0,
+         21.5
+        ]
+       },
+       "text": "Rear tyre pressure 22.0 → 21.5",
+       "why": "The rear tyres get hot; slightly lower pressure keeps them cooler. V2's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
@@ -8318,15 +8436,29 @@
          "laps": 1,
          "driven": 1,
          "bb": 59
+        },
+        {
+         "file": "2026-12-13_16-13-13_Mexico_OSQ.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "quali",
+         "osq": true,
+         "weather": 1,
+         "pace": 76712,
+         "best": 76712,
+         "mean": 76712,
+         "run": 1,
+         "laps": 1,
+         "driven": 1,
+         "bb": 59
         }
        ],
        "verdict": {
         "result": "better",
-        "delta": -6.22,
-        "text": "Better: quali lap 1:17.190 against 1:22.305 on V1 (5.115 s faster). 1 of 10 laps driven: the next version comes after 10."
+        "delta": -6.51,
+        "text": "Better: quali lap 1:16.951 against 1:22.305 on V1 (5.354 s faster). 2 of 10 laps driven: the next version comes after 10."
        },
        "slot": 57,
-       "lapsDriven": 1
+       "lapsDriven": 2
       }
      ]
     },
