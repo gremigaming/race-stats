@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 9,
+ "pending": 11,
  "tracks": [
   {
    "track": "Melbourne",
@@ -6318,15 +6318,70 @@
          "laps": 4,
          "driven": 5,
          "bb": 57
+        },
+        {
+         "file": "2026-12-13_15-17-57_Monza_Race.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 81435,
+         "best": 81435,
+         "mean": 83086,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 57
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 0.99,
-        "text": "Worse: quali lap 1:21.892 against 1:21.090 on V1 (0.802 s slower). 5 of 10 laps driven: the next version comes after 10."
+        "delta": 0.71,
+        "text": "Worse: quali lap 1:21.663 against 1:21.090 on V1 (0.574 s slower)."
        },
        "slot": 42,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 1,
+       "created": "2026-12-13",
+       "saved": null,
+       "values": {
+        "fw": 18,
+        "rw": 0,
+        "don": 90,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 2,
+        "rarb": 6,
+        "frh": 21,
+        "rrh": 42,
+        "bb": 58,
+        "bp": 100,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 25.5,
+        "rl": 25.5
+       },
+       "change": {
+        "don": [
+         100,
+         90
+        ]
+       },
+       "text": "On-throttle diff 100% → 90%",
+       "why": "A more open on-throttle diff for less wheelspin out of slow corners. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
@@ -6491,15 +6546,70 @@
          "laps": 4,
          "driven": 5,
          "bb": 57
+        },
+        {
+         "file": "2026-12-13_15-17-57_Monza_Race.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "race",
+         "osq": false,
+         "weather": 1,
+         "pace": 83086,
+         "best": 81435,
+         "mean": 83086,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 57
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 0.93,
-        "text": "Worse: average lap 1:23.266 against 1:22.496 on V1 (0.770 s slower). 5 of 10 laps driven: the next version comes after 10."
+        "delta": 0.82,
+        "text": "Worse: average lap 1:23.176 against 1:22.496 on V1 (0.680 s slower)."
        },
        "slot": 43,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 1,
+       "created": "2026-12-13",
+       "saved": null,
+       "values": {
+        "fw": 18,
+        "rw": 0,
+        "don": 90,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 2,
+        "rarb": 6,
+        "frh": 21,
+        "rrh": 42,
+        "bb": 58,
+        "bp": 100,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 25.5,
+        "rl": 25.5
+       },
+       "change": {
+        "don": [
+         100,
+         90
+        ]
+       },
+       "text": "On-throttle diff 100% → 90%",
+       "why": "A more open on-throttle diff for less wheelspin out of slow corners. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
