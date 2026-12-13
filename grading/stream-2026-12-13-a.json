@@ -1,0 +1,283 @@
+{
+ "title": "Stream 13 Dec · 5 picks",
+ "stream": "1213a",
+ "made": "2026-12-13",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1213a-1",
+   "pick": "low",
+   "track": "Mexico",
+   "date": "2026-12-13",
+   "type": "Braked too softly into car ahead",
+   "track_temp": 37,
+   "lap": 1,
+   "race_time": "0:35",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-13_16-16-28_Mexico_Race?inc=35.9&car=10,18",
+   "race_file": "Race_Mexico_2026_12_13_16_24_55.json",
+   "recording": "2026-12-13_16-16-28_Mexico_Race.gmtel.gz",
+   "t0": 35.9,
+   "t1": 36.2,
+   "contacts": [
+    {
+     "t": 35.9,
+     "a": 18,
+     "b": 10
+    }
+   ],
+   "drivers": [
+    {
+     "car": 10,
+     "name": "#13 Jakubm18_F1"
+    },
+    {
+     "car": 18,
+     "name": "#2 Prijo_1926"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Prijo_1926 at fault",
+    "rule": "AI",
+    "severity": 2,
+    "why": "Prijo_1926 braked 0.67 (field 1.0) into T4 and closed 23 km/h into Jakubm18_F1 with no overlap (-0.27 m); game bump 2 but nobody lost a place or went off: sev 2.",
+    "at_fault": [
+     "#2 Prijo_1926"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: Prijo_1926 at fault (rule AI: AI), severity 2, blame on #2 Prijo_1926. What I saw: Prijo_1926 braked 0.67 (field 1.0) into T4 and closed 23 km/h into Jakubm18_F1 with no overlap (-0.27 m); game bump 2 but nobody lost a place or went off: sev 2.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1213a-2",
+   "pick": "high",
+   "track": "Catalunya",
+   "date": "2026-12-13",
+   "type": "Swerved across into a passing car",
+   "track_temp": 37,
+   "lap": 4,
+   "race_time": "4:45",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-13_15-56-37_Catalunya_Race?inc=285.0&car=11,14",
+   "race_file": "Race_Catalunya_2026_12_13_16_05_16.json",
+   "recording": "2026-12-13_15-56-37_Catalunya_Race.gmtel.gz",
+   "t0": 285.0,
+   "t1": 285.1,
+   "contacts": [
+    {
+     "t": 285.0,
+     "a": 14,
+     "b": 11
+    }
+   ],
+   "drivers": [
+    {
+     "car": 11,
+     "name": "#13 Jakubm18_F1"
+    },
+    {
+     "car": 14,
+     "name": "#8 ItzH1ddegam1ng"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "ItzH1ddegam1ng at fault",
+    "rule": "AI",
+    "severity": 6,
+    "why": "On the run to T5 ItzH1ddegam1ng swerved 9.7 m sideways (9.9 m off his line, steering +0.22 over his own lap) into Jakubm18_F1, who was alongside and moved 8 m away onto the grass. Hold-line sim: ItzH on his line = 4.75 m gap. A deliberate-looking swerve, 18 s after Jakub hit him at T1; Jakub lost 8.9 s and ItzH spun himself.",
+    "at_fault": [
+     "#8 ItzH1ddegam1ng"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: ItzH1ddegam1ng at fault (rule AI: AI), severity 6, blame on #8 ItzH1ddegam1ng. What I saw: On the run to T5 ItzH1ddegam1ng swerved 9.7 m sideways (9.9 m off his line, steering +0.22 over his own lap) into Jakubm18_F1, who was alongside and moved 8 m away onto the grass. Hold-line sim: ItzH on his line = 4.75 m gap. A deliberate-looking swerve, 18 s after Jakub hit him at T1; Jakub lost 8.9 s and ItzH spun himself.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1213a-3",
+   "pick": "gray",
+   "track": "Monza",
+   "date": "2026-12-13",
+   "type": "Braked too late into T1, hit the car ahead",
+   "track_temp": 34,
+   "lap": 1,
+   "race_time": "0:11",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-13_15-17-57_Monza_Race?inc=11.5&car=9,14,15",
+   "race_file": "Race_Monza_2026_12_13_15_26_25.json",
+   "recording": "2026-12-13_15-17-57_Monza_Race.gmtel.gz",
+   "t0": 11.5,
+   "t1": 16.6,
+   "contacts": [
+    {
+     "t": 11.5,
+     "a": 9,
+     "b": 14
+    },
+    {
+     "t": 15.8,
+     "a": 9,
+     "b": 14
+    },
+    {
+     "t": 16.6,
+     "a": 14,
+     "b": 15
+    }
+   ],
+   "drivers": [
+    {
+     "car": 9,
+     "name": "#13 Jakubm18_F1"
+    },
+    {
+     "car": 14,
+     "name": "#2 Slywhite"
+    },
+    {
+     "car": 15,
+     "name": "#62 KLI_DAGOON"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Jakubm18_F1 at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "Jakubm18_F1 was still flat at 288 km/h (brake 0, field 0.12) while Car #2 braked ahead of him. He closed at 38 km/h without being alongside (overlap -1.8 m) and Car #2 dropped a place. The later chicane touches (0:15.8, 0:16.6) were slow lap-1 taps at ~55 km/h with no real loss.",
+    "at_fault": [
+     "#13 Jakubm18_F1"
+    ],
+    "contacts": 3,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: Jakubm18_F1 at fault (rule AI: AI), severity 4, blame on #13 Jakubm18_F1. What I saw: Jakubm18_F1 was still flat at 288 km/h (brake 0, field 0.12) while Car #2 braked ahead of him. He closed at 38 km/h without being alongside (overlap -1.8 m) and Car #2 dropped a place. The later chicane touches (0:15.8, 0:16.6) were slow lap-1 taps at ~55 km/h with no real loss.. Why I'm not sure: its 3 contacts don't point the same way (Jakubm18_F1 at fault; racing incident; racing incident); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1213a-4",
+   "pick": "gray",
+   "track": "Losail",
+   "date": "2026-12-13",
+   "type": "Squeeze on the run to T2 (lap 1 pack)",
+   "track_temp": 26,
+   "lap": 1,
+   "race_time": "0:14",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-13_15-36-51_Losail_Race?inc=14.4&car=5,7,9,11,14",
+   "race_file": "Race_Losail_2026_12_13_15_46_12.json",
+   "recording": "2026-12-13_15-36-51_Losail_Race.gmtel.gz",
+   "t0": 14.4,
+   "t1": 18.7,
+   "contacts": [
+    {
+     "t": 14.4,
+     "a": 5,
+     "b": 7
+    },
+    {
+     "t": 16.8,
+     "a": 7,
+     "b": 11
+    },
+    {
+     "t": 18.2,
+     "a": 5,
+     "b": 9
+    },
+    {
+     "t": 18.7,
+     "a": 9,
+     "b": 14
+    }
+   ],
+   "drivers": [
+    {
+     "car": 5,
+     "name": "#99 Txiflx"
+    },
+    {
+     "car": 7,
+     "name": "#20 QDR_SHW1KS"
+    },
+    {
+     "car": 9,
+     "name": "#32 Snipermaker33"
+    },
+    {
+     "car": 11,
+     "name": "#2 Slywhite"
+    },
+    {
+     "car": 14,
+     "name": "#8 ItzH1ddegam1ng"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Txiflx at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "Lap 1 pack. Touch 1 decided it: #99, alongside on the inside (overlap 3.6 m), moved 1.4 m beyond the expected line into QDR with steering above his own laps (0.27-0.31 vs 0.14-0.21) while QDR moved away; QDR snapped to 31 deg and spun into T2, losing 2.6 s and 8 places. The T2 touches (QDR already sliding, #2 steering like his own laps; Sniper/Itz both off track at the apex, no one alongside) are aftermath / racing incidents. Sev 4 not 5: #99 had no room left on his inside (-1.0 m).",
+    "at_fault": [
+     "#99 Txiflx"
+    ],
+    "contacts": 4,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: Txiflx at fault (rule AI: AI), severity 4, blame on #99 Txiflx. What I saw: Lap 1 pack. Touch 1 decided it: #99, alongside on the inside (overlap 3.6 m), moved 1.4 m beyond the expected line into QDR with steering above his own laps (0.27-0.31 vs 0.14-0.21) while QDR moved away; QDR snapped to 31 deg and spun into T2, losing 2.6 s and 8 places. The T2 touches (QDR already sliding, #2 steering like his own laps; Sniper/Itz both off track at the apex, no one alongside) are aftermath / racing incidents. Sev 4 not 5: #99 had no room left on his inside (-1.0 m).. Why I'm not sure: its 4 contacts don't point the same way (Txiflx at fault; racing incident; racing incident); 5 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1213a-5",
+   "pick": "gray",
+   "track": "Losail",
+   "date": "2026-12-13",
+   "type": "Steered into a car while passing on the straight",
+   "track_temp": 26,
+   "lap": 1,
+   "race_time": "0:26",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-13_15-36-51_Losail_Race?inc=26.9&car=7,13,14",
+   "race_file": "Race_Losail_2026_12_13_15_46_12.json",
+   "recording": "2026-12-13_15-36-51_Losail_Race.gmtel.gz",
+   "t0": 26.9,
+   "t1": 27.8,
+   "contacts": [
+    {
+     "t": 26.9,
+     "a": 7,
+     "b": 14
+    },
+    {
+     "t": 27.3,
+     "a": 13,
+     "b": 14
+    }
+   ],
+   "drivers": [
+    {
+     "car": 7,
+     "name": "#20 QDR_SHW1KS"
+    },
+    {
+     "car": 13,
+     "name": "#8 niet_Lars123"
+    },
+    {
+     "car": 14,
+     "name": "#8 ItzH1ddegam1ng"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "niet_Lars123 at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "QDR passing Itz at 260 vs 184 km/h was clean (nobody lost time). Then Lars, not alongside (overlap -2.3 m 0.2 s before), steered 0.06 -> 0.20 toward Itz with a 0.1 m side gap while Itz held the edge (0.05 m room, steering away); Lars spun (87-134 deg) and lost 12 s, Itz 0.56 s. A move that mostly spun the mover himself: sev 3.",
+    "at_fault": [
+     "#8 niet_Lars123"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: niet_Lars123 at fault (rule AI: AI), severity 3, blame on #8 niet_Lars123. What I saw: QDR passing Itz at 260 vs 184 km/h was clean (nobody lost time). Then Lars, not alongside (overlap -2.3 m 0.2 s before), steered 0.06 -> 0.20 toward Itz with a 0.1 m side gap while Itz held the edge (0.05 m room, steering away); Lars spun (87-134 deg) and lost 12 s, Itz 0.56 s. A move that mostly spun the mover himself: sev 3.. Why I'm not sure: its 2 contacts don't point the same way (racing incident; niet_Lars123 at fault); 3 cars are involved, so the first move is hard to pick out."
+  }
+ ]
+}
