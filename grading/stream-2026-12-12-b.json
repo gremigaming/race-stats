@@ -1,0 +1,281 @@
+{
+ "title": "Stream 12 Dec · 5 picks",
+ "stream": "1212b",
+ "made": "2026-12-13",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1212b-1",
+   "pick": "low",
+   "track": "Mexico",
+   "date": "2026-12-12",
+   "type": "Rejoin across a close car at T1",
+   "track_temp": 37,
+   "lap": 1,
+   "race_time": "0:17",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-12_19-35-59_Mexico_Race?inc=17.8&car=4,3",
+   "race_file": "Race_Mexico_2026_12_12_19_44_11.json",
+   "recording": "2026-12-12_19-35-59_Mexico_Race.gmtel.gz",
+   "t0": 17.8,
+   "t1": 17.8,
+   "contacts": [
+    {
+     "t": 17.8,
+     "a": 4,
+     "b": 3
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#20 QDR_SHW1KS"
+    },
+    {
+     "car": 3,
+     "name": "#50 DevilDriver2396"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "QDR_SHW1KS at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "QDR rejoined 7 m ahead and moved 1.06 m across (steer +0.33 vs own laps), gap fell to 1.28 m, DevilDriver braked and steered 4.3 m away; avoided, no contact = sev 3.",
+    "at_fault": [
+     "#20 QDR_SHW1KS"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: QDR_SHW1KS at fault (rule AI: AI), severity 3, blame on #20 QDR_SHW1KS. What I saw: QDR rejoined 7 m ahead and moved 1.06 m across (steer +0.33 vs own laps), gap fell to 1.28 m, DevilDriver braked and steered 4.3 m away; avoided, no contact = sev 3.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1212b-2",
+   "pick": "high",
+   "track": "Monaco",
+   "date": "2026-12-12",
+   "type": "Hit car ahead in chicane, spun it",
+   "track_temp": 30,
+   "lap": 2,
+   "race_time": "2:11",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-12_20-12-14_Monaco_Race?inc=131.9&car=0,10",
+   "race_file": "Race_Monaco_2026_12_12_20_20_02.json",
+   "recording": "2026-12-12_20-12-14_Monaco_Race.gmtel.gz",
+   "t0": 131.9,
+   "t1": 131.9,
+   "contacts": [
+    {
+     "t": 131.9,
+     "a": 0,
+     "b": 10
+    }
+   ],
+   "drivers": [
+    {
+     "car": 0,
+     "name": "#19 toni2608"
+    },
+    {
+     "car": 10,
+     "name": "#2 jardapetarda"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "toni2608 at fault",
+    "rule": "AI",
+    "severity": 5,
+    "why": "In the chicane toni closed at 18 km/h and was never alongside (overlap -4.1 m 0.5 s before, -0.25 m at the touch), moving 1.18 m beyond his expected line while slot 10 moved 0.94 m away. Slot 10 spun (180 deg), lost 5.94 s and 6 places. Input rows frozen here; judged by overlap and lines.",
+    "at_fault": [
+     "#19 toni2608"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: toni2608 at fault (rule AI: AI), severity 5, blame on #19 toni2608. What I saw: In the chicane toni closed at 18 km/h and was never alongside (overlap -4.1 m 0.5 s before, -0.25 m at the touch), moving 1.18 m beyond his expected line while slot 10 moved 0.94 m away. Slot 10 spun (180 deg), lost 5.94 s and 6 places. Input rows frozen here; judged by overlap and lines.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1212b-3",
+   "pick": "gray",
+   "track": "Austria Reverse",
+   "date": "2026-12-12",
+   "type": "Two cars dived into Alexowitsh at T7",
+   "track_temp": 36,
+   "lap": 2,
+   "race_time": "2:15",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-12_19-54-46_Austria_Reverse_Race?inc=135.7&car=3,4,7",
+   "race_file": "Race_Austria_Reverse_2026_12_12_20_02_03.json",
+   "recording": "2026-12-12_19-54-46_Austria_Reverse_Race.gmtel.gz",
+   "t0": 135.7,
+   "t1": 136.8,
+   "contacts": [
+    {
+     "t": 135.7,
+     "a": 7,
+     "b": 4
+    },
+    {
+     "t": 136.0,
+     "a": 3,
+     "b": 4
+    }
+   ],
+   "drivers": [
+    {
+     "car": 3,
+     "name": "#2 Slywhite"
+    },
+    {
+     "car": 4,
+     "name": "#2 Alexowitsh77"
+    },
+    {
+     "car": 7,
+     "name": "#2 Kocurki3517"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Kocurki3517 + Slywhite at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "Alexowitsh braked at his normal point; slot 7 (from 38 m back, closing 47 km/h) and then slot 3 (from 36 m back, closing 31 km/h) both hit him under braking into T7 without ever being alongside (overlap -0.1 / 0.0 m). Alexowitsh lost nothing, slot 7 lost 0.7 s and slot 3 spun (1.5 s): each sev 3, a move that only hurt the mover. Inputs not recorded here.",
+    "at_fault": [
+     "#2 Kocurki3517",
+     "#2 Slywhite"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: Kocurki3517 + Slywhite at fault (rule AI: AI), severity 3, blame on #2 Kocurki3517, #2 Slywhite. What I saw: Alexowitsh braked at his normal point; slot 7 (from 38 m back, closing 47 km/h) and then slot 3 (from 36 m back, closing 31 km/h) both hit him under braking into T7 without ever being alongside (overlap -0.1 / 0.0 m). Alexowitsh lost nothing, slot 7 lost 0.7 s and slot 3 spun (1.5 s): each sev 3, a move that only hurt the mover. Inputs not recorded here.. Why I'm not sure: its 2 contacts don't point the same way (Kocurki3517 at fault; Slywhite at fault); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1212b-4",
+   "pick": "gray",
+   "track": "Monaco",
+   "date": "2026-12-12",
+   "type": "Both too eager at Massenet",
+   "track_temp": 30,
+   "lap": 5,
+   "race_time": "5:32",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-12_20-12-14_Monaco_Race?inc=332.1&car=6,10,11,12",
+   "race_file": "Race_Monaco_2026_12_12_20_20_02.json",
+   "recording": "2026-12-12_20-12-14_Monaco_Race.gmtel.gz",
+   "t0": 332.1,
+   "t1": 340.5,
+   "contacts": [
+    {
+     "t": 332.1,
+     "a": 12,
+     "b": 10
+    },
+    {
+     "t": 332.1,
+     "a": 10,
+     "b": 12
+    },
+    {
+     "t": 334.8,
+     "a": 6,
+     "b": 10
+    },
+    {
+     "t": 336.1,
+     "a": 6,
+     "b": 11
+    },
+    {
+     "t": 340.5,
+     "a": 6,
+     "b": 10
+    }
+   ],
+   "drivers": [
+    {
+     "car": 6,
+     "name": "#8 niet_Lars123"
+    },
+    {
+     "car": 10,
+     "name": "#2 jardapetarda"
+    },
+    {
+     "car": 11,
+     "name": "#2 Cristiano Barone"
+    },
+    {
+     "car": 12,
+     "name": "#2 Prijo_1926"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Prijo_1926 + jardapetarda at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "At Massenet slot 10 went for the inside without being alongside (overlap -2.4 m 0.5 s before, -0.15 m at the touch) while Prijo moved 1.36 m beyond his expected line toward it (holding his line leaves +0.28 m): both too eager. Prijo lost 2.73 s and 2 places, slot 10 1.27 s. The later Lars touches were apart on the sim (+0.09/+0.19 m) or a light tap.",
+    "at_fault": [
+     "#2 Prijo_1926",
+     "#2 jardapetarda"
+    ],
+    "contacts": 5,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: Prijo_1926 + jardapetarda at fault (rule AI: AI), severity 3, blame on #2 Prijo_1926, #2 jardapetarda. What I saw: At Massenet slot 10 went for the inside without being alongside (overlap -2.4 m 0.5 s before, -0.15 m at the touch) while Prijo moved 1.36 m beyond his expected line toward it (holding his line leaves +0.28 m): both too eager. Prijo lost 2.73 s and 2 places, slot 10 1.27 s. The later Lars touches were apart on the sim (+0.09/+0.19 m) or a light tap.. Why I'm not sure: its 5 contacts don't point the same way (Prijo_1926 at fault; jardapetarda at fault; racing incident); 4 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1212b-5",
+   "pick": "gray",
+   "track": "Jeddah",
+   "date": "2026-12-12",
+   "type": "Lunge from far back into T2",
+   "track_temp": 29,
+   "lap": 1,
+   "race_time": "0:08",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-12_20-29-07_Jeddah_Race?inc=8.1&car=4,8,9",
+   "race_file": "Race_Jeddah_2026_12_12_20_38_30.json",
+   "recording": "2026-12-12_20-29-07_Jeddah_Race.gmtel.gz",
+   "t0": 8.1,
+   "t1": 9.9,
+   "contacts": [
+    {
+     "t": 8.1,
+     "a": 4,
+     "b": 9
+    },
+    {
+     "t": 9.0,
+     "a": 8,
+     "b": 9
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#8 Stepino81"
+    },
+    {
+     "car": 8,
+     "name": "#20 QDR_SHW1KS"
+    },
+    {
+     "car": 9,
+     "name": "#2 jardapetarda"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "QDR_SHW1KS at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "First touch (slot 9 on Stepino81) cost nothing. Then QDR_SHW1KS came from 27 m back (overlap -27 -> 3.1 m in 2 s), 27 km/h closing, moving 4.8 m toward Car slot 9 under braking; slot 9 lost only 0.16 s, QDR lost 8.6 s himself: sev 3.",
+    "at_fault": [
+     "#20 QDR_SHW1KS"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: QDR_SHW1KS at fault (rule AI: AI), severity 3, blame on #20 QDR_SHW1KS. What I saw: First touch (slot 9 on Stepino81) cost nothing. Then QDR_SHW1KS came from 27 m back (overlap -27 -> 3.1 m in 2 s), 27 km/h closing, moving 4.8 m toward Car slot 9 under braking; slot 9 lost only 0.16 s, QDR lost 8.6 s himself: sev 3.. Why I'm not sure: its 2 contacts don't point the same way (racing incident; QDR_SHW1KS at fault); 3 cars are involved, so the first move is hard to pick out."
+  }
+ ]
+}
