@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 11,
+ "pending": 13,
  "tracks": [
   {
    "track": "Melbourne",
@@ -3426,15 +3426,29 @@
          "laps": 3,
          "driven": 5,
          "bb": 59
+        },
+        {
+         "file": "2026-12-13_15-53-44_Catalunya_OSQ.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "quali",
+         "osq": true,
+         "weather": 0,
+         "pace": 73895,
+         "best": 73895,
+         "mean": 73895,
+         "run": 1,
+         "laps": 1,
+         "driven": 1,
+         "bb": 59
         }
        ],
        "verdict": {
         "result": "better",
-        "delta": -9.24,
-        "text": "Better: quali lap 1:14.801 against 1:22.413 on V1 (7.612 s faster). 6 of 10 laps driven: the next version comes after 10."
+        "delta": -9.79,
+        "text": "Better: quali lap 1:14.348 against 1:22.413 on V1 (8.065 s faster). 7 of 10 laps driven: the next version comes after 10."
        },
        "slot": 24,
-       "lapsDriven": 6
+       "lapsDriven": 7
       }
      ]
     },
@@ -3574,10 +3588,10 @@
        "verdict": {
         "result": "worse",
         "delta": 1.48,
-        "text": "Worse: average lap 1:16.919 against 1:15.798 on V1 (1.121 s slower). 6 of 10 laps driven: the next version comes after 10."
+        "text": "Worse: average lap 1:16.919 against 1:15.798 on V1 (1.121 s slower). 7 of 10 laps driven: the next version comes after 10."
        },
        "slot": 25,
-       "lapsDriven": 6
+       "lapsDriven": 7
       }
      ]
     },
@@ -9943,15 +9957,70 @@
          "laps": 1,
          "driven": 1,
          "bb": 57
+        },
+        {
+         "file": "2026-12-13_15-36-51_Losail_Race.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 85237,
+         "best": 85237,
+         "mean": 85596,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 57
         }
        ],
        "verdict": {
         "result": "worse",
         "delta": 13.0,
-        "text": "Worse: quali lap 1:34.508 against 1:23.639 on V2 (10.870 s slower). 6 of 10 laps driven: the next version comes after 10."
+        "text": "Worse: quali lap 1:34.508 against 1:23.639 on V2 (10.870 s slower)."
        },
        "slot": 66,
-       "lapsDriven": 6
+       "lapsDriven": 11
+      },
+      {
+       "v": 4,
+       "base": 2,
+       "created": "2026-12-13",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 26,
+        "don": 100,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 39,
+        "rs": 41,
+        "farb": 3,
+        "rarb": 10,
+        "frh": 22,
+        "rrh": 45,
+        "bb": 57,
+        "bp": 100,
+        "fr": 29.2,
+        "fl": 29.2,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "doff": [
+         40,
+         35
+        ]
+       },
+       "text": "Off-throttle diff 40% → 35%",
+       "why": "The car is reluctant to turn in; a slightly more open diff helps the nose into the corner. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
@@ -10144,15 +10213,70 @@
          "laps": 4,
          "driven": 5,
          "bb": 57
+        },
+        {
+         "file": "2026-12-13_15-36-51_Losail_Race.gmtel.gz",
+         "date": "2026-12-13",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 85596,
+         "best": 85237,
+         "mean": 85596,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 57
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 0.79,
-        "text": "Worse: average lap 1:25.624 against 1:24.952 on V2 (0.672 s slower). 6 of 10 laps driven: the next version comes after 10."
+        "delta": 0.77,
+        "text": "Worse: average lap 1:25.610 against 1:24.952 on V2 (0.658 s slower)."
        },
        "slot": 67,
-       "lapsDriven": 6
+       "lapsDriven": 11
+      },
+      {
+       "v": 4,
+       "base": 2,
+       "created": "2026-12-13",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 26,
+        "don": 100,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 39,
+        "rs": 41,
+        "farb": 3,
+        "rarb": 10,
+        "frh": 22,
+        "rrh": 45,
+        "bb": 57,
+        "bp": 100,
+        "fr": 29.2,
+        "fl": 29.2,
+        "rr": 20.5,
+        "rl": 20.5
+       },
+       "change": {
+        "doff": [
+         40,
+         35
+        ]
+       },
+       "text": "Off-throttle diff 40% → 35%",
+       "why": "The car is reluctant to turn in; a slightly more open diff helps the nose into the corner. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
