@@ -1,0 +1,364 @@
+{
+ "stream": "2026-12-12",
+ "title": "Staff grading · 12 Dec stream",
+ "approved": false,
+ "races": [
+  "12 Dec Monaco",
+  "12 Dec Spa",
+  "12 Dec Mexico",
+  "12 Dec Imola",
+  "12 Dec Jeddah"
+ ],
+ "items": [
+  {
+   "id": "1212-MON-17",
+   "race": "12 Dec Monaco",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "Slywhite"
+   ],
+   "drivers": [
+    "Slywhite",
+    "Leon Heida"
+   ],
+   "start": "3:16.5",
+   "end": "3:16.5",
+   "ntouch": 1,
+   "type": "Late move across on the straight",
+   "conf": "low confidence",
+   "reason": "Out of the tunnel at ~275 km/h Leon Heida was coming up the inside (overlap -0.7 -> 0.8 -> 2.0 m in the last second, 0.85 m to the edge, moving 1.46 m away); Slywhite moved 0.66 m beyond its expected line toward it and holding its line would have left +0.55 m. Slot 13 spun (162 deg), lost 5 s. Small move but late and at top speed; inputs frozen here.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Slywhite"
+     ],
+     "sev": 5,
+     "persev": {
+      "Slywhite": 5
+     },
+     "pertype": {
+      "Slywhite": "Late move on car coming alongside at 270 km/h"
+     },
+     "label": "At fault: Slywhite sev 5",
+     "type": "Late move on car coming alongside at 270 km/h",
+     "txt": "3:16.5: Slywhite and Leon Heida touch. Late move across on straight.",
+     "pair": [
+      "Slywhite",
+      "Leon Heida"
+     ]
+    }
+   ],
+   "results": [
+    "Slywhite: moved 0.66 m beyond expected line toward Leon Heida as it came alongside (overlap 0.8 -> 2.0 m); holding his line leaves +0.55 m; Leon Heida spun and lost 5 s"
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1212-MON-17&sid=6619f7b2bbca171d",
+   "drv": [
+    {
+     "name": "Slywhite",
+     "sevs": [
+      5
+     ],
+     "total": 5,
+     "pts": -5
+    }
+   ],
+   "isev": 5,
+   "ipts": -5,
+   "group": "Who was at fault?",
+   "ask": "Monaco, out of the tunnel at about 275 km/h: Leon Heida came from 3-6 m behind up the inside and touched Slywhite, then spun and lost 5 s. The steward gave Slywhite sev 5 for moving 0.66 m toward him. But Slywhite's steering matched his own laps (almost 0%) and he barely moved, while Leon moved about 1 m toward Slywhite and was never alongside. The expected lines also blame Leon. My call: Leon Heida sev 3 (only he lost anything), Slywhite clear. Who is right?",
+   "context": "Why I am not sure: The side gap stayed about 2 m until the very end, so this is a small drift at top speed. The steward read it as Slywhite closing the door late."
+  },
+  {
+   "id": "1212-SPA-20",
+   "race": "12 Dec Spa",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "zynwav",
+    "Tal7874"
+   ],
+   "drivers": [
+    "zynwav",
+    "Tal7874"
+   ],
+   "start": "8:59.2",
+   "end": "8:59.2",
+   "ntouch": 1,
+   "type": "Drifted together on the straight",
+   "conf": "low confidence",
+   "reason": "Side by side at 281 km/h (overlap 4.2-7.2 m): zynwav, back from 0.75 s off track, moved 1.81 m toward Tal, and Tal moved 0.56 m beyond his own line toward zynwav (holding his line would have missed by 0.58 m). Both drifted together on the straight; Tal spun and lost 15.8 s and 6 places. The lines blame only Tal, but zynwav was rejoining and moved the most, so he carries the bigger share. Inputs frozen in the data.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "zynwav",
+      "Tal7874"
+     ],
+     "sev": 5,
+     "persev": {
+      "zynwav": 5,
+      "Tal7874": 3
+     },
+     "pertype": {
+      "zynwav": "Rejoined and drifted into a car alongside",
+      "Tal7874": "Drifted toward a car alongside"
+     },
+     "label": "At fault: zynwav sev 5, Tal7874 sev 3",
+     "type": "Rejoined and drifted into a car alongside",
+     "txt": "8:59.2: zynwav and Tal7874 touch. Drifted together on the straight.",
+     "pair": [
+      "zynwav",
+      "Tal7874"
+     ]
+    }
+   ],
+   "results": [
+    "zynwav: Came back from 0.75 s off track and moved 1.81 m toward Tal, who was level (overlap 4.2-7.2 m), at 281 km/h; Tal spun, lost 15.8 s and 6 places.",
+    "Tal7874: Moved 0.56 m beyond his expected line toward zynwav; holding his line he misses by 0.58 m. His move mainly hurt himself."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1212-SPA-20&sid=aaf463edecf2bd10",
+   "drv": [
+    {
+     "name": "zynwav",
+     "sevs": [
+      5
+     ],
+     "total": 5,
+     "pts": -5
+    },
+    {
+     "name": "Tal7874",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 5,
+   "ipts": -6,
+   "group": "Both, or only one?",
+   "ask": "Spa, side by side at 281 km/h: Tal7874 drifted about 3 m toward zynwav and was 0.8 m off his expected line, while zynwav steered like his own laps and moved slightly away. Tal spun and lost 15.8 s and 6 places. The steward blamed both, with zynwav carrying more because he had just come back from off track. My call: Tal7874 sev 3, zynwav clear. Both, or only Tal?",
+   "context": "Why I am not sure: zynwav was 0.75 s back from a trip off track, which normally puts the rejoiner at fault. But in the last second the data shows Tal moving across, not zynwav."
+  },
+  {
+   "id": "1212-MEX-11",
+   "race": "12 Dec Mexico",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "Alexowitsh77"
+   ],
+   "drivers": [
+    "Alexowitsh77",
+    "Stepino81"
+   ],
+   "start": "5:33.2",
+   "end": "5:33.2",
+   "ntouch": 1,
+   "type": "Turned in on a car alongside at T2",
+   "conf": "low confidence",
+   "reason": "Alexowitsh, alongside on the outside, turned in on Stepino (moved 0.73 m toward) while Stepino had no room left on the inside (-1.7 m); Stepino slid 86 deg and lost the place. Both expected lines collide, Alexowitsh could have backed out (9.7 m spare): sev 4.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "Alexowitsh77"
+     ],
+     "sev": 4,
+     "persev": {
+      "Alexowitsh77": 4
+     },
+     "pertype": {
+      "Alexowitsh77": "Turned in on a car alongside at T2"
+     },
+     "label": "At fault: Alexowitsh77 sev 4",
+     "type": "Turned in on a car alongside at T2",
+     "txt": "5:33.2: Alexowitsh77 and Stepino81 touch. Turned in on a car alongside at T2.",
+     "pair": [
+      "Alexowitsh77",
+      "Stepino81"
+     ]
+    }
+   ],
+   "results": [
+    "Alexowitsh77: Alexowitsh had been alongside on the outside (overlap 3.4-3.8 m) and turned in (steer 0.56, moved 0.73 m toward) while Stepino on the inside had no room left (-1.7 m to the edge). Stepino slid 86 deg, went off and lost the place. Alexowitsh was on his normal line (steer +0.03 vs own laps), so 4, not 5."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1212-MEX-11&sid=111aff8da3c229c0",
+   "drv": [
+    {
+     "name": "Alexowitsh77",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    }
+   ],
+   "isev": 4,
+   "ipts": -3,
+   "group": "Fault or racing incident?",
+   "ask": "Mexico: Alexowitsh77, on the outside and slightly ahead, turned in, and Stepino81 on the inside slid 86 degrees and lost the place. The steward gave Alexowitsh sev 4 for turning in on him. Alex braked hard and then steered like his own laps, and the expected lines say both stayed within 0.45 m of their lines. Stepino steered less than on his own laps, so he drifted wide toward Alex. My call: racing incident. Fault, or racing incident?",
+   "context": "Why I am not sure: Stepino had no room left on the inside, so even a normal turn-in squeezes him. The question is whether Alex had to leave more space."
+  },
+  {
+   "id": "1212-IMO-08",
+   "race": "12 Dec Imola",
+   "kind": "fault",
+   "call": "both",
+   "atfault": [
+    "niet_Lars123",
+    "Stepino81"
+   ],
+   "drivers": [
+    "Stepino81",
+    "niet_Lars123"
+   ],
+   "start": "3:02.7",
+   "end": "3:03.3",
+   "ntouch": 2,
+   "type": "Late braking vs closing the door",
+   "conf": "low confidence",
+   "reason": "Into T6 niet_Lars123 moved 2.67 m (0.57 m off his expected line) toward Stepino, who was alongside on the inside (overlap 3.5-4.5 m), while Stepino braked 26 % later than his own laps: both, like ZAN-01. Stepino spun (179 deg) and lost 9.7 s and 3 places; the second touch is him already spinning. Input tables were frozen here.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "niet_Lars123",
+      "Stepino81"
+     ],
+     "sev": 4,
+     "persev": {
+      "niet_Lars123": 4,
+      "Stepino81": 3
+     },
+     "pertype": {
+      "niet_Lars123": "Moved into a car alongside under braking",
+      "Stepino81": "Braked too late"
+     },
+     "label": "At fault: niet_Lars123 sev 4, Stepino81 sev 3",
+     "type": "Moved into a car alongside under braking",
+     "txt": "3:02.7: Stepino81 and niet_Lars123 touch. Late braking vs closing the door.",
+     "pair": [
+      "Stepino81",
+      "niet_Lars123"
+     ]
+    },
+    {
+     "v": "light",
+     "who": [],
+     "sev": null,
+     "persev": {},
+     "pertype": {},
+     "label": "Light touch",
+     "type": "",
+     "txt": "3:03.3: Stepino81 and niet_Lars123 touch. Aftermath while spinning.",
+     "pair": [
+      "Stepino81",
+      "niet_Lars123"
+     ]
+    }
+   ],
+   "results": [
+    "niet_Lars123: Moved 2.67 m toward Stepino (0.57 m beyond his expected line) while Stepino was alongside (overlap 3.5-4.5 m); Stepino spun and lost 9.7 s.",
+    "Stepino81: Braked 26 % later than his own laps into T6."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1212-IMO-08&sid=e3141c1e9122ecf6",
+   "drv": [
+    {
+     "name": "niet_Lars123",
+     "sevs": [
+      4
+     ],
+     "total": 4,
+     "pts": -3
+    },
+    {
+     "name": "Stepino81",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 4,
+   "ipts": -4,
+   "group": "Both, or racing incident?",
+   "ask": "Imola into T6: niet_Lars123 on the outside and Stepino81 on the inside were alongside. Stepino braked later than on his own laps, spun and lost 9.7 s. The steward blamed both (sev 4) for Lars moving toward him and Stepino braking 26% late. Lars steered like his own laps, and the expected lines say both stayed within 0.45 m. My call: racing incident. Both, or racing incident?",
+   "context": "Why I am not sure: Stepino's late braking may have made the corner too tight for two cars. The own-lap brake comparison can also be off by about half a second (the recording's lap distance updates only twice a second)."
+  },
+  {
+   "id": "1212-JED-06",
+   "race": "12 Dec Jeddah",
+   "kind": "fault",
+   "call": "fault",
+   "atfault": [
+    "GodRichardfalamo"
+   ],
+   "drivers": [
+    "jardapetarda",
+    "GodRichardfalamo"
+   ],
+   "start": "0:28.0",
+   "end": "0:28.2",
+   "ntouch": 1,
+   "type": "Moved across into a car alongside on the straight",
+   "conf": "low confidence",
+   "reason": "Car jardapetarda was fully alongside (overlap 4.9 m) and held its line (-0.02 m); GodRichardfalamo steered suddenly (+18 % in 0.3 s) and moved 2.3 m into it at 231 km/h. Only he lost time (1.1 s), so sev 3.",
+   "touches": [
+    {
+     "v": "fault",
+     "who": [
+      "GodRichardfalamo"
+     ],
+     "sev": 3,
+     "persev": {
+      "GodRichardfalamo": 3
+     },
+     "pertype": {
+      "GodRichardfalamo": "Moved across into a car alongside"
+     },
+     "label": "At fault: GodRichardfalamo sev 3",
+     "type": "Moved across into a car alongside",
+     "txt": "0:28.0: jardapetarda and GodRichardfalamo touch. Moved across into a car alongside.",
+     "pair": [
+      "jardapetarda",
+      "GodRichardfalamo"
+     ]
+    }
+   ],
+   "results": [
+    "GodRichardfalamo: Sudden steer (+18 %) and 2.3 m move toward Car jardapetarda, which was fully alongside; only cost himself 1.1 s."
+   ],
+   "engine": "",
+   "engdiff": false,
+   "link": "https://gremigaming.github.io/race-stats/all/incidents?id=1212-JED-06&sid=25c64725b436a1f2",
+   "drv": [
+    {
+     "name": "GodRichardfalamo",
+     "sevs": [
+      3
+     ],
+     "total": 3,
+     "pts": -1
+    }
+   ],
+   "isev": 3,
+   "ipts": -1,
+   "group": "Inputs vs lines",
+   "ask": "Jeddah lap 1: GodRichardfalamo and jardapetarda were side by side. GodRichard suddenly unwound his steering toward jarda (+33% in about 0.5 s) and moved 2.3 m across, while jarda steered like his own laps and moved slightly away. GodRichard lost 1.1 s. The steward gave GodRichard sev 3. The expected lines blame jarda (0.7 m off his line). My call: GodRichard sev 3, the same as the steward. Agree?",
+   "context": "Why I am not sure: This is the 7 Dec rule (a sudden steer toward the other car decides it) against the lines, which only see where the cars were. It's lap 1, so jarda's 'line' may be off."
+  }
+ ]
+}
