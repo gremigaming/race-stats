@@ -6660,6 +6660,108 @@
     }
    ]
   },
+  "s-ad4db827": {
+   "key": "98e9a1472db4",
+   "by": "GreMi",
+   "track": "Catalunya",
+   "date": "2026-12-13",
+   "kind": "Lap 1 T1 racing incident all around",
+   "source": "staff change",
+   "verdict": "Racing incident",
+   "severity": 0,
+   "note": "Racing incident all around: QDR_SHW1KS braked later than the rest but still easily made the apex (GreMi 15 Dec)",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_Catalunya_2026_12_13_16_05_16.json|6|contact|1|0"
+   ],
+   "race_file": "Race_Catalunya_2026_12_13_16_05_16.json",
+   "at": "2026-12-15T15:00:00Z",
+   "recording": "2026-12-13_15-56-37_Catalunya_Race.gmtel.gz",
+   "t": 9.9,
+   "cars": [
+    6,
+    8,
+    13,
+    17
+   ],
+   "rulebook": {
+    "verdict": "8 at fault",
+    "rule": "V17"
+   },
+   "contacts": [
+    {
+     "a": 8,
+     "b": 17,
+     "t": 10.0,
+     "x": {
+      "gap": 6.1,
+      "closing": 6,
+      "moved_front": 3.74,
+      "moved_back": -2.7,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 60,
+      "lost": 4,
+      "off": 1,
+      "cars": 4,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "back",
+     "rule": "V17",
+     "front": 17
+    },
+    {
+     "a": 13,
+     "b": 17,
+     "t": 10.3,
+     "x": {
+      "gap": 1.5,
+      "closing": -6,
+      "moved_front": 0.0,
+      "moved_back": 0.0,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 60,
+      "lost": 4,
+      "off": 2,
+      "cars": 4,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 13
+    },
+    {
+     "a": 6,
+     "b": 13,
+     "t": 12.7,
+     "x": {
+      "gap": 11.2,
+      "closing": 60.0,
+      "moved_front": 0.0,
+      "moved_back": -1.83,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 7,
+      "lost": 4,
+      "off": 1,
+      "cars": 4,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 6
+    }
+   ]
+  },
   "s-b5285abb": {
    "key": "3c5d3a3b329c",
    "by": "GreMi",
@@ -7623,6 +7725,17 @@
    "contacts": 159,
    "rulebook": 74,
    "with_precedents": 76,
+   "overrides": 6,
+   "date": "2026-12-15",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 111,
+   "inc_rulebook": 42,
+   "inc_with_precedents": 42,
+   "contacts": 162,
+   "rulebook": 76,
+   "with_precedents": 78,
    "overrides": 6,
    "date": "2026-12-15",
    "rules": "v1.6"
