@@ -107,6 +107,21 @@ Penalty points per driver total severity (GreMi, 29 Nov, option D; the SR settin
 |---|---|---|---|---|---|---|---|---|---|---|
 | points | 0 | -0.5 | -1 | -3 | -5 | -8 | -12 | -18 | -25 | -35 |
 
+### GreMi's 15 Dec rulings: match the call to how bad it really was (newest)
+GreMi corrected six 4 Dec / 13 Dec calls: "sometimes a bit harsh on small incidents and sometimes not hard enough
+on worse incidents". Spread the scale: small stuff lower, really bad stuff higher.
+- Wet track, two cars side by side drifting together a little in difficult conditions = `ri` (1213-MIA2-20, first
+  touch; was Stepino 4).
+- A little tap with no consequence (nobody spun, lost a place or real time) = nothing (1213-MIA2-04; was 3).
+- A driver who only slid a little on an exit into the car alongside = `ri`, not 4 (1204-BRA2-10, hxyden).
+- No real touch and not that bad = sev 3 at most (1204-ABU-05, hxyden; was 4).
+- An avoidable first touch is the toucher's fault: if he did not need to touch the other car there, he is at fault
+  (1204-ABU-08: toni2608 sev 3 for the first touch on hxyden; hxyden's later late-braking touch stays sev 3).
+  Do not call an avoidable first touch a harmless RI just because it was on a straight.
+- A defender who moves under braking is at fault alone; the attacker is not blamed for "not alongside" when he
+  would have made a clean move had the defender held his line (1204-ABU-29: only Ayrton_Senna109, hxyden cleared).
+- Worse incidents (clear intent, a car taken out, big loss) must not be talked down: use the full scale there.
+
 ### GreMi's 9 Dec rule: ghosted cars (newest, wins over everything)
 Driving THROUGH a ghosted car is not a touch, even when the game logged a contact for that pair (it often logs one
 ~0.5-1.4 s before the bodies sink into each other). If two car bodies end up inside each other (centres < 3.5 m

@@ -67,6 +67,10 @@ decides the touch; braking at the driver's own normal brake point is not a brake
 **Ghosted cars (GreMi 9 Dec):** a contact where the two car bodies then sink into each other is a drive-through of a
 ghosted car, not a touch: no fault for that touch, even though the game logged it (STEWARD.md "9 Dec rule").
 
+**Match the call to how bad it was (GreMi 15 Dec):** small stuff lower (wet drifting together = `ri`, a tap with no
+consequence = `none`, no real touch = sev 3 at most), worse stuff not talked down. A defender moving under braking
+is at fault alone; an avoidable first touch is the toucher's fault (STEWARD.md "15 Dec rulings").
+
 Be quick: a call per candidate in under a minute. Judge from the numbers; say so and use `confidence: low`
 when the data cannot show it.
 
