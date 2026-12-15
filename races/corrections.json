@@ -2661,6 +2661,42 @@
         "severity": 3
       },
       "text": "lap 1, with hxyden J14: staff call (Avoidable first touch on hxyden)"
+    },
+    {
+      "type": "incident",
+      "by": "claude (GreMi decision)",
+      "at": "2026-12-15T15:00:00Z",
+      "file": "Race_Catalunya_2026_12_13_16_05_16.json",
+      "learn": true,
+      "owner": true,
+      "blame": null,
+      "lap": 1,
+      "inc": {
+        "t": 1797173855.31,
+        "te": 1797173858.1,
+        "pair": [
+          8,
+          17
+        ],
+        "names": [
+          "Slywhite",
+          "tm swung u"
+        ],
+        "id": "1213-CAT-01",
+        "sid": "e3b4e3c28e56f71b"
+      },
+      "id": "Race_Catalunya_2026_12_13_16_05_16.json|6|contact|1|0",
+      "driver": "QDR_SHW1KS",
+      "car": 6,
+      "pts": 0.0,
+      "was": -3.0,
+      "reason": "Racing incident all around: QDR_SHW1KS braked later than the rest but still easily made the apex (GreMi 15 Dec)",
+      "call": {
+        "kind": "Lap 1 T1 racing incident all around",
+        "fault": "clear",
+        "severity": 3
+      },
+      "text": "Pit Straight, with Fuller020286, tm swung u, Slywhite: staff call (Lap 1 T1 racing incident all around)"
     }
   ]
 }

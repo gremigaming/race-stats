@@ -120,6 +120,8 @@ on worse incidents". Spread the scale: small stuff lower, really bad stuff highe
   Do not call an avoidable first touch a harmless RI just because it was on a straight.
 - A defender who moves under braking is at fault alone; the attacker is not blamed for "not alongside" when he
   would have made a clean move had the defender held his line (1204-ABU-29: only Ayrton_Senna109, hxyden cleared).
+- Lap 1 pack into T1: braking later than the rest is no fault if the driver still easily makes the apex; contact in the
+  bunch there = `ri` all around (1213-CAT-01, QDR_SHW1KS cleared; was sev 5).
 - Worse incidents (clear intent, a car taken out, big loss) must not be talked down: use the full scale there.
 
 ### GreMi's 9 Dec rule: ghosted cars (newest, wins over everything)
