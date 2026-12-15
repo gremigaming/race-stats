@@ -132,9 +132,15 @@ def convert(calls, off, names):
             own = [k for k in contacts if k['at_fault'] and car in k['at_fault']]
             at = max(own, key=lambda k: (k['severity'], -k['t']))['t'] if own else round(t0 + off, 2)
             other = next((x for k in own if k['t'] == at for x in (k['a'], k['b']) if x != car), other)
-            contacts = [k for k in contacts if not (k['at_fault'] == [car])] + [dict(
+            # GreMi, 15 Dec 2026: ALWAYS show every touch of an incident. His other own-fault touches stay as their
+            # own rows with their own severity (never above his total, so his points stay the same: safety_rating
+            # takes the highest); only the worst one becomes the row with his total ('total': 1)
+            for k in contacts:
+                if k['at_fault'] == [car] and k['t'] != at:
+                    k['severity'] = min(k['severity'], sev)
+            contacts = [k for k in contacts if not (k['at_fault'] == [car] and k['t'] == at)] + [dict(
                 a=car, b=other, t=at, rule='AI', severity=sev, at_fault=[car],
-                verdict=f"{names(car)} at fault", why=typ)]
+                verdict=f"{names(car)} at fault", why=typ, total=1)]
         # a shared touch no longer counts for a driver with his own fault row: his own severity is his
         # (3 Dec Spa: Yeetmendab's own 3 lost to the shared touch's 5, GreMi review 4 Dec 2026)
         mine_ = {f[0] for f in faults}

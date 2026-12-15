@@ -138,7 +138,7 @@ def v1_rows(path, names, cols, game_incs):
                 s_ = max([c["severity"] for c in mine] or [sev])
                 r9 = any(c["rule"] == "R9" for c in mine)
                 pts = R9_PTS if r9 else v1_points(s_)
-                why = next((c["why"] for c in mine), inc["why"])
+                why = next((c["why"] for c in mine if c.get("total")), next((c["why"] for c in mine), inc["why"]))
                 rule = "R9" if r9 else (mine[0]["rule"] if mine else inc["rule"])
                 lines[x] = (pts, [f"severity {s_}/10, to blame ({RULE_LABEL.get(rule, rule)}) {pts:g}", why])
             else:
@@ -153,14 +153,15 @@ def v1_rows(path, names, cols, game_incs):
             call = ("not an incident" if c["rule"] == "R1" else " + ".join(fault) + " at fault" if fault else "racing incident")
             dt = round(c["t"] - inc["t0"], 1)
             last = steps[-1] if steps else None
-            if last and set(last["cars"]) == {nm(c["a"]), nm(c["b"])} and last["call"] == call and dt - last["dt"] < 2:
+            # AI steward touches are each judged on their own: all of them show (GreMi, 15 Dec 2026)
+            if c["rule"] != "AI" and last and set(last["cars"]) == {nm(c["a"]), nm(c["b"])} and last["call"] == call and dt - last["dt"] < 2:
                 continue
             steps.append({"dt": dt, "cars": [nm(c["a"]), nm(c["b"])], "call": call, "why": c.get("why") or "",
                           **({"fault": 1, "sev": c.get("severity")} if fault and c.get("severity") else {"fault": 1} if fault else {})})
         # a touch with a fault call is that call only, never also a 'racing incident' row (GreMi, 1 Dec 2026)
         steps = [st for st in steps if st.get("fault") or not any(
             o.get("fault") and set(o["cars"]) == set(st["cars"]) and abs(o["dt"] - st["dt"]) < 0.3 for o in steps)]
-        rows.append({"file": path.split("/")[-1].rsplit("_2026", 1)[0], "pair": pair, "steps": steps[:8], "t": inc["t0"], "t_end": inc["t1"], "sev": word,
+        rows.append({"file": path.split("/")[-1].rsplit("_2026", 1)[0], "pair": pair, "steps": steps[:24], "t": inc["t0"], "t_end": inc["t1"], "sev": word,
                      # the incident's one id and its race's session uid (scripts/telemetry/incident_ids.py, GreMi 1 Dec 2026)
                      "id": inc.get("id"), "sid": data.get("session_uid"),
                      "weather": weather_name(inc.get("weather")), "type": kind_of(inc),

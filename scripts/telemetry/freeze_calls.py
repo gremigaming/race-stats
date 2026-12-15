@@ -42,7 +42,7 @@ FREEZE_V = 3          # bump when restore() changes: every verdict file is redon
 
 INC_KEYS = ("t0", "t1", "lap", "kind", "cars", "roles", "rule", "severity", "verdict", "why", "weather",
             "at_fault", "calls", "precedent", "rulebook", "drivers", "ai", "id")   # id: incident_ids.py   # ai: the AI steward's call (scripts/ai_steward/to_live.py)
-CONTACT_KEYS = ("a", "b", "t", "rule", "severity", "verdict", "why", "at_fault", "precedent", "rulebook")
+CONTACT_KEYS = ("a", "b", "t", "rule", "severity", "verdict", "why", "at_fault", "precedent", "rulebook", "total")
 
 
 def stamp(file):
