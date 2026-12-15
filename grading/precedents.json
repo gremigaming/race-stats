@@ -4847,6 +4847,60 @@
     }
    ]
   },
+  "s-23b9dd8f": {
+   "key": "36da428b449b",
+   "by": "GreMi",
+   "track": "Abu Dhabi",
+   "date": "2026-12-04",
+   "kind": "Avoidable first touch on hxyden",
+   "source": "staff change",
+   "verdict": "hxyden J14 + toni2608 at fault",
+   "severity": 3,
+   "note": "First touch is on toni2608: he did not need to touch hxyden J14 there, severity 3. The second touch (hxyden late braking into T9) stays as judged (GreMi 15 Dec)",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_Abu_Dhabi_2026_12_04_21_13_57.json|12|contact|1|s1796414809.4"
+   ],
+   "race_file": "Race_Abu_Dhabi_2026_12_04_21_13_57.json",
+   "at": "2026-12-15T14:40:00Z",
+   "recording": "2026-12-04_21-05-20_Abu_Dhabi_Race.gmtel.gz",
+   "t": 57.8,
+   "cars": [
+    4,
+    12
+   ],
+   "rulebook": {
+    "verdict": "Not an incident",
+    "rule": "R1"
+   },
+   "contacts": [
+    {
+     "a": 4,
+     "b": 12,
+     "t": 46.1,
+     "x": {
+      "gap": 4.5,
+      "closing": 20,
+      "moved_front": 0.0,
+      "moved_back": 0.47,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 6,
+      "lost": 1,
+      "off": 0,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "both",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 12
+    }
+   ]
+  },
   "s-256fca0f": {
    "key": "71e3a6a2953a",
    "by": "GreMi",
@@ -4924,6 +4978,60 @@
      "rulebook": "none",
      "rule": "V17",
      "front": 2
+    }
+   ]
+  },
+  "s-28b9f5eb": {
+   "key": "28c7cf92c221",
+   "by": "GreMi",
+   "track": "Abu Dhabi",
+   "date": "2026-12-04",
+   "kind": "Moved across toward a car alongside, no real touch",
+   "source": "staff change",
+   "verdict": "hxyden J14 at fault",
+   "severity": 3,
+   "note": "Severity 3 is enough: no real touch and not that bad (GreMi 15 Dec)",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_Abu_Dhabi_2026_12_04_21_13_57.json|4|contact|1|0"
+   ],
+   "race_file": "Race_Abu_Dhabi_2026_12_04_21_13_57.json",
+   "at": "2026-12-15T14:40:00Z",
+   "recording": "2026-12-04_21-05-20_Abu_Dhabi_Race.gmtel.gz",
+   "t": 15.1,
+   "cars": [
+    4,
+    13
+   ],
+   "rulebook": {
+    "verdict": "4 at fault",
+    "rule": "V17"
+   },
+   "contacts": [
+    {
+     "a": 4,
+     "b": 13,
+     "t": 15.2,
+     "x": {
+      "gap": 1.0,
+      "closing": 10,
+      "moved_front": 3.11,
+      "moved_back": -0.4,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 8,
+      "lost": 0,
+      "off": 0,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "front",
+     "rulebook": "front",
+     "rule": "V17",
+     "front": 4
     }
    ]
   },
@@ -5033,6 +5141,84 @@
      "rulebook": "no",
      "rule": "R1",
      "front": 8
+    }
+   ]
+  },
+  "s-3fea8714": {
+   "key": "b421dccc1e78",
+   "by": "GreMi",
+   "track": "2 Brazil",
+   "date": "2026-12-04",
+   "kind": "Racing incident, slid a little on exit",
+   "source": "staff change",
+   "verdict": "Racing incident",
+   "severity": 0,
+   "note": "Racing incident: hxyden J14 slid a little on the T10 exit, not enough for a severity 4 (GreMi 15 Dec)",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_2_Brazil_2026_12_04_21_32_17.json|1|contact|1|0"
+   ],
+   "race_file": "Race_2_Brazil_2026_12_04_21_32_17.json",
+   "at": "2026-12-15T14:40:00Z",
+   "recording": "2026-12-04_21-23-14_Brazil_Race2.gmtel.gz",
+   "t": 70.2,
+   "cars": [
+    1,
+    4,
+    10
+   ],
+   "rulebook": {
+    "verdict": "Not an incident",
+    "rule": "R1"
+   },
+   "contacts": [
+    {
+     "a": 4,
+     "b": 10,
+     "t": 55.0,
+     "x": {
+      "gap": 6.9,
+      "closing": 23,
+      "moved_front": -2.31,
+      "moved_back": 1.71,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 13,
+      "lost": 1,
+      "off": 0,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 4
+    },
+    {
+     "a": 1,
+     "b": 10,
+     "t": 66.8,
+     "x": {
+      "gap": 5.1,
+      "closing": 4,
+      "moved_front": -2.68,
+      "moved_back": 4.63,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 21,
+      "lost": 3,
+      "off": 0,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 1
     }
    ]
   },
@@ -5628,6 +5814,60 @@
     }
    ]
   },
+  "s-7328ad87": {
+   "key": "af3a9717cad0",
+   "by": "GreMi",
+   "track": "Abu Dhabi",
+   "date": "2026-12-04",
+   "kind": "Defender moved under braking",
+   "source": "staff change",
+   "verdict": "Ayrton_Senna109 at fault",
+   "severity": 4,
+   "note": "Only on Ayrton_Senna109: if he had not moved under braking, hxyden J14 would have made a good move (GreMi 15 Dec)",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_Abu_Dhabi_2026_12_04_21_13_57.json|4|contact|5|0"
+   ],
+   "race_file": "Race_Abu_Dhabi_2026_12_04_21_13_57.json",
+   "at": "2026-12-15T14:40:00Z",
+   "recording": "2026-12-04_21-05-20_Abu_Dhabi_Race.gmtel.gz",
+   "t": 429.9,
+   "cars": [
+    4,
+    8
+   ],
+   "rulebook": {
+    "verdict": "8 at fault",
+    "rule": "V17"
+   },
+   "contacts": [
+    {
+     "a": 4,
+     "b": 8,
+     "t": 429.9,
+     "x": {
+      "gap": 4.5,
+      "closing": 18,
+      "moved_front": -4.11,
+      "moved_back": 3.7,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 25,
+      "lost": 3,
+      "off": 0,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "back",
+     "rulebook": "back",
+     "rule": "V17",
+     "front": 4
+    }
+   ]
+  },
   "s-74265590": {
    "key": "9addf316d737",
    "by": "GreMi",
@@ -5703,6 +5943,84 @@
      "rulebook": "front",
      "rule": "V16",
      "front": 6
+    }
+   ]
+  },
+  "s-744c23bd": {
+   "key": "459a7be0f529",
+   "by": "GreMi",
+   "track": "2 Miami",
+   "date": "2026-12-13",
+   "kind": "Wet, drifted together side by side",
+   "source": "staff change",
+   "verdict": "jasonri12 at fault",
+   "severity": 4,
+   "note": "Racing incident: wet track, Stepino81 and Slywhite drifted together a little in difficult conditions (GreMi 15 Dec). The second touch (jasonri12 into Slywhite) stays.",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_2_Miami_2026_12_13_17_07_10.json|4|contact|3|0"
+   ],
+   "race_file": "Race_2_Miami_2026_12_13_17_07_10.json",
+   "at": "2026-12-15T14:40:00Z",
+   "recording": "2026-12-13_16-56-01_Miami_Race2.gmtel.gz",
+   "t": 277.0,
+   "cars": [
+    1,
+    4,
+    16
+   ],
+   "rulebook": {
+    "verdict": "4 at fault",
+    "rule": "V17"
+   },
+   "contacts": [
+    {
+     "a": 1,
+     "b": 4,
+     "t": 277.1,
+     "x": {
+      "gap": 0.9,
+      "closing": -11,
+      "moved_front": 3.87,
+      "moved_back": -0.53,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 7,
+      "lost": 1,
+      "off": 1,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "front",
+     "rule": "V17",
+     "front": 4
+    },
+    {
+     "a": 1,
+     "b": 16,
+     "t": 279.9,
+     "x": {
+      "gap": 8.5,
+      "closing": 30,
+      "moved_front": 3.66,
+      "moved_back": -0.46,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 6,
+      "lost": 1,
+      "off": 0,
+      "cars": 3,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "back",
+     "rulebook": "none",
+     "rule": "V17",
+     "front": 1
     }
    ]
   },
@@ -5923,6 +6241,60 @@
      "rulebook": "front",
      "rule": "V16",
      "front": 11
+    }
+   ]
+  },
+  "s-8b3cc55a": {
+   "key": "032f5c72196d",
+   "by": "GreMi",
+   "track": "2 Miami",
+   "date": "2026-12-13",
+   "kind": "Little tap, no consequence",
+   "source": "staff change",
+   "verdict": "Racing incident",
+   "severity": 0,
+   "note": "Just a little tap with no consequence, no incident (GreMi 15 Dec)",
+   "who": [
+    "claude (GreMi decision)"
+   ],
+   "changes": [
+    "Race_2_Miami_2026_12_13_17_07_10.json|4|contact|1|0"
+   ],
+   "race_file": "Race_2_Miami_2026_12_13_17_07_10.json",
+   "at": "2026-12-15T14:40:00Z",
+   "recording": "2026-12-13_16-56-01_Miami_Race2.gmtel.gz",
+   "t": 16.1,
+   "cars": [
+    4,
+    18
+   ],
+   "rulebook": {
+    "verdict": "Not an incident",
+    "rule": "R1"
+   },
+   "contacts": [
+    {
+     "a": 4,
+     "b": 18,
+     "t": 16.3,
+     "x": {
+      "gap": 6.2,
+      "closing": 18,
+      "moved_front": 6.0,
+      "moved_back": -2.4,
+      "rejoin_front": 0.0,
+      "rejoin_back": 0.0,
+      "slide": 11,
+      "lost": 1,
+      "off": 0,
+      "cars": 2,
+      "reaction": 0.0,
+      "aftermath": 0.0
+     },
+     "label": "none",
+     "rulebook": "no",
+     "rule": "R1",
+     "front": 4
     }
    ]
   },
@@ -7242,6 +7614,17 @@
    "with_precedents": 71,
    "overrides": 5,
    "date": "2026-12-10",
+   "rules": "v1.6"
+  },
+  {
+   "incidents": 110,
+   "inc_rulebook": 42,
+   "inc_with_precedents": 42,
+   "contacts": 159,
+   "rulebook": 74,
+   "with_precedents": 76,
+   "overrides": 6,
+   "date": "2026-12-15",
    "rules": "v1.6"
   }
  ]
