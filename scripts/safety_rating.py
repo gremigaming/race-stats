@@ -632,6 +632,33 @@ def same_call(incs, items):
             text = it.get("text") or ""
             call = text.split(": ", 1)[1] if ": " in text and not text.startswith("severity") else text
             e["lines"][n] = [it["pts"], call]
+            if it.get("staff"):
+                staff_steps(e, n, it)
+
+
+def staff_steps(e, n, it):
+    """GreMi, 15 Dec 2026: always show all touches, also as staff changed them. A driver staff cleared is no longer
+    'at fault' in the touch list; a touch staff added (a missed one, #1213-MEX-14) gets its own row."""
+    steps = e.setdefault("steps", [])
+    why = re.split(r"(?<=[.;])\s", str(it.get("staff") or "changed by staff"))[0][:160]
+    kind = f"Staff call: {why}"
+    if it["pts"] >= 0:
+        for st in steps:
+            if st.get("call") == f"{n} at fault":
+                st.update(call="racing incident", why=kind); st.pop("fault", None); st.pop("sev", None)
+        return
+    t0, t = (e.get("inc") or {}).get("t"), it["inc"].get("t")
+    dt = round(t - t0, 1) if t0 is not None and t is not None else 0.0
+    m = re.match(r"^severity (\d+)/10", (e["lines"].get(n) or [0, ""])[1])
+    sev = {"sev": int(m.group(1))} if m else {}
+    near = [st for st in steps if n in st.get("cars", []) and abs(st["dt"] - dt) < 0.3]
+    if near:   # the touch is there: it now carries the staff call
+        st = next((x for x in near if x.get("call") == f"{n} at fault"), near[0])
+        st.update(call=f"{n} at fault", why=kind, fault=1, **sev)
+        return
+    other = next((x for x in e.get("names", []) if x != n), "")
+    steps.append({"dt": dt, "cars": [n, other], "call": f"{n} at fault", "why": kind, "fault": 1, **sev})
+    steps.sort(key=lambda st: st["dt"])
 
 
 def apply_staff(name, items, car, is_race, would):
