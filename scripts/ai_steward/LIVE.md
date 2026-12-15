@@ -70,6 +70,7 @@ ghosted car, not a touch: no fault for that touch, even though the game logged i
 **Match the call to how bad it was (GreMi 15 Dec):** small stuff lower (wet drifting together = `ri`, a tap with no
 consequence = `none`, no real touch = sev 3 at most), worse stuff not talked down. A defender moving under braking
 is at fault alone; an avoidable first touch is the toucher's fault (STEWARD.md "15 Dec rulings").
+A flat-out corner (no braking, e.g. Mexico Esses) is a corner, never a "straight": steering there is normal, check own laps.
 
 Be quick: a call per candidate in under a minute. Judge from the numbers; say so and use `confidence: low`
 when the data cannot show it.

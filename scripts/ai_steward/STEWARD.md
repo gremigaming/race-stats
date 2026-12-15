@@ -122,6 +122,8 @@ on worse incidents". Spread the scale: small stuff lower, really bad stuff highe
   would have made a clean move had the defender held his line (1204-ABU-29: only Ayrton_Senna109, hxyden cleared).
 - Lap 1 pack into T1: braking later than the rest is no fault if the driver still easily makes the apex; contact in the
   bunch there = `ri` all around (1213-CAT-01, QDR_SHW1KS cleared; was sev 5).
+- A corner you take flat (no braking, like the Mexico Esses) is still a CORNER, not a straight. Steering there is the
+  normal line: compare it with the driver's own laps at that spot before calling a swerve (1213-MEX-08).
 - Worse incidents (clear intent, a car taken out, big loss) must not be talked down: use the full scale there.
 
 ### GreMi's 9 Dec rule: ghosted cars (newest, wins over everything)
