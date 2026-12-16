@@ -13,3 +13,15 @@ Download: https://github.com/gremigaming/race-stats/releases/tag/desktop
   PC will go.
 - `main.cjs`: the Electron window. Lets live and replay data through for the app.
 - `.github/workflows/desktop.yml` builds it on every change in `desktop/`.
+
+## Claude app version (`desktop/claude/`)
+
+GridMi as a Claude app (artifact "GridMi", installed from the Claude desktop
+app). `build.sh` builds the same site with relative paths and an in-memory
+router (`VITE_CLAUDE_APP=true`), adds `bridge.js` and writes `out/`.
+`bridge.js` loads everything from other addresses through curl.exe on the PC
+(Claude app pages may not reach the internet themselves), keeps race files in
+`%USERPROFILE%\GridMi\cache`, and gets site files the app doesn't carry
+(league data, track images) from the website. Publish `out/` (minus
+`trackmaps/`) to the artifact; `app-files.json` must list exactly the
+uploaded files.

@@ -9,9 +9,13 @@ export default defineConfig(({ mode }) => {
   const devServerPort = resolveDevServerPort();
   const rawBase = env.VITE_BASE_PATH || "/";
   const leadingSlashBase = rawBase.startsWith("/") ? rawBase : `/${rawBase}`;
-  const base = leadingSlashBase.endsWith("/")
-    ? leadingSlashBase
-    : `${leadingSlashBase}/`;
+  // "./" = relative paths, for the Claude app build (desktop/claude).
+  const base =
+    rawBase === "./"
+      ? "./"
+      : leadingSlashBase.endsWith("/")
+        ? leadingSlashBase
+        : `${leadingSlashBase}/`;
 
   return {
     base,
