@@ -23,6 +23,7 @@ import {
 import { loadLeagueJson } from "../../league/liveData";
 import { viewerQuery, watchTime } from "../incidents/data";
 import { cn } from "../../utils/cn";
+import { EditItemPoints } from "../staff/StaffEdit";
 
 /**
  * The incidents of one driver in one race: every collision they were part of (also the ones
@@ -335,6 +336,7 @@ function IncidentCard({ inc, driver }: { inc: RaceIncident; driver: string }) {
                     <span className="w-9 shrink-0 text-right font-mono text-zinc-300">
                       {signedHalf(s.item?.pts ?? 0)}
                     </span>
+                    <EditItemPoints item={s.item} driver={s.name} />
                   </div>
                   <p className="text-zinc-400">{cap(why)}</p>
                   {s.item?.staff != null && (

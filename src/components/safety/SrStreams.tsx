@@ -27,6 +27,8 @@ import { toSlug } from "../../utils/parseFilename";
 import { sessionPath } from "../../utils/routes";
 import { viewerQuery } from "../incidents/data";
 import { cap, focusMatch, splitText, useRaceIncidents, verdict, type RaceIncident } from "./RaceIncidents";
+import { EditItemPoints } from "../staff/StaffEdit";
+import { canEdit } from "../../league/appEdits";
 
 /**
  * The Streams tab of the personal SR page (GreMi picked option C, 1 Dec 2026): a big date bar with
@@ -587,6 +589,7 @@ function RacePanel({
               <i className="size-1.5 rounded-full bg-emerald-400" />
               {cap(it.text.split(/[:(,]/)[0].trim())}
               <b className="font-mono font-normal text-emerald-300">+{f1(it.pts)}</b>
+              <EditItemPoints item={it} driver={driver} className="size-5" />
             </span>
           ))}
         </div>
@@ -669,6 +672,7 @@ function Drawer({
   const { formulaKey } = useParams<{ formulaKey: string }>();
   const { scopeKey } = useTelemetry();
   const scope = formulaKey ?? scopeKey ?? "all";
+  const { league } = useTelemetry();
   const [copied, setCopied] = useState(false);
   const closeFn = useRef(onClose);
   closeFn.current = onClose;
@@ -761,7 +765,12 @@ function Drawer({
             </div>
           )}
           <div className="grid gap-2">
-            {canProtest && mine?.id && (
+            {canEdit() && mine?.id && row.kind !== "contact" && (
+              <div className="flex items-center justify-center gap-2 rounded-lg bg-white/[0.04] py-2 text-sm text-zinc-300">
+                Change these points <EditItemPoints item={mine} driver={league?.safety.get(me)?.name ?? me} />
+              </div>
+            )}
+            {canProtest && mine?.id && !canEdit() && (
               <a
                 href={`${STAFF_URL}/protest?item=${encodeURIComponent(mine.id)}`}
                 target="_blank"
@@ -805,6 +814,7 @@ function Drawer({
                         <span className="ml-auto font-mono text-sm text-zinc-300">
                           {isMe ? (info.cost > 0 ? `−${f1(info.cost)}` : "±0.0") : signedHalf(s.item?.pts ?? 0)}
                         </span>
+                        <EditItemPoints item={s.item} driver={s.name} />
                       </div>
                       {!isMe && s.item && <p className="mt-0.5 text-xs text-zinc-500">{cap(plainWhy(splitText(s.item.text).why))}</p>}
                       {!isMe && s.item?.staff != null && (

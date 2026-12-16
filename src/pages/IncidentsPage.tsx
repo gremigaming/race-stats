@@ -13,6 +13,9 @@ import type { MapPin } from "../viewer/scene";
 import { driverKey } from "../league/league";
 import { SEV_CLASS_META, sevClass, sevPoints, srNum, srSettings, type SrSettings } from "../league/safety";
 import { useTelemetry } from "../context/TelemetryContext";
+import { AddPoints, EditItemPoints } from "../components/staff/StaffEdit";
+import { canEdit } from "../league/appEdits";
+import type { SafetyItem } from "../league/safety";
 
 /**
  * The incident viewer (GreMi, 5 Nov 2026): every incident, easy to find. A race's full track with
@@ -916,6 +919,7 @@ export function IncidentsPage() {
                   )}
                 </div>
               )}
+              {cardOpen && canEdit() && <StaffIncidentPoints row={open} />}
               {/* GreMi, 16 Nov 2026: an incident with more than one contact lists them all, so a small tap
                   before the real crash is not taken for the incident; click one to jump to it */}
               {cardOpen && open.steps && open.steps.length > 1 && (
@@ -1109,5 +1113,44 @@ function CtlButton({ onClick, children }: { onClick: () => void; children: React
     <button type="button" onClick={onClick} className="flex h-8 items-center gap-1.5 rounded-md bg-white/10 px-3 text-sm font-medium text-zinc-100 hover:bg-white/15">
       {children}
     </button>
+  );
+}
+
+
+/** GridMi app (GreMi, 16 Dec 2026): each driver's SR points for this incident, changeable right here. */
+function StaffIncidentPoints({ row }: { row: Row }) {
+  const { league } = useTelemetry();
+  if (!row.file) return null;
+  const items = new Map<string, SafetyItem>();
+  for (const d of league?.safetyData?.drivers ?? []) {
+    for (const s of d.sessions) {
+      if (s.file !== row.file) continue;
+      for (const it of s.items) if (row.code && it.inc?.id === row.code) items.set(driverKey(d.name), it);
+    }
+  }
+  return (
+    <div className="mt-2 rounded-lg bg-white/[0.04] px-3 py-2 text-xs md:text-sm">
+      <div className="mb-1 text-[10px] uppercase tracking-wide text-zinc-500">SR points for this incident</div>
+      {row.names.map((name, i) => {
+        const it = items.get(driverKey(name));
+        return (
+          <div key={name} className="flex items-center gap-2 py-0.5">
+            <span className="min-w-0 flex-1 truncate text-zinc-200">{name}</span>
+            <span className={`font-mono ${it && it.pts < 0 ? "text-red-300" : "text-zinc-500"}`}>{it ? srNum(it.pts) : "0"}</span>
+            {it ? (
+              <EditItemPoints item={it} driver={name} />
+            ) : (
+              <AddPoints
+                file={row.file!}
+                car={row.cars[i]}
+                driver={name}
+                lap={row.inc.lap ?? null}
+                about={`Incident ${row.code ?? ""} with ${row.names.filter((n) => n !== name).join(", ")}`.trim()}
+              />
+            )}
+          </div>
+        );
+      })}
+    </div>
   );
 }

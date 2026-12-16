@@ -37,6 +37,7 @@ import {
   tableRowClass,
 } from "./ui/table";
 import { formatPenaltySummary } from "../utils/raceControl";
+import { EditResult } from "./staff/StaffEdit";
 
 interface RaceResultsTableProps {
   session: TelemetrySession;
@@ -419,6 +420,7 @@ export function RaceResultsTable({
                         />
                         <span>{entry.name}</span>
                         <PenaltyBadge penalties={penalties} />
+                        <EditResult session={session} name={entry.name} />
                       </span>
                     </td>
                     <td
@@ -634,6 +636,7 @@ export function RaceResultsTable({
                       />
                       <span>{d["driver-name"]}</span>
                       <PenaltyBadge penalties={penalties} />
+                      <EditResult session={session} name={d["driver-name"]} />
                     </span>
                   </td>
                   <td
