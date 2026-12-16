@@ -166,12 +166,17 @@ Invoke-WebRequest -UseBasicParsing -Headers $h -Uri "https://api.github.com/repo
       }
       await d.fs.rm(zip).catch(() => {});
     }
-    const zip = `${hubDir}\\gridmi-hub.zip.new`;
+    const zip = `${hubDir}\\gridmi-hub-new.zip`; // Expand-Archive only takes names ending in .zip
     const r = await d.childProcess.exec(`curl.exe -sSfL -o ${quote(zip)} ${quote(HUB_ZIP)}`, { timeout: 120000 });
     if (r.code === 0) {
+      // unpack next to the old copy and swap only when that worked, so a bad download never breaks it
       const code = `${hubDir}\\code`;
-      await psRun(`Remove-Item -Recurse -Force -LiteralPath '${code.replace(/'/g, "''")}' -ErrorAction SilentlyContinue`).catch(() => {});
-      if ((await unzip(zip, code)).code !== 0) addLog("hub", "Couldn't unpack the hub update, using the copy already here.");
+      const q = (x) => x.replace(/'/g, "''");
+      const u = await unzip(zip, `${code}.new`);
+      if (u.code === 0) {
+        const sw = await psRun(`Remove-Item -Recurse -Force -LiteralPath '${q(code)}' -ErrorAction SilentlyContinue; Rename-Item -LiteralPath '${q(code)}.new' -NewName 'code'`);
+        if (sw.code !== 0) addLog("hub", `Couldn't swap in the hub update: ${String(sw.stderr || "").trim().split("\n")[0]}`);
+      } else addLog("hub", `Couldn't unpack the hub update: ${String(u.stderr || u.stdout || "").trim().split("\n")[0] || "unknown error"}`);
       await d.fs.rm(zip).catch(() => {});
     } else addLog("hub", "Couldn't update the hub from GitHub, using the copy already here.");
     if (!(await d.fs.exists(`${hubDir}\\code\\gridmi_hub.py`).catch(() => false))) {
