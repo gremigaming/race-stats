@@ -35,7 +35,7 @@ import { IncidentPip, StartLights, TvStrip } from "../viewer/broadcast";
 import { DriverCard } from "../viewer/DriverCard";
 import { Director } from "../viewer/director";
 import { useLeagueCalls, viewerIncidents } from "../components/incidents/data";
-import { isMajor, loadManifest, startedMs, type RaceIncident, type RaceManifest } from "../viewer/format";
+import { isMajor, loadManifest, RACE_SOURCES, startedMs, type RaceIncident, type RaceManifest } from "../viewer/format";
 import { HIGHLIGHT_META, raceHighlights, type Highlight } from "../viewer/highlights";
 import { HighlightsPanel } from "../viewer/HighlightsPanel";
 import type { SurfacePick, TimePick } from "../viewer/look";
@@ -140,7 +140,8 @@ export function RaceViewerPage() {
   );
 }
 
-// /obs options: ?race=<uid> shows one race, ?tower=0 hides the timing tower, ?delay=0.3 (live.ts) sets how far behind the game it plays.
+// /obs options: ?race=<uid> shows one race, ?demo plays the newest race when nothing is live,
+// ?follow=<name> (default GreMi; 0 = broadcast camera), ?rotate=0 (north up), ?tower=0 hides the timing tower, ?delay=0.3 (live.ts) sets how far behind the game it plays.
 const OBS_TOWER = new URLSearchParams(location.search).get("tower") !== "0";
 
 /**
@@ -152,11 +153,23 @@ export function ObsPage() {
   const sessions = useLiveSessions();
   const [race, setRace] = useState<{ manifest: RaceManifest; base: string } | null>(null);
   // ?race=<uid> shows that race instead (to set the source up in OBS when nothing is live)
-  const forced = new URLSearchParams(location.search).get("race");
-  const newest = useMemo(
-    () => forced ?? [...sessions].sort((a, b) => b.started.localeCompare(a.started))[0]?.uid ?? null,
-    [sessions, forced],
-  );
+  // ?demo: when nothing is live, play the newest finished race
+  const params = new URLSearchParams(location.search);
+  const [demo, setDemo] = useState<string | null>(null);
+  useEffect(() => {
+    if (!params.has("demo")) return;
+    fetch(`${RACE_SOURCES[0]}index.json`, { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { races?: { uid: string; started: string }[] } | null) => {
+        const latest = [...(d?.races ?? [])].sort((a, b) => b.started.localeCompare(a.started))[0];
+        if (latest) setDemo(latest.uid);
+      })
+      .catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const forced = params.get("race");
+  const live = [...sessions].sort((a, b) => b.started.localeCompare(a.started))[0]?.uid ?? null;
+  const newest = forced ?? live ?? demo;
   useEffect(() => {
     document.documentElement.style.background = "transparent";
     document.body.style.background = "transparent";
@@ -487,6 +500,18 @@ function Viewer({
       setFollowed([...cars]);
     };
     s.tv();
+    if (obs) {
+      // OBS: follow GreMi (or ?follow=<name>; ?follow=0 keeps the broadcast camera), car pointing up (?rotate=0: north up)
+      const q = new URLSearchParams(location.search);
+      const want = (q.get("follow") ?? "gremi").toLowerCase();
+      const car = want === "0" ? undefined : Object.entries(initial.cars).find(([, c]) => c.name.toLowerCase().includes(want))?.[0];
+      if (car !== undefined) {
+        const rotate = q.get("rotate") !== "0";
+        s.autoRotate = rotate;
+        setAutoRotate(rotate);
+        s.follow([Number(car)]);
+      }
+    }
     scene.current = s;
     const mapTimer = window.setInterval(() => {
       const v = performance.now() > mapGiveUp ? 1 : s.mapProgress();
@@ -696,6 +721,17 @@ function Viewer({
       else s.tv();
     } else s.follow([...cur, car]);
   };
+  // OBS with a finished race (?race= or ?demo): play it from the start, over and over
+  useEffect(() => {
+    if (!obs || !manifest.finished) return;
+    const timer = window.setInterval(() => {
+      if (!play.current.playing) {
+        play.current.t = start;
+        toggle();
+      }
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [obs, manifest.finished, start, toggle]);
   const setAuto = (on: boolean) => {
     setAutoRotate(on);
     if (scene.current) scene.current.autoRotate = on;
