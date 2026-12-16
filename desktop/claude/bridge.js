@@ -275,6 +275,28 @@
     return viaPC(where, method, headers, init.signal || req?.signal);
   };
 
+  // ---------- background workers (race replay chunks)
+  // A worker's own requests can't go through the PC, so a message asking a
+  // worker to load {url} gets the bytes downloaded here first, as {buf}.
+  const NativeWorker = window.Worker;
+  window.Worker = class extends NativeWorker {
+    postMessage(data, transfer) {
+      if (data && typeof data === "object" && typeof data.url === "string" && !data.buf) {
+        const send = (extra) => super.postMessage({ ...data, ...extra }, extra.buf ? [extra.buf] : []);
+        target(new URL(data.url, location.href))
+          .then(async (where) => {
+            if (!where) return send({});
+            const r = await viaPC(where, "GET", new Headers());
+            if (!r.ok) return send({ error: String(r.status) });
+            send({ buf: await r.arrayBuffer() });
+          })
+          .catch((e) => send({ error: String(e) }));
+        return;
+      }
+      return transfer === undefined ? super.postMessage(data) : super.postMessage(data, transfer);
+    }
+  };
+
   // ---------- pictures from other addresses (flags, track photos)
   const pictures = new Map();
   async function picture(src) {

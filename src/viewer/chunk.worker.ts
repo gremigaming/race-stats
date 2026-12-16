@@ -3,10 +3,14 @@ import { decodeChunk, type Chunk } from "./format";
 
 const ctx = self as unknown as Worker;
 
-async function load(url: string): Promise<ArrayBuffer> {
-  const r = await fetch(url);
-  if (!r.ok) throw new Error(`${r.status}`);
-  let buf = await r.arrayBuffer();
+async function load(url: string, given?: ArrayBuffer): Promise<ArrayBuffer> {
+  let buf: ArrayBuffer;
+  if (given) buf = given; // already downloaded (the Claude app fetches through the PC)
+  else {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(`${r.status}`);
+    buf = await r.arrayBuffer();
+  }
   const head = new Uint8Array(buf, 0, 2);
   // R2 serves chunks with Content-Encoding gzip (the browser unpacks them); this site serves the raw .gz bytes
   if (head[0] === 0x1f && head[1] === 0x8b) {
@@ -16,10 +20,11 @@ async function load(url: string): Promise<ArrayBuffer> {
   return buf;
 }
 
-ctx.onmessage = async (e: MessageEvent<{ id: number; url: string }>) => {
-  const { id, url } = e.data;
+ctx.onmessage = async (e: MessageEvent<{ id: number; url: string; buf?: ArrayBuffer; error?: string }>) => {
+  const { id, url, buf, error } = e.data;
   try {
-    const chunk: Chunk = decodeChunk(await load(url));
+    if (error) throw new Error(error);
+    const chunk: Chunk = decodeChunk(await load(url, buf));
     ctx.postMessage({ id, chunk }, [chunk.t.buffer as ArrayBuffer]);
   } catch (err) {
     ctx.postMessage({ id, error: String(err) });
