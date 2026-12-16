@@ -100,6 +100,9 @@ const TrackProgressPage = lazy(() =>
     default: module.TrackProgressPage,
   })),
 );
+const ObsPage = lazy(() =>
+  import("./pages/RaceViewerPage").then((module) => ({ default: module.ObsPage })),
+);
 const RaceViewerPage = lazy(() =>
   import("./pages/RaceViewerPage").then((module) => ({
     default: module.RaceViewerPage,
@@ -442,6 +445,14 @@ if (appVersion) {
 }
 
 export function App() {
+  // The OBS overlay needs only the live race: skip loading the whole league for it
+  const { pathname } = useLocation();
+  if (/\/obs\/?$/.test(pathname))
+    return (
+      <Suspense fallback={null}>
+        <ObsPage />
+      </Suspense>
+    );
   return (
     <TelemetryProvider>
       <AppRoutes />

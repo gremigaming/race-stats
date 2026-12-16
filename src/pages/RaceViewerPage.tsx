@@ -26,7 +26,7 @@ import {
   type ReactNode,
 } from "react";
 import { useParams } from "react-router-dom";
-import { useTelemetry } from "../context/TelemetryContext";
+import { useTelemetryOptional } from "../context/TelemetryContext";
 import { useBackNavigation } from "../hooks/useBackNavigation";
 import { LoadingSpinner } from "../components/ui/LoadingSpinner";
 import { driverKey, RACE_POINTS } from "../league/league";
@@ -44,7 +44,7 @@ import { bits, RaceScene, type CameraMode } from "../viewer/scene";
 import { Empty, PointsPanel, SafetyPanel, Sidebar, StatsPanel, type SafetyRow, type SideTab, type StatsRow } from "../viewer/sidebar";
 import { readShared, ShareMenu } from "../viewer/share";
 import { ChunkStore, type CarState } from "../viewer/store";
-import { useLiveFeed } from "../viewer/live";
+import { useLiveFeed, useLiveSessions } from "../viewer/live";
 import { GoLive, LiveNow } from "../viewer/LiveTab";
 import { TimingTower, type TowerRow } from "../viewer/tower";
 
@@ -140,6 +140,50 @@ export function RaceViewerPage() {
   );
 }
 
+// /obs options: ?race=<uid> shows one race, ?tower=0 hides the timing tower, ?delay=0.3 (live.ts) sets how far behind the game it plays.
+const OBS_TOWER = new URLSearchParams(location.search).get("tower") !== "0";
+
+/**
+ * OBS browser source (/obs): always shows the race that is live right now on the live server, in the
+ * broadcast camera, without buttons or panels. Empty (transparent) between races; the last race stays
+ * up for a minute after its flag. Add it in OBS as a Browser source, e.g. 1920x1080.
+ */
+export function ObsPage() {
+  const sessions = useLiveSessions();
+  const [race, setRace] = useState<{ manifest: RaceManifest; base: string } | null>(null);
+  // ?race=<uid> shows that race instead (to set the source up in OBS when nothing is live)
+  const forced = new URLSearchParams(location.search).get("race");
+  const newest = useMemo(
+    () => forced ?? [...sessions].sort((a, b) => b.started.localeCompare(a.started))[0]?.uid ?? null,
+    [sessions, forced],
+  );
+  useEffect(() => {
+    document.documentElement.style.background = "transparent";
+    document.body.style.background = "transparent";
+  }, []);
+  useEffect(() => {
+    if (!newest) {
+      // keep the finished race on screen for a minute, then clear
+      const t = window.setTimeout(() => setRace(null), 60_000);
+      return () => window.clearTimeout(t);
+    }
+    if (race?.manifest.uid === newest) return;
+    let alive = true;
+    const load = () =>
+      loadManifest(newest).then((r) => {
+        if (!alive) return;
+        if (r) setRace(r);
+        else window.setTimeout(load, 2000); // the manifest can trail the live list by a moment
+      });
+    load();
+    return () => {
+      alive = false;
+    };
+  }, [newest, race?.manifest.uid]);
+  if (!race) return null;
+  return <Viewer key={race.manifest.uid} manifest={race.manifest} base={race.base} back="/" onBack={() => {}} obs />;
+}
+
 function Shell({
   onBack,
   children,
@@ -183,11 +227,14 @@ function Viewer({
   base,
   back,
   onBack,
+  obs = false,
 }: {
   manifest: RaceManifest;
   base: string;
   back: string;
   onBack: () => void;
+  /** OBS overlay (/obs): only the map, timing tower and start lights; no buttons or panels. */
+  obs?: boolean;
 }) {
   const [manifest, setManifest] = useState(initial);
   const host = useRef<HTMLDivElement>(null);
@@ -233,7 +280,7 @@ function Viewer({
     });
   /** Everything hidden but the map and the player bar (H). */
   const [clean, setClean] = useState(false);
-  const { league } = useTelemetry();
+  const league = useTelemetryOptional()?.league;
   const [liveries, setLiveries] = useState<Record<string, Livery>>({});
   const [loads, setLoads] = useState(0);
   const [pip, setPip] = useState<number[]>([]);
@@ -828,7 +875,7 @@ function Viewer({
       setSide({ tab: "driver" });
     } else pickDriver(car, false);
   };
-  const sideShown = side.open && !clean;
+  const sideShown = side.open && !clean && !obs;
 
   const rotDeg = (view.rot * 180) / Math.PI;
   const date = manifest.started.slice(0, 10);
@@ -901,7 +948,7 @@ function Viewer({
   })();
 
   return (
-    <div className="fixed inset-0 flex flex-col bg-[#0c0e11] text-zinc-100 md:flex-row">
+    <div className={`fixed inset-0 flex flex-col text-zinc-100 md:flex-row ${obs ? "" : "bg-[#0c0e11]"}`}>
       <div className="relative min-h-0 min-w-0 flex-1 overflow-hidden">
         <div ref={host} className="absolute inset-0" />
         {mapPct < 1 && (
@@ -914,7 +961,7 @@ function Viewer({
             </div>
           </div>
         )}
-        <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start gap-2 p-2 md:p-3">
+        {!obs && <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start gap-2 p-2 md:p-3">
           <button
             type="button"
             onClick={onBack}
@@ -994,9 +1041,9 @@ function Viewer({
               </IconButton>
             </span>
           </div>
-        </div>
-        {!clean && (
-          <div className="pointer-events-none absolute left-2 top-[52px] md:left-3 md:top-[60px]">
+        </div>}
+        {!clean && (!obs || OBS_TOWER) && (
+          <div className={`pointer-events-none absolute left-2 md:left-3 ${obs ? "top-2 md:top-3" : "top-[52px] md:top-[60px]"}`}>
             <TimingTower
               rows={rows}
               lap={leaderLap}
@@ -1010,7 +1057,7 @@ function Viewer({
             />
           </div>
         )}
-        {!clean && (
+        {!clean && !obs && (
           <button
             type="button"
             onClick={() => setSide({ open: !side.open })}
@@ -1021,7 +1068,7 @@ function Viewer({
             <ChevronLeft className={`h-4 w-4 transition-transform ${side.open ? "rotate-180" : ""}`} />
           </button>
         )}
-        {reelAt !== null && highlights[reelAt] && (
+        {!obs && reelAt !== null && highlights[reelAt] && (
           <div className="pointer-events-none absolute inset-x-0 top-[52px] flex justify-center px-2 md:top-[60px]">
             <div className="pointer-events-auto flex max-w-[34rem] items-center gap-3 rounded-xl border border-white/10 bg-[#0c0e11]/90 px-3 py-2 shadow-2xl backdrop-blur">
               <span className="h-8 w-1 shrink-0 rounded-full" style={{ background: HIGHLIGHT_META[highlights[reelAt].kind].color }} />
@@ -1086,7 +1133,7 @@ function Viewer({
             />
           </div>
         )}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 p-2 md:p-3">
+        {!obs && <div className="pointer-events-none absolute inset-x-0 bottom-0 p-2 md:p-3">
           <PlayerBar
             t={t}
             start={start}
@@ -1110,7 +1157,7 @@ function Viewer({
             onTime={setTimePick}
             mine={(h) => (focusCar !== null && h.cars.includes(focusCar) ? color(focusCar) : null)}
           />
-        </div>
+        </div>}
       </div>
       {sideShown && (
         <Sidebar tab={side.tab} onTab={(tab) => setSide({ tab })} onCollapse={() => setSide({ open: false })}>

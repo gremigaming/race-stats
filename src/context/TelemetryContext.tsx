@@ -167,6 +167,11 @@ const TelemetryContext = createContext<TelemetryContextValue | null>(null);
 // Stable fallback so consumers memoized on `sessions` don't recompute while empty.
 const EMPTY_SESSIONS: SessionSummary[] = [];
 
+/** The telemetry context, or null outside the provider (the OBS overlay runs without it). */
+export function useTelemetryOptional() {
+  return useContext(TelemetryContext);
+}
+
 export function useTelemetry() {
   const ctx = useContext(TelemetryContext);
   if (!ctx)

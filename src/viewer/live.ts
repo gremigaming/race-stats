@@ -13,7 +13,9 @@ import type { ChunkStore } from "./store";
 
 const LIVE_WS = "wss://live.gremigaming.com/watch";
 /** How far behind the newest frame the live clock plays (s): smooth, and still ~1-2 s behind the game. */
-export const LIVE_DELAY = 1.2;
+// ?delay=0.4 plays closer to the game (OBS overlay); smaller delays can stutter on a slow connection.
+const askedDelay = typeof location === "undefined" ? NaN : Number(new URLSearchParams(location.search).get("delay"));
+export const LIVE_DELAY = askedDelay >= 0.1 && askedDelay <= 5 ? askedDelay : 1.2;
 /** Closer than this to the live edge (s) at normal speed: the clock follows the edge. */
 const EDGE_ZONE = 5;
 
