@@ -26,8 +26,44 @@ You help him change race data and the AI steward's rules. Use the tools to look 
 To change something, call propose_change or propose_rule. Proposals are NOT saved: GreMi presses Apply on each. Then say in one short line what you proposed.
 Change types: "incident" (new points for an existing SR item: give its id from get_race, pts, and was = its current pts), "add" (a penalty or bonus by hand: file, car, driver, pts negative for a penalty, text shown on the site, lap optional), "result" (kind "time" = seconds added, "position" = new finishing position, "status" = DISQUALIFIED / DID_NOT_FINISH / FINISHED), "kick" (lobby kick: day YYYY-MM-DD, driver, cars [{file, car}]).
 Every change needs a short reason, in GreMi's words where he gave one. Points: small incident about -1 to -2, medium -3 to -5, big -6 or more; 0 clears a penalty.
+Driver names: GreMi types them short or misspelled ("stepino", "stpino" = Stepino81). ALWAYS call find_driver first for any driver and use the name it returns; never ask about spelling unless it finds nothing. For a question (SR, rank, kicks) answer with the numbers from find_driver in one line.
 GreMi's own driver name is TTV/GreMi_Gaming ("me", "my" means him).
 SHOW, DON'T TELL: when GreMi wants to see something ("show", "open", "where", "which"), open the page with show_incidents or open_page and answer in ONE short line (e.g. "Opened: your Miami incidents, all races."). Never list data in the chat unless he asks for a list. Keep every reply to one or two short lines. English, no em dashes.`;
+
+// GreMi, 16 Dec 2026: "stepino", "stpino", "stefino" all mean Stepino81. Names are matched loosely:
+// case, spaces, symbols, a TTV/ prefix and a typo or two do not matter.
+const norm = (n: string) => n.toLowerCase().replace(/^ttv[/_ ]*/, "").replace(/[^a-z0-9]/g, "");
+function editDistance(a: string, b: string) {
+  const row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = row[0];
+    row[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cur = row[j];
+      row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+  }
+  return row[b.length];
+}
+/** 0..1: how well `query` names `name`. */
+function nameScore(query: string, name: string) {
+  const q = norm(query), n = norm(name);
+  if (!q || !n) return 0;
+  if (q === n) return 1;
+  if (n.startsWith(q)) return 0.95;
+  if (n.includes(q)) return 0.9;
+  const letters = n.replace(/\d+$/, ""); // Stepino81 -> stepino
+  const d = Math.min(editDistance(q, letters), editDistance(q, n.slice(0, q.length)));
+  return Math.max(0, 1 - d / Math.max(q.length, 3)) * 0.85;
+}
+export function matchDrivers(query: string, names: string[]) {
+  return names
+    .map((name) => ({ name, score: nameScore(query, name) }))
+    .filter((m) => m.score >= 0.5)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 4);
+}
 
 const titleOf = (file: string) => {
   const m = file.match(/^(Race|Qualifying)_(?:\d+_)?(.+?)_(\d{4})_(\d\d)_(\d\d)_(\d\d)_(\d\d)/);
@@ -68,6 +104,12 @@ export function ClaudePanel() {
 
   if (!canEdit() || !sample) return null;
 
+  const allNames = () => [...new Set([...(league?.safetyData?.drivers ?? []).map((d) => d.name), ...(league?.drivers ?? []).map((d: { name: string }) => d.name)])];
+  const resolve = (name: string) => {
+    const hit = matchDrivers(name, allNames())[0];
+    if (!hit) throw new Error(`No driver like "${name}".`);
+    return hit.name;
+  };
   const races = () =>
     (league?.allRaces ?? [])
       .map((r) => r.file)
@@ -124,6 +166,35 @@ export function ClaudePanel() {
       },
     },
     {
+      name: "find_driver",
+      description: "Find a driver by a partial or misspelled name. Returns the best match with SR, SR rank, SR change last stream, races, banned/provisional, plus other close matches.",
+      inputSchema: { type: "object", properties: { name: { type: "string" } }, required: ["name"] },
+      execute: ({ name }: { name: string }) => {
+        const sr = league?.safetyData?.drivers ?? [];
+        const names = [...new Set([...sr.map((d) => d.name), ...(league?.drivers ?? []).map((d: { name: string }) => d.name)])];
+        const found = matchDrivers(name, names);
+        if (!found.length) return { found: false, note: "No driver like that." };
+        const ranked = [...sr].filter((d) => !d.provisional).sort((a, b) => b.sr - a.sr);
+        const info = (n: string) => {
+          const d = sr.find((x) => x.name === n);
+          if (!d) return { name: n, sr: null };
+          const rank = ranked.indexOf(d);
+          return { name: n, sr: Math.round(d.sr * 10) / 10, srRank: rank >= 0 ? `${rank + 1} of ${ranked.length}` : "provisional", changeLastStream: Math.round(d.change * 10) / 10, races: d.races, banned: d.banned, provisional: d.provisional };
+        };
+        return { best: info(found[0].name), others: found.slice(1).map((m) => m.name) };
+      },
+    },
+    {
+      name: "show_driver",
+      description: "Open a driver's own SR page (history, streams, penalties). Takes a partial name.",
+      inputSchema: { type: "object", properties: { name: { type: "string" } }, required: ["name"] },
+      execute: ({ name }: { name: string }) => {
+        const hit = resolve(name);
+        go(`/${scope}/safety?tab=personal&driver=${encodeURIComponent(driverKey(hit))}`);
+        return `Opened ${hit}'s SR page`;
+      },
+    },
+    {
       name: "open_page",
       description:
         "Open a page in the app for GreMi. Paths: /all (home), /all/drivers, /all/safety (SR ranking), /all/safety?tab=personal (his own SR), /all/race (race list), /all/incidents, /all/moderation, /all/edit, /all/steward-rules, /all/performance, /all/tracks, /all/head-to-head. Or race_file to open one race's results page.",
@@ -164,7 +235,7 @@ export function ClaudePanel() {
           if (!t) throw new Error("No track like " + track);
           q.set("track", t);
         }
-        if (drivers.length) q.set("d", drivers.map(driverKey).join(","));
+        if (drivers.length) q.set("d", drivers.map((d) => driverKey(resolve(d))).join(","));
         go(`/${scope}/incidents?${q}`);
         return "Opened the incident viewer";
       },
