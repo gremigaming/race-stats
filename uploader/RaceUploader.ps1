@@ -440,6 +440,19 @@ function Remove-OldShots {
 # ------------------------------------------------------------------ main
 
 $Host.UI.RawUI.WindowTitle = "GreMi Race Uploader"
+# One copy only. 25 Nov 2026: the startup copy (19:04) and a double-clicked one (19:07) ran
+# side by side; only the first could hold the telemetry port, and when that window went
+# away the other kept uploading results without recording (Texas + Singapore lost).
+$script:SingleCopy = New-Object System.Threading.Mutex($false, "Local\GreMiRaceUploader")
+$script:IsOnlyCopy = $false
+try { $script:IsOnlyCopy = $script:SingleCopy.WaitOne(0) }
+catch [System.Threading.AbandonedMutexException] { $script:IsOnlyCopy = $true }   # the last copy was closed hard: ours now
+if (-not $script:IsOnlyCopy) {
+    Write-Host "The race uploader is already running (look for the other 'GreMi Race Uploader' window, maybe minimised)." -ForegroundColor Yellow
+    Write-Host "This copy closes itself in 15 seconds; keep the other one open." -ForegroundColor Yellow
+    Start-Sleep -Seconds 15
+    exit
+}
 Write-Host "GreMi Race Uploader. Leave this window open (minimised is fine)." -ForegroundColor Cyan
 $settings = Get-Settings
 $done = New-Object System.Collections.Generic.HashSet[string]

@@ -638,10 +638,15 @@ function Screen-State($bmp) {
     if ($all -match 'results' -and $all -match '\bwinner\b' -and $all -notmatch 'driver of the day') { return @{ kind = "results"; text = $all; laps = $laps } }   # winner popup over the table
     if ($all -match 'results' -and $laps -ge 4) { return @{ kind = "table"; text = $all; laps = $laps } }
     # awards: the big outlined titles read badly ("fastest lap mnost", "cleanest"), the buttons well
-    if ($all -match 'driver of the day|most overtakes|cleanest|add as ea friend' -or ($all -match 'fastest lap' -and $all -match 'continue')) {
+    # (Brazil 29 Nov: "fastest lap | ends: | e:23 | day | mmost" under the online banner was read as the lobby)
+    if ($all -match 'driver of the day|most overtakes|cleanest|add as ea friend|already friends|race winner' -or
+        ($all -match 'fastest lap|\blap\b' -and $all -match 'continue|\bday\b|overtak|mmost|mnost|friends') -or
+        ($all -match 'fastest lap' -and $all -match '\bends\b')) {
         return @{ kind = "awards"; text = $all } }
-    if ($all -match 'podium pass' -or ($all -match '\bxp\b' -and $all -match 'advance')) { return @{ kind = "xp"; text = $all } }
-    if ($all -match 'communicating with online|lobby|loading') { return @{ kind = "lobby"; text = $all } }
+    # the "PODIUM PASS" splash before the XP page reads as "podium | pass" or "pomunn | pass": Enter skips it too
+    if ($all -match 'podium pass' -or ($all -match 'podium|pomunn' -and ($all -match '\bpass\b' -or @($lines).Count -le 4)) -or ($all -match '\bxp\b' -and $all -match 'advance')) { return @{ kind = "xp"; text = $all } }
+    # the "communicating with online services" banner also shows on the awards and results pages: not the lobby by itself
+    if ($all -match 'loading|waiting for players|\blobby\b|fanzone') { return @{ kind = "lobby"; text = $all } }
     if ($all -match 'results|\bwinner\b') { return @{ kind = "results"; text = $all; laps = $laps } }   # the winner popup first
     return @{ kind = "other"; text = $all; laps = $laps }
 }
@@ -754,18 +759,54 @@ function Give-Focus-Back {
 function Add-Table($bmp, $tag) {
     $lapB64 = if ($Recorder.LatestLap) { [Convert]::ToBase64String($Recorder.LatestLap) } else { $FinishLap }
     $t = [math]::Round(((Get-Date) - $started).TotalSeconds, 1)
+    $read = $false
     foreach ($v in (Variants $bmp)) {
         $words = Read-Bitmap $v[1] $v[2]
         $v[1].Dispose()
         if (@($words | Where-Object { $_[0] -match $LapLike }).Count -ge 4) {
             [void]$frames.Add(@{ t = $t; st = 0; lap = $lapB64; screen = 0; src = "results"; variant = $v[0]; w = $bmp.Width; h = $bmp.Height; words = $words })
+            $read = $true
         }
     }
+    # only a picture whose rows were read counts (and is kept)
+    if (-not $read) { return $false }
     if ($KeepDir) {
         New-Item -ItemType Directory -Force -Path $KeepDir | Out-Null
         $bmp.Save((Join-Path $KeepDir ("{0}-results-{1}.png" -f [IO.Path]::GetFileNameWithoutExtension($OutFile), $tag)), [System.Drawing.Imaging.ImageFormat]::Png)
     }
     $script:TablePics++
+    return $true
+}
+
+# The bottom rows: Right moves from the side menu into the table, then Down to the very end.
+# Always 22 Downs: $cars only counts the cars still in the session, but DNFs and drivers who
+# left stay on the table (GreMi, 27 Nov 2026); extra Downs at the bottom do nothing.
+function Scroll-Table($cars) {
+    if ($PostDryRun -or $cars -le 8) { return }
+    try {
+        Start-Sleep -Milliseconds 500
+        Tap "right"; Start-Sleep -Milliseconds 400
+        for ($i = 0; $i -lt 22; $i++) { Tap "down"; Start-Sleep -Milliseconds 70 }
+        $read = $false; $keptPic = $false
+        for ($try = 0; $try -lt 3 -and -not $read; $try++) {
+            Start-Sleep -Milliseconds 500
+            $l2 = Look
+            if ($l2) {
+                if (-not $keptPic) { Keep-Post $l2.bmp "scrolled"; $keptPic = $true }
+                try { $read = [bool](Add-Table $l2.bmp "2") } finally { $l2.bmp.Dispose() }
+            }
+        }
+        Post-Note ("scrolled the table: right, down x22 ({0} cars): bottom rows {1}" -f $cars, $(if ($read) { "read" } else { "NOT read" }))
+    } catch { Post-Note ("scroll failed: " + $_.Exception.Message) }
+    finally { Give-Focus-Back }
+}
+
+# Keep the first results-table picture for later (a copy: the caller disposes its own)
+$script:HeldTable = $null
+$script:PodiumSkipped = $null
+function Hold-Table($bmp) {
+    if ($script:HeldTable -or -not $bmp) { return }
+    $script:HeldTable = $bmp.Clone()
 }
 
 function Post-Race {
@@ -781,8 +822,8 @@ function Post-Race {
     if ($probe) { $probe.Dispose() }
     elseif (-not $PostDryRun -and $script:ObsNote -match "OBS isn.t running") { return "After the race: skipped (OBS is closed)" }
     $deadline = (Get-Date).AddSeconds($PostSeconds)
-    $script:TablePics = 0; $scrolled = $true; $saved = $false; $outcome = "results page not seen"
-    $last = ""; $sawAwards = $false; $enters = 0; $asked = $null; $pageEnters = 0
+    $script:TablePics = 0; $scrolled = $true; $saved = $false; $outcome = "results page not seen"; $scrollTried = $false; $s = $null
+    $last = ""; $sawAwards = $false; $enters = 0; $asked = $null; $pageEnters = 0; $sawPage = $false; $podiumRetries = 0; $lobbyReads = 0
     Post-Note "watching for the results page ($cars cars, keys: $(if ($doKeys) { 'on' } else { 'off' }))"
     try {
         while ((Get-Date) -lt $deadline -and -not $saved) {
@@ -796,8 +837,19 @@ function Post-Race {
             $s = $l.state
             if ($s.kind -ne $last) { Keep-Post $l.bmp $s.kind; Post-Note ("{0}: {1}" -f $s.kind, ($s.text -replace '\s+', ' ').Substring(0, [math]::Min(300, $s.text.Length))); $last = $s.kind }
             if ($s.kind -eq "awards") { $sawAwards = $true }
-            if ($s.kind -eq "lobby" -and $sawAwards) { $outcome = "back in the lobby before the results page"; $l.bmp.Dispose(); break }
-            if ($s.kind -eq "table" -and $script:TablePics -eq 0) { Add-Table $l.bmp "1"; $outcome = "results table pictured" }
+            # the lobby after the awards ends it, but only when read twice in a row (one misread mustn't)
+            if ($s.kind -eq "lobby") { $lobbyReads++ } else { $lobbyReads = 0 }
+            if ($s.kind -eq "lobby" -and $sawAwards -and $lobbyReads -ge 2) { $outcome = "back in the lobby before the results page"; $l.bmp.Dispose(); break }
+            # the table picture is read AFTER the save (its OCR takes seconds the countdown may not have)
+            if ($s.kind -eq "table") { Hold-Table $l.bmp; $outcome = "results table pictured" }
+            # podium skipped but still up (the Enter didn't take, or the dark walk-off scene follows): Enter
+            # again every 3 s on an empty/dark screen without race HUD, up to 10 times, until XP/awards show
+            if ($doKeys -and $s.kind -eq "other" -and $script:PodiumSkipped -and -not $sawPage -and $podiumRetries -lt 10 -and
+                ((Get-Date) - $script:PodiumSkipped).TotalSeconds -ge 3 -and -not ($s.text -match 'km/h|kph|mph|\bdrs\b|\bers\b')) {
+                try { Tap "enter"; $podiumRetries++; $script:PodiumSkipped = Get-Date; Post-Note "podium still up: Enter ($podiumRetries)" } catch { } finally { Give-Focus-Back }
+            }
+            # a lobby read ("loading..." right after the podium Enter) doesn't count as a page seen
+            if ($s.kind -in @("xp", "awards", "table", "results", "menu", "saved")) { $sawPage = $true }
             $l.bmp.Dispose()
             # XP and awards pages wait for Enter (one countdown runs for all of them, so no waiting)
             if ($doKeys -and $s.kind -in @("xp", "awards")) {
@@ -808,7 +860,10 @@ function Post-Race {
                 Start-Sleep -Milliseconds 300
                 continue
             }
-            if (-not $doKeys -or $s.kind -notin @("table", "results", "menu", "saved", "error")) { Start-Sleep -Seconds 2; continue }
+            if (-not $doKeys -or $s.kind -notin @("table", "results", "menu", "saved", "error")) {
+                if ($doKeys) { Start-Sleep -Milliseconds 400 } else { Start-Sleep -Seconds 2 }
+                continue
+            }
 
             # the results page: act, reading the screen before every key
             for ($step = 0; $step -lt 40 -and -not $saved; $step++) {
@@ -818,7 +873,7 @@ function Post-Race {
                     for ($i = 0; $i -lt $n; $i++) { Tap $ScrollKey; Start-Sleep -Milliseconds 120 }
                     Start-Sleep -Milliseconds 500
                     $l2 = Look
-                    if ($l2 -and $l2.state.kind -eq "table") { Add-Table $l2.bmp "2" }
+                    if ($l2 -and $l2.state.kind -eq "table") { [void](Add-Table $l2.bmp "2") }
                     if ($l2) { $l2.bmp.Dispose() }
                     $up = if ($ScrollKey -eq "pagedown") { "pageup" } else { "up" }
                     for ($i = 0; $i -lt $n; $i++) { Tap $up; Start-Sleep -Milliseconds 120 }
@@ -848,7 +903,7 @@ function Post-Race {
                 if ($l.state.kind -ne $s.kind) { Keep-Post $l.bmp $l.state.kind }
                 # online the winner popup goes straight to the side menu, with the table beside it
                 # (the small menu-reading OCR misses the lap times; Add-Table reads it at full size)
-                if (($l.state.kind -eq "menu" -or ($l.state.kind -eq "table" -and $l.state.laps -ge 4)) -and $script:TablePics -eq 0) { Add-Table $l.bmp "1" }
+                if (($l.state.kind -eq "menu" -or ($l.state.kind -eq "table" -and $l.state.laps -ge 4)) -and -not $script:HeldTable) { Hold-Table $l.bmp }
                 $s = $l.state; $l.bmp.Dispose()
                 # saving takes ~2 s: wait for the dialog instead of pressing on
                 if ($asked -and $s.kind -ne "saved" -and $s.kind -ne "menu") {
@@ -860,23 +915,8 @@ function Post-Race {
                     }
                 }
             }
-            # more than 14 cars: Right moves from the side menu into the table, then Down scrolls
-            # it row by row (GreMi, 15 Nov 2026); a second picture of the bottom rows
-            if ($saved -and $cars -gt 14 -and -not $PostDryRun) {
-                try {
-                    Start-Sleep -Milliseconds 500
-                    Tap "right"; Start-Sleep -Milliseconds 400
-                    for ($i = 0; $i -lt $cars; $i++) { Tap "down"; Start-Sleep -Milliseconds 150 }
-                    Start-Sleep -Milliseconds 600
-                    $l2 = Look
-                    if ($l2) {
-                        Keep-Post $l2.bmp "scrolled"
-                        if ($l2.state.laps -ge 4) { Add-Table $l2.bmp "2" }
-                        $l2.bmp.Dispose()
-                    }
-                    Post-Note "scrolled the table: right, down x$cars"
-                } catch { Post-Note ("scroll failed: " + $_.Exception.Message) }
-            }
+            # after the save: a second picture of the bottom rows (Right into the table, Down x22)
+            if ($saved -and -not $scrollTried) { $scrollTried = $true; Scroll-Table $cars }
             Give-Focus-Back
             if (-not $saved) { Start-Sleep -Seconds 2 }
         }
@@ -884,6 +924,16 @@ function Post-Race {
         $outcome = "{0} (line {1}: {2})" -f $_.Exception.Message, $_.InvocationInfo.ScriptLineNumber, $_.InvocationInfo.Line.Trim()
     } finally {
         Give-Focus-Back
+    }
+    # the save wasn't confirmed, but the results page is still up: scroll for the bottom rows anyway
+    if ($doKeys -and -not $saved -and -not $scrollTried -and $s -and $s.kind -in @("table", "results", "menu", "saved", "error")) {
+        $scrollTried = $true
+        try { Scroll-Table $cars } catch { Post-Note ("scroll failed: " + $_.Exception.Message) } finally { Give-Focus-Back }
+    }
+    # the results table held during the save: read it now (first picture of rows 1-14)
+    if ($script:HeldTable) {
+        try { [void](Add-Table $script:HeldTable "1") } catch { Post-Note ("table picture failed: " + $_.Exception.Message) }
+        $script:HeldTable.Dispose(); $script:HeldTable = $null
     }
 
     $file = $null
@@ -930,6 +980,20 @@ $sessionUid = if ($FinishLap) { UidOf ([Convert]::FromBase64String($FinishLap)) 
 $startParts = if ($Recorder -and (UidOf $Recorder.LatestParticipants) -eq $sessionUid) { $Recorder.LatestParticipants } else { $null }
 $resultsSince = $null
 $postNow = $null; $postSeen = 0
+$podiumSeen = 0; $podiumEnters = 0; $podiumAt = [datetime]::MinValue
+$doneSince = $null; $doneChecks = 0; $podiumWhy = ""
+# every car is done (lap data result status, byte 45 of each car: 2 = still racing, 3+ = finished/DNF/DSQ/...)
+function All-Done($p) {
+    if (-not $p -or $p.Length -lt 64) { return $false }
+    $n = if ([BitConverter]::ToUInt16($p, 0) -ge 2026) { 24 } else { 22 }
+    $body = $p.Length - 29 - 2
+    if ($body -le 0 -or $body % $n -ne 0) { return $false }
+    $size = $body / $n
+    if ($size -le 45) { return $false }
+    $any = $false
+    for ($i = 0; $i -lt $n; $i++) { $s = $p[29 + $i * $size + 45]; if ($s -eq 2) { return $false }; if ($s -ge 3) { $any = $true } }
+    return $any
+}
 $lapSeen = $null; $lapSince = Get-Date   # the game's latest lap packet and when it last changed
 $inv = [Globalization.CultureInfo]::InvariantCulture
 if ($PostDryRun) {
@@ -960,10 +1024,7 @@ while ($true) {
     $si = 0
     foreach ($shot in (Shots)) {
         $kept = $false
-        # GreMi 15 Nov 2026: with the after-race part on and OBS running, names come from the
-        # results table only (every row with its lap time); the tower isn't read any more
-        $towerOff = $PostRace -eq "on" -and $script:ShotSrc -eq "obs" -and $Recorder
-        foreach ($v in $(if ($towerOff) { @() } else { Variants $shot })) {
+        foreach ($v in (Variants $shot)) {
             $words = Read-Bitmap $v[1] $v[2]
             $v[1].Dispose()
             # classification screen: lap times; standings tower: gaps (+1.234) and DNFs
@@ -985,8 +1046,40 @@ while ($true) {
         if ($PostRace -in @("watch", "on") -and $script:ShotSrc -eq "obs" -and -not $kept -and $Recorder) {
             # only the XP and awards pages count (the race HUD can read like "results"), seen twice
             # in a row, so the standings tower keeps being read until the podium is over
-            $k = (Screen-State $shot).kind
+            $ss = Screen-State $shot
+            $k = $ss.kind
             if ($k -in @("xp", "awards")) { $postSeen++; if ($postSeen -ge 2) { $postNow = $k } } else { $postSeen = 0 }
+            # after a podium skip the pages can fly by: any after-race page hands over at once
+            if ($podiumEnters -gt 0 -and $k -in @("xp", "awards", "results", "table", "menu")) { $postNow = $k }
+            # the podium celebration (~20 s) is skipped with Enter (GreMi, 25 Nov 2026), so the results
+            # page comes before the lobby countdown ends. Only when BOTH hold:
+            #  a) GreMi finished, and the lap data says every car is done (no "racing" status) on two
+            #     checks in a row at least 3 s apart;
+            #  b) two pictures in a row look like the podium: not a known page, no standings tower
+            #     (not kept), no race HUD (no lap times, gaps, speed, lap counter).
+            if ($PostRace -eq "on" -and -not $postNow -and $podiumEnters -lt 12) {
+                $done = $FinishLap -and (All-Done $Recorder.LatestLap)
+                if ($done) { if (-not $doneSince) { $doneSince = Get-Date; $doneChecks = 0 }; $doneChecks++ } else { $doneSince = $null; $doneChecks = 0 }
+                # (was 3 s apart: every second here counts, the lobby can come back ~10 s after the results, 25 Nov 2026)
+                $carsDone = $done -and $doneChecks -ge 2 -and ((Get-Date) - $doneSince).TotalSeconds -ge 1
+                $words = @(($ss.text -split '[\s|]+') | Where-Object { $_ })
+                $hud = @($words | Where-Object { $_ -match $LapLike -or $_ -match $GapLike }).Count -gt 0 -or
+                       $ss.text -match 'km/h|kph|mph|\blap\s*\d+\s*/\s*\d+|\bpos\b|\bdrs\b|\bers\b'
+                $looks = $k -eq "other" -and -not $hud
+                if ($looks) { $podiumSeen++ } else { $podiumSeen = 0 }
+                $why = "cars done: $(if ($carsDone) { 'yes' } elseif ($done) { 'settling' } else { 'no' }); screen: $(if ($looks) { "podium-like x$podiumSeen" } else { $k + $(if ($hud) { ' + race HUD' }) })"
+                if ($why -ne $podiumWhy) { Post-Note "podium check: $why"; $podiumWhy = $why }
+                if ($carsDone -and $podiumSeen -ge 2) {
+                    if ($podiumEnters -eq 0) { Keep-Post $shot "podium"; Post-Note ("podium: confirmed, screen text: " + ($ss.text -replace '\s+', ' ').Substring(0, [math]::Min(200, $ss.text.Length))) }
+                    if (((Get-Date) - $podiumAt).TotalSeconds -ge 2) {
+                        # hand over to the after-race part at once (it looks every ~1 s, this loop only every few s);
+                        # it presses Enter again if the podium is still up (Monaco 25 Nov 2026: 6 s lost here)
+                        try { Tap "enter"; $podiumEnters++; $podiumAt = Get-Date; Post-Note "podium: Enter to skip ($podiumEnters)"; $postNow = "after-podium"; $script:PodiumSkipped = Get-Date }
+                        catch { Post-Note ("podium skip failed: " + $_.Exception.Message); $podiumEnters = 99 }
+                        finally { Give-Focus-Back }   # GreMi's own window gets the focus back right away
+                    }
+                }
+            }
         }
         $shot.Dispose()
         $si++
@@ -1005,12 +1098,8 @@ $postSummary = $null
 if ($PostRace -in @("watch", "on") -and $Recorder -and $sessionUid -and -not $ImagePath -and
     ($FinishLap -or (UidOf $Recorder.ResultsPacket) -eq $sessionUid) -and (UidOf $Recorder.LatestLap) -eq $sessionUid) {
     $postSummary = Post-Race
-    # online the results packet (what the table rows are matched to) only comes once the lobby
-    # is back: wait for it so it goes into this capture
-    $until = (Get-Date).AddSeconds(150)
-    while ($script:TablePics -and (UidOf $Recorder.ResultsPacket) -ne $sessionUid -and (Get-Date) -lt $until) { Start-Sleep -Seconds 1 }
 }
-} finally { Obs-Cleanup }   # take the off-canvas game source out of OBS again
+} finally { Give-Focus-Back; Obs-Cleanup }   # GreMi's window back in front (if a key took it); the off-canvas game source out of OBS again
 
 if ($Recorder) {
     if ((UidOf $Recorder.ResultsPacket) -eq $sessionUid) { $Results = [Convert]::ToBase64String($Recorder.ResultsPacket) }
