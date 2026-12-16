@@ -114,6 +114,8 @@
     ready();
   }
   start();
+  // For pc.js (uploaders panel): the desktop API once access is granted.
+  window.__gmDesktop = desktopReady.then(() => desktop);
 
   // ---------- requests through curl.exe
   // GET requests are gathered for a moment and fetched by one curl.exe run
