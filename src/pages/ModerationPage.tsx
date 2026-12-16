@@ -3,13 +3,15 @@
 // Same rules as Race Control's chat lines (race-control-stats bot/kick_warnings.py): kick points =
 // penalties x dirty streak x repeat habit (no SR-tier multiplier); warning at 15 in a race or 30 in
 // a stream, kick at the kick lines in the SR settings, ban at SR 0, low SR under 20.
-import { Gavel, ShieldAlert } from "lucide-react";
+import { Gavel, ShieldAlert, UserX } from "lucide-react";
+import { useEffect, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { cardClass, interactiveFocusClass } from "../components/Card";
 import { viewerQuery } from "../components/incidents/data";
 import { PageFrame } from "../components/ui/PageFrame";
 import { PageHeader } from "../components/ui/PageHeader";
 import { useTelemetry } from "../context/TelemetryContext";
+import { readChanges, type Change } from "../league/appEdits";
 import { srNum, srSettings, type SafetyDriver, type SafetySession } from "../league/safety";
 import { formatShortDate } from "../utils/format";
 
@@ -137,6 +139,12 @@ export function ModerationPage() {
   const { formulaKey = "f1" } = useParams();
   const [params, setParams] = useSearchParams();
   const data = league?.safetyData ?? null;
+  // Lobby kicks staff recorded (staff page or the app's edit page), from races/corrections.json
+  const [kicks, setKicks] = useState<Change[]>([]);
+  useEffect(() => {
+    const t = window.setTimeout(() => readChanges().then((c) => setKicks(c.filter((x) => x.type === "kick"))).catch(() => {}), 500);
+    return () => window.clearTimeout(t);
+  }, []);
   if (!league) return null;
   if (!data || !data.streams.length) {
     return <div className="flex h-full items-center justify-center text-zinc-500">The safety data isn&apos;t available yet.</div>;
@@ -148,6 +156,8 @@ export function ModerationPage() {
   const entries = entriesFor(data.drivers, si, settings.kick_race, settings.kick_stream, formulaKey);
   const count = (lv: Level) => entries.filter((e) => e.levels.some((l) => l.level === lv)).length;
   const banned = data.drivers.filter((d) => d.banned || d.sr <= 0).sort((a, b) => a.name.localeCompare(b.name));
+  const day = data.streams[si].date;
+  const staffKicks = kicks.filter((k) => k.day === day);
   const recent = data.streams.map((s, i) => ({ ...s, i })).slice(-8).reverse();
 
   return (
@@ -167,7 +177,7 @@ export function ModerationPage() {
             type="button"
             onClick={() => setParams(s.i === last ? {} : { stream: String(s.i) })}
             className={`shrink-0 rounded-full px-3 py-1.5 text-sm ring-1 ring-inset ${interactiveFocusClass} ${
-              s.i === si ? "bg-brand-red/20 text-rose-100 ring-brand-red/50" : "bg-zinc-900/70 text-zinc-300 ring-white/[0.08] hover:text-white"
+              s.i === si ? "bg-red-600/20 text-rose-100 ring-red-500/50" : "bg-zinc-900/70 text-zinc-300 ring-white/[0.08] hover:text-white"
             }`}
           >
             {formatShortDate(s.date)}
@@ -230,7 +240,12 @@ export function ModerationPage() {
                   .map((r) => (
                     <div key={r.session.file}>
                       <div className="mb-1.5 flex items-center justify-between text-sm">
-                        <span className="font-medium text-zinc-200">{trackOf(r.session.file)}</span>
+                        <Link
+                          to={`/${formulaKey}/edit?file=${encodeURIComponent(r.session.file)}`}
+                          className={`font-medium text-zinc-200 hover:text-white ${interactiveFocusClass}`}
+                        >
+                          {trackOf(r.session.file)} <span className="text-xs font-normal text-rose-400">Edit</span>
+                        </Link>
                         <span className="tabular-nums text-zinc-400">{srNum(r.race)} kick points</span>
                       </div>
                       <ul className="space-y-1">
@@ -240,7 +255,7 @@ export function ModerationPage() {
                             <span className="min-w-0 flex-1 text-zinc-300">{p.text}</span>
                             <span className="shrink-0 tabular-nums text-rose-200">{srNum(p.pts)}</span>
                             {p.link && (
-                              <Link to={p.link} className={`shrink-0 text-brand-red hover:text-rose-300 ${interactiveFocusClass}`}>
+                              <Link to={p.link} className={`shrink-0 text-rose-400 hover:text-rose-300 ${interactiveFocusClass}`}>
                                 Watch
                               </Link>
                             )}
@@ -254,6 +269,26 @@ export function ModerationPage() {
           ))}
         </div>
       )}
+
+      <section className={cardClass}>
+        <div className="mb-3 flex items-center gap-2 text-base font-semibold text-white">
+          <UserX className="size-4 text-rose-400" />
+          Kicked by staff this stream ({staffKicks.length})
+        </div>
+        {staffKicks.length ? (
+          <ul className="space-y-1.5">
+            {staffKicks.map((k) => (
+              <li key={k.id} className="flex flex-wrap gap-3 rounded-lg bg-white/[0.03] px-3 py-2 text-sm">
+                <span className="font-medium text-zinc-100">{k.driver}</span>
+                <span className="min-w-0 flex-1 text-zinc-400">{k.reason}</span>
+                <span className="text-zinc-500">{k.cars?.map((c) => trackOf(c.file)).join(", ")}</span>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="text-sm text-zinc-400">No lobby kicks recorded. Record one on the Edit races page.</p>
+        )}
+      </section>
 
       <section className={cardClass}>
         <div className="mb-3 flex items-center gap-2 text-base font-semibold text-white">

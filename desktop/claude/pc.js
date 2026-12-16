@@ -365,6 +365,91 @@ Invoke-WebRequest -UseBasicParsing -Headers $h -Uri "https://api.github.com/repo
     return `padding:6px 12px;border-radius:8px;border:1px solid #3f3f46;background:${bg};color:#fff;${FONT};font-size:13px;font-weight:500;cursor:pointer;min-height:32px;margin-top:6px`;
   }
 
+
+  // ---------- saving edits (GridMi edit page): races/corrections.json in race-stats, with the race uploader's GitHub token
+  const GH = `param($Method, $Path, $BodyFile, $OutFile)
+$ErrorActionPreference = "Stop"
+$c = Get-Content (Join-Path $env:APPDATA "GreMiRaceUploader\\config.json") -Raw | ConvertFrom-Json
+$t = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR(($c.token | ConvertTo-SecureString)))
+$h = @{ Authorization = "Bearer $t"; Accept = "application/vnd.github+json"; "User-Agent" = "GridMi-App" }
+$u = "https://api.github.com/repos/gremigaming/race-stats/contents/$Path"
+try {
+  if ($Method -eq "GET") { $r = Invoke-WebRequest -UseBasicParsing -Headers $h -Uri ($u + "?ref=main") }
+  else { $r = Invoke-WebRequest -UseBasicParsing -Headers $h -Uri $u -Method PUT -ContentType "application/json" -Body ([IO.File]::ReadAllBytes($BodyFile)) }
+  [IO.File]::WriteAllText($OutFile, $r.Content)
+  Write-Output 200
+} catch {
+  $code = 0
+  if ($_.Exception.Response) { $code = [int]$_.Exception.Response.StatusCode }
+  Write-Output $code
+}
+`;
+  const utf8 = new TextEncoder();
+  const b64 = (bytes) => {
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    return btoa(bin);
+  };
+  async function gh(method, path, body) {
+    const helper = `${dir}\\_gh.ps1`;
+    await d.fs.mkdir(dir, { recursive: true }).catch(() => {});
+    await d.fs.writeFile(helper, GH, "utf8");
+    const stamp = Date.now() + "-" + Math.random().toString(36).slice(2);
+    const out = `${dir}\\_gh-${stamp}.json`;
+    const inp = `${dir}\\_gh-${stamp}-in.json`;
+    if (body) await d.fs.writeFile(inp, JSON.stringify(body), "utf8");
+    try {
+      const r = await ps(`-File ${quote(helper)} -Method ${method} -Path ${quote(path)} -BodyFile ${quote(inp)} -OutFile ${quote(out)}`, { timeout: 60000 });
+      const code = Number((r.stdout.trim().split(/\r?\n/).pop() || "0").trim());
+      const text = code === 200 ? await d.fs.readFile(out, "utf8") : null;
+      return { code, json: text ? JSON.parse(text.replace(/^﻿/, "")) : null };
+    } finally {
+      d.fs.rm(out, { force: true }).catch(() => {});
+      d.fs.rm(inp, { force: true }).catch(() => {});
+    }
+  }
+  // Reads a JSON file of race-stats, applies edit(data), commits it; reads again when someone else committed in between.
+  async function saveJson(path, edit, message) {
+    for (let attempt = 0; attempt < 5; attempt++) {
+      const got = await gh("GET", path);
+      if (got.code !== 200) throw new Error(got.code === 401 || got.code === 403 ? "GitHub refused the race uploader's key" : `GitHub answered ${got.code || "nothing"}`);
+      const raw = atob(got.json.content.replace(/\s/g, ""));
+      const data = JSON.parse(new TextDecoder().decode(Uint8Array.from(raw, (ch) => ch.charCodeAt(0))));
+      const result = edit(data);
+      const content = b64(utf8.encode(JSON.stringify(data, null, 2) + "\n"));
+      const put = await gh("PUT", path, { message, branch: "main", content, sha: got.json.sha });
+      if (put.code === 200 || put.code === 201) return result;
+      if (put.code !== 409 && put.code !== 422) throw new Error(`GitHub answered ${put.code || "nothing"}`);
+      await new Promise((r) => setTimeout(r, 1000 * (attempt + 1)));
+    }
+    throw new Error("Someone else kept changing the file; try again.");
+  }
+  async function readJson(path) {
+    const got = await gh("GET", path);
+    if (got.code !== 200) throw new Error(`GitHub answered ${got.code || "nothing"}`);
+    const raw = atob(got.json.content.replace(/\s/g, ""));
+    return JSON.parse(new TextDecoder().decode(Uint8Array.from(raw, (ch) => ch.charCodeAt(0))));
+  }
+  // For the GridMi pages (src/league/appEdits.ts).
+  window.gridmiApp = {
+    ready: () => !!d?.childProcess,
+    readCorrections: () => readJson("races/corrections.json"),
+    saveChange: (change, message) =>
+      saveJson("races/corrections.json", (data) => {
+        const ch = (data.changes = data.changes || []);
+        if (change.type === "incident") {
+          // one entry per item; the newest wins
+          const i = ch.findIndex((x) => x.type === "incident" && x.id === change.id);
+          if (i >= 0) ch.splice(i, 1);
+        }
+        ch.push(change);
+      }, message),
+    undoChange: (id, message) =>
+      saveJson("races/corrections.json", (data) => {
+        data.changes = (data.changes || []).filter((x) => x.id !== id);
+      }, message),
+  };
+
   // ---------- start up
   (async () => {
     d = await window.__gmDesktop;

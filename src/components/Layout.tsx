@@ -22,6 +22,7 @@ import {
   X,
   type LucideIcon,
   Gavel,
+  PencilLine,
 } from "lucide-react";
 import {
   useCallback,
@@ -265,6 +266,11 @@ export function Layout() {
                     Moderation board
                   </DropdownLink>
                 )}
+                {CLAUDE_APP && (
+                  <DropdownLink to={`/${pageScope}/edit`} icon={PencilLine}>
+                    Edit races
+                  </DropdownLink>
+                )}
                 <DropdownLink to={`/${pageScope}/insights`} icon={BarChart3}>
                   Performance insights
                 </DropdownLink>
@@ -429,6 +435,11 @@ export function Layout() {
                 {CLAUDE_APP && (
                   <MobileNavLink to={`/${pageScope}/moderation`} icon={Gavel}>
                     Moderation board
+                  </MobileNavLink>
+                )}
+                {CLAUDE_APP && (
+                  <MobileNavLink to={`/${pageScope}/edit`} icon={PencilLine}>
+                    Edit races
                   </MobileNavLink>
                 )}
                 <MobileNavLink to={`/${pageScope}/insights`} icon={BarChart3}>
