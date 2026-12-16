@@ -2734,6 +2734,71 @@
       },
       "watch": "https://gremigaming.github.io/race-stats/all/race/2026-12-13_16-16-28_Mexico_Race?inc=199.4&car=7,13",
       "text": "Ese del Lago, with ItzH1ddegam1ng: staff call (Forced a car off the track)"
+    },
+    {
+      "id": "Race_Monza_2026_12_13_15_26_25.json|16|contact|3|0",
+      "type": "incident",
+      "reason": "It was indeed not an unsafe rejoin.",
+      "by": "209389101936410624",
+      "at": "2026-12-16T23:52:48Z",
+      "file": "Race_Monza_2026_12_13_15_26_25.json",
+      "driver": "niet_Lars123",
+      "car": 16,
+      "pts": 0.0,
+      "call": {
+        "kind": "Unsafe rejoin into a car close behind",
+        "fault": "clear",
+        "severity": 3
+      },
+      "learn": true,
+      "owner": false,
+      "was": -1.0,
+      "inc": {
+        "t": 1797171712.67,
+        "pair": [
+          3,
+          16
+        ],
+        "id": "1213-MZA-10",
+        "sid": "d8a6bd55d16f607d"
+      },
+      "text": "lap 3, with Stepino81: severity 3/10, to blame (AI steward) 1; Unsafe rejoin"
+    },
+    {
+      "id": "Race_Monza_2026_12_13_15_26_25.json|3|contact|3|s1797171712.7",
+      "type": "incident",
+      "reason": "It was indeed not an unsafe rejoin.",
+      "by": "209389101936410624",
+      "at": "2026-12-16T23:52:48Z",
+      "file": "Race_Monza_2026_12_13_15_26_25.json",
+      "driver": "Stepino81",
+      "car": 3,
+      "pts": 0.0,
+      "call": {
+        "kind": "Unsafe rejoin into a car close behind",
+        "fault": "clear",
+        "severity": 3
+      },
+      "learn": true,
+      "owner": false,
+      "was": 0.0,
+      "inc": {
+        "t": 1797171712.67,
+        "te": 1797171712.67,
+        "pair": [
+          3,
+          16
+        ],
+        "names": [
+          "Stepino81",
+          "niet_Lars123"
+        ],
+        "id": "1213-MZA-10",
+        "sid": "d8a6bd55d16f607d"
+      },
+      "blame": true,
+      "lap": 3,
+      "text": "lap 3, with niet_Lars123: staff call (Unsafe rejoin into a car close behind)"
     }
   ]
 }
