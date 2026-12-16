@@ -21,6 +21,7 @@ import {
   Wrench,
   X,
   type LucideIcon,
+  Gavel,
 } from "lucide-react";
 import {
   useCallback,
@@ -79,6 +80,9 @@ const routeItemClass = ({ isActive }: { isActive: boolean }) =>
       : "text-zinc-300 hover:bg-white/[0.05] hover:text-white",
   );
 
+
+// The GridMi Claude app (desktop/claude) has staff-only pages, such as the moderation board.
+const CLAUDE_APP = import.meta.env.VITE_CLAUDE_APP === "true";
 export function Layout() {
   const { mode, setShowUploadModal, scopeKey, league, formulaOptions } =
     useTelemetry();
@@ -256,6 +260,11 @@ export function Layout() {
                 <DropdownLink to={`/${pageScope}/safety`} icon={ShieldCheck}>
                   Safety rating
                 </DropdownLink>
+                {CLAUDE_APP && (
+                  <DropdownLink to={`/${pageScope}/moderation`} icon={Gavel}>
+                    Moderation board
+                  </DropdownLink>
+                )}
                 <DropdownLink to={`/${pageScope}/insights`} icon={BarChart3}>
                   Performance insights
                 </DropdownLink>
@@ -417,6 +426,11 @@ export function Layout() {
                 <MobileNavLink to={`/${pageScope}/safety`} icon={ShieldCheck}>
                   Safety rating
                 </MobileNavLink>
+                {CLAUDE_APP && (
+                  <MobileNavLink to={`/${pageScope}/moderation`} icon={Gavel}>
+                    Moderation board
+                  </MobileNavLink>
+                )}
                 <MobileNavLink to={`/${pageScope}/insights`} icon={BarChart3}>
                   Performance insights
                 </MobileNavLink>
