@@ -4,7 +4,11 @@
 // capability (the app's own Claude), so no API key is needed.
 import { Check, Loader2, MessageSquare, Send, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
+import { raceOfFile, useRaceIndex } from "../incidents/data";
+import { driverKey } from "../../league/league";
+import { sessionPath } from "../../utils/routes";
+import { toSlug } from "../../utils/parseFilename";
 import { useTelemetry } from "../../context/TelemetryContext";
 import { canEdit, describe, readRules, saveChange, saveRules, stamp, type Change } from "../../league/appEdits";
 
@@ -22,7 +26,8 @@ You help him change race data and the AI steward's rules. Use the tools to look 
 To change something, call propose_change or propose_rule. Proposals are NOT saved: GreMi presses Apply on each. Then say in one short line what you proposed.
 Change types: "incident" (new points for an existing SR item: give its id from get_race, pts, and was = its current pts), "add" (a penalty or bonus by hand: file, car, driver, pts negative for a penalty, text shown on the site, lap optional), "result" (kind "time" = seconds added, "position" = new finishing position, "status" = DISQUALIFIED / DID_NOT_FINISH / FINISHED), "kick" (lobby kick: day YYYY-MM-DD, driver, cars [{file, car}]).
 Every change needs a short reason, in GreMi's words where he gave one. Points: small incident about -1 to -2, medium -3 to -5, big -6 or more; 0 clears a penalty.
-Answer briefly, in English, no em dashes.`;
+GreMi's own driver name is TTV/GreMi_Gaming ("me", "my" means him).
+SHOW, DON'T TELL: when GreMi wants to see something ("show", "open", "where", "which"), open the page with show_incidents or open_page and answer in ONE short line (e.g. "Opened: your Miami incidents, all races."). Never list data in the chat unless he asks for a list. Keep every reply to one or two short lines. English, no em dashes.`;
 
 const titleOf = (file: string) => {
   const m = file.match(/^(Race|Qualifying)_(?:\d+_)?(.+?)_(\d{4})_(\d\d)_(\d\d)_(\d\d)_(\d\d)/);
@@ -32,6 +37,11 @@ const titleOf = (file: string) => {
 export function ClaudePanel() {
   const { league } = useTelemetry();
   const location = useLocation();
+  const go = useNavigate();
+  const index = useRaceIndex();
+  const scope = location.pathname.split("/")[1] || "all";
+  // the full-screen viewers keep their list on the right: the chat sits over the map on the left there
+  const side = /\/(incidents|race\/)/.test(location.pathname) ? "left-3 bottom-16" : "right-3 bottom-3";
   const [sample, setSample] = useState<Sample | null>(null);
   const [open, setOpen] = useState(false);
   const [msgs, setMsgs] = useState<Msg[]>([]);
@@ -111,6 +121,52 @@ export function ClaudePanel() {
       execute: async ({ search = "" }: { search?: string }) => {
         const words = search.toLowerCase().split(/\s+/).filter(Boolean);
         return (await readRules()).filter((r) => words.every((w) => `${r.q} ${r.answer}`.toLowerCase().includes(w))).slice(0, 30);
+      },
+    },
+    {
+      name: "open_page",
+      description:
+        "Open a page in the app for GreMi. Paths: /all (home), /all/drivers, /all/safety (SR ranking), /all/safety?tab=personal (his own SR), /all/race (race list), /all/incidents, /all/moderation, /all/edit, /all/steward-rules, /all/performance, /all/tracks, /all/head-to-head. Or race_file to open one race's results page.",
+      inputSchema: { type: "object", properties: { path: { type: "string" }, race_file: { type: "string" } } },
+      execute: ({ path, race_file }: { path?: string; race_file?: string }) => {
+        const to = race_file ? sessionPath(scope, toSlug(race_file)) : (path ?? "/all").replace(/^\/all(?=\/|$|\?)/, `/${scope}`);
+        if (!to.startsWith("/")) throw new Error("Use a path starting with /");
+        go(to);
+        return `Opened ${to}`;
+      },
+    },
+    {
+      name: "show_incidents",
+      description:
+        "Open the incident viewer filtered: driver name(s), track (e.g. Miami), range (all / month / week / stream, default all), or one race_file. Use this whenever GreMi wants to see incidents.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          drivers: { type: "array", items: { type: "string" } },
+          track: { type: "string" },
+          range: { type: "string", enum: ["all", "month", "week", "stream"] },
+          race_file: { type: "string" },
+        },
+      },
+      execute: ({ drivers = [], track, range = "all", race_file }: { drivers?: string[]; track?: string; range?: string; race_file?: string }) => {
+        const races = (index.data ?? []).filter((r) => /race/i.test(r.session));
+        const q = new URLSearchParams();
+        if (race_file) {
+          const r = raceOfFile(races as never, race_file) as { uid: string } | null;
+          if (!r) throw new Error("That race has no replay in the incident viewer.");
+          q.set("race", r.uid);
+        } else {
+          if (range !== "stream") q.set("range", range);
+          q.set("scope", "range");
+        }
+        if (track) {
+          const t = [...new Set(races.map((r) => r.track))].find((x) => x.toLowerCase().includes(track.toLowerCase()));
+          if (!t) throw new Error("No track like " + track);
+          q.set("track", t);
+        }
+        if (drivers.length) q.set("d", drivers.map(driverKey).join(","));
+        go(`/${scope}/incidents?${q}`);
+        return "Opened the incident viewer";
       },
     },
     {
@@ -199,13 +255,13 @@ export function ClaudePanel() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="fixed bottom-3 right-3 z-[60] inline-flex items-center gap-2 rounded-full bg-red-600 px-4 py-2.5 text-sm font-semibold text-white shadow-xl shadow-black/50 hover:bg-red-500"
+          className={`fixed ${side} z-[60] inline-flex items-center gap-2 rounded-full bg-red-600 px-4 py-2.5 text-sm font-semibold text-white shadow-xl shadow-black/50 hover:bg-red-500`}
         >
           <MessageSquare className="size-4" /> Ask Claude
         </button>
       )}
       {open && (
-        <div className="fixed bottom-3 right-3 z-[60] flex h-[min(38rem,calc(100vh-1.5rem))] w-[min(26rem,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#110b0f]/[0.98] shadow-2xl shadow-black/60">
+        <div className={`fixed ${side} z-[60] flex h-[min(32rem,calc(100vh-5rem))] w-[min(26rem,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#110b0f]/[0.98] shadow-2xl shadow-black/60`}>
           <div className="flex items-center gap-2 border-b border-white/[0.08] px-4 py-3">
             <MessageSquare className="size-4 text-rose-400" />
             <span className="flex-1 text-sm font-semibold text-white">Claude</span>
@@ -280,7 +336,7 @@ export function ClaudePanel() {
                   void send();
                 }
               }}
-              rows={2}
+              rows={1}
               placeholder="e.g. 5 s penalty for Nex at Brazil"
               className="min-h-11 flex-1 resize-none rounded-lg bg-zinc-950/70 px-3 py-2 text-sm text-white ring-1 ring-inset ring-white/10 focus:outline-none focus:ring-red-500/60"
             />

@@ -82,7 +82,6 @@ const routeItemClass = ({ isActive }: { isActive: boolean }) =>
       : "text-zinc-300 hover:bg-white/[0.05] hover:text-white",
   );
 
-import { ClaudePanel } from "./staff/ClaudePanel";
 
 // The GridMi Claude app (desktop/claude) has staff-only pages, such as the moderation board.
 const CLAUDE_APP = import.meta.env.VITE_CLAUDE_APP === "true";
@@ -567,7 +566,6 @@ export function Layout() {
         )}
         <Outlet />
       </main>
-      {CLAUDE_APP && <ClaudePanel />}
 
       {showChangelog && (
         <ChangelogModal onClose={() => setShowChangelog(false)} />

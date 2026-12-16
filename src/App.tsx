@@ -20,6 +20,7 @@ import { PNG_VERSION_TITLE_PREFIX } from "./config/branding";
 import { ALL_FORMULA_SCOPE_KEY } from "./utils/formulaScope";
 import { dashboardPath, replaceFormulaScopeInPath } from "./utils/routes";
 
+import { ClaudePanel } from "./components/staff/ClaudePanel";
 const DashboardPage = lazy(() =>
   import("./pages/DashboardPage").then((module) => ({
     default: module.DashboardPage,
@@ -337,6 +338,8 @@ function AppRoutes() {
           <Route path="*" element={<RouteNotFound />} />
         </Route>
       </Routes>
+      {/* GridMi app: Claude stays open on every page, the full-screen viewers included */}
+      {import.meta.env.VITE_CLAUDE_APP === "true" && <ClaudePanel />}
       <DriverWelcomeModal />
       {(needsData || showUploadModal) && (
         <ZipUploadScreen dismissable={!needsData} />
