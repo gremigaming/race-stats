@@ -23,6 +23,7 @@ import {
   type LucideIcon,
   Gavel,
   PencilLine,
+  BookOpenCheck,
 } from "lucide-react";
 import {
   useCallback,
@@ -81,6 +82,7 @@ const routeItemClass = ({ isActive }: { isActive: boolean }) =>
       : "text-zinc-300 hover:bg-white/[0.05] hover:text-white",
   );
 
+import { ClaudePanel } from "./staff/ClaudePanel";
 
 // The GridMi Claude app (desktop/claude) has staff-only pages, such as the moderation board.
 const CLAUDE_APP = import.meta.env.VITE_CLAUDE_APP === "true";
@@ -271,6 +273,11 @@ export function Layout() {
                     Edit races
                   </DropdownLink>
                 )}
+                {CLAUDE_APP && (
+                  <DropdownLink to={`/${pageScope}/steward-rules`} icon={BookOpenCheck}>
+                    Steward rules
+                  </DropdownLink>
+                )}
                 <DropdownLink to={`/${pageScope}/insights`} icon={BarChart3}>
                   Performance insights
                 </DropdownLink>
@@ -442,6 +449,11 @@ export function Layout() {
                     Edit races
                   </MobileNavLink>
                 )}
+                {CLAUDE_APP && (
+                  <MobileNavLink to={`/${pageScope}/steward-rules`} icon={BookOpenCheck}>
+                    Steward rules
+                  </MobileNavLink>
+                )}
                 <MobileNavLink to={`/${pageScope}/insights`} icon={BarChart3}>
                   Performance insights
                 </MobileNavLink>
@@ -555,6 +567,7 @@ export function Layout() {
         )}
         <Outlet />
       </main>
+      {CLAUDE_APP && <ClaudePanel />}
 
       {showChangelog && (
         <ChangelogModal onClose={() => setShowChangelog(false)} />

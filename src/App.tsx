@@ -60,6 +60,9 @@ const PrizesPage = lazy(() =>
     default: module.PrizesPage,
   })),
 );
+const StewardRulesPage = lazy(() =>
+  import("./pages/StewardRulesPage").then((module) => ({ default: module.StewardRulesPage })),
+);
 const EditRacePage = lazy(() =>
   import("./pages/EditRacePage").then((module) => ({ default: module.EditRacePage })),
 );
@@ -238,6 +241,14 @@ function AppRoutes() {
             element={
               <ScopedFormulaRoute>
                 <PrizesPage />
+              </ScopedFormulaRoute>
+            }
+          />
+          <Route
+            path=":formulaKey/steward-rules"
+            element={
+              <ScopedFormulaRoute>
+                <StewardRulesPage />
               </ScopedFormulaRoute>
             }
           />

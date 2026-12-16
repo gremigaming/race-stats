@@ -430,9 +430,17 @@ try {
     const raw = atob(got.json.content.replace(/\s/g, ""));
     return JSON.parse(new TextDecoder().decode(Uint8Array.from(raw, (ch) => ch.charCodeAt(0))));
   }
+  // Files of race-stats the app may change (nothing else).
+  const EDITABLE = new Set(["races/corrections.json", "scripts/ai_steward/brief/gremi-general-rules.json"]);
+  const checkPath = (path) => {
+    if (!EDITABLE.has(path)) throw new Error("GridMi can't change " + path);
+    return path;
+  };
   // For the GridMi pages (src/league/appEdits.ts).
   window.gridmiApp = {
     ready: () => !!d?.childProcess,
+    readFile: (path) => readJson(checkPath(path)),
+    saveFile: (path, edit, message) => saveJson(checkPath(path), edit, message),
     readCorrections: () => readJson("races/corrections.json"),
     saveChange: (change, message) =>
       saveJson("races/corrections.json", (data) => {

@@ -29,6 +29,8 @@ export interface Change {
 
 interface AppBridge {
   ready: () => boolean;
+  readFile: (path: string) => Promise<unknown>;
+  saveFile: (path: string, edit: (data: unknown) => void, message: string) => Promise<unknown>;
   readCorrections: () => Promise<{ changes?: Change[] }>;
   saveChange: (change: Change, message: string) => Promise<unknown>;
   undoChange: (id: string, message: string) => Promise<unknown>;
@@ -89,3 +91,29 @@ export async function readChanges(): Promise<Change[]> {
   if (!b) return [];
   return (await b.readCorrections()).changes ?? [];
 }
+
+// ---- AI steward rules (scripts/ai_steward/brief/gremi-general-rules.json): GreMi's answers the steward follows.
+export const RULES_PATH = "scripts/ai_steward/brief/gremi-general-rules.json";
+export interface StewardRule {
+  q: string;
+  answer: string;
+  /** Set on rules added or changed in the app. */
+  at?: string;
+  by?: string;
+}
+
+export async function readRules(): Promise<StewardRule[]> {
+  const b = bridge();
+  if (!b) return [];
+  const data = await b.readFile(RULES_PATH);
+  return Array.isArray(data) ? (data as StewardRule[]) : [];
+}
+
+/** edit gets the list to change in place (add, change or remove rules). */
+export async function saveRules(edit: (rules: StewardRule[]) => void, message: string): Promise<void> {
+  const b = bridge();
+  if (!b) throw new Error("Editing works only in the GridMi app.");
+  await b.saveFile(RULES_PATH, (data) => edit(data as StewardRule[]), `GridMi app: ${message}`.slice(0, 120));
+}
+
+export const stamp = () => ({ at: nowIso(), by: "GreMi (GridMi app)" });
