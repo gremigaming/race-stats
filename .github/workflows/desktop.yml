@@ -1,0 +1,47 @@
+name: GridMi desktop app
+
+# Builds the Windows app (installer + portable .exe) and puts it on the
+# "desktop" release: https://github.com/gremigaming/race-stats/releases/tag/desktop
+on:
+  push:
+    branches: [main]
+    paths: ["desktop/**", ".github/workflows/desktop.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desktop
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Build the site (same as the website, at /race-stats/)
+        shell: bash
+        env:
+          VITE_BASE_PATH: /race-stats/
+          VITE_DISABLE_ANALYTICS: "true"
+        run: npx vite build
+      - name: Build the Windows app
+        working-directory: desktop
+        shell: bash
+        run: |
+          npm install --no-audit --no-fund
+          npx electron-builder --win nsis portable --publish never
+      - name: Put it on the desktop release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view desktop >/dev/null 2>&1 || gh release create desktop --title "GridMi desktop app" --notes "Download GridMi-Setup (installs, with a desktop shortcut) or GridMi-Portable (runs without installing)." --prerelease
+          gh release upload desktop desktop/release/*.exe --clobber

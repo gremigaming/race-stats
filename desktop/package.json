@@ -1,0 +1,31 @@
+{
+  "name": "gridmi-desktop",
+  "productName": "GridMi",
+  "version": "0.1.0",
+  "description": "GridMi as a Windows app",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.gremigaming.gridmi",
+    "productName": "GridMi",
+    "directories": { "output": "release" },
+    "files": ["main.cjs", "server.cjs", "icon.png"],
+    "extraResources": [{ "from": "../dist", "to": "site" }],
+    "win": { "icon": "icon.png", "artifactName": "GridMi-${version}-${arch}.${ext}" },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "artifactName": "GridMi-Setup-${version}.${ext}"
+    },
+    "portable": { "artifactName": "GridMi-Portable-${version}.${ext}" }
+  }
+}
