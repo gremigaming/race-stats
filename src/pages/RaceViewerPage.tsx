@@ -141,7 +141,7 @@ export function RaceViewerPage() {
 }
 
 // /obs options: ?race=<uid> shows one race, ?demo plays the newest race when nothing is live,
-// ?follow=<name> (default GreMi; 0 = broadcast camera), ?rotate=0 (north up), ?tower=0 hides the timing tower, ?delay=0.3 (live.ts) sets how far behind the game it plays.
+// ?follow=<name> (default GreMi; 0 = broadcast camera), ?rotate=0 (north up), ?zoom=1.7 (closer; below 1 = wider), ?tower=0 hides the timing tower, ?delay=0.3 (live.ts) sets how far behind the game it plays.
 const OBS_TOWER = new URLSearchParams(location.search).get("tower") !== "0";
 
 /**
@@ -511,6 +511,8 @@ function Viewer({
         setAutoRotate(rotate);
         s.follow([Number(car)]);
       }
+      const zoom = Number(q.get("zoom"));
+      if (zoom > 0) s.zoom(zoom);
     }
     scene.current = s;
     const mapTimer = window.setInterval(() => {
