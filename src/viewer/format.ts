@@ -355,6 +355,8 @@ export async function loadRaceIndex(): Promise<
 
 /** The live race server (gremigaming/race-control-stats live/server.py): sessions still running. */
 export const LIVE_SERVER = "https://live.gremigaming.com";
+/** The live server in use: the GridMi Hub on this PC when the overlay found it (viewer/live.ts). */
+export const liveBase = { url: LIVE_SERVER };
 
 type ViewerNames = Record<string, Record<string, string>>;
 let viewerNames: Promise<ViewerNames> | null = null;
@@ -407,7 +409,8 @@ export function applyViewerNames(m: RaceManifest, names: ViewerNames): RaceManif
 export async function loadManifest(
   uid: string,
 ): Promise<{ manifest: RaceManifest; base: string } | null> {
-  for (const base of [...RACE_SOURCES, `${LIVE_SERVER}/s/`]) {
+  const sources = liveBase.url === LIVE_SERVER ? [...RACE_SOURCES, `${LIVE_SERVER}/s/`] : [`${liveBase.url}/s/`, ...RACE_SOURCES, `${LIVE_SERVER}/s/`];
+  for (const base of sources) {
     const manifest = await getJson<RaceManifest>(
       `${base}${encodeURIComponent(uid)}/manifest.json`,
     );

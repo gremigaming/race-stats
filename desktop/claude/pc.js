@@ -6,7 +6,18 @@
 (() => {
   "use strict";
   const RAW = "https://raw.githubusercontent.com/gremigaming/race-stats/main/uploader/";
+  // GreMi, 16 Dec 2026: the GridMi Hub (race-stats hub/) is the live race server on this PC. The OBS
+  // overlay reads it straight from here (~0.3 s behind the game). It's installed on first start:
+  // Python's small embeddable build from python.org and one zip from GitHub, nothing to set up.
+  const HUB_ZIP = "https://raw.githubusercontent.com/gremigaming/race-stats/main/hub/gridmi-hub.zip";
+  const PY_ZIP = "https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip";
   const SCRIPTS = [
+    {
+      id: "hub",
+      name: "GridMi Hub",
+      what: "Live race on this PC for the OBS overlay (fast)",
+      hub: true,
+    },
     {
       id: "race",
       name: "Race uploader",
@@ -72,6 +83,7 @@ Invoke-WebRequest -UseBasicParsing -Headers $h -Uri "https://api.github.com/repo
       return { race: true, stream: true, clip: false };
     }
   })();
+  if (enabled.hub === undefined) enabled.hub = true; // new: on by default
   const saveEnabled = () => {
     try {
       localStorage.setItem(prefsKey, JSON.stringify(enabled));
@@ -136,19 +148,75 @@ Invoke-WebRequest -UseBasicParsing -Headers $h -Uri "https://api.github.com/repo
     return d.fs.exists(`${dir}\\${s.file}`).catch(() => false);
   }
 
+  // ---------- the hub: Python + the hub zip + a token the race uploader reads
+  let hubReady = null;
+  async function prepareHub() {
+    const base = `${home}\\GridMi`;
+    const py = `${base}\\python\\python.exe`;
+    const hubDir = `${base}\\hub`;
+    await d.fs.mkdir(hubDir, { recursive: true }).catch(() => {});
+    const unzip = (zip, to) => psRun(`Expand-Archive -Force -LiteralPath '${zip.replace(/'/g, "''")}' -DestinationPath '${to.replace(/'/g, "''")}'`, { timeout: 120000 });
+    if (!(await d.fs.exists(py).catch(() => false))) {
+      addLog("hub", "Installing Python for the hub (one time, about 11 MB)…");
+      const zip = `${base}\\python.zip`;
+      const r = await d.childProcess.exec(`curl.exe -sSfL -o ${quote(zip)} ${quote(PY_ZIP)}`, { timeout: 300000 });
+      if (r.code !== 0 || (await unzip(zip, `${base}\\python`)).code !== 0) {
+        addLog("hub", "Couldn't install Python. The overlay keeps using the online server.");
+        return false;
+      }
+      await d.fs.rm(zip).catch(() => {});
+    }
+    const zip = `${hubDir}\\gridmi-hub.zip.new`;
+    const r = await d.childProcess.exec(`curl.exe -sSfL -o ${quote(zip)} ${quote(HUB_ZIP)}`, { timeout: 120000 });
+    if (r.code === 0) {
+      const code = `${hubDir}\\code`;
+      await psRun(`Remove-Item -Recurse -Force -LiteralPath '${code.replace(/'/g, "''")}' -ErrorAction SilentlyContinue`).catch(() => {});
+      if ((await unzip(zip, code)).code !== 0) addLog("hub", "Couldn't unpack the hub update, using the copy already here.");
+      await d.fs.rm(zip).catch(() => {});
+    } else addLog("hub", "Couldn't update the hub from GitHub, using the copy already here.");
+    if (!(await d.fs.exists(`${hubDir}\\code\\gridmi_hub.py`).catch(() => false))) {
+      addLog("hub", "The hub isn't on this PC yet and couldn't be downloaded.");
+      return false;
+    }
+    const tokenFile = `${hubDir}\\token.txt`;
+    if (!(await d.fs.exists(tokenFile).catch(() => false))) {
+      const t = Array.from(crypto.getRandomValues(new Uint8Array(24)), (b) => b.toString(16).padStart(2, "0")).join("");
+      await d.fs.writeFile(tokenFile, t, "utf8");
+    }
+    return true;
+  }
+  async function hubCommand() {
+    const base = `${home}\\GridMi`;
+    const token = String(await d.fs.readFile(`${base}\\hub\\token.txt`, "utf8")).trim();
+    return [`${base}\\python\\python.exe`, ["-u", `${base}\\hub\\code\\gridmi_hub.py`, "--data", `${base}\\hub\\data`, "--token", token, "--port", "8765"], `${base}\\hub`];
+  }
+
   // ---------- running
   async function start(s) {
     const st = state[s.id];
     if (st.proc) return;
     st.wanted = true;
-    if (!(await hasConfig(s))) return setStatus(s.id, "setup");
-    if (st.outsidePids.length) return setStatus(s.id, "outside");
-    setStatus(s.id, "starting");
-    if (!(await updateScripts(s))) {
-      addLog(s.id, "The script isn't on this PC yet and couldn't be downloaded.");
-      return setStatus(s.id, "crashed");
+    if (s.hub) {
+      setStatus(s.id, "starting");
+      hubReady = prepareHub();
+      if (!(await hubReady)) {
+        // not installed yet (no internet?): try again in 5 minutes; the overlay uses the online server meanwhile
+        setTimeout(() => st.wanted && !st.proc && start(s), 300000);
+        return setStatus(s.id, "crashed");
+      }
+    } else {
+      if (!(await hasConfig(s))) return setStatus(s.id, "setup");
+      if (st.outsidePids.length) return setStatus(s.id, "outside");
+      setStatus(s.id, "starting");
+      // the race uploader reads the hub's token when it starts: let the hub get set up first
+      if (s.id === "race" && hubReady) await Promise.race([hubReady, new Promise((r) => setTimeout(r, 180000))]);
+      if (!(await updateScripts(s))) {
+        addLog(s.id, "The script isn't on this PC yet and couldn't be downloaded.");
+        return setStatus(s.id, "crashed");
+      }
     }
-    const proc = d.childProcess.spawn("powershell.exe", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", `${dir}\\${s.file}`], { cwd: dir });
+    const [exe, args, cwd] = s.hub ? await hubCommand() : ["powershell.exe", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", `${dir}\\${s.file}`], dir];
+    const proc = d.childProcess.spawn(exe, args, { cwd });
     st.proc = proc;
     const startedAt = Date.now();
     proc.stdout.on("data", (c) => {
@@ -214,6 +282,7 @@ Invoke-WebRequest -UseBasicParsing -Headers $h -Uri "https://api.github.com/repo
       const mine = new Set();
       for (const st of Object.values(state)) if (st.proc) mine.add(await st.proc.pid);
       for (const s of SCRIPTS) {
+        if (s.hub) continue;
         const st = state[s.id];
         st.outsidePids = r.stdout
           .split(/\r?\n/)
@@ -336,7 +405,7 @@ Invoke-WebRequest -UseBasicParsing -Headers $h -Uri "https://api.github.com/repo
       };
       if (!enabled[s.id]) add("Use", "#27272a", () => ((enabled[s.id] = true), saveEnabled(), start(s)));
       else {
-        if (st.status === "setup") add("Set up", "#e10652", () => setup(s));
+        if (st.status === "setup" && !s.hub) add("Set up", "#e10652", () => setup(s));
         else if (st.status === "outside") add("Run in GridMi", "#e10652", () => takeOver(s));
         else if (st.proc) add("Restart", "#27272a", () => stop(s).then(() => start(s)));
         else add("Start", "#e10652", () => ((st.restarts = 0), start(s)));

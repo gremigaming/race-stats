@@ -44,7 +44,7 @@ import { bits, RaceScene, type CameraMode } from "../viewer/scene";
 import { Empty, PointsPanel, SafetyPanel, Sidebar, StatsPanel, type SafetyRow, type SideTab, type StatsRow } from "../viewer/sidebar";
 import { readShared, ShareMenu } from "../viewer/share";
 import { ChunkStore, type CarState } from "../viewer/store";
-import { useLiveFeed, useLiveSessions } from "../viewer/live";
+import { liveReady, useLiveFeed, useLiveSessions } from "../viewer/live";
 import { GoLive, LiveNow } from "../viewer/LiveTab";
 import { TimingTower, type TowerRow } from "../viewer/tower";
 
@@ -183,7 +183,7 @@ export function ObsPage() {
     if (race?.manifest.uid === newest) return;
     let alive = true;
     const load = () =>
-      loadManifest(newest).then((r) => {
+      liveReady().then(() => loadManifest(newest)).then((r) => {
         if (!alive) return;
         if (r) setRace(r);
         else window.setTimeout(load, 2000); // the manifest can trail the live list by a moment

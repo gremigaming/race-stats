@@ -304,6 +304,26 @@ function Start-Live($recorder) {
     }
 }
 
+# GreMi, 16 Dec 2026: the GridMi Hub (race-stats hub/, run by the GridMi app) is the live server on
+# this PC. The OBS overlay reads it without going over the internet. It gets its own copy of the
+# uplink; the cloud server keeps getting everything exactly as before.
+function Start-LocalHub($recorder) {
+    if (-not $recorder) { return $null }
+    $tokenFile = Join-Path $env:USERPROFILE "GridMi\hub\token.txt"
+    if (-not (Test-Path $tokenFile)) { return $null }
+    try {
+        $hubToken = (Get-Content $tokenFile -Raw).Trim()
+        $hub = New-Object GmLiveUplink -ArgumentList "ws://127.0.0.1:8765/ingest", $hubToken
+        $hub.Start()
+        $recorder.Local = $hub
+        Say "GridMi Hub uplink on (the OBS overlay reads the race from this PC)." Cyan
+        return $hub
+    } catch {
+        Say "GridMi Hub uplink couldn't start, the cloud uplink still works ($($_.Exception.Message))" Yellow
+        return $null
+    }
+}
+
 $script:TelemetryRelease = $null
 
 function Get-TelemetryRelease($token) {
@@ -434,6 +454,7 @@ elseif ($script:PostRace -eq "watch") { Say "After each race: watching the resul
 if ($recorder) { Test-Obs $settings }
 $recorderStatus = ""
 $live = Start-Live $recorder
+$localHub = Start-LocalHub $recorder
 $liveStatus = ""
 $resultsSeen = 0
 $finishSeen = 0

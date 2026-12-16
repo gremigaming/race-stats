@@ -66,6 +66,7 @@ public class GmTelemetryRecorder
     public volatile string LastSaved = "";
     public volatile int SavedCount = 0;
     public GmLiveUplink Live; // set by RaceUploader.ps1 when a live token is saved
+    public GmLiveUplink Local; // the GridMi Hub on this PC (127.0.0.1:8765), when the GridMi app runs it
 
     // A session's final classification, for ClassificationCapture.ps1: RaceUploader.ps1
     // watches ResultsCount and reads the rest when it goes up.
@@ -186,6 +187,7 @@ public class GmTelemetryRecorder
         int player = p[27];
         if (uid == 0 || player == 255) return; // menus or spectating
         if (Live != null) Live.Offer(p);
+        if (Local != null) Local.Offer(p);
         if (id == 4) latestParticipants = p;
         bool newSession = false;
         if (id == 1 && p.Length > HeaderLen + 7)

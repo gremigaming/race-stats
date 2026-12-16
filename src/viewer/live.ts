@@ -8,14 +8,64 @@
  * viewer then swaps in those incidents without reloading.
  */
 import { useEffect, useRef, useState } from "react";
-import { decodeChunk, LIVE_SERVER, loadManifest, type RaceManifest } from "./format";
+import { decodeChunk, LIVE_SERVER, liveBase, loadManifest, type RaceManifest } from "./format";
 import type { ChunkStore } from "./store";
 
 const LIVE_WS = "wss://live.gremigaming.com/watch";
 /** How far behind the newest frame the live clock plays (s): smooth, and still ~1-2 s behind the game. */
 // ?delay=0.4 plays closer to the game (OBS overlay); smaller delays can stutter on a slow connection.
 const askedDelay = typeof location === "undefined" ? NaN : Number(new URLSearchParams(location.search).get("delay"));
-export const LIVE_DELAY = askedDelay >= 0.1 && askedDelay <= 5 ? askedDelay : 1.2;
+const REMOTE_DELAY = askedDelay >= 0.1 && askedDelay <= 5 ? askedDelay : 1.2;
+export let LIVE_DELAY = REMOTE_DELAY;
+
+/*
+ * GreMi, 16 Dec 2026: the GridMi Hub (race-stats hub/, started by the GridMi app on the racing PC) runs
+ * the same live server on 127.0.0.1:8765, fed straight from the recorder. The OBS overlay on that PC
+ * uses it when it answers: no trip over the internet, about 0.3 s behind the game instead of 1.2 s.
+ * Only the overlay looks for it (a visitor's browser never asks for 127.0.0.1; the GridMi app can't
+ * open sockets to other hosts, so it keeps the online server for now).
+ * When the hub is off, everything stays on live.gremigaming.com exactly as before.
+ */
+const HUB = "http://127.0.0.1:8765";
+const HUB_DELAY = 0.25;
+const wantsHub =
+  typeof location !== "undefined" &&
+  (/\/obs\/?$/.test(location.pathname) || new URLSearchParams(location.search).has("hub"));
+/** Ask for the hub before the first live request (the overlay waits at most 0.6 s for it). */
+export function liveReady(): Promise<boolean> {
+  return wantsHub && lastProbe === 0 ? probeHub() : Promise.resolve(liveSource.local);
+}
+/** Where live data comes from right now. */
+export const liveSource = { base: LIVE_SERVER, ws: LIVE_WS, local: false };
+let lastProbe = 0;
+let probing: Promise<boolean> | null = null;
+/** Is the hub on this PC answering? Switches liveSource (and the delay) to match. */
+function probeHub(): Promise<boolean> {
+  if (!wantsHub) return Promise.resolve(false);
+  if (probing) return probing;
+  lastProbe = Date.now();
+  probing = (async () => {
+    let up = false;
+    try {
+      const ctl = new AbortController();
+      const t = window.setTimeout(() => ctl.abort(), 600);
+      const r = await fetch(`${HUB}/status`, { cache: "no-store", signal: ctl.signal });
+      window.clearTimeout(t);
+      up = r.ok;
+    } catch {
+      up = false;
+    }
+    liveSource.base = up ? HUB : LIVE_SERVER;
+    liveSource.ws = up ? `${HUB.replace(/^http/, "ws")}/watch` : LIVE_WS;
+    liveSource.local = up;
+    liveBase.url = liveSource.base;
+    LIVE_DELAY = up && !(askedDelay >= 0.1 && askedDelay < HUB_DELAY) ? HUB_DELAY : REMOTE_DELAY;
+    (window as unknown as { __gmLive?: object }).__gmLive = { ...liveSource, delay: LIVE_DELAY };
+    probing = null;
+    return up;
+  })();
+  return probing;
+}
 /** Closer than this to the live edge (s) at normal speed: the clock follows the edge. */
 const EDGE_ZONE = 5;
 
@@ -58,11 +108,26 @@ class Socket {
     this.open();
   }
 
+  private hubTimer = 0;
+
   private open() {
     if (this.closed) return;
+    // the overlay: ask for the hub first (and again now and then, so a hub started later is picked up)
+    if (wantsHub && Date.now() - lastProbe > 15000) {
+      void probeHub().then(() => this.open());
+      return;
+    }
+    if (wantsHub && !this.hubTimer) {
+      this.hubTimer = window.setInterval(() => {
+        if (liveSource.local || this.closed) return;
+        void probeHub().then((up) => {
+          if (up && this.ws) this.ws.close(); // reconnects to the hub
+        });
+      }, 20000);
+    }
     let ws: WebSocket;
     try {
-      ws = new WebSocket(LIVE_WS);
+      ws = new WebSocket(liveSource.ws);
     } catch {
       this.retry();
       return;
@@ -83,6 +148,7 @@ class Socket {
       } else this.onBinary(e.data as ArrayBuffer);
     };
     ws.onclose = () => {
+      if (liveSource.local) lastProbe = 0; // the hub went away: look again before the next try
       if (this.ws === ws) this.retry();
     };
     this.ws = ws;
@@ -96,12 +162,14 @@ class Socket {
       this.polling = true;
       this.onPolling();
     }
-    this.timer = window.setTimeout(() => this.open(), Math.min(30000, 1000 * 2 ** this.tries));
+    const wait = liveSource.local || lastProbe === 0 ? 300 : Math.min(30000, 1000 * 2 ** this.tries);
+    this.timer = window.setTimeout(() => this.open(), wait);
   }
 
   close() {
     this.closed = true;
     window.clearTimeout(this.timer);
+    window.clearInterval(this.hubTimer);
     const ws = this.ws;
     this.ws = null;
     ws?.close();
@@ -132,7 +200,7 @@ function publishList(s: LiveSession[]) {
 }
 
 async function pollList() {
-  const r = await getJson<{ sessions: LiveSession[] }>(`${LIVE_SERVER}/live.json`);
+  const r = await getJson<{ sessions: LiveSession[] }>(`${liveSource.base}/live.json`);
   if (r) publishList(r.sessions);
 }
 
@@ -257,7 +325,7 @@ export function useLiveFeed(
     const pollTail = async () => {
       const after = store.newest ?? -1e9;
       try {
-        const r = await fetch(`${LIVE_SERVER}/s/${uid}/tail?after=${after}`, { cache: "no-store" });
+        const r = await fetch(`${liveSource.base}/s/${uid}/tail?after=${after}`, { cache: "no-store" });
         if (r.ok && alive) frames(await r.arrayBuffer());
       } catch {
         // offline for a moment
@@ -277,7 +345,7 @@ export function useLiveFeed(
         poll = window.setInterval(async () => {
           await pollTail();
           if (++ticks % 3 === 0) {
-            const m = await getJson<RaceManifest>(`${LIVE_SERVER}/s/${uid}/manifest.json`);
+            const m = await getJson<RaceManifest>(`${liveSource.base}/s/${uid}/manifest.json`);
             if (m && alive) take(m);
           }
         }, 1000);
@@ -306,6 +374,7 @@ export function useLiveFeed(
           p.t += dt * (1 + ease);
         } else p.t += dt * p.rate;
         p.t = Math.min(p.t, newest - 0.1);
+        if (wantsHub) (window as unknown as { __gmClock?: object }).__gmClock = { t: p.t, at: Date.now() };
         return true;
       },
     };
