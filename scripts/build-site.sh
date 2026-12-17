@@ -17,6 +17,7 @@ set -uo pipefail
 
 ROOT=$(pwd)
 CACHE=${TELEMETRY_CACHE:-/tmp/telemetry-cache}
+export SR_VERDICTS=${SR_VERDICTS:-$CACHE/verdicts}   # safety_rating.py reads the fault engine verdicts here
 BASE_PATH=${BASE_PATH:-/race-stats/}
 export FAULT_JOBS=${FAULT_JOBS:-$(nproc)}
 SHOTS=${SHOTS_DIR:-/tmp/shots}
