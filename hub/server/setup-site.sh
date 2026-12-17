@@ -16,7 +16,7 @@ NODE_DIR=/opt/node22
 
 echo "== Packages"
 apt-get update -qq
-apt-get install -y -qq git rsync python3-numpy python3-cryptography xz-utils >/dev/null
+apt-get install -y -qq git rsync python3-numpy python3-cryptography python3-pil xz-utils >/dev/null
 
 echo "== Node $NODE_VER (own copy in $NODE_DIR, the system node stays as it is)"
 if [ ! -x "$NODE_DIR/bin/node" ] || [ "$("$NODE_DIR/bin/node" -v)" != "v$NODE_VER" ]; then
