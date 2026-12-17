@@ -50,176 +50,19 @@ jobs:
           path: /tmp/telemetry-cache
           key: telemetry-${{ github.run_id }}
           restore-keys: telemetry-
-      # Hidden names from the classification screen (uploader/ClassificationCapture.ps1):
-      # decrypted here only, written to .cache (never committed), used by the next step
-      - name: Read the classification screens
+      # Every build step lives in scripts/build-site.sh, which GreMi's Hetzner server runs too
+      # (hub/server/). Hidden names from the classification screen are decrypted there, into
+      # .cache only (never committed).
+      - name: Build the site
         env:
           GITHUB_TOKEN: ${{ github.token }}
           CLASSIFICATION_KEY: ${{ secrets.CLASSIFICATION_KEY }}
-        run: |
-          python3 -m pip install --quiet --break-system-packages cryptography || true
-          python3 scripts/telemetry/classification_ocr.py /tmp/telemetry-cache .cache/classification.json || echo "classification OCR failed, hidden cars keep the usual rules"
-      - name: Turn race files into site data
-        env:
-          GITHUB_TOKEN: ${{ github.token }}   # stream log; without it the API rate limit can drop it
-          LINK_V2: "1"   # GreMi's November re-judge (30 Nov 2026): one name one car, lobby-seat links
-        run: node scripts/build-league-data.mjs
-      - name: Fault engine verdicts for the safety rating
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          FAULT_JOBS: "4"   # GitHub runners have 4 cores; a rulebook change judges every race again
-        run: |
-          python3 -m pip install --quiet --break-system-packages numpy || true
-          python3 scripts/telemetry/fault_engine.py /tmp/telemetry-cache || echo "fault engine failed, races without verdicts show as not judged"
-      # Precedents (GreMi, 3 Nov 2026): every graded incident is saved with its numbers
-      # (grading/precedents.json); calls on similar contacts follow the graded call, and a graded
-      # incident always gets the grade itself. Needs the race recordings of new grades.
-      - name: Precedents from graded incidents
-        env:
-          FAULT_JOBS: "4"
-        run: |
-          python3 scripts/telemetry/precedents.py build /tmp/telemetry-cache || echo "precedents not built, the kept ones are used"
-          python3 scripts/telemetry/precedents.py apply /tmp/telemetry-cache || echo "precedents not applied, verdicts are the rulebook's"
-          if [ -n "$(git status --porcelain grading/precedents.json)" ]; then
-            git config user.name "github-actions"
-            git config user.email "github-actions@users.noreply.github.com"
-            git add grading/precedents.json
-            git commit -m "Precedents from graded incidents [skip ci]"
-            git pull --rebase --autostash origin main && git push origin HEAD:main || echo "precedents not saved, the next build makes them again"
-          fi
-      # Frozen calls (GreMi, 16 Nov 2026): a race judged more than 12 h ago keeps its calls; only a
-      # staff-page grade or change (protest, wrong incident) changes one. What the engine would say
-      # now is listed in grading/second-look.json for review, without changing the call.
-      - name: Keep the calls of past races
-        run: |
-          # live AI steward calls first (off until grading/ai-steward/live-from.txt names a day), so they get frozen
-          python3 scripts/ai_steward/live_calls.py /tmp/telemetry-cache || echo "live steward calls not applied"
-          python3 scripts/telemetry/freeze_calls.py /tmp/telemetry-cache || echo "frozen calls not applied, old races show this build's calls"
-          if [ -n "$(git status --porcelain grading/frozen-calls.json grading/second-look.json)" ]; then
-            git config user.name "github-actions"
-            git config user.email "github-actions@users.noreply.github.com"
-            git add grading/frozen-calls.json grading/second-look.json
-            git commit -m "Frozen calls of past races [skip ci]"
-            git pull --rebase --autostash origin main && git push origin HEAD:main || echo "frozen calls not saved, the next build freezes them again"
-          fi
-      # Five incidents for the staff to grade after every stream (1 low, 1 high severity,
-      # 3 gray areas with Claude's take), saved once in grading/ and read by the staff page
-      - name: Staff grading picks
-        run: |
-          python3 scripts/telemetry/grading_batch.py /tmp/telemetry-cache || echo "grading picks failed, the staff page keeps the last ones"
-          if [ -n "$(git status --porcelain grading)" ]; then
-            git config user.name "github-actions"
-            git config user.email "github-actions@users.noreply.github.com"
-            git add grading
-            git commit -m "Staff grading picks for the last stream [skip ci]"
-            git pull --rebase --autostash origin main && git push origin HEAD:main || echo "grading picks not saved, the next build makes them again"
-          fi
-      # Staff page only (GreMi, 5 Nov 2026): driver summaries for drivers with 5+ races (never used
-      # for a call) and what the engine learned from grading (lessons, accuracy, changed calls)
-      - name: Driver summaries and what was learned
-        run: |
-          python3 scripts/telemetry/driver_profiles.py /tmp/telemetry-cache || echo "driver summaries failed, the staff page shows none"
-          python3 scripts/telemetry/learned.py /tmp/telemetry-cache || echo "learned page data failed"
-      # Performance Rating (GreMi, 25 Nov 2026): pace and racecraft 1.0-10.0, league/performance.json.
-      # Mirrored in race-control-stats live/league.py so the live data has it too.
-      # Before the SR: the repeat-habit multiplier (scripts/sr_habit.py) works out the driving tips, some use it.
-      - name: Work out the performance rating
-        run: python3 scripts/performance_rating.py /tmp/telemetry-cache || echo "performance rating failed, no performance page in this build"
-      - name: Work out the safety rating
-        env:
-          SR_RULES: v2.5   # GreMi, 4 Nov 2026: SR v2.5 live (v2.2 = fallback: set v2.2 here)
-        run: python3 scripts/safety_rating.py
-      # SR v2.3 simulation (running SR, x10, bonus max 7.5): build log only, the site keeps v2.2
-      - name: SR v2.3 simulation (log only)
-        env:
-          SR_RULES: v2.3
-          SR_OUT: /tmp/sr-v23
-        run: python3 scripts/safety_rating.py || echo "v2.3 simulation failed"
-      # SR v2.4 simulation (GreMi, 4 Nov 2026: position multipliers, dirty race streaks, gravity):
-      # build log only, the site keeps v2.2. Prints live v2.2 next to v2.4 per driver.
-      - name: SR v2.4 simulation (log only)
-        env:
-          SR_RULES: v2.4
-          SR_OUT: /tmp/sr-v24
-          SR24_DATA: sr-sim/v24-input.json.gz
-        run: |
-          mkdir -p sr-sim
-          python3 scripts/safety_rating.py || echo "v2.4 simulation failed"
-          if [ -n "$(git status --porcelain sr-sim)" ]; then
-            git config user.name "github-actions"
-            git config user.email "github-actions@users.noreply.github.com"
-            git add sr-sim/v24-input.json.gz
-            git commit -m "SR v2.4 simulation input [skip ci]"
-            git pull --rebase --autostash origin main && git push origin HEAD:main || echo "sim input not saved"
-          fi
-      # Monthly clean driving prizes (GreMi, 30 Nov 2026): standings, lottery tickets and the
-      # drawn results (races/prizes.json) in league/prizes.json. Mirrored in race-control-stats live/league.py.
-      - name: Monthly clean driving prizes
-        run: python3 scripts/prizes.py || echo "prizes failed, the Prizes page shows no standings in this build"
-      - name: Rank the Discord award roles
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/awards.py
-      # GreMi's Setup manager: advice from his telemetry, published only
-      # encrypted (the key comes from the staff server after his Discord login)
-      - name: Setup manager advice
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/telemetry/setup_manager.py /tmp/telemetry-cache /tmp/setups.json || echo "setup advice failed, page shows the last build's data is missing"
-      # Versioned in-game setups (setups/registry.json): verdict per change and
-      # the next change to try, saved in the game by the Apply run
-      - name: Setup loop
-        run: |
-          python3 scripts/telemetry/setup_loop.py /tmp/telemetry-cache /tmp/setups.json || echo "setup loop failed, the registry stays as it was"
-          if [ -n "$(git status --porcelain setups)" ]; then
-            git config user.name "github-actions"
-            git config user.email "github-actions@users.noreply.github.com"
-            git add setups
-            git commit -m "Setup loop: verdicts and next versions [skip ci]"
-            git pull --rebase --autostash origin main && git push origin HEAD:main || echo "setup loop not saved, the next build makes it again"
-          fi
-      - name: Incident replays for the safety rating page
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          python3 -m pip install --quiet --break-system-packages numpy || true
-          python3 scripts/telemetry/incident_replays.py /tmp/telemetry-cache || echo "incident replays failed, contacts show without a replay"
-      - name: Full-race bundles for the race viewer
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/telemetry/race_bundles.py /tmp/telemetry-cache || echo "race bundles failed, the race viewer only shows races from the live server"
-      - name: Check that every incident opens in the incident viewer
-        # same matching as the site (pickIncident); writes league/link-check.json, warnings in the run summary
-        run: python3 scripts/telemetry/check_incident_links.py || echo "incident link check failed to run"
-      - name: Check that every incident has one id and the same call everywhere
-        # GreMi, 1 Dec 2026: incident viewer, SR pages and staff page show one call per incident id;
-        # writes league/id-check.json, warnings in the run summary
-        run: python3 scripts/telemetry/check_incident_ids.py || echo "incident id check failed to run"
-      - name: Build
-        env:
-          VITE_BASE_PATH: /race-stats/
-          VITE_APP_NAME: GridMi
-          VITE_DISABLE_ANALYTICS: "true"
-          VITE_SKIP_API: "true"
-          VITE_SETUP_MANAGER: "true"
-        run: |
-          pnpm build
-          # GitHub Pages has no app routing: serve the app for every unknown path
-          cp dist/index.html dist/404.html
-      - name: Encrypt the Setup manager advice
-        env:
           SETUP_KEY: ${{ secrets.SETUP_KEY }}
-        run: if [ -f /tmp/setups.json ]; then node scripts/encrypt-setups.mjs /tmp/setups.json dist/league/setups.enc; fi
-      # The leaderboard picture Race Control posts in Discord
-      - name: Discord leaderboard picture
+          BASE_PATH: /race-stats/
+          FAULT_JOBS: "4"   # GitHub runners have 4 cores
         run: |
-          mkdir -p /tmp/shots && cd /tmp/shots && npm init -y >/dev/null && npm i --silent playwright@1
-          # a slow page here (e.g. the live server mid-rebuild) must not stop the site from publishing
-          cd /tmp/shots && PW_CHANNEL=chrome node "$GITHUB_WORKSPACE/scripts/discord-card.mjs" "$GITHUB_WORKSPACE/dist" || echo "leaderboard picture failed in this build"
-      # Every driver's driving tips as a picture for Race Control's /dt command (dist/discord/tips.json)
-      - name: Discord driving tips pictures
-        run: |
-          cd /tmp/shots && PW_CHANNEL=chrome node "$GITHUB_WORKSPACE/scripts/discord-tips.mjs" "$GITHUB_WORKSPACE/dist" || echo "driving tips pictures failed in this build"
+          python3 -m pip install --quiet --break-system-packages cryptography numpy || true
+          bash scripts/build-site.sh
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
