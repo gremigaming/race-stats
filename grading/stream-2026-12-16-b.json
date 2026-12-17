@@ -1,0 +1,294 @@
+{
+ "title": "Stream 16 Dec · 5 picks",
+ "stream": "1216b",
+ "made": "2026-12-17",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1216b-1",
+   "pick": "low",
+   "track": "Zandvoort Reverse",
+   "date": "2026-12-16",
+   "type": "Light rear-end into T2",
+   "track_temp": 24,
+   "lap": 1,
+   "race_time": "0:25",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-16_19-39-59_Zandvoort_Reverse_Race?inc=25.2&car=7,15",
+   "race_file": "Race_Zandvoort_Reverse_2026_12_16_19_50_44.json",
+   "recording": "2026-12-16_19-39-59_Zandvoort_Reverse_Race.gmtel.gz",
+   "t0": 25.2,
+   "t1": 25.2,
+   "contacts": [
+    {
+     "t": 25.2,
+     "a": 15,
+     "b": 7
+    }
+   ],
+   "drivers": [
+    {
+     "car": 7,
+     "name": "#15 Hamburgeross"
+    },
+    {
+     "car": 15,
+     "name": "#67 PenguEben111"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "PenguEben111 at fault",
+    "rule": "AI",
+    "severity": 2,
+    "why": "Rear-end into T2: Car #67 directly behind braked ~0.6 s after Hamburgeross and touched him at 7 km/h closing. Hamburgeross slid only 6 deg and kept his place, so light: sev (dry) 3. Light rain: one step lower.",
+    "at_fault": [
+     "#67 PenguEben111"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: PenguEben111 at fault (rule AI: AI), severity 2, blame on #67 PenguEben111. What I saw: Rear-end into T2: Car #67 directly behind braked ~0.6 s after Hamburgeross and touched him at 7 km/h closing. Hamburgeross slid only 6 deg and kept his place, so light: sev (dry) 3. Light rain: one step lower.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1216b-2",
+   "pick": "high",
+   "track": "Texas",
+   "date": "2026-12-16",
+   "type": "No braking into T1, hit the leader",
+   "track_temp": 31,
+   "lap": 1,
+   "race_time": "0:08",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-16_20-12-54_Texas_Race?inc=8.4&car=4,11",
+   "race_file": "Race_Texas_2026_12_16_20_22_34.json",
+   "recording": "2026-12-16_20-12-54_Texas_Race.gmtel.gz",
+   "t0": 8.4,
+   "t1": 8.4,
+   "contacts": [
+    {
+     "t": 8.4,
+     "a": 4,
+     "b": 11
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#95 Artics"
+    },
+    {
+     "car": 11,
+     "name": "#2 Lilleludde123"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Artics at fault",
+    "rule": "AI",
+    "severity": 6,
+    "why": "Artics came from 26 m back at full throttle (266 km/h, brake 0.01 where the field brakes 0.69) and steered 0 -> 13% toward Lilleludde, who braked normally (0.62 vs own 0.56). Lilleludde spun 174 deg and dropped from P1 to P10: big harm, no sign of intent.",
+    "at_fault": [
+     "#95 Artics"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: Artics at fault (rule AI: AI), severity 6, blame on #95 Artics. What I saw: Artics came from 26 m back at full throttle (266 km/h, brake 0.01 where the field brakes 0.69) and steered 0 -> 13% toward Lilleludde, who braked normally (0.62 vs own 0.56). Lilleludde spun 174 deg and dropped from P1 to P10: big harm, no sign of intent.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1216b-3",
+   "pick": "gray",
+   "track": "Catalunya",
+   "date": "2026-12-16",
+   "type": "Lap 1 pile-up braking into T5",
+   "track_temp": 34,
+   "lap": 1,
+   "race_time": "0:28",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-16_19-13-09_Catalunya_Race?inc=28.1&car=4,6,8,12,15",
+   "race_file": "Race_Catalunya_2026_12_16_19_22_26.json",
+   "recording": "2026-12-16_19-13-09_Catalunya_Race.gmtel.gz",
+   "t0": 28.1,
+   "t1": 29.4,
+   "contacts": [
+    {
+     "t": 28.1,
+     "a": 6,
+     "b": 4
+    },
+    {
+     "t": 28.2,
+     "a": 6,
+     "b": 8
+    },
+    {
+     "t": 28.5,
+     "a": 6,
+     "b": 15
+    },
+    {
+     "t": 29.2,
+     "a": 12,
+     "b": 8
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#25 EliasHIF2010"
+    },
+    {
+     "car": 6,
+     "name": "#19 [QDR]Puckerfucker"
+    },
+    {
+     "car": 8,
+     "name": "#67 Drlaw45"
+    },
+    {
+     "car": 12,
+     "name": "#2 Prijo_1926"
+    },
+    {
+     "car": 15,
+     "name": "#8 Stepino81"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "[QDR]Puckerfucker + Prijo_1926 at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "Puckerfucker closed 18 km/h on Elias under braking without overlap (-0.5 m) and went into a 37 deg slide, touching Drlaw45 and being reached by Stepino81 (aftermath, his). Separately Prijo braked 0.19 vs field 0.81, closing 17 km/h with a 0.38-0.51 steer toward Drlaw. Lap 1 pack, small losses (2 places), so 4 and 3.",
+    "at_fault": [
+     "#19 [QDR]Puckerfucker",
+     "#2 Prijo_1926"
+    ],
+    "contacts": 4,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: [QDR]Puckerfucker + Prijo_1926 at fault (rule AI: AI), severity 4, blame on #19 [QDR]Puckerfucker, #2 Prijo_1926. What I saw: Puckerfucker closed 18 km/h on Elias under braking without overlap (-0.5 m) and went into a 37 deg slide, touching Drlaw45 and being reached by Stepino81 (aftermath, his). Separately Prijo braked 0.19 vs field 0.81, closing 17 km/h with a 0.38-0.51 steer toward Drlaw. Lap 1 pack, small losses (2 places), so 4 and 3.. Why I'm not sure: its 4 contacts don't point the same way ([QDR]Puckerfucker at fault; [QDR]Puckerfucker at fault; racing incident); 5 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1216b-4",
+   "pick": "gray",
+   "track": "Catalunya",
+   "date": "2026-12-16",
+   "type": "Both moved together on the run to T6",
+   "track_temp": 34,
+   "lap": 2,
+   "race_time": "1:50",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-16_19-13-09_Catalunya_Race?inc=110.5&car=0,2,17",
+   "race_file": "Race_Catalunya_2026_12_16_19_22_26.json",
+   "recording": "2026-12-16_19-13-09_Catalunya_Race.gmtel.gz",
+   "t0": 110.5,
+   "t1": 112.0,
+   "contacts": [
+    {
+     "t": 110.5,
+     "a": 2,
+     "b": 0
+    },
+    {
+     "t": 110.5,
+     "a": 0,
+     "b": 2
+    },
+    {
+     "t": 111.3,
+     "a": 2,
+     "b": 17
+    }
+   ],
+   "drivers": [
+    {
+     "car": 0,
+     "name": "#20 QDR_SHW1KS"
+    },
+    {
+     "car": 2,
+     "name": "#58 NEX"
+    },
+    {
+     "car": 17,
+     "name": "#2 Lilleludde123"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "NEX + QDR_SHW1KS at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "Run to T6: QDR_SHW1KS closed 29 km/h without overlap (-0.1 m) and moved 1.5 m toward NEX while NEX moved 1.8 m toward him; both moved, NEX lost 2 places. The following brush with Lilleludde123 under braking (alongside 2.7 m, movement <0.7 m) had no consequence. Input samples frozen in this window.",
+    "at_fault": [
+     "#58 NEX",
+     "#20 QDR_SHW1KS"
+    ],
+    "contacts": 3,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: NEX + QDR_SHW1KS at fault (rule AI: AI), severity 3, blame on #58 NEX, #20 QDR_SHW1KS. What I saw: Run to T6: QDR_SHW1KS closed 29 km/h without overlap (-0.1 m) and moved 1.5 m toward NEX while NEX moved 1.8 m toward him; both moved, NEX lost 2 places. The following brush with Lilleludde123 under braking (alongside 2.7 m, movement <0.7 m) had no consequence. Input samples frozen in this window.. Why I'm not sure: its 3 contacts don't point the same way (NEX at fault; QDR_SHW1KS at fault; racing incident); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1216b-5",
+   "pick": "gray",
+   "track": "Austria",
+   "date": "2026-12-16",
+   "type": "Moved over onto a car alongside",
+   "track_temp": 30,
+   "lap": 1,
+   "race_time": "0:07",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-16_19-26-15_Austria_Race?inc=7.2&car=0,13,16,18",
+   "race_file": "Race_Austria_2026_12_16_19_33_54.json",
+   "recording": "2026-12-16_19-26-15_Austria_Race.gmtel.gz",
+   "t0": 7.2,
+   "t1": 10.5,
+   "contacts": [
+    {
+     "t": 7.2,
+     "a": 18,
+     "b": 0
+    },
+    {
+     "t": 9.0,
+     "a": 0,
+     "b": 16
+    },
+    {
+     "t": 10.5,
+     "a": 0,
+     "b": 13
+    }
+   ],
+   "drivers": [
+    {
+     "car": 0,
+     "name": "#20 QDR_SHW1KS"
+    },
+    {
+     "car": 13,
+     "name": "#88 sprintstar-1"
+    },
+    {
+     "car": 16,
+     "name": "#2 Florian_v_Rongen"
+    },
+    {
+     "car": 18,
+     "name": "#8 ItzH1ddegam1ng"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "ItzH1ddegam1ng at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "On the run to T1 ItzH1ddegam1ng moved 1.3 m past his expected line (steer 0.09 toward, 0.12 more than own lap) into QDR_SHW1KS, whose nose had been beside him for 2 s; his own line would have left 3.35 m. Only he spun (lost 6 s), so sev 3. The later T1 touches had no line that avoided them and no loss.",
+    "at_fault": [
+     "#8 ItzH1ddegam1ng"
+    ],
+    "contacts": 3,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: ItzH1ddegam1ng at fault (rule AI: AI), severity 3, blame on #8 ItzH1ddegam1ng. What I saw: On the run to T1 ItzH1ddegam1ng moved 1.3 m past his expected line (steer 0.09 toward, 0.12 more than own lap) into QDR_SHW1KS, whose nose had been beside him for 2 s; his own line would have left 3.35 m. Only he spun (lost 6 s), so sev 3. The later T1 touches had no line that avoided them and no loss.. Why I'm not sure: its 3 contacts don't point the same way (ItzH1ddegam1ng at fault; racing incident; racing incident); 4 cars are involved, so the first move is hard to pick out."
+  }
+ ]
+}
