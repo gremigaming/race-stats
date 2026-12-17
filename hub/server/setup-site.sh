@@ -24,7 +24,7 @@ if [ ! -x "$NODE_DIR/bin/node" ] || [ "$("$NODE_DIR/bin/node" -v)" != "v$NODE_VE
   rm -rf "$NODE_DIR" && mkdir -p "$NODE_DIR"
   tar -xJf /tmp/node.tar.xz -C "$NODE_DIR" --strip-components=1 && rm /tmp/node.tar.xz
 fi
-"$NODE_DIR/bin/npm" i -g --silent pnpm@9 >/dev/null
+"$NODE_DIR/bin/npm" i -g --silent pnpm@12.16.1 >/dev/null
 
 echo "== Build user and checkout"
 id "$USER_NAME" >/dev/null 2>&1 || useradd --system --create-home --shell /usr/sbin/nologin "$USER_NAME"
