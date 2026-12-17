@@ -2799,6 +2799,110 @@
       "blame": true,
       "lap": 3,
       "text": "lap 3, with niet_Lars123: staff call (Unsafe rejoin into a car close behind)"
+    },
+    {
+      "id": "Race_Spa_2026_12_12_21_54_33.json|10|contact|2|s1797108456.9",
+      "type": "incident",
+      "reason": "Wouldve been nice to add Toni as another driver at fault here to also get -0.5 SR for not noticing that Tal rejoined.",
+      "by": "209389101936410624",
+      "at": "2026-12-17T00:10:29Z",
+      "file": "Race_Spa_2026_12_12_21_54_33.json",
+      "driver": "Overfast-_",
+      "car": 10,
+      "pts": 0.0,
+      "call": {
+        "kind": "Rear-end at the T14 apex",
+        "fault": "clear",
+        "severity": 5
+      },
+      "learn": false,
+      "owner": false,
+      "was": 0.0,
+      "inc": {
+        "t": 1797108456.88,
+        "te": 1797108456.89,
+        "pair": [
+          2,
+          10
+        ],
+        "names": [
+          "Stepino81",
+          "Overfast-_"
+        ],
+        "id": "1212-SPA-06",
+        "sid": "aaf463edecf2bd10"
+      },
+      "blame": true,
+      "lap": 2,
+      "text": "Campus, with Stepino81, zynwav: staff call (Rear-end at the T14 apex)"
+    },
+    {
+      "id": "Race_Spa_2026_12_12_21_54_33.json|2|contact|2|0",
+      "type": "incident",
+      "reason": "Wouldve been nice to add Toni as another driver at fault here to also get -0.5 SR for not noticing that Tal rejoined.",
+      "by": "209389101936410624",
+      "at": "2026-12-17T00:10:29Z",
+      "file": "Race_Spa_2026_12_12_21_54_33.json",
+      "driver": "Stepino81",
+      "car": 2,
+      "pts": -3.0,
+      "call": {
+        "kind": "Rear-end at the T14 apex",
+        "fault": "fault",
+        "severity": 5
+      },
+      "learn": false,
+      "owner": false,
+      "was": -3.0,
+      "inc": {
+        "t": 1797108456.88,
+        "pair": [
+          2,
+          10
+        ],
+        "id": "1212-SPA-06",
+        "sid": "aaf463edecf2bd10"
+      },
+      "text": "Campus, with Overfast-_: severity 5/10, to blame (AI steward) 3; Rear-end at the T14 apex"
+    },
+    {
+      "id": "Race_Spa_2026_12_12_21_54_33.json|7|contact|2|s1797108456.9",
+      "type": "incident",
+      "reason": "Wouldve been nice to add Toni as another driver at fault here to also get -0.5 SR for not noticing that Tal rejoined.",
+      "by": "209389101936410624",
+      "at": "2026-12-17T00:10:29Z",
+      "file": "Race_Spa_2026_12_12_21_54_33.json",
+      "driver": "zynwav",
+      "car": 7,
+      "pts": -1.0,
+      "call": {
+        "kind": "Rear-end at the T14 apex",
+        "fault": "shared",
+        "severity": 5,
+        "override": true
+      },
+      "learn": false,
+      "owner": false,
+      "was": 0.0,
+      "inc": {
+        "t": 1797108456.88,
+        "te": 1797108456.89,
+        "pair": [
+          2,
+          10,
+          7
+        ],
+        "names": [
+          "Stepino81",
+          "Overfast-_",
+          "zynwav"
+        ],
+        "id": "1212-SPA-06",
+        "sid": "aaf463edecf2bd10"
+      },
+      "blame": true,
+      "lap": 2,
+      "text": "Campus, with Overfast-_, Stepino81: staff call (Rear-end at the T14 apex)"
     }
   ]
 }
