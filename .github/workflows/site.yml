@@ -60,6 +60,9 @@ jobs:
           SETUP_KEY: ${{ secrets.SETUP_KEY }}
           BASE_PATH: /race-stats/
           FAULT_JOBS: "4"   # GitHub runners have 4 cores
+          # The live race server (hub/live/league.py sr_rules, link_v2) reads these two from this file:
+          SR_RULES: v2.5   # GreMi, 4 Nov 2026: SR v2.5 live (v2.2 = fallback: set v2.2 here)
+          LINK_V2: "1"   # GreMi's November re-judge (30 Nov 2026): one name one car, lobby-seat links
         run: |
           python3 -m pip install --quiet --break-system-packages cryptography numpy || true
           bash scripts/build-site.sh

@@ -40,7 +40,7 @@ echo "== Read the classification screens"
 python3 scripts/telemetry/classification_ocr.py "$CACHE" .cache/classification.json || echo "classification OCR failed, hidden cars keep the usual rules"
 
 echo "== Turn race files into site data"
-LINK_V2=1 node scripts/build-league-data.mjs || exit 1   # GreMi's November re-judge (30 Nov 2026): one name one car
+LINK_V2=${LINK_V2:-1} node scripts/build-league-data.mjs || exit 1   # GreMi's November re-judge (30 Nov 2026): one name one car
 
 echo "== Fault engine verdicts for the safety rating"
 python3 scripts/telemetry/fault_engine.py "$CACHE" || echo "fault engine failed, races without verdicts show as not judged"
@@ -70,7 +70,7 @@ echo "== Work out the performance rating"
 python3 scripts/performance_rating.py "$CACHE" || echo "performance rating failed, no performance page in this build"
 
 echo "== Work out the safety rating"
-SR_RULES=v2.5 python3 scripts/safety_rating.py || exit 1   # GreMi, 4 Nov 2026: SR v2.5 live (v2.2 = fallback)
+SR_RULES=${SR_RULES:-v2.5} python3 scripts/safety_rating.py || exit 1   # GreMi, 4 Nov 2026: SR v2.5 live (v2.2 = fallback); site.yml sets it for the live server too
 
 echo "== SR simulations (log only)"
 SR_RULES=v2.3 SR_OUT=/tmp/sr-v23 python3 scripts/safety_rating.py || echo "v2.3 simulation failed"
