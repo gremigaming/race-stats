@@ -5693,12 +5693,29 @@
        },
        "text": "Off-throttle diff 35% → 30%",
        "why": "The car is reluctant to turn in; a slightly more open diff helps the nose into the corner.",
-       "sessions": [],
+       "sessions": [
+        {
+         "file": "2026-12-21_20-00-29_Hungaroring_OSQ.gmtel.gz",
+         "date": "2026-12-21",
+         "session": "quali",
+         "osq": true,
+         "weather": 1,
+         "pace": 79314,
+         "best": 79314,
+         "mean": 79314,
+         "run": 1,
+         "laps": 1,
+         "driven": 1,
+         "bb": 57
+        }
+       ],
        "verdict": {
-        "result": "untested",
-        "text": "Not driven yet."
+        "result": "worse",
+        "delta": 0.46,
+        "text": "Worse: quali lap 1:19.314 against 1:18.950 on V2 (0.364 s slower). 1 of 10 laps driven: the next version comes after 10."
        },
-       "slot": 36
+       "slot": 36,
+       "lapsDriven": 1
       }
      ]
     },
