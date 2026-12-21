@@ -1,0 +1,1355 @@
+{
+  "name": "GreMi · Normal",
+  "current_scene": "Starting soon",
+  "current_program_scene": "Starting soon",
+  "scene_order": [
+    {
+      "name": "Starting soon"
+    },
+    {
+      "name": "Full webcam"
+    },
+    {
+      "name": "Lobby"
+    },
+    {
+      "name": "Racing"
+    },
+    {
+      "name": "Results"
+    },
+    {
+      "name": "Between races"
+    },
+    {
+      "name": "BRB"
+    },
+    {
+      "name": "Ending"
+    },
+    {
+      "name": "· Cam square (keep)"
+    },
+    {
+      "name": "· Game results (keep)"
+    }
+  ],
+  "sources": [
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Starting soon",
+      "uuid": "17f8d391-4ea2-46ba-9bed-32df4cf8c290",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Full webcam",
+      "uuid": "95e18710-76d6-4c5b-a412-8e213750336b",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Webcam",
+            "source_uuid": "c329fe6e-0138-48a5-b5f9-91cf14f6a5b5",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Lobby",
+      "uuid": "8bf52af3-b4ec-4de7-ac00-58ed3b97ea7a",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "42d78a40-fd3b-48d5-b240-d4ed7dc4d4f8",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "8da00012-3ffb-45b7-8197-87407f133a8b",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 640
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 380,
+              "y": 380
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Racing",
+      "uuid": "22eac0f7-a127-4a4e-8742-4417c8c3893f",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "42d78a40-fd3b-48d5-b240-d4ed7dc4d4f8",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "8da00012-3ffb-45b7-8197-87407f133a8b",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 700
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 320,
+              "y": 320
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Results",
+      "uuid": "bb9b2b0d-e5f3-4388-997c-1fa932f39d01",
+      "settings": {
+        "id_counter": 4,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Backdrop · Normal",
+            "source_uuid": "8a8b1a86-ed30-446a-87f5-295d27005a83",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Game results (keep)",
+            "source_uuid": "ad9ad929-02c2-49ae-9f0f-6e3cc435cab6",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 10
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1088,
+              "y": 612
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "8da00012-3ffb-45b7-8197-87407f133a8b",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 640
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 380,
+              "y": 380
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 4,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Between races",
+      "uuid": "e0469b5f-f6e0-4df2-8f39-77834536e8c7",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "42d78a40-fd3b-48d5-b240-d4ed7dc4d4f8",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "8da00012-3ffb-45b7-8197-87407f133a8b",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 640
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 380,
+              "y": 380
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "BRB",
+      "uuid": "1a12ab23-d301-4f01-9232-a9b16b1efcbb",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Ending",
+      "uuid": "de3587d5-575d-4946-9ac2-e66e3eb568ce",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Overlay · Normal",
+            "source_uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "· Cam square (keep)",
+      "uuid": "8da00012-3ffb-45b7-8197-87407f133a8b",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Webcam",
+            "source_uuid": "c329fe6e-0138-48a5-b5f9-91cf14f6a5b5",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1080,
+              "y": 1080
+            },
+            "crop_left": 490,
+            "crop_top": 39,
+            "crop_right": 491,
+            "crop_bottom": 102,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": [
+        {
+          "flags": 0,
+          "enabled": true,
+          "mixers": 255,
+          "sync": 0,
+          "volume": 1,
+          "balance": 0.5,
+          "muted": false,
+          "push_to_mute": false,
+          "push_to_talk": false,
+          "push-to-mute-delay": 0,
+          "push-to-talk-delay": 0,
+          "monitoring_type": 0,
+          "deinterlace_mode": 0,
+          "deinterlace_field_order": 0,
+          "private_settings": {},
+          "hotkeys": {},
+          "id": "mask_filter_v2",
+          "versioned_id": "mask_filter_v2",
+          "name": "Cut corners",
+          "uuid": "7ece42f5-3474-4dcd-940b-2b8846a5497a",
+          "settings": {
+            "type": "mask_alpha_filter.effect",
+            "image_path": "C:/GreMi-OBS/masks/cam-square.png"
+          }
+        }
+      ]
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "· Game results (keep)",
+      "uuid": "ad9ad929-02c2-49ae-9f0f-6e3cc435cab6",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "42d78a40-fd3b-48d5-b240-d4ed7dc4d4f8",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": [
+        {
+          "flags": 0,
+          "enabled": true,
+          "mixers": 255,
+          "sync": 0,
+          "volume": 1,
+          "balance": 0.5,
+          "muted": false,
+          "push_to_mute": false,
+          "push_to_talk": false,
+          "push-to-mute-delay": 0,
+          "push-to-talk-delay": 0,
+          "monitoring_type": 0,
+          "deinterlace_mode": 0,
+          "deinterlace_field_order": 0,
+          "private_settings": {},
+          "hotkeys": {},
+          "id": "mask_filter_v2",
+          "versioned_id": "mask_filter_v2",
+          "name": "Cut corners",
+          "uuid": "477cf164-6f37-4275-bd04-ddf44b2476f2",
+          "settings": {
+            "type": "mask_alpha_filter.effect",
+            "image_path": "C:/GreMi-OBS/masks/game-results.png"
+          }
+        }
+      ]
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "dshow_input",
+      "versioned_id": "dshow_input",
+      "name": "Webcam",
+      "uuid": "c329fe6e-0138-48a5-b5f9-91cf14f6a5b5",
+      "settings": {
+        "last_video_device_id": "",
+        "video_device_id": ""
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "game_capture",
+      "versioned_id": "game_capture",
+      "name": "Game",
+      "uuid": "42d78a40-fd3b-48d5-b240-d4ed7dc4d4f8",
+      "settings": {
+        "capture_mode": "any_fullscreen",
+        "capture_cursor": false,
+        "allow_transparency": false
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "name": "Overlay · Normal",
+      "uuid": "e1a18696-9a00-4274-bdb2-e9faa78edaff",
+      "settings": {
+        "url": "https://gremigaming.github.io/race-stats/overlay/stream/scene.html?theme=normal",
+        "width": 1920,
+        "height": 1080,
+        "fps_custom": false,
+        "reroute_audio": false,
+        "restart_when_active": false,
+        "shutdown": false,
+        "webpage_control_level": 2,
+        "css": "body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }"
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "name": "Backdrop · Normal",
+      "uuid": "8a8b1a86-ed30-446a-87f5-295d27005a83",
+      "settings": {
+        "url": "https://gremigaming.github.io/race-stats/overlay/stream/scene.html?theme=normal&layer=bg",
+        "width": 1920,
+        "height": 1080,
+        "fps_custom": false,
+        "reroute_audio": false,
+        "restart_when_active": false,
+        "shutdown": false,
+        "webpage_control_level": 2,
+        "css": "body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }"
+      },
+      "filters": []
+    }
+  ],
+  "DesktopAudioDevice1": {
+    "flags": 0,
+    "enabled": true,
+    "mixers": 255,
+    "sync": 0,
+    "volume": 1,
+    "balance": 0.5,
+    "muted": false,
+    "push_to_mute": false,
+    "push_to_talk": false,
+    "push-to-mute-delay": 0,
+    "push-to-talk-delay": 0,
+    "monitoring_type": 0,
+    "deinterlace_mode": 0,
+    "deinterlace_field_order": 0,
+    "private_settings": {},
+    "hotkeys": {},
+    "id": "wasapi_output_capture",
+    "versioned_id": "wasapi_output_capture",
+    "name": "Desktop Audio",
+    "uuid": "456d3ffc-f8c0-44e1-9c6b-bff168f6b0c4",
+    "settings": {
+      "device_id": "default"
+    },
+    "filters": []
+  },
+  "AuxAudioDevice1": {
+    "flags": 0,
+    "enabled": true,
+    "mixers": 255,
+    "sync": 0,
+    "volume": 1,
+    "balance": 0.5,
+    "muted": false,
+    "push_to_mute": false,
+    "push_to_talk": false,
+    "push-to-mute-delay": 0,
+    "push-to-talk-delay": 0,
+    "monitoring_type": 0,
+    "deinterlace_mode": 0,
+    "deinterlace_field_order": 0,
+    "private_settings": {},
+    "hotkeys": {},
+    "id": "wasapi_input_capture",
+    "versioned_id": "wasapi_input_capture",
+    "name": "Mic/Aux",
+    "uuid": "9a551983-6520-4bc2-beca-e2275e2d768a",
+    "settings": {
+      "device_id": "default"
+    },
+    "filters": []
+  },
+  "groups": [],
+  "quick_transitions": [],
+  "transitions": [],
+  "saved_projectors": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": 0,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "modules": {},
+  "resolution": {
+    "x": 1920,
+    "y": 1080
+  },
+  "version": 2
+}

@@ -1,0 +1,1355 @@
+{
+  "name": "GreMi · Christmas",
+  "current_scene": "Starting soon",
+  "current_program_scene": "Starting soon",
+  "scene_order": [
+    {
+      "name": "Starting soon"
+    },
+    {
+      "name": "Full webcam"
+    },
+    {
+      "name": "Lobby"
+    },
+    {
+      "name": "Racing"
+    },
+    {
+      "name": "Results"
+    },
+    {
+      "name": "Between races"
+    },
+    {
+      "name": "BRB"
+    },
+    {
+      "name": "Ending"
+    },
+    {
+      "name": "· Cam square (keep)"
+    },
+    {
+      "name": "· Game results (keep)"
+    }
+  ],
+  "sources": [
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Starting soon",
+      "uuid": "01f8183c-1642-4b76-913c-80e2a3036540",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Full webcam",
+      "uuid": "a15306cd-e416-4594-a848-52060e012737",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Webcam",
+            "source_uuid": "90dc103f-fecb-4821-86b2-be4f472034a0",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Lobby",
+      "uuid": "446f52e6-19b4-448e-9fac-ec799861b1ad",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "574eb79e-c9ab-4ff3-b221-120dc5b02069",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "f490249a-087c-4520-ac9d-143aca390da5",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 640
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 380,
+              "y": 380
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Racing",
+      "uuid": "29e12e30-3dec-4555-9406-48956333b0bc",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "574eb79e-c9ab-4ff3-b221-120dc5b02069",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "f490249a-087c-4520-ac9d-143aca390da5",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 700
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 320,
+              "y": 320
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Results",
+      "uuid": "cabd91e4-4a42-4282-89eb-2dc6a62fb209",
+      "settings": {
+        "id_counter": 4,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Backdrop · Christmas",
+            "source_uuid": "8d3efc16-f2f7-47ec-befc-ccdb4c2a1905",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Game results (keep)",
+            "source_uuid": "365832f0-292f-4fa0-9eea-1e142c217ae4",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 10
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1088,
+              "y": 612
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "f490249a-087c-4520-ac9d-143aca390da5",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 640
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 380,
+              "y": 380
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 4,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Between races",
+      "uuid": "bddace79-6d92-4089-aad4-d2fc7a463a2a",
+      "settings": {
+        "id_counter": 3,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "574eb79e-c9ab-4ff3-b221-120dc5b02069",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "· Cam square (keep)",
+            "source_uuid": "f490249a-087c-4520-ac9d-143aca390da5",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 10,
+              "y": 640
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 380,
+              "y": 380
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 840,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          },
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 3,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "BRB",
+      "uuid": "b0947d20-daec-4a8e-96e2-1eb6ffb8d252",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "Ending",
+      "uuid": "e9c54269-c04d-4ecf-9324-0c194b208938",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Overlay · Christmas",
+            "source_uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 0,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "· Cam square (keep)",
+      "uuid": "f490249a-087c-4520-ac9d-143aca390da5",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Webcam",
+            "source_uuid": "90dc103f-fecb-4821-86b2-be4f472034a0",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1080,
+              "y": 1080
+            },
+            "crop_left": 490,
+            "crop_top": 39,
+            "crop_right": 491,
+            "crop_bottom": 102,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": [
+        {
+          "flags": 0,
+          "enabled": true,
+          "mixers": 255,
+          "sync": 0,
+          "volume": 1,
+          "balance": 0.5,
+          "muted": false,
+          "push_to_mute": false,
+          "push_to_talk": false,
+          "push-to-mute-delay": 0,
+          "push-to-talk-delay": 0,
+          "monitoring_type": 0,
+          "deinterlace_mode": 0,
+          "deinterlace_field_order": 0,
+          "private_settings": {},
+          "hotkeys": {},
+          "id": "mask_filter_v2",
+          "versioned_id": "mask_filter_v2",
+          "name": "Cut corners",
+          "uuid": "9932f021-6979-4fc7-ac21-0467188d3c48",
+          "settings": {
+            "type": "mask_alpha_filter.effect",
+            "image_path": "C:/GreMi-OBS/masks/cam-square.png"
+          }
+        }
+      ]
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "scene",
+      "versioned_id": "scene",
+      "name": "· Game results (keep)",
+      "uuid": "365832f0-292f-4fa0-9eea-1e142c217ae4",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game",
+            "source_uuid": "574eb79e-c9ab-4ff3-b221-120dc5b02069",
+            "visible": true,
+            "locked": false,
+            "rot": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "disable",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 0
+            },
+            "hide_transition": {
+              "duration": 0
+            },
+            "private_settings": {}
+          }
+        ]
+      },
+      "filters": [
+        {
+          "flags": 0,
+          "enabled": true,
+          "mixers": 255,
+          "sync": 0,
+          "volume": 1,
+          "balance": 0.5,
+          "muted": false,
+          "push_to_mute": false,
+          "push_to_talk": false,
+          "push-to-mute-delay": 0,
+          "push-to-talk-delay": 0,
+          "monitoring_type": 0,
+          "deinterlace_mode": 0,
+          "deinterlace_field_order": 0,
+          "private_settings": {},
+          "hotkeys": {},
+          "id": "mask_filter_v2",
+          "versioned_id": "mask_filter_v2",
+          "name": "Cut corners",
+          "uuid": "03b712b4-5f2c-4069-9c4a-07f423d07c99",
+          "settings": {
+            "type": "mask_alpha_filter.effect",
+            "image_path": "C:/GreMi-OBS/masks/game-results.png"
+          }
+        }
+      ]
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "dshow_input",
+      "versioned_id": "dshow_input",
+      "name": "Webcam",
+      "uuid": "90dc103f-fecb-4821-86b2-be4f472034a0",
+      "settings": {
+        "last_video_device_id": "",
+        "video_device_id": ""
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "game_capture",
+      "versioned_id": "game_capture",
+      "name": "Game",
+      "uuid": "574eb79e-c9ab-4ff3-b221-120dc5b02069",
+      "settings": {
+        "capture_mode": "any_fullscreen",
+        "capture_cursor": false,
+        "allow_transparency": false
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "name": "Overlay · Christmas",
+      "uuid": "8baa03d5-7291-4fc7-80e2-5d6a5b42f605",
+      "settings": {
+        "url": "https://gremigaming.github.io/race-stats/overlay/stream/scene.html?theme=xmas",
+        "width": 1920,
+        "height": 1080,
+        "fps_custom": false,
+        "reroute_audio": false,
+        "restart_when_active": false,
+        "shutdown": false,
+        "webpage_control_level": 2,
+        "css": "body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }"
+      },
+      "filters": []
+    },
+    {
+      "flags": 0,
+      "enabled": true,
+      "mixers": 255,
+      "sync": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "muted": false,
+      "push_to_mute": false,
+      "push_to_talk": false,
+      "push-to-mute-delay": 0,
+      "push-to-talk-delay": 0,
+      "monitoring_type": 0,
+      "deinterlace_mode": 0,
+      "deinterlace_field_order": 0,
+      "private_settings": {},
+      "hotkeys": {},
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "name": "Backdrop · Christmas",
+      "uuid": "8d3efc16-f2f7-47ec-befc-ccdb4c2a1905",
+      "settings": {
+        "url": "https://gremigaming.github.io/race-stats/overlay/stream/scene.html?theme=xmas&layer=bg",
+        "width": 1920,
+        "height": 1080,
+        "fps_custom": false,
+        "reroute_audio": false,
+        "restart_when_active": false,
+        "shutdown": false,
+        "webpage_control_level": 2,
+        "css": "body { background-color: rgba(0, 0, 0, 0); margin: 0px auto; overflow: hidden; }"
+      },
+      "filters": []
+    }
+  ],
+  "DesktopAudioDevice1": {
+    "flags": 0,
+    "enabled": true,
+    "mixers": 255,
+    "sync": 0,
+    "volume": 1,
+    "balance": 0.5,
+    "muted": false,
+    "push_to_mute": false,
+    "push_to_talk": false,
+    "push-to-mute-delay": 0,
+    "push-to-talk-delay": 0,
+    "monitoring_type": 0,
+    "deinterlace_mode": 0,
+    "deinterlace_field_order": 0,
+    "private_settings": {},
+    "hotkeys": {},
+    "id": "wasapi_output_capture",
+    "versioned_id": "wasapi_output_capture",
+    "name": "Desktop Audio",
+    "uuid": "ce312a75-e128-4615-9d27-df57b744f48d",
+    "settings": {
+      "device_id": "default"
+    },
+    "filters": []
+  },
+  "AuxAudioDevice1": {
+    "flags": 0,
+    "enabled": true,
+    "mixers": 255,
+    "sync": 0,
+    "volume": 1,
+    "balance": 0.5,
+    "muted": false,
+    "push_to_mute": false,
+    "push_to_talk": false,
+    "push-to-mute-delay": 0,
+    "push-to-talk-delay": 0,
+    "monitoring_type": 0,
+    "deinterlace_mode": 0,
+    "deinterlace_field_order": 0,
+    "private_settings": {},
+    "hotkeys": {},
+    "id": "wasapi_input_capture",
+    "versioned_id": "wasapi_input_capture",
+    "name": "Mic/Aux",
+    "uuid": "b0068f6d-59b8-499c-bdf0-76f01aa3fcae",
+    "settings": {
+      "device_id": "default"
+    },
+    "filters": []
+  },
+  "groups": [],
+  "quick_transitions": [],
+  "transitions": [],
+  "saved_projectors": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "preview_locked": false,
+  "scaling_enabled": false,
+  "scaling_level": 0,
+  "scaling_off_x": 0,
+  "scaling_off_y": 0,
+  "modules": {},
+  "resolution": {
+    "x": 1920,
+    "y": 1080
+  },
+  "version": 2
+}
