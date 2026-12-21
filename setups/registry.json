@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 19,
+ "pending": 20,
  "tracks": [
   {
    "track": "Melbourne",
@@ -5908,15 +5908,70 @@
          "laps": 3,
          "driven": 5,
          "bb": 57
+        },
+        {
+         "file": "2026-12-21_20-03-28_Hungaroring_Race.gmtel.gz",
+         "date": "2026-12-21",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 80282,
+         "best": 79553,
+         "mean": 80282,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 58
         }
        ],
        "verdict": {
-        "result": "same",
-        "delta": -0.02,
-        "text": "No clear difference: average lap 1:19.718 against 1:19.734 on V2. 5 of 10 laps driven: the next version comes after 10."
+        "result": "worse",
+        "delta": 0.33,
+        "text": "Worse: average lap 1:20.000 against 1:19.734 on V2 (0.266 s slower)."
        },
        "slot": 37,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 2,
+       "created": "2026-12-21",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 36,
+        "don": 80,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 28,
+        "farb": 2,
+        "rarb": 9,
+        "frh": 21,
+        "rrh": 42,
+        "bb": 57,
+        "bp": 100,
+        "fr": 28.2,
+        "fl": 28.2,
+        "rr": 21.0,
+        "rl": 21.0
+       },
+       "change": {
+        "don": [
+         100,
+         80
+        ]
+       },
+       "text": "On-throttle diff 100% → 80%",
+       "why": "Less wheelspin out of slow corners and less rear tyre wear. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
