@@ -375,8 +375,8 @@ function content() {
     }
     if (scene === "results") h += resultsWide();
     if (scene === "between") {
-      const t = trackName(), last = lg?.last, srm = last?.sr;
-      h += panel(1350, 10, 560, 260, `<div class="pin">${label("Up next · Race " + (nRaces + 1))}<div class="d gt" data-fit style="font-size:84px">${esc(t || "Next race")}</div><div style="display:flex;gap:30px;margin-top:auto;font-size:20px"><span><span class="k">GreMi tonight</span> <b class="r">${best}</b> <span class="k">best ·</span> <b class="w">${avg}</b> <span class="k">avg</span></span><span style="margin-left:auto"><span class="k">Type</span> <b class="r">!join</b></span></div></div>`, "slide");
+      const last = lg?.last, srm = last?.sr, lp = lastPos();
+      h += panel(1350, 10, 560, 260, `<div class="pin">${label(last ? "Last race · Race " + nRaces : "Last race")}<div class="d gt" data-fit style="font-size:84px">${esc(last?.track || "No race yet")}</div><div style="display:flex;gap:30px;margin-top:auto;font-size:20px">${last ? `<span><span class="k">GreMi</span> <b class="r">${lp}</b> <span class="k">· tonight</span> <b class="w">${best}</b> <span class="k">best ·</span> <b class="w">${avg}</b> <span class="k">avg</span></span>` : `<span class="k">Race 1 tonight is next</span>`}<span style="margin-left:auto"><span class="k">Type</span> <b class="r">!join</b></span></div></div>`, "slide");
       let rows = srm ? [...srm.entries()].map(([n, v]) => ({ name: displayName(last, n), sr: v.sr })).filter((r) => r.sr != null).sort((a, b) => b.sr - a.sr) : [];
       rows = topWithMe(rows, 8);
       h += panel(1350, 294, 560, 576, `<div class="pin">${label("Safety rating · last race", 1)}<div style="display:flex;flex-direction:column">${rows.length ? rows.map((r) => `<div class="row${isSelf(r.name) ? " me" : ""}"><span class="pos">${r.rank}</span><span class="f">${esc(r.name)}</span><span class="d" style="font-size:26px">${fmtSR(r.sr)}</span></div>`).join("") : `<div class="row"><span class="k">SR is being worked out</span></div>`}</div></div>`, "slide", "transition-delay:.15s");
@@ -402,8 +402,8 @@ function content() {
       h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label(waiting ? "Results coming in" : `Race ${lg?.races.length || ""} · ${esc(r?.track || "")}`)}<span class="d" style="font-size:30px">GreMi finished</span></div><span class="d gt" style="font-size:104px">${waiting ? "…" : m ? "P" + m.pos : "—"}</span><div style="margin-left:auto;display:flex;flex-direction:column;gap:6px">${waiting ? "" : rows.slice(0, 3).map((c) => `<span style="font-size:22px;font-weight:600"><b class="${isSelf(L.shortName(c.name)) ? "r" : "k"}">${c.pos}</b> ${esc(L.shortName(c.name))}</span>`).join("")}</div></div>`, "slide");
     }
     if (scene === "between") {
-      const t = trackName();
-      h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label("Up next · Race " + (nRaces + 1))}<span class="d gt" data-fit style="font-size:72px;max-width:560px">${esc(t || "Next race")}</span></div><div style="margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:30px"><div class="st"><span class="d r" style="font-size:44px">${best}</span><span class="lb" style="font-size:14px">Best</span></div><div class="st"><span class="d" style="font-size:44px">${avg}</span><span class="lb" style="font-size:14px">Avg</span></div><div class="st"><span class="d pu" style="font-size:44px">${fmtSR(sr?.sr)}</span><span class="lb" style="font-size:14px">SR</span></div></div></div>`, "slide");
+      const last = lg?.last;
+      h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label(last ? "Last race · Race " + nRaces : "Last race")}<span class="d gt" data-fit style="font-size:72px;max-width:560px">${esc(last?.track || "No race yet")}</span></div><div style="margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:30px"><div class="st"><span class="d r" style="font-size:44px">${lastPos()}</span><span class="lb" style="font-size:14px">Last</span></div><div class="st"><span class="d" style="font-size:44px">${best}</span><span class="lb" style="font-size:14px">Best</span></div><div class="st"><span class="d pu" style="font-size:44px">${fmtSR(sr?.sr)}</span><span class="lb" style="font-size:14px">SR</span></div></div></div>`, "slide");
     }
     if (scene === "ending") {
       h += `<div class="abs" style="left:60px;top:100px;display:flex;flex-direction:column;gap:18px"><div class="lb" style="color:#ff6b63"><span class="sq"></span>GG everyone</div><div class="d" style="font-size:120px;line-height:.86">Thanks for<br><span class="gt">watching</span></div></div>`;
@@ -424,6 +424,8 @@ function topWithMe(rows, n) {
   if (me && !top.includes(me)) top[n - 1] = me;
   return top;
 }
+// GreMi's finish in the newest race tonight
+function lastPos() { const r = data.league?.last, rows = r ? (r.st.rows || r.st) : [], m = rows.find((c) => isSelf(L.shortName(c.name)) || L.isMe(c.name)); return m ? "P" + m.pos : "—"; }
 function hoursLive() { const m = Math.floor((Date.now() - night.start) / 60000); return Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0"); }
 
 function resultsWide() {
