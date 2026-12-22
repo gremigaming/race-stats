@@ -302,7 +302,7 @@ const fmtSR = (v) => v == null ? "—" : (+v).toFixed(1);
 const sign = (v, d = 1) => v == null ? "" : (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(d);
 const posOf = () => (data.league?.mine || []).map((m) => m.pos);
 
-// ---------------------------------------------------------------- strip / support bar (5 slides, 4 s each)
+// ---------------------------------------------------------------- strip / support bar (5 slides, 12 s each: SLIDE; the 60 s loop is also in stream.css, rot and grow)
 function slides() {
   const lat = night.latest, fol = night.follower, top = topSupporter(), g = gv(), v = viewers(), tot = Object.values(v).reduce((a, b) => a + b, 0);
   const icon = (p) => p === "tip" ? `<span class="sq" style="width:10px;height:20px"></span>` : pf(p);
@@ -316,7 +316,8 @@ function slides() {
       valHtml: ["twitch", "youtube", "tiktok"].filter((p) => v[p] != null).map((p) => `<span style="display:flex;align-items:center;gap:4px">${pf(p)}<span class="bv" style="font-size:18px">${fmt(v[p])}</span></span>`).join("") || `<span class="bv" style="font-size:18px">${fmt(tot)}</span>` },
   ];
 }
-function slideDelay(i) { const t = (Date.now() / 1000) % 20; return -((t - 4 * i + 0.6 + 40) % 20); }
+const SLIDE = 12, LOOP = SLIDE * 5;
+function slideDelay(i) { const t = (Date.now() / 1000) % LOOP; return -((t - SLIDE * i + 0.6 + 2 * LOOP) % LOOP); }
 function stripHtml(kind) {
   return slides().map((s, i) => {
     const d = `animation-delay:${slideDelay(i).toFixed(2)}s`;

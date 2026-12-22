@@ -62,16 +62,16 @@ body.tall #stage { width: 1080px; height: 1920px; }
 .tag { position: absolute; left: 3px; top: 3px; height: 32px; display: flex; align-items: center; gap: 10px; padding: 0 14px 0 12px; background: rgba(10,8,16,.9);
        clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%); }
 
-/* looping strip under the cam: 5 slides, 4 s each */
+/* looping strip under the cam: 5 slides, 12 s each (60 s loop, 0.6 s fades; same timing in stream.js SLIDE) */
 .strip { position: absolute; height: 50px; overflow: hidden; background: rgba(10,8,16,.95); clip-path: polygon(0 0, 100% 0, 100% 100%, 22px 100%, 0 calc(100% - 22px)); }
-@keyframes rot { 0% { opacity: 0; transform: translateY(60%); } 3%, 19% { opacity: 1; transform: none; } 22%, 100% { opacity: 0; transform: translateY(-60%); } }
-@keyframes grow { 0%, 3% { width: 0; } 12%, 100% { width: var(--gw, 62%); } }
-.sl { position: absolute; inset: 0; display: flex; align-items: stretch; opacity: 0; animation: rot 20s infinite; }
+@keyframes rot { 0% { opacity: 0; transform: translateY(60%); } 1%, 19.667% { opacity: 1; transform: none; } 20.667%, 100% { opacity: 0; transform: translateY(-60%); } }
+@keyframes grow { 0%, 1% { width: 0; } 4%, 100% { width: var(--gw, 62%); } }
+.sl { position: absolute; inset: 0; display: flex; align-items: stretch; opacity: 0; animation: rot 60s infinite; }
 .sl .lft { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding-left: 22px; }
 .sl .blk { position: relative; width: 118px; flex: none; display: flex; align-items: center; justify-content: center; gap: 8px; padding-left: 12px;
   background: linear-gradient(90deg, rgba(225,6,0,.16), rgba(var(--acc-rgb),.16)); clip-path: polygon(14px 0, 100% 0, 100% 100%, 0 100%); }
 .sl .blk::before { content: ""; position: absolute; left: 0; top: 0; width: 16px; height: 100%; background: linear-gradient(180deg, var(--red), var(--acc)); clip-path: polygon(14px 0, 16px 0, 2px 100%, 0 100%); }
-.gbar { position: absolute; left: 0; bottom: 0; height: 3px; width: var(--gw, 62%); background: linear-gradient(90deg, var(--red), var(--acc)); animation: grow 20s infinite; }
+.gbar { position: absolute; left: 0; bottom: 0; height: 3px; width: var(--gw, 62%); background: linear-gradient(90deg, var(--red), var(--acc)); animation: grow 60s infinite; }
 .kick { font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--lb); line-height: 1; }
 .nm { font-weight: 800; text-transform: uppercase; font-size: 21px; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bv { font-weight: 800; text-transform: uppercase; font-size: 24px; line-height: 1; white-space: nowrap; }
