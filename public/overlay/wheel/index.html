@@ -1,0 +1,132 @@
+<!doctype html>
+<!-- GreMi race wheel, the buttons. Add this page in OBS as a custom browser dock; wheel.html is the browser source it drives.
+     Dock and source must both run in the same OBS (they talk over a BroadcastChannel). Opened in a normal browser it
+     still works on its own: the preview on top is the full wheel. Separate from the giveaway draw. ?theme=xmas -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Race wheel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&display=swap">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #0d0b13; color: #f4f2f8; font: 600 18px 'Saira Condensed', 'Arial Narrow', sans-serif; }
+main { max-width: 760px; margin: auto; padding: 10px; display: grid; gap: 10px; }
+iframe { width: 100%; aspect-ratio: 16/9; border: 1px solid #2b2638; background: #07060b; display: block; }
+button { font: inherit; color: #fff; background: #241f30; border: 1px solid #3b344c; padding: 9px 14px; cursor: pointer; }
+button:hover:not(:disabled) { background: #322b43; } button:disabled { opacity: .45; cursor: default; }
+button:focus-visible, textarea:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #b07bff; outline-offset: 1px; }
+#all { font-size: 28px; font-weight: 800; padding: 14px; background: linear-gradient(90deg, #e10600, #7a3be0); border: 0; }
+.row { display: flex; align-items: center; gap: 10px; background: #15121e; padding: 8px 8px 8px 12px; }
+.row span { color: #b3aac4; width: 78px; flex: none; } .row b { flex: 1; min-width: 0; font-size: 20px; overflow-wrap: anywhere; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+#obs { color: #b3aac4; font-size: 16px; } #obs.ok { color: #7fe0a5; } #obs.warn { color: #ffb84d; }
+summary { cursor: pointer; padding: 6px 0; }
+label { display: block; margin: 10px 0 4px; } small { color: #b3aac4; font-weight: 500; font-size: 15px; }
+textarea, input { width: 100%; font: 500 17px 'Saira Condensed', sans-serif; color: #fff; background: #07060b; border: 1px solid #3b344c; padding: 8px; resize: vertical; }
+input { width: 90px; } #reset { margin-top: 12px; }
+</style></head><body><main>
+<iframe id="pv" title="Preview of the wheel"></iframe>
+<button id="all">Spin all three</button>
+<div id="rows" style="display:grid;gap:6px"></div>
+<div class="two"><button id="again">Show result again</button><button id="hide">Hide wheel</button></div>
+<div id="obs" role="status">Looking for the wheel in OBS…</div>
+<details><summary>Edit the lists</summary>
+<small>One option per line, saved as you type. Put an option in twice to make it land more often. Empty a list to leave that wheel out.</small>
+<div id="lists"></div>
+<label for="clash">Never together</label><small>One pair per line, with a + between them. Part of the name is enough.</small>
+<textarea id="clash" rows="3"></textarea>
+<label for="hold">Seconds the result stays on screen</label><input id="hold" type="number" min="3" max="120">
+<div><button id="reset">Put the starting lists back</button></div>
+</details>
+</main><script>
+const DEF = {
+  car: "F1\nF1\nF2",
+  weather: "Clear\nOvercast\nLight rain\nHeavy rain\nChat picks",
+  challenge: "Normal race\nReverse grid\nWrong tyre: start hard, finish soft\nLast place out each lap\nCockpit cam only\nNo DRS\nChat picks the track\nDouble points",
+  clash: "Wrong tyre + rain\nNo DRS + rain", hold: 12 };
+const W = [["car", "Car"], ["weather", "Weather"], ["challenge", "Challenge"]], LEAD = .9;
+const $ = (id) => document.getElementById(id);
+let cfg = { ...DEF }, last = {}, busy = false, seen = 0, active = true;
+try { cfg = { ...DEF, ...JSON.parse(localStorage.getItem("gwheel") || "{}") }; } catch { /* private or broken: starting lists */ }
+const save = () => { try { localStorage.setItem("gwheel", JSON.stringify(cfg)); } catch { /* private */ } };
+const lines = (t) => String(t).split("\n").map((s) => s.trim()).filter(Boolean);
+const bc = new BroadcastChannel("gremi-wheel");
+$("pv").src = "wheel.html?preview" + (new URLSearchParams(location.search).get("theme") === "xmas" ? "&theme=xmas" : "");
+
+const rnd = () => crypto.getRandomValues(new Uint32Array(1))[0] / 2 ** 32;
+function clashes(texts) {
+  return lines(cfg.clash).some((l) => {
+    const [a, b] = l.toLowerCase().split("+").map((s) => s.trim()); if (!a || !b) return false;
+    const has = (x, s) => texts[x].toLowerCase().includes(s);
+    return texts.some((_, i) => texts.some((_, j) => i !== j && has(i, a) && has(j, b)));
+  });
+}
+// every combination of the wheels that spin, minus the pairs that never go together; one is drawn at random
+function draw(keys) {
+  const fixed = W.map(([k]) => k).filter((k) => !keys.includes(k) && last[k]).map((k) => last[k].items[last[k].index]);
+  let combos = [[]];
+  for (const k of keys) combos = combos.flatMap((c) => lines(cfg[k]).map((_, i) => [...c, i]));
+  const good = combos.filter((c) => !clashes([...fixed, ...c.map((i, n) => lines(cfg[keys[n]])[i])]));
+  const pool = good.length ? good : combos;
+  return pool[Math.floor(rnd() * pool.length)];
+}
+function send(spinning) {
+  let n = 0;
+  const wheels = W.filter(([k]) => last[k]).map(([k, title]) => ({ title, ...last[k], secs: spinning.includes(k) ? 4 + 1.3 * n++ : 0 }));
+  if (!wheels.length) return;
+  const total = n ? LEAD + 4 + 1.3 * (n - 1) : 0;
+  bc.postMessage({ type: "show", wheels, lead: LEAD, total, hold: Math.min(120, Math.max(3, +cfg.hold || DEF.hold)) });
+  if (!n) return;
+  busy = true; paint(spinning);
+  setTimeout(() => { busy = false; paint(); }, total * 1000);
+}
+function spin(keys) {
+  if (busy) return;
+  for (const [k] of W) if (!lines(cfg[k]).length) delete last[k];
+  keys = keys.filter((k) => lines(cfg[k]).length); if (!keys.length) return;
+  const pick = draw(keys);
+  keys.forEach((k, i) => { last[k] = { items: lines(cfg[k]), index: pick[i], nudge: (rnd() - .5) * .7 }; });
+  send(keys);
+}
+function paint(spinning = []) {
+  $("rows").innerHTML = "";
+  for (const [k, title] of W) {
+    const r = document.createElement("div"); r.className = "row";
+    const s = document.createElement("span"), b = document.createElement("b"), x = document.createElement("button");
+    const on = lines(cfg[k]).length;
+    s.textContent = title; b.textContent = spinning.includes(k) ? "Spinning…" : last[k] ? last[k].items[last[k].index] : on ? "Not spun yet" : "Left out";
+    x.textContent = last[k] ? "Spin again" : "Spin"; x.disabled = busy || !on; x.onclick = () => spin([k]); x.setAttribute("aria-label", `${x.textContent}: ${title}`);
+    r.append(s, b, x); $("rows").append(r);
+  }
+  const n = W.filter(([k]) => lines(cfg[k]).length).length;
+  $("all").textContent = n === 3 ? "Spin all three" : "Spin"; $("all").disabled = busy || !n;
+  $("again").disabled = busy || !Object.keys(last).length; $("hide").disabled = busy;
+}
+$("all").onclick = () => spin(W.map(([k]) => k));
+$("again").onclick = () => send([]);
+$("hide").onclick = () => bc.postMessage({ type: "hide" });
+
+function fill() {
+  $("lists").innerHTML = "";
+  for (const [k, title] of W) {
+    const l = document.createElement("label"), t = document.createElement("textarea");
+    l.textContent = title; l.htmlFor = t.id = "l-" + k; t.value = cfg[k]; t.rows = Math.max(4, lines(cfg[k]).length + 1);
+    t.oninput = () => { cfg[k] = t.value; save(); if (!busy) paint(); };
+    $("lists").append(l, t);
+  }
+  $("clash").value = cfg.clash; $("hold").value = cfg.hold;
+}
+$("clash").oninput = (e) => { cfg.clash = e.target.value; save(); };
+$("hold").oninput = (e) => { cfg.hold = e.target.value; save(); };
+let sure = 0;
+$("reset").onclick = (e) => {   // second click within 4 s does it
+  if (Date.now() - sure > 4000) { sure = Date.now(); e.target.textContent = "Click again to replace your lists"; setTimeout(() => { e.target.textContent = "Put the starting lists back"; }, 4000); return; }
+  sure = 0; cfg = { ...DEF }; save(); fill(); if (!busy) paint();
+};
+
+bc.onmessage = ({ data: m }) => { if (m.type === "here") { seen = Date.now(); active = m.active; status(); } };
+function status() {
+  const ok = Date.now() - seen < 7000;
+  $("obs").className = ok && active ? "ok" : "warn";
+  $("obs").textContent = !ok ? "No wheel found in OBS. It still spins here in the preview." : active ? "Connected to the wheel in OBS." : "The wheel is not in the scene that is live now.";
+}
+const ping = () => { bc.postMessage({ type: "ping" }); setTimeout(status, 400); };
+setInterval(ping, 3000); ping(); fill(); paint();
+</script></body></html>

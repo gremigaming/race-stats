@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- GreMi race wheel, the picture on stream: car, weather and challenge for the next race.
+     OBS browser source 1920 x 1080 (or 1080 x 1920), transparent until a spin. Spun from index.html, added to OBS as a dock.
+     The dock picks the result and sends it over a BroadcastChannel, so this page only draws it. ?theme=xmas  Christmas colours -->
+<html lang="en"><head><meta charset="utf-8"><title>GreMi race wheel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="../stream/stream.css">
+<style>
+html, body { height: 100%; }
+#box { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+#panel { position: relative; transform: translateX(3000px); opacity: 0; transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .5s; }
+#panel.in { transform: none; opacity: 1; }
+.head { display: flex; align-items: center; gap: 12px; padding: 24px 32px 0; font-size: 34px; }
+.wheels { display: flex; justify-content: center; gap: 30px; padding: 22px 32px 30px; }
+.w1 { width: 326px; text-align: center; }
+.w1 .lb { justify-content: center; font-size: 19px; margin-bottom: 14px; }
+.dial { position: relative; width: 326px; height: 326px; }
+.dial svg { width: 100%; height: 100%; display: block; }
+.ptr { position: absolute; left: 50%; top: -5px; margin-left: -15px; border: 15px solid transparent; border-top: 27px solid #fff; border-bottom: 0; filter: drop-shadow(0 2px 3px rgba(0,0,0,.7)); }
+.res { height: 74px; margin-top: 16px; display: flex; align-items: center; justify-content: center; font-size: 36px; font-weight: 800; line-height: 1; text-transform: uppercase; opacity: 0; transform: translateY(12px); transition: opacity .35s, transform .35s; }
+.res.long { font-size: 27px; }
+.res.on { opacity: 1; transform: none; }
+</style></head><body>
+<div id="box"><div id="panel" class="p"><div class="bar"></div><div class="head d"><span class="sq"></span>Next race</div><div class="wheels" id="wheels"></div></div></div>
+<script>
+const q = new URLSearchParams(location.search), PREVIEW = q.has("preview");
+if (q.get("theme") === "xmas") document.body.classList.add("xmas");
+const $ = (id) => document.getElementById(id), esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const bc = new BroadcastChannel("gremi-wheel");
+let timers = [], active = true;
+
+function fit() { $("box").style.zoom = Math.min(1, innerWidth * .97 / $("panel").offsetWidth, innerHeight * .97 / $("panel").offsetHeight) || 1; }
+addEventListener("resize", () => { $("box").style.zoom = 1; fit(); });
+
+function dial(items) {
+  const n = items.length, R = 158, step = 360 / n, at = (deg, r) => { const a = (deg - 90) * Math.PI / 180; return `${(r * Math.cos(a)).toFixed(2)} ${(r * Math.sin(a)).toFixed(2)}`; };
+  const fills = ["var(--red)", "var(--acc-deep)"];
+  let s = "";
+  items.forEach((t, i) => {
+    const fill = n % 2 && n > 1 && i === n - 1 ? "#2b2438" : fills[i % 2];
+    s += n === 1 ? `<circle r="${R}" fill="${fill}"/>` : `<path d="M0 0L${at(i * step, R)}A${R} ${R} 0 ${step > 180 ? 1 : 0} 1 ${at((i + 1) * step, R)}Z" fill="${fill}" stroke="#0a0810" stroke-width="2"/>`;
+  });
+  items.forEach((t, i) => {
+    const short = t.split(":")[0].trim(), size = Math.min(30, 103 / (Math.max(short.length, 1) * .36), 2.2 * 100 * Math.sin(Math.min(90, step / 2) * Math.PI / 180));
+    s += `<text transform="rotate(${(i + .5) * step - 90})" x="131" text-anchor="end" dominant-baseline="central" font-size="${size.toFixed(1)}" font-weight="700" fill="#fff" font-family="Saira Condensed">${esc(short)}</text>`;
+  });
+  return `<svg viewBox="-164 -164 328 328"><g class="rot">${s}</g><circle r="${R}" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4"/><circle r="24" fill="#0a0810" stroke="#fff" stroke-width="3"/></svg>`;
+}
+const clear = () => { timers.forEach(clearTimeout); timers = []; };
+const later = (f, s) => timers.push(setTimeout(f, s * 1000));
+const hide = () => { clear(); $("panel").classList.remove("in"); };
+
+function show(m) {
+  clear();
+  $("wheels").innerHTML = m.wheels.map((w) => `<div class="w1"><div class="lb">${esc(w.title)}</div><div class="dial">${dial(w.items)}<div class="ptr"></div></div><div class="res${w.items[w.index].length > 16 ? " long" : ""}">${esc(w.items[w.index])}</div></div>`).join("");
+  $("box").style.zoom = 1; fit();
+  document.querySelectorAll(".w1").forEach((el, i) => {
+    const w = m.wheels[i], rot = el.querySelector(".rot"), res = el.querySelector(".res");
+    const end = -(w.index + .5 + w.nudge) * 360 / w.items.length;
+    if (!w.secs) { rot.style.transform = `rotate(${end}deg)`; res.classList.add("on"); return; }
+    rot.style.transform = "rotate(0deg)"; rot.getBoundingClientRect();
+    later(() => { rot.style.transition = `transform ${w.secs}s cubic-bezier(.12,.7,.08,1)`; rot.style.transform = `rotate(${end + 360 * Math.round(w.secs * 1.6)}deg)`; }, m.lead);
+    later(() => res.classList.add("on"), m.lead + w.secs);
+  });
+  requestAnimationFrame(() => $("panel").classList.add("in"));
+  later(hide, m.total + m.hold);
+}
+const hello = () => { if (!PREVIEW) bc.postMessage({ type: "here", active }); };
+bc.onmessage = ({ data: m }) => { if (m.type === "show") show(m); else if (m.type === "hide") hide(); else if (m.type === "ping") hello(); };
+addEventListener("obsSourceActiveChanged", (e) => { active = !!e.detail?.active; hello(); });
+hello();
+</script></body></html>
