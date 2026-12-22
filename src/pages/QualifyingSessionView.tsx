@@ -13,7 +13,7 @@ import { SectorVsBest } from "../components/SectorVsBest";
 import { SessionHeader } from "../components/SessionHeader";
 import { SessionInsightsGrid } from "../components/SessionInsightsGrid";
 import { TrackSessionHistory } from "../components/track/TrackSessionHistory";
-import { useSessionList } from "../hooks/useSessionList";
+import { useSessionHistory } from "../hooks/useSessionList";
 import { useTrackHistory } from "../hooks/useTrackHistory";
 import type { TelemetrySession } from "../types/telemetry";
 import { isTimeTrialSessionType } from "../utils/sessionTypes";
@@ -55,7 +55,7 @@ export function QualifyingSessionView({
     focusedDriver?.["session-history"]["tyre-stints-history-data"] ?? [];
   const perLapInfo = focusedDriver?.["per-lap-info"] ?? [];
   // Find track name from session list to match history
-  const { sessions: allSessions } = useSessionList();
+  const { sessions: allSessions } = useSessionHistory();
   const sessionMeta = useMemo(
     () => allSessions.find((s) => s.slug === slug),
     [allSessions, slug],

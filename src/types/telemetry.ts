@@ -7,6 +7,8 @@ export interface SessionSummary {
   formula?: string;
   gameYear?: number;
   packetFormat?: number;
+  /** Set on fun sessions that never count for ratings, points or standings. */
+  raceMode?: "christmas";
   /** Stable Pits n' Giggles session identity when present in debug metadata. */
   sessionUid?: string;
   date: string;
@@ -178,6 +180,8 @@ export interface TelemetrySession {
   overtakes: { records: OvertakeRecord[] };
   "race-control"?: RaceControlEvent[];
   debug: DebugInfo;
+  /** League data only: a Christmas (fun) session, see scripts/build-league-data.mjs raceMode. */
+  "race-mode"?: "christmas";
   "game-year": number;
   "packet-format"?: number;
   version: string;

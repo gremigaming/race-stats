@@ -47,6 +47,7 @@ import { APP_BRAND_LINE, APP_NAME, APP_SUBTITLE } from "../config/branding";
 import { readStoredString, writeStoredString } from "../utils/storage";
 import { CHANGELOG_SEEN_STORAGE_KEY } from "../constants/storage";
 import { AppBrand } from "./AppBrand";
+import { RaceModeBar } from "./staff/RaceModeBar";
 
 // The setup manager is GreMi's own tool: only browsers that passed its
 // owner-only Discord login (key stored by the setups page) see the link.
@@ -518,6 +519,7 @@ export function Layout() {
           </div>
         )}
       </header>
+      {CLAUDE_APP && <RaceModeBar />}
 
       <main ref={mainRef} className="min-h-0 flex-1 overflow-x-hidden overflow-y-auto bg-canvas">
         {!isDashboardPage && (

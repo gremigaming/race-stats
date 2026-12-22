@@ -1,7 +1,7 @@
 // Turns the race files in races/ into the static data the site loads:
 // public/league/index.json and public/league/sessions/<file>.json.
 // Fields nobody needs on a public site (platform, network slot) are dropped.
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 
@@ -47,6 +47,20 @@ for (const c of changes) {
   if (c.type === "alias" && c.from && c.to) aliases.set(norm(c.from), c.to);
   if (c.type === "split" && c.from) aliases.delete(norm(c.from));
 }
+// Christmas races (GreMi, 22 Dec 2026): fun races that never count. Two kinds of entries in
+// corrections.json, both from the GridMi app: "mode" is the switch (every session saved after its
+// time runs in that mode, until the next switch) and "race-mode" sets the mode of some files by hand
+// (the newest entry wins). Christmas sessions go to league/christmas/ and index.json "christmas"
+// instead of league/sessions/ and "files", so everything that rates or ranks drivers (SR, performance
+// rating, prizes, awards, standings, the steward's calls) never sees them.
+const CHRISTMAS = "christmas";
+const modeSwitches = changes
+  .filter((c) => c.type === "mode" && Date.parse(c.at) > 0)
+  .sort((a, b) => Date.parse(a.at) - Date.parse(b.at))
+  .map((c) => ({ from: amsterdam(Date.parse(c.at)).replace(/\D/g, ""), mode: c.mode }));
+const modeByFile = new Map();
+for (const c of changes.filter((c) => c.type === "race-mode")) for (const f of c.files ?? []) modeByFile.set(f, c.mode);
+const raceMode = (name) => modeByFile.get(name) ?? modeSwitches.filter((m) => dateKey(name) >= m.from).at(-1)?.mode ?? "normal";
 const POINTS = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1];
 const OUT_STATUSES = ["DISQUALIFIED", "DID_NOT_FINISH", "RETIRED", "NOT_CLASSIFIED"];
 
@@ -617,7 +631,7 @@ try {
 // (stream_log.py, streams.json). From the log's first stream on, saves outside every stream
 // window (10 min before the start to 20 min after the end) are left off like test sessions.
 // No log (offline, GitHub down): every race stays, as before.
-const amsterdam = (ms) => {
+function amsterdam(ms) {
   const p = Object.fromEntries(
     new Intl.DateTimeFormat("en-GB", {
       timeZone: "Europe/Amsterdam", year: "numeric", month: "2-digit", day: "2-digit",
@@ -625,7 +639,7 @@ const amsterdam = (ms) => {
     }).formatToParts(new Date(ms)).map((x) => [x.type, x.value]),
   );
   return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}:${p.second}`;
-};
+}
 async function streamLog() {
   if (process.env.STREAM_LOG_FILE) return JSON.parse(readFileSync(process.env.STREAM_LOG_FILE, "utf8"));
   const headers = { Accept: "application/vnd.github.raw+json", "User-Agent": "race-stats" };
@@ -745,6 +759,7 @@ for (const path of SOURCES.flatMap(walk)) {
     }
   }
   seen.add(name);
+  if (raceMode(name) === CHRISTMAS) data["race-mode"] = CHRISTMAS;
   writeFileSync(join(OUT, "sessions", name), JSON.stringify(data));
   files.push(name);
 }
@@ -774,6 +789,15 @@ for (const backup of backups) {
   }
 }
 files.sort((a, b) => dateKey(b).localeCompare(dateKey(a)));
+// Christmas sessions leave the league from here on (see raceMode)
+const christmas = files.filter((f) => raceMode(f) === CHRISTMAS);
+mkdirSync(join(OUT, CHRISTMAS), { recursive: true });
+for (const f of christmas) {
+  files.splice(files.indexOf(f), 1);
+  renameSync(join(OUT, "sessions", f), join(OUT, CHRISTMAS, f));
+}
+if (christmas.length) console.log(`Christmas sessions, not counted: ${christmas.length}`);
+const fileIn = (f) => join(OUT, christmas.includes(f) ? CHRISTMAS : "sessions", f);
 // the race viewer drops recordings in these windows from every race list (also the live server's)
 writeFileSync(join(OUT, "removed.json"), JSON.stringify({
   windows: testWindows.map((w) => ({ from: w.from, to: w.to })),
@@ -853,11 +877,11 @@ for (const [file, uid] of captureOf) {
 }
 writeFileSync(join(OUT, "viewer-names.json"), JSON.stringify({ sessions: viewerNames }));
 console.log(`hidden-name merges: ${mergeList.filter((m) => !m.off).length} (${mergeList.filter((m) => m.off).length} undone by staff)`);
-const revisions = Object.fromEntries(files.map((name) => [
+const revisions = Object.fromEntries([...files, ...christmas].map((name) => [
   name,
-  createHash("sha256").update(readFileSync(join(OUT, "sessions", name))).digest("hex"),
+  createHash("sha256").update(readFileSync(fileIn(name))).digest("hex"),
 ]));
-writeFileSync(join(OUT, "index.json"), JSON.stringify({ files, defaultDriver: DEFAULT_DRIVER, revisions }, null, 2));
+writeFileSync(join(OUT, "index.json"), JSON.stringify({ files, christmas, defaultDriver: DEFAULT_DRIVER, revisions }, null, 2));
 
 // Every named driver in the published races, for the name pickers on the staff page
 const allNames = new Map();
@@ -1027,7 +1051,9 @@ const named = (d) => {
 const raceFiles = files.filter((f) => /^Race_/.test(f));
 const atOf = (f) => parseName(f)?.at ?? 0;
 const stream = [];
-for (const f of raceFiles) {
+// Christmas races are part of what happened on stream (labelled), never of the standings below
+const byTime = (a, b) => dateKey(b).localeCompare(dateKey(a));
+for (const f of [...raceFiles, ...christmas.filter((f) => /^Race_/.test(f))].sort(byTime)) {
   if (stream.length && atOf(stream[stream.length - 1]) - atOf(f) > 3 * 3600 * 1000) break;
   stream.push(f);
 }
@@ -1036,7 +1062,7 @@ if (stream.length) {
   const day = new Date(atOf(stream[0])).toISOString().slice(0, 10);
   lines.push(`Latest stream ${day}, top 3 per race:`);
   for (const f of [...stream].reverse()) {
-    const data = JSON.parse(readFileSync(join(OUT, "sessions", f), "utf8"));
+    const data = JSON.parse(readFileSync(fileIn(f), "utf8"));
     const rows = data["classification-data"].map((d) => {
       const fc = d["final-classification"];
       const ld = d["lap-data"] ?? {};
@@ -1050,7 +1076,7 @@ if (stream.length) {
     const fl = data.records?.fastest?.lap;
     const flName = fl && rows[fl["driver-index"]]?.name;
     const track = (data["session-info"]?.["track-id"] ?? parseName(f)?.event ?? "?").replace(/_/g, " ");
-    lines.push(`${track}: ${podium || "no result"}` +
+    lines.push(`${track}${christmas.includes(f) ? " (Christmas fun race, not counted)" : ""}: ${podium || "no result"}` +
       (flName ? `; FL ${flName}` : "") +
       (dnf.length ? `; DNF ${dnf.join(", ")}` : ""));
   }

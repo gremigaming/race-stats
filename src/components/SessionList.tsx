@@ -20,7 +20,7 @@ import {
   type SessionTypeFilter,
 } from "../hooks/useSessionFilters";
 import { useGameScope } from "../hooks/useGameScope";
-import { useSessionList } from "../hooks/useSessionList";
+import { useSessionHistory } from "../hooks/useSessionList";
 import type { SessionSummary } from "../types/telemetry";
 import { cn } from "../utils/cn";
 import {
@@ -175,7 +175,7 @@ export function SessionList({
   section?: SidebarTab;
   showAllSessions?: boolean;
 } = {}) {
-  const { sessions, loading, error } = useSessionList();
+  const { sessions, loading, error } = useSessionHistory();
   const { scopeKey, activeFormulaKey, formulaOptions, league } = useTelemetry();
   const game = useGameScope();
   const [storedTab, setTab] = useState<SidebarTab>(() =>
@@ -368,7 +368,7 @@ export function SessionList({
   // race sessions don't show a best lap in the sidebar row.
   const bestTimeByTrack: Record<string, number> = {};
   for (const s of filteredSessions) {
-    if (s.isSpectator) continue;
+    if (s.isSpectator || s.raceMode) continue; // fun races set no track best
     if (!s.bestLapTimeMs || s.bestLapTimeMs <= 0) continue;
     const kind = sessionBestLapKind(s.sessionType);
     if (!kind) continue;

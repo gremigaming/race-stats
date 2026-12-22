@@ -17,6 +17,7 @@ import {
 import { getTrackDisplayName } from "../utils/tracks";
 import { TrackFlag } from "./TrackFlag";
 import { TrackLayout } from "./TrackLayout";
+import { ChristmasBadge } from "./ChristmasBadge";
 import { SessionDriverSelect } from "./SessionDriverSelect";
 import { getSessionTypeMeta } from "./sessionTypeMeta";
 import { HStack } from "./ui/Stack";
@@ -109,6 +110,7 @@ export function SessionHeader({
               <TypeIcon className="size-3.5" />
               {sessionType}
             </span>
+            {session["race-mode"] === "christmas" && <ChristmasBadge long />}
             {showFormula && (
               <span className="rounded-full border border-white/[0.08] bg-black/20 px-2.5 py-1 font-mono text-[11px] font-semibold text-zinc-300">
                 {getFormulaLabel(info.formula, session["game-year"])}

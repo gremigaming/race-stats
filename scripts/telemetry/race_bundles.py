@@ -104,6 +104,8 @@ def missing_on_r2(rid, starts):
         files = os.listdir(sess)
     except OSError:
         return False
+    fun = os.path.join(os.path.dirname(os.path.normpath(sess)), "christmas")   # Christmas races keep their replay
+    files += os.listdir(fun) if os.path.isdir(fun) else []
     for f in files:
         m = re.search(r"^Race_.*_(\d{4})_(\d{2})_(\d{2})_(\d{2})_(\d{2})_(\d{2})\.json$", f)
         if not m:

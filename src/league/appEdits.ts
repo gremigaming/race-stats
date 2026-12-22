@@ -5,9 +5,11 @@
 
 export const OWNER_ID = "319544045435224067"; // GreMi (race-control-stats bot/staff.json)
 
+export type RaceMode = "normal" | "christmas";
+
 export interface Change {
   id: string;
-  type: "incident" | "add" | "result" | "kick" | "alias" | "split" | "unmerge";
+  type: "incident" | "add" | "result" | "kick" | "alias" | "split" | "unmerge" | "mode" | "race-mode";
   reason: string;
   by: string;
   at: string;
@@ -20,6 +22,9 @@ export interface Change {
   lap?: number;
   kind?: "status" | "time" | "position";
   value?: string | number;
+  /** "mode": the switch for new sessions; "race-mode": the mode of `files`, set by hand. */
+  mode?: RaceMode;
+  files?: string[];
   day?: string;
   cars?: { file: string; car: number }[];
   from?: string;
@@ -66,10 +71,27 @@ export function describe(c: Change): string {
       return `${c.from} is the same driver as ${c.to}`;
     case "split":
       return `${c.from} split off`;
+    case "mode":
+      return `New races are ${c.mode === "christmas" ? "Christmas races" : "normal races"}`;
+    case "race-mode":
+      return `${c.files?.length ?? 0} session${c.files?.length === 1 ? "" : "s"} set to ${c.mode === "christmas" ? "Christmas" : "normal"}`;
     default:
       return c.type;
   }
 }
+
+// ---- Race mode (GreMi, 22 Dec 2026). scripts/build-league-data.mjs raceMode reads these entries the same way.
+/** The mode new sessions run in: the latest switch. */
+export function currentMode(changes: Change[]): RaceMode {
+  const last = changes
+    .filter((c) => c.type === "mode")
+    .sort((a, b) => Date.parse(a.at) - Date.parse(b.at))
+    .at(-1);
+  return last?.mode ?? "normal";
+}
+/** The mode last set by hand for one file, if any (the newest entry wins). */
+export const handMode = (changes: Change[], file: string): RaceMode | undefined =>
+  changes.filter((c) => c.type === "race-mode" && c.files?.includes(file)).at(-1)?.mode;
 
 export async function saveChange(fields: Partial<Change> & { type: Change["type"]; reason: string }): Promise<Change> {
   const b = bridge();

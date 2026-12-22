@@ -23,6 +23,15 @@ export interface ChangelogEntry {
 // raw commit history also contains routine uploads and staff-only corrections.
 const changelog: ChangelogEntry[] = [
   {
+    id: "christmas-races",
+    date: "2026-12-22",
+    type: "feat",
+    title: "Christmas races, just for fun",
+    message:
+      "Races from the Christmas streams show in your sessions with a Christmas label. They don't count for your safety rating, performance rating, points, prizes or any ranking.",
+    destination: "sessions",
+  },
+  {
     id: "dirty-streak-highlight",
     date: "2026-12-09",
     type: "feat",
