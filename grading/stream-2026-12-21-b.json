@@ -1,0 +1,261 @@
+{
+ "title": "Stream 21 Dec · 5 picks",
+ "stream": "1221b",
+ "made": "2026-12-22",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1221b-1",
+   "pick": "low",
+   "track": "Melbourne",
+   "date": "2026-12-21",
+   "type": "Dive from far back into T2",
+   "track_temp": 26,
+   "lap": 1,
+   "race_time": "0:10",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-21_19-29-57_Melbourne_Race?inc=10.3&car=1,11",
+   "race_file": "Race_Melbourne_2026_12_21_19_38_08.json",
+   "recording": "2026-12-21_19-29-57_Melbourne_Race.gmtel.gz",
+   "t0": 10.3,
+   "t1": 10.9,
+   "contacts": [
+    {
+     "t": 10.3,
+     "a": 11,
+     "b": 1
+    }
+   ],
+   "drivers": [
+    {
+     "car": 1,
+     "name": "#2 Damian"
+    },
+    {
+     "car": 11,
+     "name": "#24 RupsieCola"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "RupsieCola at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "RupsieCola went from 18 m behind to barely 0.2 m overlap 0.2 s before the touch, closing 17 km/h on full brake into the T2 apex, while Damian turned in normally (steer 0.28-0.31). Not alongside = attacker; only Rupsie spun (66 deg), Damian lost 7 km/h, so sev 3.",
+    "at_fault": [
+     "#24 RupsieCola"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: RupsieCola at fault (rule AI: AI), severity 3, blame on #24 RupsieCola. What I saw: RupsieCola went from 18 m behind to barely 0.2 m overlap 0.2 s before the touch, closing 17 km/h on full brake into the T2 apex, while Damian turned in normally (steer 0.28-0.31). Not alongside = attacker; only Rupsie spun (66 deg), Damian lost 7 km/h, so sev 3.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1221b-2",
+   "pick": "high",
+   "track": "Melbourne",
+   "date": "2026-12-21",
+   "type": "Moved into a car from not alongside at T2",
+   "track_temp": 26,
+   "lap": 2,
+   "race_time": "1:32",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-21_19-29-57_Melbourne_Race?inc=92.1&car=1,4",
+   "race_file": "Race_Melbourne_2026_12_21_19_38_08.json",
+   "recording": "2026-12-21_19-29-57_Melbourne_Race.gmtel.gz",
+   "t0": 92.1,
+   "t1": 92.5,
+   "contacts": [
+    {
+     "t": 92.1,
+     "a": 4,
+     "b": 1
+    }
+   ],
+   "drivers": [
+    {
+     "car": 1,
+     "name": "#2 Damian"
+    },
+    {
+     "car": 4,
+     "name": "#34 [PMR] Turbodruif"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "[PMR] Turbodruif at fault",
+    "rule": "AI",
+    "severity": 5,
+    "why": "Turbodruif on the inside was never alongside (overlap 1.8 m at most, 0.5 m at the touch) yet moved 2.2 m toward Damian, who moved 0.7 m away; Damian spun (180 deg, -178 km/h) and dropped 5th to 9th. Input data is missing here, so the call rests on positions.",
+    "at_fault": [
+     "#34 [PMR] Turbodruif"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: [PMR] Turbodruif at fault (rule AI: AI), severity 5, blame on #34 [PMR] Turbodruif. What I saw: Turbodruif on the inside was never alongside (overlap 1.8 m at most, 0.5 m at the touch) yet moved 2.2 m toward Damian, who moved 0.7 m away; Damian spun (180 deg, -178 km/h) and dropped 5th to 9th. Input data is missing here, so the call rests on positions.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1221b-3",
+   "pick": "gray",
+   "track": "Abu Dhabi",
+   "date": "2026-12-21",
+   "type": "Late move across on a straight",
+   "track_temp": 32,
+   "lap": 2,
+   "race_time": "1:52",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-21_19-45-56_Abu_Dhabi_Race?inc=112.0&car=4,5,16",
+   "race_file": "Race_Abu_Dhabi_2026_12_21_19_55_30.json",
+   "recording": "2026-12-21_19-45-56_Abu_Dhabi_Race.gmtel.gz",
+   "t0": 112.0,
+   "t1": 114.4,
+   "contacts": [
+    {
+     "t": 112.0,
+     "a": 4,
+     "b": 16
+    },
+    {
+     "t": 114.4,
+     "a": 5,
+     "b": 4
+    }
+   ],
+   "drivers": [
+    {
+     "car": 4,
+     "name": "#34 [PMR] Turbodruif"
+    },
+    {
+     "car": 5,
+     "name": "#2 thunder-of_war21"
+    },
+    {
+     "car": 16,
+     "name": "#2 Kegis"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "thunder-of_war21 at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "T5 exit touch with Car #2 (s16) was a side by side tap with no loss. On the straight Car #2 (s5) moved 2.44 m beyond his expected line toward Turbodruif (overlap rising -0.5 -> 1.3 m) while Turbodruif moved 3.27 m away; Turbodruif lost 1.6 s and 5 places, Car #2 spun himself. Steering data shows no input, so the move is from lines: sev 4.",
+    "at_fault": [
+     "#2 thunder-of_war21"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: thunder-of_war21 at fault (rule AI: AI), severity 4, blame on #2 thunder-of_war21. What I saw: T5 exit touch with Car #2 (s16) was a side by side tap with no loss. On the straight Car #2 (s5) moved 2.44 m beyond his expected line toward Turbodruif (overlap rising -0.5 -> 1.3 m) while Turbodruif moved 3.27 m away; Turbodruif lost 1.6 s and 5 places, Car #2 spun himself. Steering data shows no input, so the move is from lines: sev 4.. Why I'm not sure: its 2 contacts don't point the same way (racing incident; thunder-of_war21 at fault); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1221b-4",
+   "pick": "gray",
+   "track": "Abu Dhabi",
+   "date": "2026-12-21",
+   "type": "Slow car moved over / rear-ended into T16",
+   "track_temp": 32,
+   "lap": 3,
+   "race_time": "4:18",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-21_19-45-56_Abu_Dhabi_Race?inc=258.4&car=9,11,13",
+   "race_file": "Race_Abu_Dhabi_2026_12_21_19_55_30.json",
+   "recording": "2026-12-21_19-45-56_Abu_Dhabi_Race.gmtel.gz",
+   "t0": 258.4,
+   "t1": 258.8,
+   "contacts": [
+    {
+     "t": 258.4,
+     "a": 13,
+     "b": 11
+    },
+    {
+     "t": 258.8,
+     "a": 9,
+     "b": 13
+    }
+   ],
+   "drivers": [
+    {
+     "car": 9,
+     "name": "#24 RupsieCola"
+    },
+    {
+     "car": 11,
+     "name": "#19 toni2608"
+    },
+    {
+     "car": 13,
+     "name": "#99 jasonri12"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "RupsieCola + jasonri12 at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "jasonri12 was much slower than his own laps (braked 45% earlier) and moved 1.15 m off line into toni2608 passing him; then RupsieCola closed at 40 km/h with no overlap into jason under braking, jason went off and lost ~18 s. Each did something wrong.",
+    "at_fault": [
+     "#24 RupsieCola",
+     "#99 jasonri12"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: RupsieCola + jasonri12 at fault (rule AI: AI), severity 4, blame on #24 RupsieCola, #99 jasonri12. What I saw: jasonri12 was much slower than his own laps (braked 45% earlier) and moved 1.15 m off line into toni2608 passing him; then RupsieCola closed at 40 km/h with no overlap into jason under braking, jason went off and lost ~18 s. Each did something wrong.. Why I'm not sure: its 2 contacts don't point the same way (jasonri12 at fault; RupsieCola at fault); 3 cars are involved, so the first move is hard to pick out."
+  },
+  {
+   "id": "1221b-5",
+   "pick": "gray",
+   "track": "Madrid",
+   "date": "2026-12-21",
+   "type": "Inside car ran wide into car alongside at T5",
+   "track_temp": 37,
+   "lap": 1,
+   "race_time": "0:34",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-21_20-19-43_Madrid_Race?inc=34.0&car=3,8,10",
+   "race_file": "Race_Madrid_2026_12_21_20_29_18.json",
+   "recording": "2026-12-21_20-19-43_Madrid_Race.gmtel.gz",
+   "t0": 34.0,
+   "t1": 37.5,
+   "contacts": [
+    {
+     "t": 34.0,
+     "a": 10,
+     "b": 3
+    },
+    {
+     "t": 36.8,
+     "a": 8,
+     "b": 10
+    }
+   ],
+   "drivers": [
+    {
+     "car": 3,
+     "name": "#2 Fuller020286"
+    },
+    {
+     "car": 8,
+     "name": "#99 jasonri12"
+    },
+    {
+     "car": 10,
+     "name": "#13 clapyt67ggg"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "clapyt67ggg at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "Touch 1: clapyt, inside and side by side, moved 4.45 m toward Fuller at the apex while Fuller moved 2.9 m away; Fuller slid 12 deg and dropped from 6th to 8th. Touch 2 with jasonri12: light, no slide or time lost.",
+    "at_fault": [
+     "#13 clapyt67ggg"
+    ],
+    "contacts": 2,
+    "gray_score": -0.1
+   },
+   "claude": "Picked because it's a gray area for me. My call: clapyt67ggg at fault (rule AI: AI), severity 4, blame on #13 clapyt67ggg. What I saw: Touch 1: clapyt, inside and side by side, moved 4.45 m toward Fuller at the apex while Fuller moved 2.9 m away; Fuller slid 12 deg and dropped from 6th to 8th. Touch 2 with jasonri12: light, no slide or time lost.. Why I'm not sure: its 2 contacts don't point the same way (clapyt67ggg at fault; racing incident); 3 cars are involved, so the first move is hard to pick out."
+  }
+ ]
+}
