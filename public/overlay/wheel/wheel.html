@@ -42,7 +42,7 @@ function dial(items) {
     s += n === 1 ? `<circle r="${R}" fill="${fill}"/>` : `<path d="M0 0L${at(i * step, R)}A${R} ${R} 0 ${step > 180 ? 1 : 0} 1 ${at((i + 1) * step, R)}Z" fill="${fill}" stroke="#0a0810" stroke-width="2"/>`;
   });
   items.forEach((t, i) => {
-    const short = t.split(":")[0].trim(), size = Math.min(30, 103 / (Math.max(short.length, 1) * .36), 2.2 * 100 * Math.sin(Math.min(90, step / 2) * Math.PI / 180));
+    const short = t.split(":")[0].trim(), size = Math.min(30, 100 / (Math.max(short.length, 1) * .43), 2.2 * 100 * Math.sin(Math.min(90, step / 2) * Math.PI / 180));
     s += `<text transform="rotate(${(i + .5) * step - 90})" x="131" text-anchor="end" dominant-baseline="central" font-size="${size.toFixed(1)}" font-weight="700" fill="#fff" font-family="Saira Condensed">${esc(short)}</text>`;
   });
   return `<svg viewBox="-164 -164 328 328"><g class="rot">${s}</g><circle r="${R}" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4"/><circle r="24" fill="#0a0810" stroke="#fff" stroke-width="3"/></svg>`;
