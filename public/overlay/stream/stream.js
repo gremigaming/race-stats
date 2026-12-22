@@ -188,10 +188,13 @@ async function pollLeague() {
     const all = L.races(src.index);
     if (!all.length) return;
     const live = await L.liveRace(all[0]).catch(() => null);
-    const key = `${src.index.generation || src.index.files[0]}|${live?.waiting}`;
+    const key = `${src.index.generation || src.index.files[0]}|${live?.waiting}|${new Date(Date.now() - 6 * 3600e3).toDateString()}`;
     if (key === leagueKey) return;
-    const nightKey = all[0].night;
+    // tonight = the current race night (runs until 06:00, like league.js); before its first race it is empty
+    const nightKey = new Date(Date.now() - 6 * 3600e3).toDateString();
     const tonight = all.filter((r) => r.night === nightKey).reverse();
+    const lastNight = all.find((r) => r.night !== nightKey)?.night;
+    const prevCount = all.filter((r) => r.night === lastNight).length;
     const safety = await L.loadSafety(src);
     const races = [];
     for (const r of tonight) {
@@ -214,7 +217,7 @@ async function pollLeague() {
     };
     const standings = [...tab.values()].sort((a, b) => b.pts - a.pts || b.wins - a.wins).map((t) => ({ ...t, ...srOf(t.name) }));
     const meD = [...drv.values()].find((d) => isSelf(L.shortName(d.name)) || L.isMe(d.name));
-    data.league = { races, mine, standings, live, me: meD, last: races[races.length - 1] || null, streamId };
+    data.league = { races, prevCount, mine, standings, live, me: meD, last: races[races.length - 1] || null, streamId };
     leagueKey = key; refresh();
   } catch (e) { console.warn(e); }
 }
@@ -343,7 +346,7 @@ function trackName() {
   return "";
 }
 function content() {
-  const lg = data.league, g = gv(), sr = mySR(), pos = posOf(), nRaces = lg?.races.length || 0, soc = data.socials?.followers || {};
+  const lg = data.league, g = gv(), sr = mySR(), pos = posOf(), nRaces = lg?.races.length || 0, prevRaces = lg?.prevCount || 0, soc = data.socials?.followers || {};
   const folTotal = Object.values(soc).reduce((a, b) => a + b, 0);
   const avg = pos.length ? (pos.reduce((a, b) => a + b, 0) / pos.length).toFixed(1) : "—";
   const best = pos.length ? "P" + Math.min(...pos) : "—";
@@ -356,7 +359,7 @@ function content() {
       h += `<div class="abs" style="left:40px;top:330px;display:flex;flex-direction:column;gap:26px"><div class="d" style="font-size:170px;line-height:.84">${intro ? "Starting" : "Be right"} <span class="gt">${intro ? "soon" : "back"}</span></div><div style="display:flex;align-items:center;gap:22px"><div class="lb" style="color:#ff6b63"><span class="sq"></span>${intro ? "Stream starts in" : "Short break"}</div><div class="d" data-clock style="font-size:72px">${countdown()}</div></div></div>`;
       if (intro) {
         h += panel(40, 740, 267, 184, stat(fmt(folTotal), "Followers", "", "", 64, `<div style="display:flex;gap:16px;align-items:center">${["twitch", "youtube", "tiktok"].filter((p) => soc[p] != null).map((p) => `<span style="display:flex;align-items:center;gap:6px;font-size:18px;font-weight:700">${pf(p)}${k1(soc[p])}</span>`).join("")}</div>`));
-        h += panel(331, 740, 267, 184, stat(nRaces || "—", "Races last stream", "", bars(pos)));
+        h += panel(331, 740, 267, 184, stat(prevRaces || "—", "Races last stream", "", bars(pos)));
         h += panel(622, 740, 267, 184, stat(fmtSR(sr?.sr), "Safety rating", "r", spark(sr?.hist || [])));
       } else {
         h += panel(40, 740, 267, 184, stat(nRaces, "Races so far", "", bars(pos)));
@@ -367,12 +370,12 @@ function content() {
     }
     if (scene === "lobby") {
       const t = trackName();
-      h += panel(1494, 10, 416, 410, `<div class="pin">${label("Lobby open")}<div class="d" style="font-size:${t.length > 10 ? 56 : 72}px">${esc(t || "Join the lobby")}</div><div class="k" style="font-size:20px">Race ${nRaces + 1} tonight${data.liveSession && t ? " · " + esc(data.liveSession) : ""}</div><div style="display:flex;align-items:center;gap:12px;font-size:21px"><span class="k">Type</span><span class="d r" style="font-size:30px">!join</span><span class="k">EA GreMi_Gaming</span></div><div style="margin-top:auto;display:flex;flex-direction:column;gap:8px"><div class="lb" style="font-size:12px"><span class="sq a"></span>Asked to join</div><div style="display:flex;flex-wrap:wrap;gap:6px">${data.queue.length ? data.queue.map((n) => `<span class="tagn">${esc(n)}</span>`).join("") : `<span class="k" style="font-size:18px">Nobody yet. Type !join</span>`}</div></div></div>`, "slide");
+      h += panel(1494, 10, 416, 410, `<div class="pin">${label("Lobby open")}<div class="d" data-fit style="font-size:72px">${esc(t || "Join the lobby")}</div><div class="k" style="font-size:20px">Race ${nRaces + 1} tonight${data.liveSession && t ? " · " + esc(data.liveSession) : ""}</div><div style="display:flex;align-items:center;gap:12px;font-size:21px"><span class="k">Type</span><span class="d r" style="font-size:30px">!join</span><span class="k">EA GreMi_Gaming</span></div><div style="margin-top:auto;display:flex;flex-direction:column;gap:8px"><div class="lb" style="font-size:12px"><span class="sq a"></span>Asked to join</div><div style="display:flex;flex-wrap:wrap;gap:6px">${data.queue.length ? data.queue.map((n) => `<span class="tagn">${esc(n)}</span>`).join("") : `<span class="k" style="font-size:18px">Nobody yet. Type !join</span>`}</div></div></div>`, "slide");
     }
     if (scene === "results") h += resultsWide();
     if (scene === "between") {
       const t = trackName(), last = lg?.last, srm = last?.sr;
-      h += panel(1350, 10, 560, 260, `<div class="pin">${label("Up next · Race " + (nRaces + 1))}<div class="d gt" style="font-size:${t.length > 10 ? 64 : 84}px">${esc(t || "Next race")}</div><div style="display:flex;gap:30px;margin-top:auto;font-size:20px"><span><span class="k">GreMi tonight</span> <b class="r">${best}</b> <span class="k">best ·</span> <b class="w">${avg}</b> <span class="k">avg</span></span><span style="margin-left:auto"><span class="k">Type</span> <b class="r">!join</b></span></div></div>`, "slide");
+      h += panel(1350, 10, 560, 260, `<div class="pin">${label("Up next · Race " + (nRaces + 1))}<div class="d gt" data-fit style="font-size:84px">${esc(t || "Next race")}</div><div style="display:flex;gap:30px;margin-top:auto;font-size:20px"><span><span class="k">GreMi tonight</span> <b class="r">${best}</b> <span class="k">best ·</span> <b class="w">${avg}</b> <span class="k">avg</span></span><span style="margin-left:auto"><span class="k">Type</span> <b class="r">!join</b></span></div></div>`, "slide");
       let rows = srm ? [...srm.entries()].map(([n, v]) => ({ name: displayName(last, n), sr: v.sr })).filter((r) => r.sr != null).sort((a, b) => b.sr - a.sr) : [];
       rows = topWithMe(rows, 8);
       h += panel(1350, 294, 560, 576, `<div class="pin">${label("Safety rating · last race", 1)}<div style="display:flex;flex-direction:column">${rows.length ? rows.map((r) => `<div class="row${isSelf(r.name) ? " me" : ""}"><span class="pos">${r.rank}</span><span class="f">${esc(r.name)}</span><span class="d" style="font-size:26px">${fmtSR(r.sr)}</span></div>`).join("") : `<div class="row"><span class="k">SR is being worked out</span></div>`}</div></div>`, "slide", "transition-delay:.15s");
@@ -384,13 +387,13 @@ function content() {
     if (scene === "intro" || scene === "brb") {
       const intro = scene === "intro";
       h += `<div class="abs" style="left:60px;top:120px;display:flex;flex-direction:column;gap:22px"><div class="lb" style="color:#ff6b63"><span class="sq"></span>${intro ? "Stream starts in" : "Short break"}</div><div class="d" style="font-size:170px;line-height:.84">${intro ? "Starting" : "Be right"}<br><span class="gt">${intro ? "soon" : "back"}</span></div><div class="d" data-clock style="font-size:110px;margin-top:6px">${countdown()}</div></div>`;
-      const cells = intro ? [[fmt(folTotal), "Followers", ""], [fmtSR(sr?.sr), "Safety rating", "r"], [nRaces || "—", "Races last stream", ""], [g ? "€" + g.euro : "€", g ? `Giveaway · ${fmt(g.points)} / ${fmt(g.goal)}` : "Giveaway", "pu"]]
+      const cells = intro ? [[fmt(folTotal), "Followers", ""], [fmtSR(sr?.sr), "Safety rating", "r"], [prevRaces || "—", "Races last stream", ""], [g ? "€" + g.euro : "€", g ? `Giveaway · ${fmt(g.points)} / ${fmt(g.goal)}` : "Giveaway", "pu"]]
         : [[nRaces, "Races so far", ""], [best, "Best finish", "r"], [avg, "Avg finish", ""], [fmtSR(sr?.sr), "Safety rating", "pu"]];
       cells.forEach((c, i) => { h += panel(i % 2 ? 552 : 60, 700 + Math.floor(i / 2) * 172, 468, 152, stStat(c[0], c[1], c[2], 56)); });
     }
     if (scene === "lobby") {
       const t = trackName();
-      h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label("Lobby open")}<span class="d" style="font-size:64px">${esc(t || "Join the lobby")}</span></div><div style="margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px"><span style="font-size:24px"><span class="k">Type</span> <span class="d r" style="font-size:36px">!join</span></span><span class="k" style="font-size:20px;max-width:560px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${data.queue.length ? "Asked: " + data.queue.map(esc).join(", ") : "EA GreMi_Gaming"}</span></div></div>`, "slide");
+      h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label("Lobby open")}<span class="d" data-fit style="font-size:64px;max-width:440px">${esc(t || "Join the lobby")}</span></div><div style="margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px"><span style="font-size:24px"><span class="k">Type</span> <span class="d r" style="font-size:36px">!join</span></span><span class="k" style="font-size:20px;max-width:560px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${data.queue.length ? "Asked: " + data.queue.map(esc).join(", ") : "EA GreMi_Gaming"}</span></div></div>`, "slide");
     }
     if (scene === "results") {
       const r = lg?.last, rows = r ? (r.st.rows || r.st) : [], m = rows.find((c) => isSelf(L.shortName(c.name)));
@@ -399,7 +402,7 @@ function content() {
     }
     if (scene === "between") {
       const t = trackName();
-      h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label("Up next · Race " + (nRaces + 1))}<span class="d gt" style="font-size:72px">${esc(t || "Next race")}</span></div><div style="margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:30px"><div class="st"><span class="d r" style="font-size:44px">${best}</span><span class="lb" style="font-size:14px">Best</span></div><div class="st"><span class="d" style="font-size:44px">${avg}</span><span class="lb" style="font-size:14px">Avg</span></div><div class="st"><span class="d pu" style="font-size:44px">${fmtSR(sr?.sr)}</span><span class="lb" style="font-size:14px">SR</span></div></div></div>`, "slide");
+      h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label("Up next · Race " + (nRaces + 1))}<span class="d gt" data-fit style="font-size:72px;max-width:560px">${esc(t || "Next race")}</span></div><div style="margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:30px"><div class="st"><span class="d r" style="font-size:44px">${best}</span><span class="lb" style="font-size:14px">Best</span></div><div class="st"><span class="d" style="font-size:44px">${avg}</span><span class="lb" style="font-size:14px">Avg</span></div><div class="st"><span class="d pu" style="font-size:44px">${fmtSR(sr?.sr)}</span><span class="lb" style="font-size:14px">SR</span></div></div></div>`, "slide");
     }
     if (scene === "ending") {
       h += `<div class="abs" style="left:60px;top:100px;display:flex;flex-direction:column;gap:18px"><div class="lb" style="color:#ff6b63"><span class="sq"></span>GG everyone</div><div class="d" style="font-size:120px;line-height:.86">Thanks for<br><span class="gt">watching</span></div></div>`;
@@ -545,11 +548,22 @@ function nextAlert() {
 
 // ---------------------------------------------------------------- render loop
 let contentSig = "";
+// shrink [data-fit] titles until they fit their box (long track names, "Join the lobby")
+function fitText(root) {
+  root.querySelectorAll("[data-fit]").forEach((el) => {
+    el.style.overflow = "hidden"; el.style.display = "block";
+    let fs = parseFloat(el.style.fontSize) || 72;
+    el.dataset.fit = el.dataset.fit || fs; fs = +el.dataset.fit; el.style.fontSize = fs + "px";
+    while (el.scrollWidth > el.clientWidth + 1 && fs > 24) { fs -= 2; el.style.fontSize = fs + "px"; }
+  });
+}
+document.fonts?.ready.then(() => contentEl && fitText(contentEl));
 function renderContent(slideIn) {
   const html = content();
   if (!slideIn && html === contentSig) return;
   contentSig = html;
   contentEl.innerHTML = html;
+  fitText(contentEl);
   const slides = contentEl.querySelectorAll(".p.slide");
   if (slideIn) requestAnimationFrame(() => requestAnimationFrame(() => slides.forEach((s) => s.classList.add("in"))));
   else slides.forEach((s) => { s.style.transition = "none"; s.classList.add("in"); s.querySelectorAll(".row").forEach((r) => (r.style.transition = "none")); });
