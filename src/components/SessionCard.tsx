@@ -3,6 +3,7 @@ import { cn } from "../utils/cn";
 import { getTrackDisplayName } from "../utils/tracks";
 import { TrackFlag } from "./TrackFlag";
 import { getSessionTypeMeta } from "./sessionTypeMeta";
+import { ChristmasBadge } from "./ChristmasBadge";
 import { SessionModeLabel } from "./SessionModeLabel";
 import { HStack } from "./ui/Stack";
 
@@ -18,6 +19,7 @@ interface SessionCardProps {
   isSpectator?: boolean;
   /** When true, the date header already shows the AI/Online context — omit it from the row. */
   hideMode?: boolean;
+  raceMode?: "christmas";
 }
 
 const INDICATOR_COLORS = {
@@ -37,6 +39,7 @@ export function SessionCard({
   isOnline,
   isSpectator,
   hideMode,
+  raceMode,
 }: SessionCardProps) {
   const typeMeta = getSessionTypeMeta(sessionType);
   const TypeIcon = typeMeta.icon;
@@ -53,6 +56,7 @@ export function SessionCard({
           <span className="truncate">{trackName}</span>
         </HStack>
         <HStack className="shrink-0 gap-1.5">
+          {raceMode && <ChristmasBadge />}
           <HStack
             as="span"
             className={cn(

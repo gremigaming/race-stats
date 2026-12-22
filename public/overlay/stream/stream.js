@@ -204,7 +204,8 @@ async function pollLeague() {
     const mine = races.map((r) => me(r.st.rows || r.st)).filter(Boolean);
     // standings: points + wins tonight, SR after the last race and its change over the stream
     const tab = new Map();
-    for (const r of races) for (const c of L.classification(r.s)) {
+    // Christmas races are for fun: no standings (GreMi, 22 Dec 2026)
+    for (const r of races.filter((r) => !r.fun)) for (const c of L.classification(r.s)) {
       const k = L.normName(L.shortName(c.name)); const t = tab.get(k) || { name: L.shortName(c.name), pts: 0, wins: 0 };
       t.pts += c.points || 0; if (c.pos === 1) t.wins++; tab.set(k, t);
     }
@@ -408,7 +409,7 @@ function content() {
       h += `<div class="abs" style="left:60px;top:100px;display:flex;flex-direction:column;gap:18px"><div class="lb" style="color:#ff6b63"><span class="sq"></span>GG everyone</div><div class="d" style="font-size:120px;line-height:.86">Thanks for<br><span class="gt">watching</span></div></div>`;
       [[hoursLive(), "Hours"], [fmt(night.peak), "Peak"], [nRaces, "Races"]].forEach((c, i) => { h += panel(60 + i * 236, 400, 212, 136, stStat(c[0], c[1], "", 56)); });
       const st = topWithMe((lg?.standings || []).map((s) => ({ ...s })), 8);
-      h += panel(60, 560, 960, 480, `<div class="pin"><div style="display:flex;justify-content:space-between">${label("Stream standings")}<span class="lb" style="font-size:12px">Points · SR</span></div><div style="display:flex;flex-direction:column">${st.length ? st.map((s) => `<div class="row${isSelf(s.name) ? " me" : ""}" style="height:50px;font-size:21px"><span class="pos" style="font-size:22px">${s.rank}</span><span class="f">${esc(s.name)}</span><span class="d" style="font-size:26px;width:70px;text-align:right">${s.pts}</span><span class="k" style="width:70px;text-align:right">${fmtSR(s.sr)}</span></div>`).join("") : `<div class="row"><span class="k">No races tonight</span></div>`}</div></div>`);
+      h += panel(60, 560, 960, 480, `<div class="pin"><div style="display:flex;justify-content:space-between">${label("Stream standings")}<span class="lb" style="font-size:12px">Points · SR</span></div><div style="display:flex;flex-direction:column">${st.length ? st.map((s) => `<div class="row${isSelf(s.name) ? " me" : ""}" style="height:50px;font-size:21px"><span class="pos" style="font-size:22px">${s.rank}</span><span class="f">${esc(s.name)}</span><span class="d" style="font-size:26px;width:70px;text-align:right">${s.pts}</span><span class="k" style="width:70px;text-align:right">${fmtSR(s.sr)}</span></div>`).join("") : `<div class="row"><span class="k">${lg?.races.some((r) => r.fun) ? "Christmas races: just for fun, no points" : "No races tonight"}</span></div>`}</div></div>`);
     }
   }
   return h;
@@ -455,7 +456,7 @@ function endingWide() {
   h += panel(40, 734, 900, 190, `<div class="pin"><div style="display:flex;flex-direction:column;justify-content:space-between;height:100%">${label("Top supporter tonight")}<div style="display:flex;align-items:baseline;gap:22px"><span class="d" style="font-size:72px;max-width:520px;overflow:hidden;text-overflow:ellipsis">${esc(top?.name || "Everyone in chat")}</span>${top ? `<span class="d r" style="font-size:52px">${eur(top.euro)}</span>` : ""}<span class="k" style="margin-left:auto;font-size:20px">Thank you for the support</span></div></div></div>`);
   const st = topWithMe(lg?.standings || [], 8);
   h += panel(988, 330, 892, 594, `<div class="pin"><div style="display:flex;justify-content:space-between;align-items:center">${label(`Stream standings · ${n} race${n === 1 ? "" : "s"}`)}<span class="lb" style="font-size:13px;gap:0"><span style="width:70px;text-align:right">Wins</span><span style="width:90px;text-align:right">Points</span><span style="width:120px;text-align:right">SR</span></span></div><div style="display:flex;flex-direction:column;margin-top:auto">${
-    st.length ? st.map((s) => `<div class="row${isSelf(s.name) ? " me" : ""}" style="height:56px"><span class="pos" style="color:${s.rank === 1 ? "#ff4d45" : "#fff"}">${s.rank}</span><span class="f">${esc(s.name)}</span><span class="s" style="width:70px;text-align:right;color:#fff">${s.wins}</span><span class="d" style="width:90px;text-align:right;font-size:28px">${s.pts}</span><span style="width:120px;text-align:right"><b class="w">${fmtSR(s.sr)}</b> ${s.chg != null ? `<span class="${s.chg >= 0 ? "up" : "dn"}">${sign(s.chg)}</span>` : ""}</span></div>`).join("") : `<div class="row"><span class="k">No races tonight</span></div>`}</div></div>`);
+    st.length ? st.map((s) => `<div class="row${isSelf(s.name) ? " me" : ""}" style="height:56px"><span class="pos" style="color:${s.rank === 1 ? "#ff4d45" : "#fff"}">${s.rank}</span><span class="f">${esc(s.name)}</span><span class="s" style="width:70px;text-align:right;color:#fff">${s.wins}</span><span class="d" style="width:90px;text-align:right;font-size:28px">${s.pts}</span><span style="width:120px;text-align:right"><b class="w">${fmtSR(s.sr)}</b> ${s.chg != null ? `<span class="${s.chg >= 0 ? "up" : "dn"}">${sign(s.chg)}</span>` : ""}</span></div>`).join("") : `<div class="row"><span class="k">${lg?.races.some((r) => r.fun) ? "Christmas races: just for fun, no points" : "No races tonight"}</span></div>`}</div></div>`);
   return h;
 }
 

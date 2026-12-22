@@ -151,12 +151,14 @@ async function tonight(src, all) {
   for (const r of list) {
     try {
       for (const c of classification(await loadSession(src, r.file))) {
+        if (r.fun) { if (isMe(c.name)) mine.push(c.pos); continue; }   // Christmas race: no points
         pts.set(c.name, (pts.get(c.name) || 0) + (c.points || 0));
         if (c.pos === 1) wins.set(c.name, (wins.get(c.name) || 0) + 1);
         if (isMe(c.name)) mine.push(c.pos);
       }
     } catch { /* skip a missing file */ }
   }
+  if (!pts.size) return "";   // only Christmas races so far: no leaderboard
   const board = [...pts].sort((a, b) => b[1] - a[1]).map(([name, p], i) => ({ name, p, i: i + 1 }));
   const many = WIDE ? 8 : 4;
   let show = board.slice(0, many);
@@ -184,7 +186,8 @@ pollRace(async (src, last, all) => {
   const next = [{ key: "awards", html: awards(st) }, { key: "awards2", html: awards2(st) }];
   const m = mine(st);
   if (m) next.push({ key: "me", html: m });
-  next.push({ key: "tonight", html: await tonight(src, all) });
+  const board = await tonight(src, all);
+  if (board) next.push({ key: "tonight", html: board });
   pages = next.filter((p) => !q.get("page") || p.key === q.get("page")).map((p) => ({ ...p, title: titles[p.key] }));
   at = 0; show();
   clearInterval(timer);

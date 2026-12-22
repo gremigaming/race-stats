@@ -20,8 +20,11 @@ export async function loadIndex() {
 
 export async function loadSession(src, file) {
   const mapped = src.base === LIVE ? src.index.sessionFiles?.[file] : null;
-  const url = mapped ? LIVE + enc(mapped) : `${src.base}sessions/${enc(file)}?t=${Date.now()}`;
-  const r = await fetch(url, { cache: mapped ? "force-cache" : "no-store" });
+  // Christmas (fun) sessions live next to the league's, see scripts/build-league-data.mjs raceMode
+  const fun = !mapped && src.index.christmas?.includes(file) ? `christmas/${file}` : null;
+  const funPath = fun && src.base === LIVE ? src.index.assetPaths?.[fun] : null;
+  const url = mapped || funPath ? LIVE + enc(mapped || funPath) : `${src.base}${enc(fun || `sessions/${file}`)}?t=${Date.now()}`;
+  const r = await fetch(url, { cache: mapped || funPath ? "force-cache" : "no-store" });
   if (!r.ok) throw new Error("Session missing");
   return r.json();
 }
@@ -39,8 +42,10 @@ export function parseName(file) {
   return { kind, track, date: d, night: night.toDateString(), stamp: `${m[2]}${m[3]}${m[4]}${m[5]}${m[6]}${m[7]}` };
 }
 
+/** Every race, newest first. fun: a Christmas race: shown like any other, but left out of standings. */
 export function races(index) {
-  return index.files.map((f) => ({ file: f, ...parseName(f) })).filter((x) => x.kind === "race").sort((a, b) => b.stamp.localeCompare(a.stamp));
+  const fun = new Set(index.christmas || []);
+  return [...index.files, ...fun].map((f) => ({ file: f, fun: fun.has(f), ...parseName(f) })).filter((x) => x.kind === "race").sort((a, b) => b.stamp.localeCompare(a.stamp));
 }
 
 export function classification(session) {

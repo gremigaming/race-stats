@@ -179,13 +179,14 @@ export function AddPoints({ file, car, driver, lap, about, className }: { file: 
 export function useFileOf(session: TelemetrySession | null | undefined): string | null {
   const { league } = useTelemetry();
   if (!session || !league) return null;
-  const same = league.allRaces.find((r) => r.session === session);
+  const all = [...league.allRaces, ...league.christmasRaces];
+  const same = all.find((r) => r.session === session);
   if (same) return same.file;
   // a copy of the session (the session page loads it on its own): match the game's session uid and save time
   const uid = session.debug?.["session-uid"];
   const name = session.debug?.["file-name"];
   return (
-    league.allRaces.find(
+    all.find(
       (r) => (name && r.file === name) || (uid != null && r.session.debug?.["session-uid"] === uid && r.session.debug?.timestamp === session.debug?.timestamp),
     )?.file ?? null
   );

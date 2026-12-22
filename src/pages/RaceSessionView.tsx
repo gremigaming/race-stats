@@ -46,7 +46,7 @@ import {
   type PillSelectWidth,
 } from "../components/ui/PillSelect";
 import { HStack, VStack } from "../components/ui/Stack";
-import { useSessionList } from "../hooks/useSessionList";
+import { useSessionHistory } from "../hooks/useSessionList";
 import { useTrackHistory } from "../hooks/useTrackHistory";
 import type { DriverData, TelemetrySession } from "../types/telemetry";
 import { getTeamColor, getTeamName } from "../utils/colors";
@@ -200,7 +200,7 @@ export function RaceSessionView({
   const info = session["session-info"];
 
   // Find track name from session list to match history
-  const { sessions: allSessions } = useSessionList();
+  const { sessions: allSessions } = useSessionHistory();
   const sessionMeta = useMemo(
     () => allSessions.find((s) => s.slug === slug),
     [allSessions, slug],

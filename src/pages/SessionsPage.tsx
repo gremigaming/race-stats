@@ -2,13 +2,13 @@ import { CalendarDays, Flag, MapPin } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useTelemetry } from "../context/TelemetryContext";
 import { SessionList } from "../components/SessionList";
-import { useSessionList } from "../hooks/useSessionList";
+import { useSessionHistory } from "../hooks/useSessionList";
 import { getSessionFormulaScopeKey } from "../utils/formulaScope";
 import { getTrackId } from "../utils/tracks";
 
 export function SessionsPage() {
   const { activeFormula, activeFormulaKey, league } = useTelemetry();
-  const { sessions, loading } = useSessionList();
+  const { sessions, loading } = useSessionHistory();
   const scopedSessions = activeFormulaKey
     ? sessions.filter(
         (session) => getSessionFormulaScopeKey(session) === activeFormulaKey,

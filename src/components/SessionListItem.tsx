@@ -35,6 +35,7 @@ export function SessionListItem({
       isOnline={session.isOnline}
       isSpectator={session.isSpectator}
       hideMode={hideMode}
+      raceMode={session.raceMode}
     />
   );
 

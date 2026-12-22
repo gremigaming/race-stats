@@ -9,7 +9,7 @@ import { cardClass, interactiveFocusClass } from "../components/Card";
 import { PageFrame } from "../components/ui/PageFrame";
 import { PageHeader } from "../components/ui/PageHeader";
 import { useTelemetry } from "../context/TelemetryContext";
-import { canEdit, describe, editsReady, readChanges, saveChange, undoChange, type Change } from "../league/appEdits";
+import { canEdit, describe, editsReady, handMode, readChanges, saveChange, undoChange, type Change, type RaceMode } from "../league/appEdits";
 import { srNum, type SafetyItem } from "../league/safety";
 
 const input =
@@ -19,7 +19,7 @@ const primary = `${button} bg-red-600 text-white hover:bg-red-500 disabled:opaci
 const quiet = `${button} bg-white/[0.06] text-zinc-200 hover:bg-white/[0.1] disabled:opacity-40`;
 
 const titleOf = (file: string) => {
-  const m = file.match(/^(Race|Qualifying)_(?:\d+_)?(.+?)_(\d{4})_(\d\d)_(\d\d)_(\d\d)_(\d\d)/);
+  const m = file.match(/^(Race|.*?Qualifying)_(?:\d+_)?(.+?)_(\d{4})_(\d\d)_(\d\d)_(\d\d)_(\d\d)/);
   if (!m) return file;
   return `${m[2].replace(/_/g, " ")} ${m[1] === "Race" ? "race" : "qualifying"} · ${m[5]}-${m[4]} ${m[6]}:${m[7]}`;
 };
@@ -75,14 +75,15 @@ export function EditRacePage() {
 
   const files = useMemo(
     () =>
-      (league?.allRaces ?? [])
+      [...(league?.allRaces ?? []), ...(league?.christmasRaces ?? [])]
         .map((r) => r.file)
-        .filter((f) => /^(Race|Qualifying)_/.test(f))
+        .filter((f) => /^Race_|Qualifying_/.test(f))
         .sort((a, b) => (dayOf(b) + b.slice(-13)).localeCompare(dayOf(a) + a.slice(-13))),
-    [league?.allRaces],
+    [league?.allRaces, league?.christmasRaces],
   );
   const file = params.get("file") && files.includes(params.get("file")!) ? params.get("file")! : files[0];
-  const race = league?.allRaces.find((r) => r.file === file);
+  const race = league && [...league.allRaces, ...league.christmasRaces].find((r) => r.file === file);
+  const christmas = useMemo(() => new Set(league?.christmasRaces.map((r) => r.file)), [league?.christmasRaces]);
 
   if (!league) return null;
   if (!canEdit()) return <div className="p-8 text-zinc-400">Editing is only available in the GridMi app.</div>;
@@ -102,7 +103,7 @@ export function EditRacePage() {
     }
   }
   items.sort((a, b) => (a.item.lap ?? 0) - (b.item.lap ?? 0) || a.driver.localeCompare(b.driver));
-  const mine = (changes ?? []).filter((c) => c.file === file || c.cars?.some((x) => x.file === file)).reverse();
+  const mine = (changes ?? []).filter((c) => c.file === file || c.files?.includes(file) || c.cars?.some((x) => x.file === file)).reverse();
 
   return (
     <PageFrame className="space-y-6">
@@ -117,6 +118,7 @@ export function EditRacePage() {
             {files.slice(0, 120).map((f) => (
               <option key={f} value={f}>
                 {titleOf(f)}
+                {christmas.has(f) ? " · Christmas" : ""}
               </option>
             ))}
           </select>
@@ -129,11 +131,64 @@ export function EditRacePage() {
       )}
       {loadErr && <p className="text-sm text-rose-300">Couldn&apos;t read the change log: {loadErr}</p>}
 
+      <Mode key={file} file={file} files={files} published={christmas} changes={changes} onSaved={reload} />
       <Results file={file} cars={cars} onSaved={reload} />
       <Items file={file} items={items} onSaved={reload} />
       <AddPenalty file={file} cars={cars} onSaved={reload} />
       <Log changes={changes} mine={mine} onSaved={reload} />
     </PageFrame>
+  );
+}
+
+const stampOf = (file: string) => file.match(/(\d{4}_\d\d_\d\d_\d\d_\d\d_\d\d)\.json$/)?.[1] ?? "";
+const timeOf = (file: string) => {
+  const p = stampOf(file).split("_").map(Number);
+  return Date.UTC(p[0], p[1] - 1, p[2], p[3], p[4], p[5]);
+};
+const trackOf = (file: string) =>
+  file.replace(/^(Race|.*?Qualifying)_(\d+_)?/, "").replace(/(_Just_in_case)?(_\d{4}(_\d\d){5})\.json$/, "");
+/** A race and the qualifying before it (same track, saved in the hour before): they always share a mode. */
+function withQualifying(file: string, files: string[]) {
+  const races = files.filter((f) => f.startsWith("Race_"));
+  const quali = (race: string) =>
+    files.filter((f) => !f.startsWith("Race_") && trackOf(f) === trackOf(race) && timeOf(race) > timeOf(f) && timeOf(race) - timeOf(f) < 3_600_000);
+  if (file.startsWith("Race_")) return [file, ...quali(file)];
+  const race = races.filter((r) => quali(r).includes(file)).sort((a, b) => timeOf(a) - timeOf(b))[0];
+  return race ? [race, ...quali(race)] : [file];
+}
+
+/** Normal or Christmas, changed afterwards: for when the switch at the top was forgotten. */
+function Mode({ file, files, published, changes, onSaved }: { file: string; files: string[]; published: Set<string>; changes: Change[] | null; onSaved: () => void }) {
+  const { busy, msg, run } = useSaver(onSaved);
+  const live = (f: string): RaceMode => (published.has(f) ? "christmas" : "normal");
+  const modeOf = (f: string) => handMode(changes ?? [], f) ?? live(f);
+  const mode = modeOf(file);
+  const next: RaceMode = mode === "christmas" ? "normal" : "christmas";
+  const one = withQualifying(file, files);
+  const day = files.filter((f) => dayOf(f) === dayOf(file));
+  const name = (m: RaceMode) => (m === "christmas" ? "Christmas" : "normal");
+  const save = (list: string[]) => run(() => saveChange({ type: "race-mode", mode: next, files: list, reason: "Race mode changed afterwards" }), SAVED);
+  return (
+    <section className={cardClass}>
+      <h2 className="mb-1 text-base font-semibold text-white">Race mode: {mode === "christmas" ? "Christmas race" : "normal race"}</h2>
+      <p className="mb-3 text-sm text-zinc-400">
+        {mode === "christmas"
+          ? "For fun: in the session history, but not in SR, points, standings or rankings."
+          : "Counts for SR, points, standings and rankings."}
+        {mode !== live(file) && " Being worked out now, about 2 minutes."}
+      </p>
+      <div className="flex flex-wrap items-center gap-2">
+        <button type="button" className={primary} disabled={busy || changes === null} onClick={() => save(one)}>
+          Set this race{one.length > 1 ? " and its qualifying" : ""} to {name(next)}
+        </button>
+        {day.length > one.length && (
+          <button type="button" className={quiet} disabled={busy || changes === null} onClick={() => save(day)}>
+            Set the whole day to {name(next)} ({day.length} sessions)
+          </button>
+        )}
+        <Msg msg={msg} />
+      </div>
+    </section>
   );
 }
 

@@ -46,6 +46,7 @@ import { performanceByKey, type PerfData, type PerfDriver } from "../league/perf
 import type { PrizeData } from "../league/prizes";
 import { leagueRevision, loadLeagueJson, loadLeagueSource } from "../league/liveData";
 import {
+  allowedChristmas,
   allowedFiles,
   buildStreams,
   describeFilter,
@@ -60,6 +61,8 @@ export interface LeagueState {
   races: LeagueRace[];
   /** Every race, whatever the filter says. */
   allRaces: LeagueRace[];
+  /** Christmas (fun) sessions, all of them: shown in the session history, never rated or ranked. */
+  christmasRaces: LeagueRace[];
   drivers: LeagueDriver[];
   selectedDriver: string;
   setSelectedDriver: (key: string) => void;
@@ -85,6 +88,7 @@ const leagueSessionCache = new Map<string, { revision: string; session: Telemetr
 let lastLeague: {
   index: LeagueIndex;
   races: LeagueRace[];
+  christmas: LeagueRace[];
   safety: SafetyData | null;
   performance: PerfData | null;
   prizes: PrizeData | null;
@@ -93,6 +97,7 @@ let lastLeague: {
 async function fetchLeague(): Promise<{
   index: LeagueIndex;
   races: LeagueRace[];
+  christmas: LeagueRace[];
   safety: SafetyData | null;
   performance: PerfData | null;
   prizes: PrizeData | null;
@@ -106,29 +111,35 @@ async function fetchLeague(): Promise<{
   if (
     lastLeague &&
     oldRevision === newRevision &&
-    lastLeague.index.files.join("\n") === index.files.join("\n")
+    lastLeague.index.files.join("\n") === index.files.join("\n") &&
+    (lastLeague.index.christmas ?? []).join("\n") === (index.christmas ?? []).join("\n")
   ) {
     return lastLeague;
   }
-  const races = await Promise.all(
-    index.files.map(async (file) => {
-      const revision = leagueRevision(source, file);
-      let cached = leagueSessionCache.get(file);
-      if (!cached || cached.revision !== revision) {
-        const session = await loadLeagueJson<TelemetrySession>(`sessions/${file}`, source);
-        cached = { revision, session };
-        leagueSessionCache.set(file, cached);
-      }
-      return { file, session: cached.session };
-    }),
-  );
+  const load = async (folder: "sessions" | "christmas", file: string): Promise<LeagueRace> => {
+    const revision = leagueRevision(source, file);
+    let cached = leagueSessionCache.get(file);
+    if (!cached || cached.revision !== revision) {
+      const session = await loadLeagueJson<TelemetrySession>(`${folder}/${file}`, source);
+      cached = { revision, session };
+      leagueSessionCache.set(file, cached);
+    }
+    return { file, session: cached.session };
+  };
+  const [races, christmas] = await Promise.all([
+    Promise.all(index.files.map((file) => load("sessions", file))),
+    // fun races are an extra: one that fails to load never hides the league
+    Promise.all((index.christmas ?? []).map((file) => load("christmas", file).catch(() => null))).then((all) =>
+      all.filter((r): r is LeagueRace => r !== null),
+    ),
+  ]);
   // The rating is built alongside the race files; a missing file just hides it
   const safety = await loadLeagueJson<SafetyData>("safety.json", source)
     .then(applySafetyScale)
     .catch(() => null);
   const performance = await loadLeagueJson<PerfData>("performance.json", source).catch(() => null);
   const prizes = await loadLeagueJson<PrizeData>("prizes.json", source).catch(() => null);
-  lastLeague = { index, races, safety, performance, prizes };
+  lastLeague = { index, races, christmas, safety, performance, prizes };
   return lastLeague;
 }
 
@@ -145,6 +156,8 @@ function initialDriver(): string | null {
 interface TelemetryContextValue {
   mode: Mode;
   sessions: SessionSummary[];
+  /** `sessions` plus the Christmas (fun) sessions: for the session history, not for stats. */
+  historySessions: SessionSummary[];
   sessionsLoading: boolean;
   sessionsError: string | null;
   formulaOptions: FormulaScopeOption[];
@@ -240,7 +253,7 @@ export function TelemetryProvider({ children }: { children: ReactNode }) {
       : leagueQuery.data.races;
   }, [leagueQuery.data, filter, streams]);
   const leagueDrivers = useMemo(
-    () => (leagueQuery.data ? listDrivers(leagueQuery.data.races) : []),
+    () => (leagueQuery.data ? listDrivers([...leagueQuery.data.races, ...leagueQuery.data.christmas]) : []),
     [leagueQuery.data],
   );
   const selectedDriver =
@@ -268,11 +281,12 @@ export function TelemetryProvider({ children }: { children: ReactNode }) {
     if (mode !== "league" || !leagueQuery.data || !selectedDriver) return null;
     const built: LoadedSessionSummary[] = [];
     const data = new Map<string, TelemetrySession>();
-    for (const race of leagueQuery.data.races) {
+    for (const race of [...leagueQuery.data.races, ...leagueQuery.data.christmas]) {
       const seen = asSeenBy(race.session, selectedDriver);
       if (!seen) continue;
       const { summary, valid } = buildSessionSummary(race.file, seen, 0);
       if (!valid) continue;
+      if (race.session["race-mode"]) summary.raceMode = race.session["race-mode"];
       built.push(summary as LoadedSessionSummary);
       data.set(summary.slug, seen);
     }
@@ -290,15 +304,22 @@ export function TelemetryProvider({ children }: { children: ReactNode }) {
   }, [mode, leagueQuery.data, selectedDriver, sessionStore, queryClient]);
   const leagueSessions = useMemo(() => {
     if (!allLeagueSessions) return null;
-    if (filteredRaces.length === leagueQuery.data?.races.length) return allLeagueSessions;
     const files = new Set(filteredRaces.map((r) => r.file));
     return allLeagueSessions.filter((s) => files.has(s.relativePath));
-  }, [allLeagueSessions, filteredRaces, leagueQuery.data]);
+  }, [allLeagueSessions, filteredRaces]);
+  const leagueHistory = useMemo(() => {
+    if (!allLeagueSessions || !leagueSessions || !leagueQuery.data) return null;
+    const fun = allowedChristmas(filter, leagueQuery.data.christmas, streams);
+    if (!fun.length) return leagueSessions;
+    const files = new Set([...filteredRaces, ...fun].map((r) => r.file));
+    return allLeagueSessions.filter((s) => files.has(s.relativePath));
+  }, [allLeagueSessions, leagueSessions, leagueQuery.data, filteredRaces, filter, streams]);
   const league: LeagueState | null =
     mode === "league" && leagueQuery.data
       ? {
           races: filteredRaces,
           allRaces: leagueQuery.data.races,
+          christmasRaces: leagueQuery.data.christmas,
           drivers: leagueDrivers,
           selectedDriver,
           setSelectedDriver,
@@ -339,6 +360,7 @@ export function TelemetryProvider({ children }: { children: ReactNode }) {
     leagueSessions ??
     (mode === "api" ? sessionListQuery.data : detectionQuery.data?.sessions) ??
     EMPTY_SESSIONS;
+  const historySessions = (!uploadedSessions && leagueHistory) || sessions;
   const sessionsLoading = uploadedSessions
     ? false
     : detectionQuery.isPending ||
@@ -454,6 +476,7 @@ export function TelemetryProvider({ children }: { children: ReactNode }) {
       value={{
         mode,
         sessions,
+        historySessions,
         sessionsLoading,
         sessionsError,
         formulaOptions,

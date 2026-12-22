@@ -125,6 +125,27 @@ export function allowedFiles(
   return files;
 }
 
+/** The Christmas (fun) sessions the filter lets through: same periods, measured against the league's streams. */
+export function allowedChristmas(
+  filter: LeagueFilter,
+  christmas: LeagueRace[],
+  streams: Stream[],
+  now = new Date(),
+): LeagueRace[] {
+  if (filter.kind === "streams" || filter.kind === "stream") {
+    const first = filter.kind === "stream" ? streams.find((s) => s.id === filter.id) : streams[Math.min(filter.count, streams.length) - 1];
+    if (!first) return [];
+    const from = first.start.getTime() - STREAM_GAP_MS;
+    const to = filter.kind === "stream" ? first.end.getTime() + STREAM_GAP_MS : Infinity;
+    return christmas.filter((r) => {
+      const t = raceDate(r.file)?.getTime() ?? 0;
+      return t >= from && t <= to;
+    });
+  }
+  const files = allowedFiles(filter, christmas, streams, now);
+  return files ? christmas.filter((r) => files.has(r.file)) : christmas;
+}
+
 const dayFmt = (d: Date) =>
   d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
 

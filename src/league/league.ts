@@ -14,6 +14,8 @@ import { getTeamName } from "../utils/colors";
 export interface LeagueIndex {
   /** Session files under `league/sessions/`, newest first. */
   files: string[];
+  /** Christmas (fun) sessions under `league/christmas/`, newest first: history only, never counted. */
+  christmas?: string[];
   /** Driver key shown when the visitor hasn't picked anyone yet. */
   defaultDriver?: string;
   /** Changes on every live publish; legacy Pages indexes omit it. */
