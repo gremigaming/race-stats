@@ -587,7 +587,7 @@ function demo() {
   night.latest = { name: "Jari_APD11", platform: "twitch", shown: "€5.00" }; night.follower = { name: "markbonner189", platform: "tiktok" };
   night.support = { a: { name: "Jari_APD11", platform: "twitch", euro: 10 } }; night.likers = { ebenflash: 2410, markbonner189: 1180, "lisa.f1": 860 }; night.likes = 742; night.ttFollows = 31;
   data.socials = { followers: { twitch: 1700, youtube: 2800, tiktok: 4304 }, viewers: { twitch: 18, youtube: 9, tiktok: 14 } };
-  data.giveaway = { bar: { points: 1240, goal: 2000, euro: 10, status: "filling" }, tiktok: { likes: 742, like_goal: 1000, follows: 31 } };
+  data.giveaway = { bar: { points: 3100, goal: 5000, euro: 10, status: "filling" }, tiktok: { likes: 742, like_goal: 1000, follows: 31 } };
   data.queue = ["ebenflash", "lisa.f1", "Timur_fck", "spicychicken87", "NEX"]; data.track = data.track || "Spain"; data.liveSession = "5 laps";
   const drivers = [["sprintstar-1", "Mercedes", "1:10.284", 9, 78.2, 3, 142, 2.1], ["Thimopro123", "RB", "1:10.511", 5, 69.0, 0, 47, .6], ["GreMi_Gaming", "RB", "1:10.640", 2, 70.3, 0, 88, 1.4],
     ["NEX", "Audi", "1:10.702", 9, 74.9, 1, 101, 1.2], ["pensadorr", "Red Bull Racing", "1:10.915", 11, 80.5, 1, 118, .8], ["zynwav", "Red Bull Racing", "1:11.020", 8, 66.4, 0, 30, .2],
