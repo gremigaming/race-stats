@@ -1,0 +1,201 @@
+{
+ "title": "Stream 23 Dec · 5 picks",
+ "stream": "1223a",
+ "made": "2026-12-23",
+ "rules": "v1.6",
+ "incidents": [
+  {
+   "id": "1223a-1",
+   "pick": "low",
+   "track": "Mexico",
+   "date": "2026-12-23",
+   "type": "Rear-end into T4",
+   "track_temp": 33,
+   "lap": 1,
+   "race_time": "0:35",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-23_14-15-24_Mexico_Race?inc=35.2&car=2,13",
+   "race_file": "Race_Mexico_2026_12_23_14_23_36.json",
+   "recording": "2026-12-23_14-15-24_Mexico_Race.gmtel.gz",
+   "t0": 35.2,
+   "t1": 35.4,
+   "contacts": [
+    {
+     "t": 35.2,
+     "a": 2,
+     "b": 13
+    }
+   ],
+   "drivers": [
+    {
+     "car": 2,
+     "name": "#2 Slywhite"
+    },
+    {
+     "car": 13,
+     "name": "#8 Stepino81"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Slywhite at fault",
+    "rule": "AI",
+    "severity": 3,
+    "why": "Slot 2 braked too softly at first and reached Stepino about 23 km/h faster at the corner.",
+    "at_fault": [
+     "#2 Slywhite"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the low-severity case. My call: Slywhite at fault (rule AI: AI), severity 3, blame on #2 Slywhite. What I saw: Slot 2 braked too softly at first and reached Stepino about 23 km/h faster at the corner.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1223a-2",
+   "pick": "high",
+   "track": "Mexico",
+   "date": "2026-12-23",
+   "type": "Pushed the car ahead off under braking",
+   "track_temp": 33,
+   "lap": 2,
+   "race_time": "1:50",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-23_14-15-24_Mexico_Race?inc=110.5&car=9,13",
+   "race_file": "Race_Mexico_2026_12_23_14_23_36.json",
+   "recording": "2026-12-23_14-15-24_Mexico_Race.gmtel.gz",
+   "t0": 110.5,
+   "t1": 111.5,
+   "contacts": [
+    {
+     "t": 110.5,
+     "a": 9,
+     "b": 13
+    },
+    {
+     "t": 111.1,
+     "a": 9,
+     "b": 13
+    }
+   ],
+   "drivers": [
+    {
+     "car": 9,
+     "name": "#34 [PMR] Turbodruif"
+    },
+    {
+     "car": 13,
+     "name": "#8 Stepino81"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "[PMR] Turbodruif at fault",
+    "rule": "AI",
+    "severity": 5,
+    "why": "Turbodruif was never alongside (nose at Stepino's tail) on the way to T4 and ran into him twice; Stepino went off for several seconds and lost the place.",
+    "at_fault": [
+     "#34 [PMR] Turbodruif"
+    ],
+    "contacts": 2,
+    "gray_score": -0.5
+   },
+   "claude": "Picked as the high-severity case. My call: [PMR] Turbodruif at fault (rule AI: AI), severity 5, blame on #34 [PMR] Turbodruif. What I saw: Turbodruif was never alongside (nose at Stepino's tail) on the way to T4 and ran into him twice; Stepino went off for several seconds and lost the place.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
+  {
+   "id": "1223a-3",
+   "pick": "gray",
+   "track": "Mexico",
+   "date": "2026-12-23",
+   "type": "Rear-end under braking for T1",
+   "track_temp": 33,
+   "lap": 1,
+   "race_time": "0:16",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-23_14-15-24_Mexico_Race?inc=16.0&car=9,10",
+   "race_file": "Race_Mexico_2026_12_23_14_23_36.json",
+   "recording": "2026-12-23_14-15-24_Mexico_Race.gmtel.gz",
+   "t0": 16.0,
+   "t1": 21.1,
+   "contacts": [
+    {
+     "t": 16.0,
+     "a": 9,
+     "b": 10
+    },
+    {
+     "t": 18.9,
+     "a": 9,
+     "b": 10
+    },
+    {
+     "t": 20.1,
+     "a": 9,
+     "b": 10
+    }
+   ],
+   "drivers": [
+    {
+     "car": 9,
+     "name": "#34 [PMR] Turbodruif"
+    },
+    {
+     "car": 10,
+     "name": "#2 ernitex"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "[PMR] Turbodruif at fault",
+    "rule": "AI",
+    "severity": 4,
+    "why": "Turbodruif braked about 0.4 s after ernitex and hit him from behind roughly 40 km/h faster. The second touch was light. For the third he braked and straightened to avoid the spinning JrNeymar right ahead, so ernitex's spin there is a racing incident; after it the cars were ghosted.",
+    "at_fault": [
+     "#34 [PMR] Turbodruif"
+    ],
+    "contacts": 3,
+    "gray_score": -0.25
+   },
+   "claude": "Picked because it's a gray area for me. My call: [PMR] Turbodruif at fault (rule AI: AI), severity 4, blame on #34 [PMR] Turbodruif. What I saw: Turbodruif braked about 0.4 s after ernitex and hit him from behind roughly 40 km/h faster. The second touch was light. For the third he braked and straightened to avoid the spinning JrNeymar right ahead, so ernitex's spin there is a racing incident; after it the cars were ghosted.. Why I'm not sure: its 3 contacts don't point the same way ([PMR] Turbodruif at fault; racing incident; racing incident)."
+  },
+  {
+   "id": "1223a-4",
+   "pick": "gray",
+   "track": "Mexico",
+   "date": "2026-12-23",
+   "type": "Racing incident",
+   "track_temp": 33,
+   "lap": 1,
+   "race_time": "0:38",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-23_14-15-24_Mexico_Race?inc=38.5&car=1,9",
+   "race_file": "Race_Mexico_2026_12_23_14_23_36.json",
+   "recording": "2026-12-23_14-15-24_Mexico_Race.gmtel.gz",
+   "t0": 38.5,
+   "t1": 38.8,
+   "contacts": [
+    {
+     "t": 38.6,
+     "a": 1,
+     "b": 9
+    }
+   ],
+   "drivers": [
+    {
+     "car": 1,
+     "name": "#86 Overfast-_"
+    },
+    {
+     "car": 9,
+     "name": "#34 [PMR] Turbodruif"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "racing incident",
+    "rule": "AI",
+    "severity": 0,
+    "why": "Turbodruif was through on the inside and Overfast, coming back from the outside, braked hard (60 %) but still brushed him; lightest contact level, no slide.",
+    "at_fault": [],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "Picked because it's a gray area for me. My call: racing incident (rule AI: AI), severity 0, blame on nobody. What I saw: Turbodruif was through on the inside and Overfast, coming back from the outside, braked hard (60 %) but still brushed him; lightest contact level, no slide.. Why I'm not sure: the numbers are clear of every limit; this one is here for its severity."
+  }
+ ]
+}
