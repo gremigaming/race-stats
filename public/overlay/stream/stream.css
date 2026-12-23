@@ -54,6 +54,12 @@ body.tall #stage { width: 1080px; height: 1920px; }
 .pf { display: inline-block; width: .95em; height: .95em; vertical-align: -.1em; margin-right: .22em; border-radius: 3px; flex: none; }
 .bd { display: inline-block; width: .95em; height: .95em; vertical-align: -.1em; margin-right: .22em; border-radius: 3px; }
 
+/* the challenge and races left, over the game (racing) and on TikTok */
+.now { position: absolute; min-height: 64px; max-width: 700px; display: flex; align-items: center; gap: 16px; padding: 10px 26px 10px 20px; background: rgba(10,8,16,.88); backdrop-filter: blur(16px);
+       border-bottom: 3px solid var(--red); clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
+.now .nt { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.fit2 { white-space: normal; line-height: 1; overflow-wrap: anywhere; }
+
 /* cam frame: a see-through square (the OBS webcam source sits under it) with the soft 2px rotating border and the tag */
 .camw { position: absolute; }
 .camw .ring { position: absolute; inset: 0; overflow: hidden; } /* clip-path: a chamfered 2px ring, set per size in stream.js */

@@ -5,6 +5,9 @@
 //   ?s=racing    lock one scene (intro fullcam lobby racing results between brb ending)   ?layer=bg  the dark backdrop only (Results)
 //   ?server=https://104-154-182-45.sslip.io  Race Control (socials, lobby queue, giveaway)   ?sb=127.0.0.1:8080  ?tikfinity=21213
 //   ?mins=5 Starting soon countdown   ?brb=2 BRB countdown   ?track=Spain  next track by hand   ?demo  sample data   ?reset  new stream now
+// Chat commands (Twitch: GreMi and mods; never shown on screen):
+//   !challenge 1 gear only   shows it in the lobby panel and during the race, until that race's result is in (!challenge off)
+//   !left 3                  races still to go, the next one included; counts down by itself (!left off)
 // Data: Streamer.bot (Twitch, YouTube, tips), TikFinity (TikTok), Race Control (socials.json, dock.json = the lobby queue from
 // bot/lobby_queue.py, giveaway/state.json), the league data (results, SR, standings) and the live race server (track).
 import * as L from "../gremi/league.js";
@@ -49,6 +52,12 @@ const ringPath = (w, h, c = 26, b = 2) => {   // the 2px border of a box with it
 let night = store.get("night", null);
 function freshNight() { return { start: Date.now(), at: Date.now(), peak: 0, follows: 0, subs: 0, chat: 0, support: {}, latest: null, follower: null, likers: {}, likes: 0, ttFollows: 0 }; }
 if (!night || q.has("reset") || Date.now() - (night.at || 0) > 6 * 3600e3) night = freshNight();
+// Going live starts a new count, so tests earlier in the day don't end up on the Ending screen (22 Dec 2026: 5:09 for a 2:26
+// stream). Called when OBS starts streaming and while Twitch reports viewers; a drop of under 30 minutes is the same stream.
+function onAir() {
+  if (!night.liveAt || Date.now() - night.liveAt > 30 * 60e3) { const s = night; night = freshNight(); night.latest = s.latest; night.follower = s.follower; }
+  night.liveAt = Date.now(); touch();
+}
 const touch = () => { night.at = Date.now(); store.set("night", night); };
 touch();
 
@@ -99,10 +108,62 @@ function onTip(name, amount, currency) {
   support(name, "tip", +amount || 0, shown);
   alert({ kind: "tip", label: "Tip", name, value: shown, cls: "amt", red: true });
 }
-function onChat(m) {
+const plain = (t) => String(t || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+let ownLately = [];   // GreMi's own lines of the last minute: one message sent to several chats shows once
+async function onChat(m) {
+  if (command(m)) return;
+  if (m.roles.has("broadcaster")) {
+    const t = plain(m.text), now = Date.now();
+    ownLately = ownLately.filter((o) => now - o.at < 60e3);
+    if (t && ownLately.some((o) => o.t === t)) return;
+    ownLately.push({ t, at: now });
+    // Race Control writes on YouTube with GreMi's own account, once per live broadcast. On Twitch it is a bot and stays hidden.
+    if (m.platform === "youtube" && t && await fromRaceControl(t)) return;
+  }
   night.chat++; touch();
   if (chatEl) addChat(m);
 }
+async function fromRaceControl(t) {   // is it in Race Control's list of sent messages (bot/sent_log.py)? It lands there just after sending
+  for (const wait of [2000, 4000]) {
+    await new Promise((ok) => setTimeout(ok, wait));
+    try {
+      const sent = (await getJson(SERVER + "/dock.json")).sent || [];
+      if (sent.some((s) => { const x = plain(s.text), n = Math.min(x.length, t.length); return n >= 8 && x.slice(0, n) === t.slice(0, n); })) return true;
+    } catch { /* not reachable: show it */ }
+  }
+  return false;
+}
+
+// ---------------------------------------------------------------- the challenge and races left, set from Twitch chat
+let plan = store.get("plan", {});
+function command(m) {
+  const c = String(m.text || "").match(/^\s*!(challenge|left)\b\s*(.*)$/is);
+  if (!c || m.platform !== "twitch" || !["broadcaster", "lead", "mod"].some((r) => m.roles.has(r))) return false;
+  const arg = c[2].trim(), off = /^(off|clear|none|stop|0)$/i.test(arg), at = Date.now();
+  if (!arg) return true;
+  if (c[1].toLowerCase() === "challenge") plan.challenge = off ? null : { text: arg.slice(0, 70), at };
+  else if (off || /^\d{1,2}$/.test(arg)) plan.left = off ? null : { n: +arg, at };
+  store.set("plan", plan); refresh();
+  return true;
+}
+// races saved since a moment; the race file's name carries the save time
+const savedAt = (r) => r.date ? r.date.getTime() + (+String(r.stamp).slice(12, 14) || 0) * 1000 : 0;   // r.date stops at the minute
+const racesSince = (at) => (data.league?.races || []).filter((r) => savedAt(r) > at).length;
+const recent = (o) => o && Date.now() - o.at < 8 * 3600e3 ? o : null;
+const challenge = () => { const c = recent(plan.challenge); return c && !racesSince(c.at) ? c.text : ""; };
+const racesLeft = () => { const l = recent(plan.left); return l ? Math.max(0, l.n - racesSince(l.at)) : 0; };
+const leftText = () => { const n = racesLeft(); return n === 1 ? "Last race" : n ? n + " races left" : ""; };
+
+// The race mode switch of the GridMi app (races/corrections.json, newest "mode" entry)
+const MODE_URL = "https://raw.githubusercontent.com/gremigaming/race-stats/main/races/corrections.json";
+async function pollMode() {
+  try {
+    const m = ((await getJson(MODE_URL)).changes || []).filter((c) => c.type === "mode" && Date.parse(c.at) > 0).sort((a, b) => Date.parse(b.at) - Date.parse(a.at))[0];
+    data.christmas = m?.mode === "christmas"; refresh();
+  } catch { /* keep last */ }
+}
+// The race wheel fills the Between races scene when challenges are on: then no panels on top of it
+const wheelTime = () => !!(data.christmas || challenge());
 
 // Tips come through Streamer.bot's StreamElements / Streamlabs / Ko-fi integrations, on their own socket so an unknown
 // event name can never break the chat socket.
@@ -134,6 +195,7 @@ function viewers() {
 async function pollSocials() {
   try { data.socials = await getJson(SERVER + "/socials.json"); } catch { /* keep last */ }
   const total = Object.values(viewers()).reduce((a, b) => a + b, 0);
+  if (data.socials?.viewers?.twitch != null) onAir();
   if (total > night.peak) { night.peak = total; touch(); }
   refresh();
 }
@@ -347,6 +409,10 @@ function trackName() {
   if (data.liveTrack && lg?.live && !lg.live.finished) return data.liveTrack;
   return "";
 }
+function nowBar(pos) {   // the challenge and races left, on top of the game
+  const c = challenge(), l = leftText(); if (!c && !l) return "";
+  return `<div class="now" style="${pos}"><span class="sq" style="width:12px;height:34px"></span>${c ? `<div class="nt"><span class="lb" style="font-size:12px">Challenge</span><span class="d fit2" style="font-size:28px">${esc(c)}</span></div>` : ""}${l ? `<span class="d r" style="font-size:24px">${l}</span>` : ""}</div>`;
+}
 function content() {
   const lg = data.league, g = gv(), sr = mySR(), pos = posOf(), nRaces = lg?.races.length || 0, prevRaces = lg?.prevCount || 0, soc = data.socials?.followers || {};
   const folTotal = Object.values(soc).reduce((a, b) => a + b, 0);
@@ -372,10 +438,12 @@ function content() {
     }
     if (scene === "lobby") {
       const t = trackName();
-      h += panel(1494, 10, 416, 410, `<div class="pin">${label("Lobby open")}<div class="d" data-fit style="font-size:72px">${esc(t || "Join the lobby")}</div><div class="k" style="font-size:20px">Race ${nRaces + 1} tonight${data.liveSession && t ? " · " + esc(data.liveSession) : ""}</div><div style="display:flex;align-items:center;gap:12px;font-size:21px"><span class="k">Type</span><span class="d r" style="font-size:30px">!join</span><span class="k">EA GreMi_Gaming</span></div><div style="margin-top:auto;display:flex;flex-direction:column;gap:8px"><div class="lb" style="font-size:12px"><span class="sq a"></span>Asked to join</div><div style="display:flex;flex-wrap:wrap;gap:6px">${data.queue.length ? data.queue.map((n) => `<span class="tagn">${esc(n)}</span>`).join("") : `<span class="k" style="font-size:18px">Nobody yet. Type !join</span>`}</div></div></div>`, "slide");
+      const ch = challenge(), lt = leftText();
+      h += panel(1494, 10, 416, ch ? 506 : 410, `<div class="pin">${label("Lobby open")}<div class="d" data-fit style="font-size:72px">${esc(t || "Join the lobby")}</div><div class="k" style="font-size:20px">Race ${nRaces + 1} tonight${data.liveSession && t ? " · " + esc(data.liveSession) : ""}${lt ? ` · <b class="r">${lt}</b>` : ""}</div>${ch ? `<div style="display:flex;flex-direction:column;gap:10px">${label("Challenge", 1)}<div class="d r fit2" style="font-size:36px">${esc(ch)}</div></div>` : ""}<div style="display:flex;align-items:center;gap:12px;font-size:21px"><span class="k">Type</span><span class="d r" style="font-size:30px">!join</span><span class="k">EA GreMi_Gaming</span></div><div style="margin-top:auto;display:flex;flex-direction:column;gap:8px"><div class="lb" style="font-size:12px"><span class="sq a"></span>Asked to join</div><div style="display:flex;flex-wrap:wrap;gap:6px">${data.queue.length ? data.queue.map((n) => `<span class="tagn">${esc(n)}</span>`).join("") : `<span class="k" style="font-size:18px">Nobody yet. Type !join</span>`}</div></div></div>`, "slide");
     }
+    if (scene === "racing") h += nowBar("right:10px;top:104px");
     if (scene === "results") h += resultsWide();
-    if (scene === "between") {
+    if (scene === "between" && !wheelTime()) {
       const last = lg?.last, srm = last?.sr, lp = lastPos();
       h += panel(1350, 10, 560, 260, `<div class="pin">${label(last ? "Last race · Race " + nRaces : "Last race")}<div class="d gt" data-fit style="font-size:84px">${esc(last?.track || "No race yet")}</div><div style="display:flex;gap:30px;margin-top:auto;font-size:20px">${last ? `<span><span class="k">GreMi</span> <b class="r">${lp}</b> <span class="k">· tonight</span> <b class="w">${best}</b> <span class="k">best ·</span> <b class="w">${avg}</b> <span class="k">avg</span></span>` : `<span class="k">Race 1 tonight is next</span>`}<span style="margin-left:auto"><span class="k">Type</span> <b class="r">!join</b></span></div></div>`, "slide");
       let rows = srm ? [...srm.entries()].map(([n, v]) => ({ name: displayName(last, n), sr: v.sr })).filter((r) => r.sr != null).sort((a, b) => b.sr - a.sr) : [];
@@ -384,6 +452,7 @@ function content() {
     }
     if (scene === "ending") h += endingWide();
   } else {
+    if (scene === "racing" || scene === "lobby" || scene === "between") h += nowBar("left:20px;top:408px");
     if (L0.game) h += `<div class="bar" style="position:absolute;left:0;top:560px;width:1080px;height:4px;z-index:2"></div><div class="bar" style="position:absolute;left:0;top:1172px;width:1080px;height:4px"></div><div style="position:absolute;left:0;top:564px;width:1080px;height:160px;background:linear-gradient(180deg,rgba(7,6,11,.45),rgba(7,6,11,0))"></div>`;
     if (scene === "fullcam") h += `<div class="bar" style="position:absolute;left:0;top:1150px;width:1080px;height:4px"></div><div style="position:absolute;left:0;top:900px;width:100%;height:400px;background:linear-gradient(180deg,rgba(7,6,11,0),rgba(7,6,11,.6) 50%,rgba(7,6,11,0))"></div>`;
     if (scene === "intro" || scene === "brb") {
@@ -402,7 +471,7 @@ function content() {
       const waiting = lg?.live?.waiting;
       h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label(waiting ? "Results coming in" : `Race ${lg?.races.length || ""} · ${esc(r?.track || "")}`)}<span class="d" style="font-size:30px">GreMi finished</span></div><span class="d gt" style="font-size:104px">${waiting ? "…" : m ? "P" + m.pos : "—"}</span><div style="margin-left:auto;display:flex;flex-direction:column;gap:6px">${waiting ? "" : rows.slice(0, 3).map((c) => `<span style="font-size:22px;font-weight:600"><b class="${isSelf(L.shortName(c.name)) ? "r" : "k"}">${c.pos}</b> ${esc(L.shortName(c.name))}</span>`).join("")}</div></div>`, "slide");
     }
-    if (scene === "between") {
+    if (scene === "between" && !wheelTime()) {
       const last = lg?.last;
       h += panel(20, 590, 1040, 150, `<div style="display:flex;align-items:center;gap:22px;height:147px;padding:0 28px"><div style="display:flex;flex-direction:column;gap:6px">${label(last ? "Last race · Race " + nRaces : "Last race")}<span class="d gt" data-fit style="font-size:72px;max-width:560px">${esc(last?.track || "No race yet")}</span></div><div style="margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:30px"><div class="st"><span class="d r" style="font-size:44px">${lastPos()}</span><span class="lb" style="font-size:14px">Last</span></div><div class="st"><span class="d" style="font-size:44px">${best}</span><span class="lb" style="font-size:14px">Best</span></div><div class="st"><span class="d pu" style="font-size:44px">${fmtSR(sr?.sr)}</span><span class="lb" style="font-size:14px">SR</span></div></div></div>`, "slide");
     }
@@ -491,7 +560,7 @@ function placeBase() {
   if (l.bg) bg = backdrop();
   if (!TALL) {
     if (["lobby", "racing", "between"].includes(scene)) bg += shadeBL();
-    if (scene === "between") bg += shadeR();
+    if (scene === "between" && !wheelTime()) bg += shadeR();
     if (scene === "fullcam") bg += `<div style="position:absolute;right:0;top:0;width:900px;height:100%;background:linear-gradient(270deg,rgba(7,6,11,.8),rgba(7,6,11,0))"></div><div style="position:absolute;left:0;bottom:0;width:100%;height:240px;background:linear-gradient(0deg,rgba(7,6,11,.82),rgba(7,6,11,0))"></div><div style="position:absolute;left:0;top:0;width:700px;height:260px;background:radial-gradient(ellipse at 0% 0%,rgba(7,6,11,.85),rgba(7,6,11,0) 70%)"></div>`;
     if (l.brand) bg += brand(l.brand);
     if (l.chip) bg += chip();
@@ -584,8 +653,10 @@ function refresh() {
   if (LAYER === "bg") return;
   drawStrip();
   const l = lay(); if (l.goals) goalsEl.innerHTML = goalsHtml(l.goals);
+  if (!TALL && scene === "between" && shadeSig !== wheelTime()) { shadeSig = wheelTime(); placeBase(); }
   renderContent(false);
 }
+let shadeSig = null;
 let soon = 0; function refreshSoon() { clearTimeout(soon); soon = setTimeout(refresh, 500); }
 function renderBg() {   // ?layer=bg: the dark backdrop behind the squeezed game (Results) and the full-screen scenes
   stage.innerHTML = `<div class="scene">${backdrop()}</div>`;   // snow and lights come from the overlay on top
@@ -596,6 +667,7 @@ setInterval(() => { const c = contentEl?.querySelector("[data-clock]"); if (c) c
 function followObs() {
   const o = window.obsstudio; if (!o || q.get("s")) return;
   try { o.getCurrentScene((sc) => setScene(sceneOf(sc?.name))); } catch { /* old OBS or no permission */ }
+  window.addEventListener("obsStreamingStarted", () => { onAir(); refresh(); });
   window.addEventListener("obsSceneChanged", (e) => setScene(sceneOf(e.detail?.name)));
 }
 
@@ -617,6 +689,8 @@ function demo() {
   data.league = { races: [1, 2, 3, 4].map(() => last), mine: [{ pos: 7 }, { pos: 6 }, { pos: 3 }, { pos: 4 }, { pos: 6 }, { pos: 6 }, { pos: 3 }].slice(0, 4), last,
     standings: drivers.map((d) => ({ name: d[0], pts: d[6], wins: d[5], sr: d[4], chg: d[7] })).sort((a, b) => b.pts - a.pts),
     me: { sr: 70.3, history: [60, 63, 62, 66, 68, 70.3].map((v) => ({ sr: v })) }, live: null };
+  if (q.get("challenge")) plan = { challenge: { text: q.get("challenge"), at: Date.now() }, left: { n: +(q.get("left") || 3), at: Date.now() } };
+  else plan = {};
   const demoChat = [["twitch", "hiddegaming", "#00d26a", "clean drivers only, lets go", ["mod"], [C.BADGE.mod]], ["tiktok", "ebenflash", null, "gremi can you invite me", []],
     ["twitch", "Jari_APD11", "#c7a6ff", "that start was insane", ["sub"], [C.BADGE.sub]], ["youtube", "Timur_fck", "#ff6b6b", "what track is next?", ["sub"], [C.BADGE.member]],
     ["twitch", "spicychicken87", "#ff7b00", "p3 again lets goo", []], ["twitch", "GreMi_Gaming", "#ffcf40", "Austria, then Brazil", ["broadcaster"], [C.BADGE.owner]]];
@@ -638,8 +712,8 @@ else {
   if (DEMO) { demo(); refresh(); }
   else {
     C.connectSB({ chat: onChat, event: onEvent }); C.connectTF({ chat: onChat, event: onEvent }); connectTips(); connectLikes();
-    pollSocials(); pollGiveaway(); pollQueue(); pollLive(); pollLeague();
-    setInterval(pollSocials, 10000); setInterval(pollGiveaway, 5000); setInterval(pollQueue, 8000); setInterval(pollLive, 15000); setInterval(pollLeague, 20000);
+    pollSocials(); pollGiveaway(); pollQueue(); pollLive(); pollLeague(); pollMode();
+    setInterval(pollMode, 60000); setInterval(pollSocials, 10000); setInterval(pollGiveaway, 5000); setInterval(pollQueue, 8000); setInterval(pollLive, 15000); setInterval(pollLeague, 20000);
   }
 }
 document.body.dataset.scene = scene;
