@@ -26,3 +26,12 @@ Race Control (`socials.json`, `giveaway/state.json`). "Asked to join": Race Cont
 Results, SR and stream standings: the league data. Next track: the live race server, or `&track=Spain` on the source URL.
 Test any scene in a browser: `scene.html?demo&s=racing&alert=all` (`&theme=xmas`, `&v=tiktok`).
 Rebuild these files: `node scripts/obs-collections.mjs` (assumes a 1920 x 1080 webcam).
+
+## Challenge and races left
+
+Typed in Twitch chat by GreMi or a mod (these lines never show on screen):
+
+- `!challenge 1 gear only`: shown in the lobby and during the race, gone when that race's result is in. `!challenge off` removes it.
+- `!left 3`: races still to go, the next one included. Counts down by itself. `!left off` removes it.
+
+With "Christmas races" on in GridMi, or a challenge set, the Between races panels stay away so the wheel is free.
