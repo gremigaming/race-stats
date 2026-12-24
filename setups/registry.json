@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 23,
+ "pending": 24,
  "tracks": [
   {
    "track": "Melbourne",
@@ -5569,15 +5569,70 @@
          "laps": 4,
          "driven": 5,
          "bb": 58
+        },
+        {
+         "file": "2026-12-24_13-46-44_Spa_Race.gmtel.gz",
+         "date": "2026-12-24",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 107987,
+         "best": 107514,
+         "mean": 107987,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 58
         }
        ],
        "verdict": {
         "result": "better",
-        "delta": -0.35,
-        "text": "Better: average lap 1:48.480 against 1:48.858 on V1 (0.378 s faster). 5 of 10 laps driven: the next version comes after 10."
+        "delta": -0.57,
+        "text": "Better: average lap 1:48.233 against 1:48.858 on V1 (0.625 s faster)."
        },
        "slot": 34,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 3,
+       "created": "2026-12-24",
+       "saved": null,
+       "values": {
+        "fw": 24,
+        "rw": 2,
+        "don": 80,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 30,
+        "farb": 3,
+        "rarb": 8,
+        "frh": 21,
+        "rrh": 41,
+        "bb": 56,
+        "bp": 100,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 25.5,
+        "rl": 25.5
+       },
+       "change": {
+        "don": [
+         100,
+         80
+        ]
+       },
+       "text": "On-throttle diff 100% → 80%",
+       "why": "Less wheelspin out of slow corners and less rear tyre wear.",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
