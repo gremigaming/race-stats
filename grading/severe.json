@@ -1,8 +1,53 @@
 {
- "title": "Severity 7+ · every one (71)",
+ "title": "Severity 7+ · every one (72)",
  "stream": "severe",
  "rules": "v1.4",
  "incidents": [
+  {
+   "id": "sev-12241441-8327",
+   "pick": "severe",
+   "track": "Imola",
+   "date": "2026-12-24",
+   "type": "Brake check on the chicane exit",
+   "track_temp": 30,
+   "lap": 11,
+   "race_time": "13:52",
+   "replay": "https://gremigaming.github.io/race-stats/all/race/2026-12-24_14-41-24_Imola_Race?inc=832.7&car=3,5",
+   "race_file": "Race_Imola_2026_12_24_15_05_03.json",
+   "recording": "2026-12-24_14-41-24_Imola_Race.gmtel.gz",
+   "t0": 832.7,
+   "t1": 833.1,
+   "contacts": [
+    {
+     "t": 832.7,
+     "a": 3,
+     "b": 5
+    }
+   ],
+   "drivers": [
+    {
+     "car": 3,
+     "name": "#98 Nickel-Back98"
+    },
+    {
+     "car": 5,
+     "name": "#18 CryWoLi"
+    }
+   ],
+   "engine": {
+    "rules": "v1.6",
+    "verdict": "Nickel-Back98 at fault",
+    "rule": "AI",
+    "severity": 7,
+    "why": "1.5 s after being tapped, #98 went from full throttle to 100 % brake with nobody within 200 m ahead, dropping from 155 to 115 km/h where he does 170 km/h on his other laps. #18 was 7 m behind, had to swerve with wheels off the track and lost over 1 s. Looks on purpose.",
+    "at_fault": [
+     "#98 Nickel-Back98"
+    ],
+    "contacts": 1,
+    "gray_score": -0.5
+   },
+   "claude": "In the list because it's severity 7+. My call: Nickel-Back98 at fault (rule AI: AI), severity 7, blame on #98 Nickel-Back98. What I saw: 1.5 s after being tapped, #98 went from full throttle to 100 % brake with nobody within 200 m ahead, dropping from 155 to 115 km/h where he does 170 km/h on his other laps. #18 was 7 m behind, had to swerve with wheels off the track and lost over 1 s. Looks on purpose.. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
+  },
   {
    "id": "sev-12042123-4600",
    "pick": "severe",
@@ -3438,5 +3483,5 @@
    "claude": "In the list because it's severity 7+. My call: daris_2190 at fault (rule R10: kept full throttle into a braking car), severity 10, blame on #21 daris_2190. What I saw: daris_2190 kept full throttle for 1.0 s after hitting DDRK, pushing it along. I'm fairly confident: the numbers are clear of every limit; this one is here for its severity."
   }
  ],
- "made": "2026-12-07"
+ "made": "2026-12-24"
 }
