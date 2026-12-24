@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 24,
+ "pending": 25,
  "tracks": [
   {
    "track": "Melbourne",
@@ -1531,15 +1531,70 @@
          "laps": 3,
          "driven": 5,
          "bb": 59
+        },
+        {
+         "file": "2026-12-24_14-06-27_Suzuka_Race.gmtel.gz",
+         "date": "2026-12-24",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 92474,
+         "best": 91269,
+         "mean": 92474,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 58
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 1.32,
-        "text": "Worse: average lap 1:32.425 against 1:31.219 on V1 (1.206 s slower). 5 of 10 laps driven: the next version comes after 10."
+        "delta": 1.35,
+        "text": "Worse: average lap 1:32.450 against 1:31.219 on V1 (1.230 s slower)."
        },
        "slot": 7,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 1,
+       "created": "2026-12-24",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 24,
+        "don": 100,
+        "doff": 35,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 13,
+        "farb": 2,
+        "rarb": 10,
+        "frh": 21,
+        "rrh": 42,
+        "bb": 56,
+        "bp": 100,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 26.0,
+        "rl": 26.0
+       },
+       "change": {
+        "rw": [
+         22,
+         24
+        ]
+       },
+       "text": "Rear wing 22 → 24",
+       "why": "More rear wing for a calmer rear in fast corners. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
