@@ -8,7 +8,7 @@
   "requested": null,
   "last": "2026-12-02"
  },
- "pending": 25,
+ "pending": 27,
  "tracks": [
   {
    "track": "Melbourne",
@@ -930,15 +930,70 @@
          "laps": 4,
          "driven": 5,
          "bb": 58
+        },
+        {
+         "file": "2026-12-24_15-12-08_Shanghai_Race2.gmtel.gz",
+         "date": "2026-12-24",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 105023,
+         "best": 105023,
+         "mean": 105716,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 59
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 1.52,
-        "text": "Worse: quali lap 1:35.423 against 1:33.996 on V1 (1.427 s slower). 5 of 10 laps driven: the next version comes after 10."
+        "delta": 6.62,
+        "text": "Worse: quali lap 1:40.223 against 1:33.996 on V1 (6.227 s slower)."
        },
        "slot": 3,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 1,
+       "created": "2026-12-24",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 35,
+        "don": 80,
+        "doff": 50,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 32,
+        "farb": 1,
+        "rarb": 9,
+        "frh": 22,
+        "rrh": 40,
+        "bb": 55,
+        "bp": 100,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 23.0,
+        "rl": 23.0
+       },
+       "change": {
+        "don": [
+         100,
+         80
+        ]
+       },
+       "text": "On-throttle diff 100% → 80%",
+       "why": "Less wheelspin out of slow corners and less rear tyre wear. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
@@ -1117,15 +1172,70 @@
          "laps": 4,
          "driven": 5,
          "bb": 58
+        },
+        {
+         "file": "2026-12-24_15-12-08_Shanghai_Race2.gmtel.gz",
+         "date": "2026-12-24",
+         "session": "race",
+         "osq": false,
+         "weather": 0,
+         "pace": 105716,
+         "best": 105023,
+         "mean": 105716,
+         "run": 5,
+         "laps": 4,
+         "driven": 5,
+         "bb": 59
         }
        ],
        "verdict": {
         "result": "worse",
-        "delta": 1.23,
-        "text": "Worse: average lap 1:36.003 against 1:34.838 on V1 (1.165 s slower). 5 of 10 laps driven: the next version comes after 10."
+        "delta": 6.35,
+        "text": "Worse: average lap 1:40.859 against 1:34.838 on V1 (6.021 s slower)."
        },
        "slot": 4,
-       "lapsDriven": 5
+       "lapsDriven": 10
+      },
+      {
+       "v": 4,
+       "base": 1,
+       "created": "2026-12-24",
+       "saved": null,
+       "values": {
+        "fw": 50,
+        "rw": 35,
+        "don": 80,
+        "doff": 50,
+        "fc": -3.5,
+        "rc": -2.0,
+        "ft": 0.0,
+        "rt": 0.1,
+        "fs": 41,
+        "rs": 32,
+        "farb": 1,
+        "rarb": 9,
+        "frh": 22,
+        "rrh": 40,
+        "bb": 55,
+        "bp": 100,
+        "fr": 29.5,
+        "fl": 29.5,
+        "rr": 23.0,
+        "rl": 23.0
+       },
+       "change": {
+        "don": [
+         100,
+         80
+        ]
+       },
+       "text": "On-throttle diff 100% → 80%",
+       "why": "Less wheelspin out of slow corners and less rear tyre wear. V3's change is undone (it didn't make the car faster).",
+       "sessions": [],
+       "verdict": {
+        "result": "untested",
+        "text": "Not driven yet."
+       }
       }
      ]
     },
